@@ -1,0 +1,81 @@
+skip: false
+skip_reason: ''
+title: Can you automate real estate marketing?
+beats:
+- say: Can you automate real estate marketing? Yes.
+  caption: Can you automate real estate marketing? Yes.
+  highlight:
+  - automate real estate marketing
+  scene:
+    type: headline
+    text: Real Estate Marketing Automation
+- say: Most teams manually monitor listings and draft emails. This n eight n workflow watches real estate offers and uses Llama 3.2 to generate personalized content.
+  caption: Most teams manually monitor listings and draft emails. This n8n workflow watches real estate offers and uses Llama 3.2 to generate personalized content.
+  highlight:
+  - manually monitor listings
+  - uses Llama 3.2
+  scene:
+    type: compare
+    left_label: Manual
+    left_text: Monitoring listings and drafting emails by hand
+    right_label: Automated
+    right_text: Llama 3.2 generates personalized content automatically
+- say: The flow triggers a V A P I voice campaign and sends custom HTML email templates via Gmail. It then captures lead responses and saves them back to your CRM sheet.
+  caption: The flow triggers a VAPI voice campaign and sends custom HTML email templates via Gmail. It then captures lead responses and saves them back to your CRM sheet.
+  highlight:
+  - VAPI voice campaign
+  - custom HTML email
+  - saves them back to your CRM
+  scene:
+    type: flow
+    steps:
+    - title: Monitor Offers
+      note: Triggers campaign
+    - title: Llama 3.2 AI
+      note: Generates content
+    - title: VAPI and Gmail
+      note: Voice and email outreach
+    - title: CRM Sync
+      note: Logs lead data
+- say: You need a V A P I account, Gmail API credentials, and access to the Llama 3.2 model to run this.
+  caption: You need a VAPI account, Gmail API credentials, and access to the Llama 3.2 model to run this.
+  highlight:
+  - VAPI account
+  - Gmail API
+  - Llama 3.2
+  scene:
+    type: list
+    title: Requirements
+    items:
+    - VAPI account
+    - Gmail API credentials
+    - Llama 3.2 AI access
+    - Google Sheets or CRM
+    style: check
+- say: Template link in the description.
+  caption: Template link in the description.
+  highlight:
+  - Template link
+  scene:
+    type: cta
+    line: Get the workflow
+    subline: Template link in the description.
+description:
+  task_line: This workflow automates real estate marketing using AI and voice calls.
+  tools: n8n, Llama 3.2, VAPI, Gmail, Google Sheets
+  sources:
+  - 'n8n template: https://n8n.io/workflows/6630'
+  template_link: https://n8n.io/workflows/6630
+seo:
+  seeds:
+  - real estate marketing automation
+  - n8n real estate workflow
+  - automate voice calls marketing
+  - AI real estate lead generation
+  hashtags:
+  - '#n8n'
+  - '#marketingautomation'
+series: Can It Be Automated?
+record_id: n8n:6630
+auto: true
+instagram_hashtags_rotating: []

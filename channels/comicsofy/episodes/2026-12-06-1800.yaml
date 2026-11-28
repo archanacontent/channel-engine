@@ -1,0 +1,87 @@
+format: strip
+kind: reel
+tone: satire
+title: Unlocking basic entry
+premise: Mr. Okafor adds a micro-transaction keypad to the apartment door handle to monetize entering your own home.
+panels:
+- room: elevator
+  shot: medium
+  cast:
+  - who: Dev
+    mood: tired
+    pos: left
+    size: medium
+  - who: Mr. Okafor
+    mood: happy
+    pos: right
+    size: medium
+    holding: clipboard
+  lines:
+  - who: Mr. Okafor
+    text: Great news, Dev! I upgraded your door lock.
+  - who: Dev
+    text: Does it close properly now?
+  props: []
+- room: city_street
+  shot: wide
+  cast:
+  - who: Dev
+    mood: deadpan
+    pos: left
+    size: medium
+  - who: Mr. Okafor
+    mood: proud
+    pos: right
+    size: medium
+    holding: phone
+  lines:
+  - who: Mr. Okafor
+    text: Even better! It is a freemium handle!
+  - who: Mr. Okafor
+    text: First five turns each month are free!
+  props: []
+- room: plain_cool
+  shot: close
+  cast:
+  - who: Dev
+    mood: deadpan
+    pos: center
+    size: large
+  lines:
+  - who: Dev
+    text: What happens on turn six?
+  fx:
+  - gloom
+  props: []
+- room: elevator
+  shot: extreme_close
+  cast:
+  - who: Mr. Okafor
+    mood: smug
+    pos: center
+    size: large
+  lines:
+  - who: Mr. Okafor
+    text: You watch a 30-second ad for door opener insurance.
+  fx:
+  - sparkles
+  props: []
+caption: 'Living room access is currently tier two. #landlord #microtransactions #relatable
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #landlord #adulting #renting #housing #satire'
+description:
+  summary: 'Living room access is currently tier two. #landlord #microtransactions #relatable'
+series: Pim and Soot Reel
+record_id: strip:reel:1795884860490053599:0
+auto: true
+instagram_hashtags_rotating: []

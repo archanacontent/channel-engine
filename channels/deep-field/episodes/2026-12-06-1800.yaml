@@ -1,0 +1,63 @@
+skip: false
+skip_reason: ''
+title: How big is Saturn, really?
+beats:
+- say: Saturn is over nine times wider than Earth.
+  caption: Saturn is over nine times wider than Earth.
+  highlight:
+  - nine times wider
+  scene:
+    type: headline
+    text: Saturn is 9.45 times wider than Earth
+- say: Earth has a diameter of 12,756 kilometers. Saturn measures 120,536 kilometers across.
+  caption: Earth has a diameter of 12,756 km. Saturn measures 120,536 km across.
+  highlight: []
+  scene:
+    type: sizes
+    a_label: Saturn
+    a_value: 120536.0
+    b_label: Earth
+    b_value: 12756.0
+    unit: km
+- say: The distance from the Sun also changes drastically. Earth orbits at 149.6 million kilometers. Saturn sits much further out at 1,432.0 million kilometers.
+  caption: The distance from the Sun also changes drastically. Earth orbits at 149.6 million km. Saturn sits much further out at 1,432.0 million km.
+  highlight: []
+  scene:
+    type: compare
+    left_label: Earth distance
+    left_text: 149.6 million km
+    right_label: Saturn distance
+    right_text: 1,432.0 million km
+- say: Saturn is a massive gas giant compared to our home planet.
+  caption: Saturn is a massive gas giant compared to our home planet.
+  highlight:
+  - massive gas giant
+  scene:
+    type: image
+    credit: NASA
+- say: Figures from NASA's Planetary Fact Sheet.
+  caption: Figures from NASA's Planetary Fact Sheet.
+  highlight:
+  - NASA's Planetary Fact Sheet
+  scene:
+    type: quote
+    text: Figures from NASA's Planetary Fact Sheet.
+    highlight:
+    - NASA's Planetary Fact Sheet
+description:
+  explainer: Saturn is significantly larger than Earth in both diameter and distance from the Sun. This video compares the scale of these two planets.
+  sources:
+  - 'NASA Planetary Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/'
+seo:
+  seeds:
+  - how big is saturn
+  - saturn vs earth size
+  - saturn diameter km
+  - planetary scale comparison
+  hashtags:
+  - '#Space'
+  - '#Saturn'
+series: Scale It
+record_id: scale:SATURN:EARTH
+auto: true
+instagram_hashtags_rotating: []

@@ -1,0 +1,97 @@
+format: strip
+kind: image
+tone: cozy
+title: Peak Efficiency
+premise: Mira tries to manage Biscuit's Saturday relaxation schedule using corporate metrics, only to realize Biscuit's zero-effort strategy is mathematically perfect.
+panels:
+- room: kitchen
+  shot: medium
+  cast:
+  - who: Mira
+    mood: proud
+    pos: left
+    size: medium
+    flip: false
+    holding: clipboard
+  - who: Biscuit
+    mood: happy
+    pos: right
+    size: medium
+    flip: false
+  lines:
+  - who: Mira
+    text: Time-blocked your Saturday nap for maximum regenerative output.
+  - who: Biscuit
+    text: I am already doing that!
+  focus: Mira showing her strict schedule to a cheerful Biscuit
+  fx:
+  - sparkles
+  props: []
+- room: kitchen
+  shot: close
+  cast:
+  - who: Mira
+    mood: scheming
+    pos: center
+    size: medium
+    flip: false
+    holding: clipboard
+  lines:
+  - who: Mira
+    text: Phase one is twenty minutes of deep mindfulness.
+  focus: Mira intensely reading her clipboard schedule
+  props: []
+- room: kitchen
+  shot: wide
+  cast:
+  - who: Mira
+    mood: shocked
+    pos: left
+    size: medium
+    flip: false
+    holding: clipboard
+  - who: Biscuit
+    mood: sleeping
+    pos: center
+    size: medium
+    flip: false
+  lines:
+  - who: Biscuit
+    text: Zzz...
+  focus: Biscuit immediately falling asleep at Mira's feet
+  sfx: THUD
+  props: []
+- room: kitchen
+  shot: extreme_close
+  cast:
+  - who: Mira
+    mood: smug
+    pos: center
+    size: large
+    flip: false
+  lines:
+  - who: Mira
+    text: Ahead of schedule. Outstanding metrics.
+  focus: Mira celebrating Biscuit's instant sleep as an efficiency triumph
+  fx:
+  - hearts
+  props: []
+caption: 'Work smarter, not harder. Or just be a dog.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #doglogic #goldenretriever #cozyvibes #weekendroutine'
+description:
+  summary: Work smarter, not harder. Or just be a dog.
+series: Pim and Soot Comic
+record_id: strip:image:1795884770866759801:0
+auto: true
+instagram_hashtags_rotating: []

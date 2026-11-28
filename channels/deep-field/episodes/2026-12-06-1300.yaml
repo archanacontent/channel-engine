@@ -1,0 +1,69 @@
+skip: false
+skip_reason: ''
+title: 'Apollo 17: what just happened'
+beats:
+- say: This 3D view shows the Apollo 17 VIP Site in the Taurus Littrow valley on the Moon.
+  caption: This 3D view shows the Apollo 17 VIP Site in the Taurus Littrow valley on the Moon.
+  highlight:
+  - Apollo 17 VIP Site
+  - Taurus Littrow valley
+  scene:
+    type: headline
+    text: Apollo 17 VIP Site
+- say: The Lunar Module sits behind the Lunar Rover in this color anaglyph.
+  caption: The Lunar Module sits behind the Lunar Rover in this color anaglyph.
+  highlight:
+  - Lunar Module
+  - Lunar Rover
+  scene:
+    type: compare
+    left_label: Foreground
+    left_text: Lunar Rover
+    right_label: Background
+    right_text: Lunar Module
+- say: Astronauts Eugene Cernan and Harrison Schmitt spent about 75 hours on the surface during this mission in December 1972.
+  caption: Astronauts Eugene Cernan and Harrison Schmitt spent about 75 hours on the surface during this mission in December 1972.
+  highlight:
+  - 75 hours
+  - December 1972
+  scene:
+    type: stat
+    value: '75'
+    label: hours on the Moon
+    source: NASA
+- say: The crew brought back 110 kilograms of rock and soil samples, more than any other lunar landing site.
+  caption: The crew brought back 110 kilograms of rock and soil samples, more than any other lunar landing site.
+  highlight:
+  - 110 kilograms
+  scene:
+    type: card
+    title: Mission Returns
+    rows:
+    - - Samples
+      - 110 kg
+    - - Record
+      - Highest amount
+- say: Cernan and Schmitt remain the last people to walk or drive on the Moon. Source in the description.
+  caption: Cernan and Schmitt remain the last people to walk or drive on the Moon. Source in the description.
+  highlight: []
+  scene:
+    type: cta
+    line: Last on the Moon
+    subline: Source in the description
+description:
+  explainer: The Apollo 17 VIP Site anaglyph reveals a 3D view of the Moon's Taurus Littrow valley. This image shows the Lunar Rover and Lunar Module from the 1972 mission.
+  sources:
+  - 'NASA: https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/'
+seo:
+  seeds:
+  - Apollo 17 moon landing
+  - Taurus Littrow valley
+  - Lunar Rover 3D image
+  - NASA Apollo 17 samples
+  hashtags:
+  - '#Apollo17'
+  - '#MoonMission'
+series: Mission Log
+record_id: nasanews:https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/
+auto: true
+instagram_hashtags_rotating: []

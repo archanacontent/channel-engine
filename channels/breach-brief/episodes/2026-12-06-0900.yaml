@@ -1,0 +1,77 @@
+skip: false
+skip_reason: ''
+title: 'Exploited now: Danfoss AK-SM 800A Series CVE-2023-25915'
+beats:
+- say: Attackers are running arbitrary commands on Danfoss AK-SM 800A Series systems.
+  caption: Attackers are running arbitrary commands on Danfoss AK-SM 800A Series systems.
+  highlight:
+  - running arbitrary commands
+  scene:
+    type: headline
+    text: Remote Command Execution
+- say: A critical improper input validation flaw, C V E 2 0 2 3 2 5 9 1 5, was added to the C I S A catalog on November 25, 2026.
+  caption: A critical improper input validation flaw, CVE-2023-25915, was added to the CISA catalog on November 25, 2026.
+  highlight:
+  - CVE-2023-25915
+  - November 25, 2026
+  scene:
+    type: card
+    title: Vulnerability Details
+    rows:
+    - - CVE ID
+      - CVE-2023-25915
+    - - Product
+      - Danfoss AK-SM 800A
+    - - Added Date
+      - '2026-11-25'
+    - - Due Date
+      - '2026-11-28'
+- say: This vulnerability has a CVSS base score of 9.9.
+  caption: This vulnerability has a CVSS base score of 9.9.
+  highlight:
+  - '9.9'
+  scene:
+    type: stat
+    value: '9.9'
+    label: CVSS Base Score
+- say: To protect your systems, apply vendor mitigations immediately. If mitigations are unavailable, discontinue use of the product.
+  caption: To protect your systems, apply vendor mitigations immediately. If mitigations are unavailable, discontinue use of the product.
+  highlight:
+  - apply vendor mitigations
+  - discontinue use
+  scene:
+    type: list
+    title: Required Actions
+    items:
+    - Apply vendor mitigations
+    - Follow BOD 26-04
+    - Evaluate internet exposure
+    - Discontinue if unpatched
+    style: check
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  highlight: []
+  scene:
+    type: cta
+    line: Stay Protected
+    subline: Sources are in the description.
+description:
+  summary: Attackers are exploiting a critical vulnerability in Danfoss AK-SM 800A Series products to execute remote commands.
+  affected: Danfoss AK-SM 800A Series
+  action: Apply vendor mitigations immediately or discontinue use if patches are unavailable.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2023-25915'
+seo:
+  seeds:
+  - Danfoss AK-SM 800A vulnerability
+  - CVE-2023-25915 exploit
+  - CISA KEV Danfoss
+  - remote command execution fix
+  hashtags:
+  - '#Cybersecurity'
+  - '#Danfoss'
+series: Exploited Today
+record_id: kev:CVE-2023-25915
+auto: true
+instagram_hashtags_rotating: []

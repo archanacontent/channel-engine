@@ -1,0 +1,69 @@
+skip: false
+skip_reason: ''
+title: 'Writing rule: Use consistent terminology'
+beats:
+- say: Changing a term halfway through a document makes your ideas fail to compile in a reader's head.
+  caption: Changing a term halfway through a document makes your ideas fail to compile in a reader's head.
+  highlight:
+  - ideas fail to compile
+  scene:
+    type: headline
+    text: Don't rename terms midway through
+- say: Google developer documentation warns that synonym use signals a distinction that readers will try to track down.
+  caption: Google developer documentation warns that synonym use signals a distinction that readers will try to track down.
+  highlight:
+  - signals a distinction
+  scene:
+    type: image
+    credit: Google developer documentation
+- say: The user manual describes the Protocol Buffers API. Then, it says protobufs are easy to use.
+  caption: The user manual describes the Protocol Buffers API. Then, it says protobufs are easy to use.
+  highlight:
+  - Protocol Buffers
+  - protobufs
+  scene:
+    type: compare
+    left_label: Inconsistent
+    left_text: Protocol Buffers provide a definition language. Protobufs are fast.
+    right_label: Consistent
+    right_text: Protocol Buffers (or protobufs for short) provide a definition language. Protobufs are fast.
+- say: Pick one name for a component and stick to it.
+  caption: Pick one name for a component and stick to it.
+  highlight:
+  - stick to it
+  scene:
+    type: list
+    title: Consistency check
+    items:
+    - Use the same noun
+    - Avoid synonyms
+    - Define short versions early
+    style: check
+- say: Use consistent terminology throughout your document to avoid confusion.
+  caption: Use consistent terminology throughout your document to avoid confusion.
+  highlight:
+  - consistent terminology
+  - avoid confusion
+  scene:
+    type: quote
+    text: Use consistent terminology throughout your document to avoid confusion and ensure clear communication of ideas.
+    highlight:
+    - consistent terminology
+    - avoid confusion
+description:
+  what_was_fixed: The script shows how to prevent reader confusion by using a single name for a component instead of switching between synonyms.
+  rule: Use consistent terminology throughout your document to avoid confusion.
+  sources:
+  - 'Google developer documentation: https://developers.google.com/tech-writing/one/words'
+seo:
+  seeds:
+  - technical writing tips
+  - how to write documentation
+  - consistent terminology in docs
+  hashtags:
+  - '#TechnicalWriting'
+  - '#Documentation'
+series: One Rule
+record_id: style:https://developers.google.com/tech-writing/one/words
+auto: true
+instagram_hashtags_rotating: []

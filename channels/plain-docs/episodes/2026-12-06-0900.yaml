@@ -1,0 +1,75 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Vague project descriptions stall onboarding for new users.
+  caption: Vague project descriptions stall onboarding for new users.
+  highlight:
+  - Vague project descriptions
+  - stall onboarding
+  scene:
+    type: headline
+    text: Vague descriptions stall onboarding
+- say: This Draftling README says, "This is a project aiming to build a writerdeck that can use a variety of pre-made or DIY hardware."
+  caption: This Draftling README says, "This is a project aiming to build a writerdeck that can use a variety of pre-made or DIY hardware."
+  highlight:
+  - aiming to build
+  - variety of pre-made
+  scene:
+    type: compare
+    left_label: Original
+    left_text: This is a project aiming to build a writerdeck that can use a variety of pre-made or DIY hardware.
+    right_label: Fixed
+    right_text: Draftling is a writerdeck that supports pre-made or DIY hardware.
+- say: Remove "This is a project aiming to build" to state what the tool is. Replace "can use a variety of" with "supports" to be more direct.
+  caption: Remove "This is a project aiming to build" to state what the tool is. Replace "can use a variety of" with "supports" to be more direct.
+  highlight:
+  - state what the tool is
+  - be more direct
+  scene:
+    type: list
+    title: Why it works
+    items:
+    - Direct subject
+    - Stronger verbs
+    - Less fluff
+    style: check
+- say: Specific language builds user confidence immediately.
+  caption: Specific language builds user confidence immediately.
+  highlight:
+  - Specific language
+  - builds user confidence
+  scene:
+    type: headline
+    value: Direct
+    label: Tone
+    kicker: Tone
+    text: Direct
+- say: State what it is, not what it aims to be.
+  caption: State what it is, not what it aims to be.
+  highlight:
+  - State what it is
+  scene:
+    type: quote
+    text: State what it is, not what it aims to be.
+    highlight:
+    - is, not what it aims
+description:
+  what_was_fixed: The Draftling README was rewritten to remove wordy, indirect phrasing about project goals.
+  rule: State what the product is instead of what it aims to be.
+  sources:
+  - 'clackups/draftling README (MIT): https://github.com/clackups/draftling'
+  source_link: https://github.com/clackups/draftling
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write README files
+  - improving documentation clarity
+  hashtags:
+  - '#TechWriting'
+  - '#Documentation'
+series: Rewrite This
+record_id: repo:clackups/draftling
+auto: true
+instagram_hashtags_rotating: []

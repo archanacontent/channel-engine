@@ -112,5 +112,11 @@
   "palette": "cream_on_navy",
   "motion": "waves",
   "hook": "challenge"
+ },
+ {
+  "stem": "2026-12-06-0700",
+  "palette": "cream_on_green",
+  "motion": "tiles",
+  "hook": "challenge"
  }
 ]

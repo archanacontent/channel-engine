@@ -1,0 +1,74 @@
+skip: false
+skip_reason: ''
+title: 'Free workflow: Facebook marketing content on autopilot'
+beats:
+- say: Turn images into finished Facebook posts using a single Telegram message.
+  caption: Turn images into finished Facebook posts using a single Telegram message.
+  highlight:
+  - Turn images into finished Facebook posts
+  scene:
+    type: headline
+    text: Facebook content from one Telegram message
+- say: Content teams often waste time switching between image galleries and social media managers. This n eight n template eliminates that friction.
+  caption: Content teams often waste time switching between image galleries and social media managers. This n8n template eliminates that friction.
+  highlight:
+  - eliminates that friction
+  scene:
+    type: compare
+    left_label: Manual
+    left_text: Switching between apps
+    right_label: Automated
+    right_text: Stay inside Telegram
+- say: Send an image and caption to your Telegram bot. The workflow sends the file to an AI model using your brand rules to generate a headline, body, and call to action.
+  caption: Send an image and caption to your Telegram bot. The workflow sends the file to an AI model using your brand rules to generate a headline, body, and call to action.
+  highlight:
+  - generate a headline, body, and call to action
+  scene:
+    type: flow
+    steps:
+    - title: Telegram Trigger
+      note: Receive image and caption
+    - title: AI Generation
+      note: Apply brand style rules
+    - title: Approval Loop
+      note: Review or request edits
+- say: You approve the copy in Telegram and the workflow posts it directly to your Facebook Page. If you need changes, just text the bot to regenerate the content.
+  caption: You approve the copy in Telegram and the workflow posts it directly to your Facebook Page. If you need changes, just text the bot to regenerate the content.
+  highlight:
+  - posts it directly to your Facebook Page
+  scene:
+    type: list
+    title: Workflow advantages
+    items:
+    - No app switching
+    - Custom brand prompts
+    - Natural text edits
+    - Direct Facebook posting
+    style: check
+- say: This Library Pick is perfect for beauty brands, clinics, or streetwear shops. Template link in the description.
+  caption: This Library Pick is perfect for beauty brands, clinics, or streetwear shops. Template link in the description.
+  highlight:
+  - Template link in the description
+  scene:
+    type: cta
+    line: Automate your content
+    subline: Template link in the description
+description:
+  task_line: Instantly turn images into professional Facebook posts using Telegram and AI.
+  tools: n8n, Telegram, OpenRouter, Facebook Graph API
+  sources:
+  - 'n8n template: https://n8n.io/workflows/6635'
+  template_link: https://n8n.io/workflows/6635
+seo:
+  seeds:
+  - n8n social media automation
+  - Telegram to Facebook workflow
+  - AI content generation workflow
+  - automate Facebook posts
+  hashtags:
+  - '#n8n'
+  - '#MarketingAutomation'
+series: Library Pick
+record_id: n8n:6635
+auto: true
+instagram_hashtags_rotating: []

@@ -1,0 +1,85 @@
+skip: false
+skip_reason: ''
+title: India's growth is slowing. The record says otherwise.
+beats:
+- say: Myth. India's economic growth is stalling.
+  caption: Myth. India's economic growth is stalling.
+  highlight:
+  - India's economic growth is stalling
+  scene:
+    type: headline
+    kicker: Myth
+    text: India's economic growth is stalling
+- say: A Mint poll of 14 economists shows a median GDP growth estimate of 7.6 percent for the second quarter of F Y 2 7.
+  caption: A Mint poll of 14 economists shows a median GDP growth estimate of 7.6% for Q2 FY27.
+  highlight:
+  - median GDP growth estimate of 7.6%
+  scene:
+    type: stat
+    value: 7.6%
+    label: Median Q2 FY27 GDP growth estimate
+    source: Mint poll
+- say: Manufacturing output grew 8.1 percent year on year.
+  caption: Manufacturing output grew 8.1% year-on-year.
+  highlight:
+  - Manufacturing output grew 8.1%
+  scene:
+    type: card
+    title: Industrial Performance
+    rows:
+    - - Manufacturing output
+      - 8.1%
+- say: This keeps growth above 7 percent for the fifth consecutive quarter.
+  caption: This keeps growth above 7% for the fifth consecutive quarter.
+  highlight:
+  - above 7% for the fifth consecutive quarter
+  scene:
+    type: list
+    title: Growth Streak
+    items:
+    - Above 7% growth
+    - 5 consecutive quarters
+    style: check
+- say: Will the manufacturing resilience offset the monsoon impact? Follow for tomorrow's figure.
+  caption: Will the manufacturing resilience offset the monsoon impact? Follow for tomorrow's figure.
+  highlight:
+  - manufacturing resilience
+  scene:
+    type: cta
+    line: Will manufacturing resilience offset the monsoon impact?
+    subline: Follow for tomorrow's figure.
+description:
+  summary: India's Q2 GDP growth is projected at a median of 7.6 percent.
+  details: A Mint poll of 14 economists projects India's Q2 FY27 GDP growth to be 7.6 percent. While a deficient monsoon may affect agriculture, manufacturing output grew 8.1 percent year-on-year. If these estimates hold, growth will remain above 7 percent for five consecutive quarters. Official GDP data is scheduled for release on 30 November.
+  key_figures:
+  - 'Median GDP growth estimate: 7.6%'
+  - 'Manufacturing output growth: 8.1%'
+  - 'Economists polled: 14'
+  - 'Monsoon rainfall vs LPA: -13%'
+  sources:
+  - 'Mint, 26 Nov 2026: https://www.livemint.com/economy/indias-q2-gdp-growth-to-slow-marginally-to-7-6-shows-mint-poll-11795598155206.html'
+  released: 26 Nov 2026
+  source_link: https://www.livemint.com/economy/indias-q2-gdp-growth-to-slow-marginally-to-7-6-shows-mint-poll-11795598155206.html
+seo:
+  seeds:
+  - India GDP growth Q2 FY27
+  - India manufacturing growth rate
+  - Mint economist poll GDP
+  - India economic growth forecast
+  hashtags:
+  - '#IndiaEconomy'
+  - '#GDPGrowth'
+  - '#Manufacturing'
+  - '#ViksitBharat'
+series: Myth vs Record
+record_id: vbnews:https://www.livemint.com/economy/indias-q2-gdp-growth-to-slow-marginally-to-7-6-shows-mint-poll-11795598155206.html
+auto: true
+instagram_hashtags_rotating: []
+released: 26 Nov 2026
+posted: '2026-11-26'
+sector: Health and Medicine
+source_label: Mint, 26 Nov 2026
+look:
+  palette: cream_on_green
+  motion: tiles
+  hook: challenge

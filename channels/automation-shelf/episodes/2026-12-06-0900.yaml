@@ -1,0 +1,75 @@
+skip: false
+skip_reason: ''
+title: 'Stop doing this by hand: multi-agent content creation'
+beats:
+- say: One chat message can trigger an entire marketing team.
+  caption: One chat message can trigger an entire marketing team.
+  highlight:
+  - entire marketing team
+  scene:
+    type: headline
+    text: One chat message triggers an entire marketing team
+- say: Most teams manually assign tasks to copywriters, SEO experts, and social media managers. This workflow uses an O 3 CMO agent to delegate work to specialist GPT 4.1 mini agents.
+  caption: Most teams manually assign tasks to copywriters, SEO experts, and social media managers. This workflow uses an O3 CMO agent to delegate work to specialist GPT-4.1-mini agents.
+  highlight:
+  - manually assign tasks
+  - O3 CMO agent
+  scene:
+    type: compare
+    left_label: Manual
+    left_text: Assigning tasks to specialists one by one
+    right_label: Automated
+    right_text: O3 agent delegates to specialist agents
+- say: The CMO agent determines intent and strategy. It then routes tasks to a copywriter, an SEO writer, or an email specialist instantly.
+  caption: The CMO agent determines intent and strategy. It then routes tasks to a copywriter, an SEO writer, or an email specialist instantly.
+  highlight:
+  - determines intent and strategy
+  scene:
+    type: list
+    title: Specialist Agents
+    items:
+    - Copywriter
+    - SEO Writer
+    - Email Specialist
+    - Social Media Manager
+    style: check
+- say: The process follows a structured flow. A chat trigger starts the request, the agent decides the strategy, and tool nodes execute the specialist tasks.
+  caption: The process follows a structured flow. A chat trigger starts the request, the agent decides the strategy, and tool nodes execute the specialist tasks.
+  highlight:
+  - structured flow
+  scene:
+    type: flow
+    steps:
+    - title: chatTrigger
+      note: Receives input
+    - title: agent
+      note: CMO strategy
+    - title: agentTool
+      note: Specialist execution
+- say: The free template is linked in the description.
+  caption: The free template is linked in the description.
+  highlight:
+  - free template
+  scene:
+    type: cta
+    line: Get the multi-agent workflow
+    subline: The free template is linked in the description.
+description:
+  task_line: Stop manually delegating content tasks to different specialists. This n8n workflow uses an AI CMO to orchestrate a full marketing team.
+  tools: n8n, OpenAI O3, GPT-4.1-mini
+  sources:
+  - 'n8n template: https://n8n.io/workflows/6898'
+  template_link: https://n8n.io/workflows/6898
+seo:
+  seeds:
+  - n8n ai marketing automation
+  - multi agent ai workflow
+  - automate content creation n8n
+  - openai o3 marketing agent
+  hashtags:
+  - '#MarketingAutomation'
+  - '#n8n'
+series: Stop Doing This
+record_id: n8n:6898
+auto: true
+instagram_hashtags_rotating: []
