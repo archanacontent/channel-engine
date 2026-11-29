@@ -1,0 +1,73 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Vague instructions create extra work for users.
+  caption: Vague instructions create extra work for users.
+  highlight:
+  - Vague instructions
+  scene:
+    type: headline
+    text: Vague instructions create extra work
+- say: The Critty README says, "Your agent can also attach a document asking for your permission or a decision."
+  caption: The Critty README says, "Your agent can also attach a document asking for your permission or a decision."
+  highlight:
+  - attach a document
+  - asking for your permission
+  scene:
+    type: compare
+    left_label: Original
+    left_text: Your agent can also attach a document asking for your permission or a decision.
+    right_label: Rewritten
+    right_text: Your agent can attach documents to request permission or decisions.
+- say: The original uses a wordy phrase, "asking for your permission or a decision."
+  caption: The original uses a wordy phrase, "asking for your permission or a decision."
+  highlight:
+  - wordy phrase
+  scene:
+    type: list
+    title: The Edits
+    items:
+    - Removed wordy phrases
+    - Used direct verbs
+    style: check
+- say: Replacing "asking for" with "to request" makes the sentence faster to read.
+  caption: Replacing "asking for" with "to request" makes the sentence faster to read.
+  highlight:
+  - faster to read
+  scene:
+    type: flow
+    steps:
+    - title: Identify wordiness
+      note: Find filler phrases
+    - title: Apply direct verbs
+      note: Strengthen the action
+- say: Use direct verbs to reduce cognitive load.
+  caption: Use direct verbs to reduce cognitive load.
+  highlight:
+  - direct verbs
+  scene:
+    type: quote
+    text: Use direct verbs to reduce cognitive load.
+    highlight:
+    - direct verbs
+description:
+  what_was_fixed: I removed wordy phrases from the Critty README to make the agent permission process clearer.
+  rule: Use direct verbs to reduce cognitive load.
+  sources:
+  - 'crittylabs/critty README (MIT): https://github.com/crittylabs/critty'
+  source_link: https://github.com/crittylabs/critty
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write documentation
+  - README best practices
+  - improving technical clarity
+  hashtags:
+  - '#TechnicalWriting'
+  - '#Documentation'
+series: Rewrite This
+record_id: repo:crittylabs/critty
+auto: true
+instagram_hashtags_rotating: []

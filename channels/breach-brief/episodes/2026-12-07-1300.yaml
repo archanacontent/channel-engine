@@ -1,0 +1,82 @@
+skip: false
+skip_reason: ''
+title: 'Exploited now: Mitel MiCollab CVE-2026-133303'
+beats:
+- say: Attackers are using an XML injection flaw in Mitel MiCollab to run remote commands.
+  caption: Attackers are using an XML injection flaw in Mitel MiCollab to run remote commands.
+  highlight:
+  - XML injection flaw
+  - run remote commands
+  scene:
+    type: headline
+    text: Remote Command Execution
+- say: The flaw exists in the Audio, Web, and Video Conferencing component. An unauthenticated attacker leverages pre-staged malicious content to bypass parameter validation.
+  caption: The flaw exists in the Audio, Web, and Video Conferencing component. An unauthenticated attacker leverages pre-staged malicious content to bypass parameter validation.
+  highlight:
+  - unauthenticated attacker
+  - bypass parameter validation
+  scene:
+    type: card
+    title: Vulnerability Details
+    rows:
+    - - CVE ID
+      - CVE-2026-133303
+    - - Product
+      - Mitel MiCollab
+    - - CVSS Score
+      - 9.0 Critical
+    - - Added to KEV
+      - '2026-11-25'
+    - - Remediation Due
+      - '2026-11-28'
+- say: This vulnerability affects MiCollab versions through 10.3.0.18. It is tracked as M T L V U L N 1 8 6 2.
+  caption: This vulnerability affects MiCollab versions through 10.3.0.18. It is tracked as MTLVULN-1862.
+  highlight:
+  - versions through 10.3.0.18
+  - MTLVULN-1862
+  scene:
+    type: stat
+    value: 10.3.0.18
+    label: Affected Version Limit
+- say: To protect your system, apply all vendor mitigations immediately. If mitigations are unavailable for cloud services, you must discontinue use of the product.
+  caption: To protect your system, apply all vendor mitigations immediately. If mitigations are unavailable for cloud services, you must discontinue use of the product.
+  highlight:
+  - apply all vendor mitigations
+  - discontinue use
+  scene:
+    type: list
+    title: Required Actions
+    items:
+    - Apply vendor mitigations
+    - Follow CISA BOD 26-04
+    - Evaluate internet exposure
+    - Discontinue if unpatched
+    style: check
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  highlight:
+  - Sources are in the description
+  scene:
+    type: cta
+    line: Stay Protected
+    subline: Check the description for sources
+description:
+  summary: Attackers are exploiting an XML injection vulnerability in Mitel MiCollab to execute arbitrary commands.
+  affected: Mitel MiCollab versions through 10.3.0.18 via the AWV component.
+  action: Apply vendor mitigations immediately or discontinue use if mitigations are unavailable.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-133303'
+seo:
+  seeds:
+  - Mitel MiCollab vulnerability
+  - CVE-2026-133303 exploit
+  - CISA KEV Mitel
+  - XML injection Mitel
+  hashtags:
+  - '#Cybersecurity'
+  - '#Mitel'
+series: Exploited Today
+record_id: kev:CVE-2026-133303
+auto: true
+instagram_hashtags_rotating: []

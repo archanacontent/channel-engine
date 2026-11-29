@@ -1,0 +1,54 @@
+skip: false
+title: 'Writing rule: Use active voice'
+beats:
+- say: Active voice makes technical writing clear by placing the actor before the verb and the target.
+  caption: Active voice makes technical writing clear by placing the actor before the verb and the target.
+  scene:
+    type: headline
+    text: Active voice makes technical writing clear.
+  highlight:
+  - Active voice
+- say: Passive voice reverses this structure or hides the actor entirely, leaving readers to guess.
+  caption: Passive voice reverses this structure or hides the actor entirely, leaving readers to guess.
+  scene:
+    type: compare
+    left_label: Active
+    left_text: The cat sat on the mat.
+    right_label: Passive
+    right_text: The mat was sat on.
+  highlight:
+  - hides the actor
+- say: Google developer documentation teaches that most sentences in technical writing should use active voice.
+  caption: Google developer documentation teaches that most sentences in technical writing should use active voice.
+  scene:
+    type: stat
+    value: Active voice
+    label: Google Guidance
+  highlight:
+  - most sentences
+- say: Always state who is doing what to whom so readers never have to guess.
+  caption: Always state who is doing what to whom so readers never have to guess.
+  scene:
+    type: quote
+    text: Good sentences identify who is doing what to whom.
+    unit: ''
+    value: ''
+  highlight:
+  - who is doing what
+description:
+  what_was_fixed: Converted passive voice sentences into active voice to clarify who performs the action.
+  rule: Use active voice with the actor plus verb plus target structure.
+  sources:
+  - 'Google developer documentation: https://developers.google.com/tech-writing/one/active-voice'
+seo:
+  seeds:
+  - active vs passive voice
+  - technical writing style
+  - google tech writing guide
+  - clear documentation rules
+  - writing better docs
+skip_reason: ''
+series: One Rule
+record_id: style:https://developers.google.com/tech-writing/one/active-voice
+auto: true
+instagram_hashtags_rotating: []

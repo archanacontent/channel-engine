@@ -1,0 +1,90 @@
+format: strip
+kind: reel
+tone: dark
+title: The Financial Exit Strategy
+premise: Nana June treats Mort's final visit as a convenient cost-cutting tool to defeat winter utility prices.
+panels:
+- room: doctor_office
+  shot: medium
+  cast:
+  - who: Mort
+    mood: deadpan
+    pos: left
+    size: medium
+    holding: clipboard
+  - who: Nana June
+    mood: happy
+    pos: right
+    size: medium
+  lines:
+  - who: Mort
+    text: June, your departure is scheduled for tonight.
+  - who: Nana June
+    text: Wonderful! Does that skip December's heating bill?
+  props: []
+- room: doctor_office
+  shot: close
+  cast:
+  - who: Mort
+    mood: shocked
+    pos: left
+    size: medium
+  - who: Nana June
+    mood: smug
+    pos: right
+    size: medium
+  lines:
+  - who: Mort
+    text: Technically yes. But usually people cry.
+  - who: Nana June
+    text: I've seen butter prices, Mort. You're a release strategy.
+  props: []
+- room: city_street
+  shot: wide
+  cast:
+  - who: Mort
+    mood: tired
+    pos: left
+    size: medium
+    holding: clipboard
+  - who: Nana June
+    mood: proud
+    pos: right
+    size: medium
+    holding: envelope
+  lines:
+  - who: Nana June
+    text: Can we make it four PM? My gym subscription auto-renews at five.
+  props: []
+- room: plain_cool
+  shot: extreme_close
+  cast:
+  - who: Mort
+    mood: deadpan
+    pos: center
+    size: medium
+  lines:
+  - who: Mort
+    text: You're using eternal oblivion as a coupon code.
+  fx:
+  - gloom
+  props: []
+caption: 'Outsmarting winter heating costs at any price.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #darkhumor #adulting #grimreaper'
+description:
+  summary: Outsmarting winter heating costs at any price.
+series: Pim and Soot Reel
+record_id: strip:reel:1795971570838282366:0
+auto: true
+instagram_hashtags_rotating: []

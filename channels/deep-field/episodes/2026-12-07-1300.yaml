@@ -1,0 +1,55 @@
+skip: false
+title: 'Barnard 68: what just happened'
+beats:
+- say: Barnard 68 is a dark molecular cloud absorbing all visible light from background stars.
+  caption: Barnard 68 is a dark molecular cloud absorbing all visible light from background stars.
+  scene:
+    type: headline
+    text: Barnard 68 Dark Molecular Cloud
+  highlight:
+  - Barnard 68
+- say: This cosmic cloud sits about 500 light-years away toward the constellation of Ophiuchus.
+  caption: This cosmic cloud sits about 500 light-years away toward the constellation of Ophiuchus.
+  scene:
+    type: headline
+    label: Distance
+    value: 500 light-years
+    kicker: Distance
+    text: 500 light-years
+  highlight:
+  - 500 light-years
+- say: Dust and gas make its interior one of the coldest and most isolated places in the universe.
+  caption: Dust and gas make its interior one of the coldest and most isolated places in the universe.
+  scene:
+    type: card
+    rows:
+    - - Location
+      - Ophiuchus
+    - - Type
+      - Molecular Cloud
+    title: Cloud Properties
+  highlight:
+  - coldest and most isolated
+- say: Astronomers found that this cloud is likely to collapse and form a new star system.
+  caption: Astronomers found that this cloud is likely to collapse and form a new star system.
+  scene:
+    type: cta
+    line: Source in the description.
+    subline: Discover more space images daily.
+  highlight:
+  - collapse and form a new star system
+description:
+  explainer: Barnard 68 is a dark molecular cloud located about 500 light-years away that absorbs visible light and is likely to form new stars.
+  sources:
+  - 'NASA: https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/'
+seo:
+  seeds:
+  - Barnard 68 dark molecular cloud
+  - NASA Astronomy Picture of the Day
+  - Ophiuchus constellation nebula
+  - molecular cloud star formation distance to Barnard 68
+skip_reason: ''
+series: Mission Log
+record_id: nasanews:https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/
+auto: true
+instagram_hashtags_rotating: []

@@ -1,0 +1,78 @@
+skip: false
+skip_reason: ''
+title: 'What you''re looking at: Arsia Mons'
+beats:
+- say: Arsia Mons is an ancient volcano spanning two hundred seventy miles across.
+  caption: Arsia Mons is an ancient volcano spanning 270 miles across.
+  highlight:
+  - Arsia Mons
+  scene:
+    type: image
+    credit: NASA/JPL
+- say: This Martian volcano stands twelve miles high, nearly double the height of Mauna Loa.
+  caption: This Martian volcano stands 12 miles high, nearly double the height of Mauna Loa.
+  highlight:
+  - double the height
+  scene:
+    type: compare
+    left_label: Arsia Mons
+    left_text: 12 miles high
+    right_label: Mauna Loa
+    right_text: 6 miles high
+- say: A massive caldera seventy two miles wide sits at the summit.
+  caption: A massive caldera 72 miles wide sits at the summit.
+  highlight:
+  - summit
+  scene:
+    type: stat
+    value: 72 miles
+    label: Summit caldera width
+- say: The greenish haze above the horizon is the Martian atmosphere.
+  caption: The greenish haze above the horizon is the Martian atmosphere.
+  highlight:
+  - greenish haze
+  - Martian atmosphere
+  scene:
+    type: headline
+    text: 'Greenish haze: The Martian atmosphere'
+- say: Capturing the planet's limb helps scientists track dust and water ice cloud layers.
+  caption: Capturing the planet's limb helps scientists track dust and water ice cloud layers.
+  highlight:
+  - track dust
+  - water ice cloud layers
+  scene:
+    type: list
+    title: Atmospheric science goals
+    items:
+    - Track dust layers
+    - Observe water ice clouds
+    - Study seasonal changes
+    style: bullet
+- say: Image credit in the description.
+  caption: Image credit in the description.
+  highlight: []
+  scene:
+    type: cta
+    line: Explore more Mars
+    subline: Subscribe to Space Science
+description:
+  explainer: This image shows Arsia Mons, an ancient volcano on Mars. Scientists use these limb views to study Martian weather and cloud layers.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/PIA26557'
+  credit: NASA
+seo:
+  seeds:
+  - Arsia Mons volcano Mars
+  - NASA Mars Odyssey THEMIS
+  - Martian atmosphere clouds
+  - Tharsis volcanoes Mars
+  hashtags:
+  - '#Mars'
+  - '#SpaceScience'
+series: Look Closer
+record_id: nasa:PIA26557
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2026-12-07-0900.jpg
+  credit: NASA

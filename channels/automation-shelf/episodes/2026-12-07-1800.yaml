@@ -1,0 +1,93 @@
+skip: false
+skip_reason: ''
+title: Can you automate AI marketing campaign generation?
+beats:
+- say: Can you automate generating a full marketing campaign from one product image?
+  caption: Can you automate generating a full marketing campaign from one product image?
+  highlight:
+  - automate generating a full marketing campaign
+  scene:
+    type: headline
+    text: Automate your marketing campaign
+- say: Manual campaign creation takes hours of design and strategy work.
+  caption: Manual campaign creation takes hours of design and strategy work.
+  highlight:
+  - Manual campaign creation
+  - takes hours
+  scene:
+    type: compare
+    left_label: Manual
+    left_text: Hours of design and strategy
+    right_label: n8n
+    right_text: Instant asset generation
+- say: Upload a single product image and details to a form trigger.
+  caption: Upload a single product image and details to a form trigger.
+  highlight:
+  - single product image
+  - form trigger
+  scene:
+    type: flow
+    steps:
+    - title: Upload Image
+      note: via form trigger
+    - title: AI Analysis
+      note: extracts colors and styling
+    - title: Asset Creation
+      note: generates 5 custom assets
+- say: The workflow uses GPT 4 o Mini for strategy and GPT Image 1 for visuals.
+  caption: The workflow uses GPT-4o Mini for strategy and GPT Image-1 for visuals.
+  highlight:
+  - GPT-4o Mini
+  - GPT Image-1
+  scene:
+    type: list
+    title: Generated Assets
+    items:
+    - Instagram Post
+    - Instagram Story
+    - Website Banner
+    - Ad Creative
+    - Testimonial Graphic
+    style: check
+- say: All assets and the brand strategy save directly to your Google Drive.
+  caption: All assets and the brand strategy save directly to your Google Drive.
+  highlight:
+  - save directly
+  - Google Drive
+  scene:
+    type: card
+    title: Campaign Output
+    rows:
+    - - Strategy
+      - Messaging and tone
+    - - Visuals
+      - 5 custom assets
+    - - Storage
+      - Google Drive
+- say: Template link in the description.
+  caption: Template link in the description.
+  highlight:
+  - Template link
+  scene:
+    type: cta
+    line: Get the n8n template
+    subline: Link in description
+description:
+  task_line: You can automate the creation of a full marketing campaign using a single product image.
+  tools: This workflow uses n8n, OpenAI, and Google Drive.
+  sources:
+  - 'n8n template: https://n8n.io/workflows/6285'
+  template_link: https://n8n.io/workflows/6285
+seo:
+  seeds:
+  - automate marketing campaign
+  - n8n ai workflow
+  - ai product image marketing
+  - automated asset generation
+  hashtags:
+  - '#MarketingAutomation'
+  - '#n8n'
+series: Can It Be Automated?
+record_id: n8n:6285
+auto: true
+instagram_hashtags_rotating: []

@@ -1,0 +1,61 @@
+skip: false
+title: 'Exploited now: Mitel MiCollab CVE-2026-133311'
+beats:
+- say: C V E 2026, 1 3 3 3 1 1 is actively attacking Mitel MiCollab.
+  caption: CVE-2026-133311 is actively attacking Mitel MiCollab.
+  scene:
+    type: stat
+    value: CVE-2026-133311
+    label: Mitel MiCollab
+  highlight: []
+- say: Unauthenticated attackers can access sensitive information through the Audio, Web and Video Conferencing component.
+  caption: Unauthenticated attackers can access sensitive information through the Audio, Web and Video Conferencing component.
+  scene:
+    type: headline
+    text: Weak authentication flaw exposes sensitive information.
+  highlight: []
+- say: CISA added this flaw on November 25, 2026, with a remediation due date of December 9, 2026.
+  caption: CISA added this flaw on November 25, 2026, with a remediation due date of December 9, 2026.
+  scene:
+    type: card
+    rows:
+    - - Added
+      - '2026-11-25'
+    - - Due
+      - '2026-12-09'
+    title: Timeline
+  highlight: []
+- say: Apply vendor mitigations immediately or discontinue use if mitigations remain unavailable.
+  caption: Apply vendor mitigations immediately or discontinue use if mitigations remain unavailable.
+  scene:
+    type: list
+    items:
+    - Apply vendor mitigations
+    - Discontinue use if needed
+    style: check
+    title: Key points
+  highlight: []
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  scene:
+    type: cta
+    line: Sources are in the description.
+    subline: Cybersecurity Daily
+  highlight: []
+description:
+  summary: Mitel MiCollab contains a weak authentication vulnerability in the Audio, Web and Video Conferencing component.
+  affected: Mitel MiCollab through 10.3.
+  action: Apply mitigations in accordance with vendor instructions or discontinue use of the product.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-133311'
+seo:
+  seeds:
+  - Mitel MiCollab vulnerability
+  - CVE-2026-133311
+  - CISA KEV update
+  - Mitel weak authentication flaw
+series: Exploited Today
+record_id: kev:CVE-2026-133311
+auto: true
+instagram_hashtags_rotating: []

@@ -1,0 +1,84 @@
+format: strip
+kind: image
+tone: cozy
+title: A Very Good listener
+premise: Biscuit notices Fern the houseplant sitting alone in the dining room and decides to bring it his prized squeaky toy so they can relax together.
+panels:
+- room: dining_room
+  shot: medium
+  cast:
+  - who: Biscuit
+    mood: happy
+    pos: left
+    size: medium
+    holding: sock
+  - who: Fern
+    mood: neutral
+    pos: right
+    size: small
+  lines:
+  - who: Biscuit
+    text: Brought you my favorite sock.
+  props:
+  - name: plant
+    spot: right
+- room: dining_room
+  shot: close
+  cast:
+  - who: Fern
+    mood: deadpan
+    pos: center
+    size: medium
+  lines:
+  - who: Fern
+    text: I lack feet, companion.
+  props: []
+- room: dining_room
+  shot: wide
+  cast:
+  - who: Biscuit
+    mood: love
+    pos: left
+    size: medium
+  - who: Fern
+    mood: happy
+    pos: right
+    size: small
+  lines:
+  - who: Biscuit
+    text: We can just share the sun ray then.
+  fx:
+  - sparkles
+  props:
+  - name: plant
+    spot: right
+- room: dining_room
+  shot: extreme_close
+  cast:
+  - who: Fern
+    mood: smug
+    pos: center
+    size: medium
+  lines:
+  - who: Fern
+    text: Finally, a roommate who does not talk.
+  props: []
+caption: 'The best Sunday plans require zero words. 🌿🐶
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #wholesomecomics #dogcomic #houseplants #cozyvibes'
+description:
+  summary: The best Sunday plans require zero words. 🌿🐶
+series: Pim and Soot Comic
+record_id: strip:image:1795971379469447398:0
+auto: true
+instagram_hashtags_rotating: []

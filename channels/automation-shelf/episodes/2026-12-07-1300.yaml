@@ -1,0 +1,80 @@
+skip: false
+skip_reason: ''
+title: 'Free workflow: Create marketing content with voice commands on autopilot'
+beats:
+- say: Turn a single Telegram voice note into a full marketing campaign.
+  caption: Turn a single Telegram voice note into a full marketing campaign.
+  highlight:
+  - Telegram voice note
+  - full marketing campaign
+  scene:
+    type: headline
+    text: Voice to Marketing Campaign
+- say: This n eight n template uses a LangChain agent to transform spoken requests into blog posts, LinkedIn content, or even faceless videos.
+  caption: This n8n template uses a LangChain agent to transform spoken requests into blog posts, LinkedIn content, or even faceless videos.
+  highlight:
+  - LangChain agent
+  - transform spoken requests
+  scene:
+    type: list
+    title: Content generated
+    items:
+    - Blog posts
+    - LinkedIn posts
+    - Faceless videos
+    - AI images
+    style: check
+- say: The agent reasons through your request and triggers specific sub-workflows for image creation, research, or video production.
+  caption: The agent reasons through your request and triggers specific sub-workflows for image creation, research, or video production.
+  highlight:
+  - agent reasons
+  - triggers specific sub-workflows
+  scene:
+    type: flow
+    steps:
+    - title: Telegram Input
+      note: Voice or text
+    - title: Agent Reasoning
+      note: GPT-4 logic
+    - title: Tool Execution
+      note: Sub-workflows
+- say: Connect Telegram, OpenRouter, and tools like Runway to build your AI marketing team in thirty minutes.
+  caption: Connect Telegram, OpenRouter, and tools like Runway to build your AI marketing team in 30 minutes.
+  highlight:
+  - AI marketing team
+  scene:
+    type: card
+    title: Required Integrations
+    rows:
+    - - Messaging
+      - Telegram
+    - - Intelligence
+      - OpenRouter
+    - - Video
+      - Runway
+- say: Template link in the description.
+  caption: Template link in the description.
+  highlight:
+  - Template link
+  scene:
+    type: cta
+    line: Get the workflow
+    subline: Template link in the description.
+description:
+  task_line: This workflow converts Telegram voice notes into complete marketing assets like blog posts and videos.
+  tools: n8n, Telegram, OpenRouter, Runway, ElevenLabs
+  sources:
+  - 'n8n template: https://n8n.io/workflows/6325'
+  template_link: https://n8n.io/workflows/6325
+seo:
+  seeds:
+  - n8n marketing automation
+  - AI content creation workflow
+  - Telegram AI agent n8n
+  hashtags:
+  - '#n8n'
+  - '#MarketingAutomation'
+series: Library Pick
+record_id: n8n:6325
+auto: true
+instagram_hashtags_rotating: []

@@ -1,0 +1,65 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Vague setup instructions lead to broken installations and support tickets.
+  caption: Vague setup instructions lead to broken installations and support tickets.
+  highlight:
+  - Vague setup instructions
+  - broken installations
+  scene:
+    type: headline
+    text: Vague docs cause support tickets
+- say: 'The Machinist README says: Your team assigns work in one place, and every job runs the same predefined steps on machines you control: a laptop, a VM, Docker (with optional gVisor) or Kubernetes.'
+  caption: 'The Machinist README says: "Your team assigns work in one place, and every job runs the same predefined steps on machines you control: a laptop, a VM, Docker (with optional gVisor) or Kubernetes."'
+  highlight:
+  - Your team assigns work in one place
+  scene:
+    type: compare
+    left_label: Original
+    left_text: 'Your team assigns work in one place, and every job runs the same predefined steps on machines you control: a laptop, a VM, Docker (with optional gVisor) or Kubernetes.'
+    right_label: Rewritten
+    right_text: Assign work in one place. Every job runs predefined steps on a laptop, VM, Docker, or Kubernetes.
+- say: Remove the filler phrase "Your team assigns work in one place." It adds no technical value. Start with the action.
+  caption: Remove the filler phrase "Your team assigns work in one place." It adds no technical value. Start with the action.
+  highlight:
+  - Remove the filler phrase
+  - Start with the action
+  scene:
+    type: list
+    title: The Fix
+    items:
+    - Remove filler phrases
+    - Start with verbs
+    - Cut unnecessary context
+    style: check
+- say: Be direct and specific to help users understand the system immediately.
+  caption: Be direct and specific to help users understand the system immediately.
+  highlight:
+  - Be direct
+  scene:
+    type: quote
+    text: Be direct and specific to help users understand the system immediately.
+    highlight:
+    - Be direct
+    - specific
+description:
+  what_was_fixed: I removed wordy filler phrases from the Machinist README to make the setup instructions more direct.
+  rule: Start with the action to reduce cognitive load.
+  sources:
+  - 'owainlewis/machinist README (MIT): https://github.com/owainlewis/machinist'
+  source_link: https://github.com/owainlewis/machinist
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write READMEs
+  - improving documentation
+  - technical writing for developers
+  hashtags:
+  - '#TechWriting'
+  - '#DeveloperExperience'
+series: Rewrite This
+record_id: repo:owainlewis/machinist
+auto: true
+instagram_hashtags_rotating: []

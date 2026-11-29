@@ -1,0 +1,88 @@
+skip: false
+skip_reason: ''
+title: Asia-Pacific growth is slowing. The record says otherwise.
+beats:
+- say: Myth. Asia Pacific economic growth is stalling.
+  caption: Myth. Asia Pacific economic growth is stalling.
+  highlight:
+  - Asia Pacific economic growth is stalling
+  scene:
+    type: headline
+    kicker: Myth
+    text: Asia Pacific economic growth is stalling
+- say: S and P Global data shows India and Vietnam will lead the region in 2027.
+  caption: S&P Global data shows India and Vietnam will lead the region in 2027.
+  highlight:
+  - India and Vietnam will lead
+  scene:
+    type: headline
+    value: Fastest-growing
+    label: India and Vietnam in 2027
+    source: S&P Global
+    kicker: India and Vietnam in 2027
+    text: Fastest-growing
+- say: S and P Global projects India's G D P growth at 7 per cent for both the current and next fiscal years.
+  caption: S&P Global projects India's GDP growth at 7% for both the current and next fiscal years.
+  highlight: []
+  scene:
+    type: card
+    title: India GDP Growth Projection
+    rows:
+    - - Current fiscal year
+      - 7%
+    - - Next fiscal year
+      - 7%
+- say: This strength is supported by public sector investment, household consumption, and integration into global supply chains.
+  caption: This strength is supported by public sector investment, household consumption, and integration into global supply chains.
+  highlight:
+  - global supply chains
+  scene:
+    type: list
+    title: Growth Drivers
+    items:
+    - Public-sector investment
+    - Household consumption
+    - Global supply chains
+    style: check
+- say: Will India maintain this momentum through 2027? Follow for tomorrow's figure.
+  caption: Will India maintain this momentum through 2027? Follow for tomorrow's figure.
+  highlight:
+  - maintain this momentum
+  scene:
+    type: cta
+    line: Will India maintain this momentum through 2027?
+    subline: Follow for tomorrow's figure.
+description:
+  summary: India and Vietnam are projected to be the fastest-growing economies in the Asia-Pacific region in 2027.
+  details: S&P Global's Economic Outlook Asia-Pacific Q1 2027 report forecasts India's GDP growth at 7 per cent for the current and next fiscal years. This growth is driven by strong goods exports, public-sector investment, and household consumption. The agency also noted India's increasing integration into global supply chains, specifically in electronics and engineering goods.
+  key_figures:
+  - 'India GDP growth forecast: 7%'
+  - 'Asia-Pacific 2027 GDP growth forecast: 4.4%'
+  - 'Asia-Pacific 2026 GDP growth forecast: 4.8%'
+  sources:
+  - 'BusinessLine, 29 Nov 2026: https://www.thehindubusinessline.com/economy/india-vietnam-to-lead-asia-pacific-economic-growth-in-2027-sp-global/article71757063.ece'
+  released: 29 Nov 2026
+  source_link: https://www.thehindubusinessline.com/economy/india-vietnam-to-lead-asia-pacific-economic-growth-in-2027-sp-global/article71757063.ece
+seo:
+  seeds:
+  - India GDP growth forecast 2027
+  - S&P Global Asia-Pacific economic outlook
+  - India economic growth drivers
+  - fastest growing economies in Asia-Pacific
+  hashtags:
+  - '#IndiaGrowth'
+  - '#GDP'
+  - '#AsiaPacific'
+  - '#Economy'
+series: Myth vs Record
+record_id: vbnews:https://www.thehindubusinessline.com/economy/india-vietnam-to-lead-asia-pacific-economic-growth-in-2027-sp-global/article71757063.ece
+auto: true
+instagram_hashtags_rotating: []
+released: 29 Nov 2026
+posted: '2026-11-29'
+sector: Electronics and Manufacturing
+source_label: BusinessLine, 29 Nov 2026
+look:
+  palette: saffron_on_charcoal
+  motion: ribbon
+  hook: myth_stamp

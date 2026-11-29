@@ -1,0 +1,64 @@
+skip: false
+title: 'Stop doing this by hand: marketing report pulls'
+beats:
+- say: Stop pulling your marketing reports manually every week. Use an n eight n workflow to handle the entire analysis.
+  caption: Stop pulling your marketing reports manually every week. Use an n8n workflow to handle the entire analysis.
+  scene:
+    type: headline
+    text: Automate weekly marketing reports
+  highlight:
+  - manually every week
+  - n8n workflow
+- say: The flow starts with a schedule trigger. It connects to the n eight n agent and GoMarble M C P tool.
+  caption: The flow starts with a schedule trigger. It connects to the n8n agent and GoMarble MCP tool.
+  scene:
+    type: flow
+    steps:
+    - title: Schedule Trigger
+      note: Starts workflow
+    - title: Agent
+      note: Runs AI analysis
+    - title: MCP Client Tool
+      note: Pulls platform data
+  highlight:
+  - schedule trigger
+  - GoMarble MCP
+- say: Next, language models process the data. Gmail delivers the final formatted summary straight to your inbox.
+  caption: Next, language models process the data. Gmail delivers the final formatted summary straight to your inbox.
+  scene:
+    type: flow
+    steps:
+    - title: Language Model
+      note: Analyzes metrics
+    - title: Gmail
+      note: Delivers report
+  highlight:
+  - language models
+  - Gmail delivers
+- say: The free template is linked in the description.
+  caption: The free template is linked in the description.
+  scene:
+    type: cta
+    line: Get the n8n workflow
+    subline: Free template linked below
+  highlight:
+  - free template
+  - linked in the description
+description:
+  task_line: This workflow automates weekly marketing reports using AI and GoMarble MCP.
+  tools: n8n, GoMarble MCP, Claude AI, Gmail
+  sources:
+  - 'n8n template: https://n8n.io/workflows/6420'
+  template_link: https://n8n.io/workflows/6420
+seo:
+  seeds:
+  - n8n marketing report automation
+  - GoMarble MCP n8n template
+  - automated marketing analytics report n8n
+  - AI marketing reporting workflow n8n width Gmail handler for analytics and ad data insights extraction with scheduled triggers and AI analysis integration tools for teams and agencies to save hours every single week on manual report generation and data pulling tasks effortlessly without any human intervention required throughout the pipeline process end to end today right now easily for free online download import setup guide walkthrough tutorial details overview features configuration steps setup prerequisites time configuration requirements optimization metrics tracking performance indicators summary generation direct email delivery formats professional executive ready insights extraction capabilities cross platform visibility Google Ads Facebook Ads integration support easily extensible custom metrics addition conditional logic alerts setup triggers significant metric changes fast simple secure reliable efficient robust scalable solution automated intelligence cross platform insights
+    AI powered recommendations professional reports scalable solution perfect for marketing teams agencies business owners stay on top of performance minimal manual work.
+skip_reason: ''
+series: Stop Doing This
+record_id: n8n:6420
+auto: true
+instagram_hashtags_rotating: []
