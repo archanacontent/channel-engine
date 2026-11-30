@@ -1,0 +1,72 @@
+skip: false
+skip_reason: ''
+title: 'What you''re looking at: Mars boxwork formations'
+beats:
+- say: This Mars landscape features boxwork formations created by ancient subsurface water.
+  caption: This Mars landscape features boxwork formations created by ancient subsurface water.
+  highlight:
+  - boxwork formations
+  - ancient subsurface water
+  scene:
+    type: image
+    credit: NASA/JPL
+- say: Hardened ridges like these sit in the lower foothills of Mount Sharp. That mountain stands 3 miles tall in the center of Gale Crater.
+  caption: Hardened ridges like these sit in the lower foothills of Mount Sharp. That mountain stands 3 miles tall in the center of Gale Crater.
+  highlight:
+  - Mount Sharp
+  - 3 miles tall
+  scene:
+    type: stat
+    value: 3 miles
+    label: Mount Sharp height
+- say: The Curiosity rover captured these 15 images while simultaneously talking to an orbiter.
+  caption: The Curiosity rover captured these 15 images while simultaneously talking to an orbiter.
+  highlight:
+  - simultaneously talking to an orbiter
+  scene:
+    type: list
+    title: Multitasking Mission
+    items:
+    - 15 images captured
+    - Communicating with orbiter
+    - Saves battery time
+    style: bullet
+- say: Normal imaging takes nine minutes of awake time. This multitasking saves several minutes of battery power.
+  caption: Normal imaging takes nine minutes of awake time. This multitasking saves several minutes of battery power.
+  highlight:
+  - saves several minutes
+  - battery power
+  scene:
+    type: compare
+    left_label: Normal
+    left_text: 9 minutes awake
+    right_label: Multitasking
+    right_text: Saves battery
+- say: Image credit in the description.
+  caption: Image credit in the description.
+  highlight: []
+  scene:
+    type: cta
+    line: Look closer at Mars
+    subline: Subscribe for daily space images
+description:
+  explainer: The Curiosity rover captured this mosaic of boxwork formations on Mars. These hardened ridges were created by mineral deposits from subsurface water billions of years ago.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/PIA26632'
+  credit: NASA
+seo:
+  seeds:
+  - Mars boxwork formations
+  - Curiosity rover Mars images
+  - Mount Sharp Gale Crater
+  - NASA Mars rover multitasking
+  hashtags:
+  - '#Mars'
+  - '#SpaceScience'
+series: Look Closer
+record_id: nasa:PIA26632
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2026-12-08-0900.jpg
+  credit: NASA

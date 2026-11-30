@@ -1,0 +1,63 @@
+skip: false
+title: How big is Saturn, really?
+beats:
+- say: Saturn is more than twice as wide as Uranus.
+  caption: Saturn is more than twice as wide as Uranus.
+  scene:
+    type: headline
+    kicker: Scale It
+    text: Saturn versus Uranus size comparison
+  highlight:
+  - twice as wide
+- say: Saturn spans one hundred twenty thousand five hundred thirty six kilometers in diameter. Uranus spans fifty one thousand one hundred eighteen kilometers.
+  caption: Saturn spans 120,536 km in diameter. Uranus spans 51,118 km.
+  scene:
+    type: sizes
+    a_label: Saturn
+    a_value: 120536.0
+    b_label: Uranus
+    b_value: 51118.0
+    unit: km
+  highlight:
+  - 120,536 km
+  - 51,118 km
+- say: This means Saturn is roughly two point three six times larger than Uranus across its equator.
+  caption: This means Saturn is roughly 2.36 times larger than Uranus across its equator.
+  scene:
+    type: headline
+    value: 2.36x larger than Uranus across its equator
+    kicker: ''
+    text: 2.36x larger than Uranus across its equator
+  highlight:
+  - 2.36 times larger
+- say: Their orbits differ just as drastically. Saturn sits one thousand four hundred thirty two million kilometers from the Sun, while Uranus orbits at two thousand eight hundred sixty seven million kilometers.
+  caption: Saturn sits 1,432.0 million km from the Sun, while Uranus orbits at 2,867.0 million km.
+  scene:
+    type: stat
+    value: million km
+    label: Distance from Sun
+  highlight:
+  - 1,432.0 million km
+  - 2,867.0 million km
+- say: Figures from NASA's Planetary Fact Sheet.
+  caption: Figures from NASA's Planetary Fact Sheet.
+  scene:
+    type: cta
+    line: Subscribe for daily space science
+    subline: Real images, explained.
+  highlight:
+  - NASA's Planetary Fact Sheet
+description:
+  explainer: Saturn is significantly larger than Uranus, spanning over twice its diameter. This breakdown compares their physical sizes and orbital distances from the Sun.
+  sources:
+  - 'NASA Planetary Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/'
+seo:
+  seeds:
+  - Saturn vs Uranus
+  - planet size comparison
+  - how big is Saturn
+  - Uranus diameter
+series: Scale It
+record_id: scale:SATURN:URANUS
+auto: true
+instagram_hashtags_rotating: []

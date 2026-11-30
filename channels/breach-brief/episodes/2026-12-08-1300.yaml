@@ -1,0 +1,65 @@
+skip: false
+title: 'Exploited now: Rejetto HFS CVE-2026-61500'
+beats:
+- say: Rejetto HTTP File Server allows remote attackers to execute arbitrary code.
+  caption: Rejetto HTTP File Server allows remote attackers to execute arbitrary code.
+  scene:
+    type: headline
+    text: Rejetto HFS remote code execution flaw
+  highlight:
+  - execute arbitrary code
+- say: CISA added C V E 2026, 61500 to the known exploited vulnerabilities catalog on November 30, 2026.
+  caption: CISA added CVE-2026-61500 to the known exploited vulnerabilities catalog on November 30, 2026.
+  scene:
+    type: stat
+    value: Rejetto HFS
+    label: CVE-2026-61500
+  highlight:
+  - CVE-2026-61500
+- say: The flaw uses a weak pseudo random number generator to forge administrator cookies.
+  caption: The flaw uses a weak pseudo random number generator to forge administrator cookies.
+  scene:
+    type: headline
+    value: 9.3 KEV CRITICAL
+    kicker: ''
+    text: 9.3 KEV CRITICAL
+  highlight:
+  - forge administrator cookies
+- say: Federal agencies must apply vendor mitigations by December 3, 2026.
+  caption: Federal agencies must apply vendor mitigations by December 3, 2026.
+  scene:
+    type: list
+    items:
+    - Apply vendor instructions
+    - Evaluate internet exposure
+    - Discontinue if unpatched
+    style: check
+    title: Key points
+  highlight:
+  - December 3, 2026
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  scene:
+    type: cta
+    line: Sources are in the description.
+    subline: Check official advisories.
+  highlight:
+  - Sources are in the description
+description:
+  summary: CISA added Rejetto HTTP File Server CVE-2026-61500 to its catalog.
+  affected: Rejetto HTTP File Server versions 3.0.0 through 3.2.0.
+  action: Apply mitigations per vendor instructions by December 3, 2026.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-61500'
+seo:
+  seeds:
+  - CVE-2026-61500
+  - Rejetto HFS vulnerability
+  - CISA KEV Rejetto
+  - HTTP File Server flaw
+skip_reason: ''
+series: Exploited Today
+record_id: kev:CVE-2026-61500
+auto: true
+instagram_hashtags_rotating: []

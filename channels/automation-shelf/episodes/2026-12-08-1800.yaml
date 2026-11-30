@@ -1,0 +1,74 @@
+skip: false
+title: Can you automate testimonial extraction?
+beats:
+- say: Can you automate testimonial extraction from customer feedback? Yes, you can.
+  caption: Can you automate testimonial extraction from customer feedback? Yes, you can.
+  scene:
+    type: headline
+    text: Can you automate testimonial extraction?
+    title: Automate Feedback
+  highlight:
+  - automate testimonial extraction
+- say: When a customer submits feedback via your form, a Google Sheets trigger wakes up the workflow immediately.
+  caption: When a customer submits feedback via your form, a Google Sheets trigger wakes up the workflow immediately.
+  scene:
+    type: card
+    rows:
+    - - Trigger
+      - Google Sheets Trigger
+    - - Action
+      - Detect new feedback
+    - - Benefit
+      - No manual checking
+    title: Feedback Trigger
+  highlight:
+  - Google Sheets trigger
+- say: A basic L L M chain uses Google Gemini to filter out boring text and extract a short emotional testimonial quote.
+  caption: A basic LLM chain uses Google Gemini to filter out boring text and extract a short emotional testimonial quote.
+  scene:
+    type: flow
+    steps:
+    - title: LLM Chain
+      note: Run custom prompt
+    - title: Google Gemini
+      note: Extract emotional quote
+  highlight:
+  - Google Gemini
+  - short emotional testimonial
+- say: Then, a Google Sheets node writes the marketing ready quote back to your sheet, and Gmail emails your chosen inbox.
+  caption: Then, a Google Sheets node writes the marketing ready quote back to your sheet, and Gmail emails your chosen inbox.
+  scene:
+    type: compare
+    left_label: Store
+    left_text: Write back to Google Sheets
+    right_label: Notify
+    right_text: Instant Gmail alert
+  highlight:
+  - writes the marketing ready quote
+  - Gmail emails your chosen inbox
+- say: Template link in the description.
+  caption: Template link in the description.
+  scene:
+    type: cta
+    line: Get the Workflow Template
+    subline: Link in description
+  highlight:
+  - Template link
+description:
+  task_line: Extract short emotional testimonials from raw customer form responses automatically.
+  tools: Built using n8n with Google Sheets, Google Gemini AI, and Gmail.
+  sources:
+  - 'n8n template: https://n8n.io/workflows/4378'
+  template_link: https://n8n.io/workflows/4378
+seo:
+  hashtags:
+  - '#MarketingAutomation'
+  - '#n8n'
+  seeds:
+  - automate testimonial extraction
+  - n8n google gemini workflow
+  - extract customer testimonials google sheets
+series: Can It Be Automated?
+record_id: n8n:4378
+auto: true
+instagram_hashtags_rotating: []

@@ -1,0 +1,63 @@
+skip: false
+skip_reason: ''
+title: 'NGC 4394: what just happened'
+beats:
+- say: NGC 4394 looks almost exactly like our Milky Way from above.
+  caption: NGC 4394 looks almost exactly like our Milky Way from above.
+  highlight:
+  - looks almost exactly like
+  - our Milky Way
+  scene:
+    type: headline
+    text: A Milky Way Twin
+- say: Hubble captured this view of the galaxy showing its graceful spiral arms and a central bar of stars.
+  caption: Hubble captured this view of the galaxy showing its graceful spiral arms and a central bar of stars.
+  highlight:
+  - graceful spiral arms
+  - central bar of stars
+  scene:
+    type: image
+    credit: ESA/Hubble & NASA, E. Peng, D. Thilker and the MAUVE-HST Team
+- say: This distinct galactic bar makes it a close match to how astronomers think our home galaxy appears from a face on vantage point.
+  caption: This distinct galactic bar makes it a close match to how astronomers think our home galaxy appears from a face on vantage point.
+  highlight:
+  - distinct galactic bar
+  - close match
+  scene:
+    type: card
+    title: Galaxy Profile
+    rows:
+    - - Name
+      - NGC 4394
+    - - Feature
+      - Galactic bar
+    - - Structure
+      - Spiral arms
+- say: Studying NGC 4394 helps us understand the structure of our own galaxy.
+  caption: Studying NGC 4394 helps us understand the structure of our own galaxy.
+  highlight:
+  - understand the structure
+  - of our own galaxy
+  scene:
+    type: cta
+    line: Source in the description.
+    subline: Space Science
+description:
+  explainer:
+  - Hubble released a new image of the galaxy NGC 4394.
+  - This galaxy resembles the Milky Way due to its spiral arms and central bar.
+  sources:
+  - 'NASA: https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/'
+seo:
+  seeds:
+  - NGC 4394 galaxy
+  - Milky Way twin galaxy
+  - Hubble Space Telescope images
+  - galaxy with galactic bar
+  hashtags:
+  - '#Space'
+  - '#Astronomy'
+series: Mission Log
+record_id: nasanews:https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/
+auto: true
+instagram_hashtags_rotating: []

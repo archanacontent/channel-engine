@@ -1,0 +1,90 @@
+skip: false
+skip_reason: ''
+title: While the world faces challenges, India grows at 7.9 per cent
+beats:
+- say: India's economy expanded at 7.9 per cent in the second quarter of fiscal year 2026-27.
+  caption: India's economy expanded at 7.9 per cent in the second quarter of FY2026-27.
+  highlight:
+  - expanded at 7.9 per cent
+  scene:
+    type: stat
+    value: 7.9%
+    label: Q2 FY2026-27 GDP Growth
+    source: Government report
+- say: Government data shows robust real estate activity and manufacturing outstripped the services sector.
+  caption: Government data shows robust real estate activity and manufacturing outstripped the services sector.
+  highlight:
+  - robust real estate activity
+  - manufacturing outstripped the services sector
+  scene:
+    type: card
+    title: Growth Drivers
+    rows:
+    - - Manufacturing
+      - 9.3%
+    - - Investment
+      - 10.4%
+    - - Private Consumption
+      - 7.1%
+- say: Manufacturing expanded by 9.3 per cent. Investment rose 10.4 per cent year on year.
+  caption: Manufacturing expanded by 9.3 per cent. Investment rose 10.4 per cent year on year.
+  highlight: []
+  scene:
+    type: list
+    title: Sector Performance
+    items:
+    - 'Manufacturing: 9.3%'
+    - 'Investment: 10.4%'
+    - 'Private Consumption: 7.1%'
+    - 'Farm Output: 2.1%'
+    style: number
+- say: Full year expansion is expected to touch at least 7 per cent.
+  caption: Full year expansion is expected to touch at least 7 per cent.
+  highlight:
+  - at least 7 per cent
+  scene:
+    type: headline
+    text: Full-year expansion expected at 7 per cent plus
+- say: Will this momentum carry through to the end of the fiscal year?
+  caption: Will this momentum carry through to the end of the fiscal year?
+  highlight:
+  - momentum
+  scene:
+    type: cta
+    line: Will this momentum carry through to the end of the fiscal year?
+    subline: Follow for tomorrow's figure.
+description:
+  summary: India's Q2 GDP growth reached 7.9 per cent, exceeding expectations.
+  details: The government reported on November 30, 2026, that the Indian economy expanded by 7.9 per cent in the July-September quarter of FY2026-27. This growth was driven by strong manufacturing and real estate activity. Full-year expansion is now projected to be at least 7 per cent.
+  key_figures:
+  - 'Q2 FY27 GDP Growth: 7.9%'
+  - 'Manufacturing Growth: 9.3%'
+  - 'Investment Rise: 10.4%'
+  - 'Private Consumption: 7.1%'
+  sources:
+  - 'BusinessLine, 30 Nov 2026: https://www.thehindubusinessline.com/economy/economy-grows-79-in-q2-fy27/article71760756.ece'
+  released: 30 Nov 2026
+  source_link: https://www.thehindubusinessline.com/economy/economy-grows-79-in-q2-fy27/article71760756.ece
+seo:
+  seeds:
+  - India Q2 GDP growth 2026
+  - India manufacturing growth rate
+  - FY27 GDP expansion India
+  - India economic growth data
+  hashtags:
+  - '#GDP'
+  - '#IndianEconomy'
+  - '#Manufacturing'
+  - '#ViksitBharat'
+series: While the World
+record_id: vbnews:https://www.thehindubusinessline.com/economy/economy-grows-79-in-q2-fy27/article71760756.ece
+auto: true
+instagram_hashtags_rotating: []
+released: 30 Nov 2026
+posted: '2026-11-30'
+sector: Digital Payments and IT
+source_label: BusinessLine, 30 Nov 2026
+look:
+  palette: blue_on_cream
+  motion: rays
+  hook: stat_ring

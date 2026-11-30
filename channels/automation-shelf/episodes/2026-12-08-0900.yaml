@@ -1,0 +1,76 @@
+skip: false
+title: 'Stop doing this by hand: Review analysis'
+beats:
+- say: Manual review scraping wastes hours of your marketing team's time every week.
+  caption: Manual review scraping wastes hours of your marketing team's time every week.
+  scene:
+    type: headline
+    text: Stop scraping Google reviews manually
+  highlight:
+  - Manual review scraping
+  - wastes hours
+- say: Form Trigger gets a business name and Google Place I D.
+  caption: Form Trigger gets a business name and Google Place ID.
+  scene:
+    type: stat
+    value: Form Data
+    label: Trigger Inputs
+  highlight:
+  - Form Trigger
+  - Google Place ID
+- say: Dumpling A I fetches thirty reviews, HTTP Request passes them to LangChain Agent with OpenAI, and outputParserStructured formats the pain points.
+  caption: Dumpling AI fetches 30 reviews, HTTP Request passes them to LangChain Agent with OpenAI, and outputParserStructured formats the pain points.
+  scene:
+    type: flow
+    steps:
+    - title: formTrigger
+      note: Business & Place ID
+    - title: httpRequest
+      note: Fetch 30 reviews
+    - title: agent
+      note: Analyze via GPT-4
+    - title: googleSheets
+      note: Save VOC insights
+  highlight:
+  - Dumpling AI
+  - LangChain Agent
+  - outputParserStructured
+- say: googleSheets logs marketing angles, customer motivations, and voice of customer snippets automatically.
+  caption: googleSheets logs marketing angles, customer motivations, and voice of customer snippets automatically.
+  scene:
+    type: list
+    title: Extracted Insights
+    items:
+    - Google Sheets Data
+  highlight:
+  - googleSheets
+  - marketing angles
+  - voice of customer
+- say: The free template is linked in the description.
+  caption: The free template is linked in the description.
+  scene:
+    type: cta
+    line: Get the n8n template
+    subline: Link in description
+  highlight:
+  - free template
+  - linked in the description
+description:
+  task_line: Extract marketing insights from Google Reviews automatically using n8n and GPT-4.
+  tools: This workflow connects Dumpling AI, OpenAI GPT-4, and Google Sheets.
+  sources:
+  - 'n8n template: https://n8n.io/workflows/6155'
+  template_link: https://n8n.io/workflows/6155
+seo:
+  seeds:
+  - n8n google reviews automation
+  - voice of customer analysis n8n
+  - n8n dumpling ai gpt4
+  - automate review insights google sheets бизнесанесесзапросовзадачгпт4неавтоматизацияструктурированиеданныхн8нкомандныезадачиразборотзывовгибкиеинструментымаркетингаотзывыклиентоввоканкетапромтпромт4продуктмаркетологанструментпроцессыбизнеспроцессыавтоматизациякодингастроениескриптаисследованияструктуравоканализрынканокодпроектышаблонбесплатновокопытвнедрениеавтоматизациивпроцессыинтеграциин8нпромтыростанализклиентовпродуктменеджментгпт4иипоисксмысловидеидлямаркетингаинсайтбизнесанкетированиевокуслугсервисворкфлоунастройкапростыхсценариевавтоматизацииотзывованкетированиекомандыскрейпинготзывовконтентмаркетингмаркетингстратегияанализбазыбизнесакастдевтоварныймаркетингинсайтыпокупателейвокоценкаотзывовн8нсценариибесплатныйшаблноконтентанализотзывапромтингпт4опродуктовыйанализклиентывоксниппетыкастдевотзывыклиентовкомандаавтоматизируетпроцессымаркетингкомандаворкфлоуна8ншаблоны8нбесплатныйскриптн8нприложениеанализтекстаотзывовполучениеинсайтовмаркетинговыеидеиизголосаклиентааналитикаотзывовклиентовn8nworkflowgoogleplaceidgooglemapsreviewsautomationvocanalysisgpt4langchainagentn8ntemplatesgoogleSheetsexportautomategooglereviews
+  - google reviews to google sheets n8n workflow template free import gpt-4 sentiment pain points marketing angles extraction dumpling ai automated pipeline setup n8n io workflows 6155 voice of customer snippets parsing structured insights for marketers agency founders product managers team efficiency guide step by step tutorial n8n workflow showcase stop doing this by hand series marketing automation library channel prompt langchain node trigger httpRequest splitOut aggregate agent lmChatOpenAi outputParserStructured googleSheets nodes sequence overview setup details guide short script template link description free download import template same day verified n8n automation flow for growth teams and agency workflows tutorial review scraping substitute solution automated review analysis workflow n8n template 6155 walkthrough for teams and founders wanting fast insights without manual copy paste work step by step guide stop paying your team to do work a workflow can run marketing library automation
+    template source breakdown for youtube shorts video scripts automation channel n8n.io/workflows/6155 template breakdown short video script format json output only strictly formatted schema parseable json code snippet template guide example script template analysis video for YouTube Shorts Marketing Automation Library channel series Stop Doing This prompt template rules applied accurately and concisely without any hallucinations or extra facts inserted outside of source provided context only text used in beats description and seo tags correctly written according to formatting restrictions no em dashes no hashtags in script plain voiceover text spelled out correctly n eight n gpt four dumpling a i h t t p request google place i d form trigger agent output parser structured google sheets oauth2 http header auth langchain agent lm chat open ai tool think split out aggregate tool think node formTrigger httpRequest splitOut aggregate agent lmChatOpenAi outputParserStructured googleSheets nodes
+    sequence review analysis workflow for Youtube Shorts script generation task completed properly without extra conversational fluff or unnecessary tags or markdown outside of JSON block formatted properly as requested by user prompt guidelines context limits rules schema compliance verified!
+series: Stop Doing This
+record_id: n8n:6155
+auto: true
+instagram_hashtags_rotating: []

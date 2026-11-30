@@ -1,0 +1,91 @@
+format: strip
+kind: image
+tone: cozy
+title: Super Heroics
+premise: Lottie gives Biscuit a blanket cape, appointing him hero of the sunny rug spot.
+panels:
+- room: plain_warm
+  shot: medium
+  cast:
+  - who: Lottie
+    mood: proud
+    pos: left
+    size: medium
+    holding: sheet
+  - who: Biscuit
+    mood: happy
+    pos: right
+    size: large
+  lines:
+  - who: Lottie
+    text: Hold still, Biscuit. You need a cape.
+  focus: Lottie tying a small blanket onto Biscuit.
+  props: []
+- room: plain_warm
+  shot: wide
+  cast:
+  - who: Lottie
+    mood: happy
+    pos: left
+    size: medium
+  - who: Biscuit
+    mood: proud
+    pos: right
+    size: large
+  lines:
+  - who: Lottie
+    text: Your superpower is guarding this warm sunny spot.
+  fx:
+  - sparkles
+  props:
+  - name: sheet
+    spot: right
+  sfx: TA-DA
+- room: plain_warm
+  shot: close
+  cast:
+  - who: Biscuit
+    mood: happy
+    pos: center
+    size: large
+  lines:
+  - who: Biscuit
+    text: I will not let the floor get cold!
+  fx:
+  - hearts
+  props: []
+- room: plain_warm
+  shot: medium
+  cast:
+  - who: Lottie
+    mood: love
+    pos: left
+    size: medium
+  - who: Biscuit
+    mood: sleeping
+    pos: right
+    size: large
+  lines:
+  - who: Lottie
+    text: He is fighting crime so hard right now.
+  narration: Ten minutes into the mission...
+  props: []
+caption: 'Protecting the sunbeam at all costs.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #wholesomecomics #goldenretriever energy #cozyvibes #cutecomics'
+description:
+  summary: Protecting the sunbeam at all costs.
+series: Pim and Soot Comic
+record_id: strip:image:1796073883352576245:0
+auto: true
+instagram_hashtags_rotating: []

@@ -1,0 +1,101 @@
+format: strip
+kind: reel
+tone: satire
+title: Disrupting the Sidewalk
+premise: Gus pitches a revolutionary AI-driven organic data unit to tech founder Ravi, which is literally just a stale bagel core.
+panels:
+- room: city_street
+  shot: medium
+  cast:
+  - who: Ravi
+    mood: scheming
+    pos: right
+    size: medium
+    flip: false
+    holding: phone
+  - who: Gus
+    mood: smug
+    pos: left
+    size: small
+    flip: false
+    holding: bread
+  lines:
+  - who: Gus
+    text: I am launching organic peer-to-peer carb storage.
+  - who: Ravi
+    text: Is it powered by generative neural networks?
+  props: []
+- room: city_street
+  shot: wide
+  cast:
+  - who: Ravi
+    mood: shocked
+    pos: right
+    size: medium
+    flip: false
+  - who: Gus
+    mood: scheming
+    pos: left
+    size: small
+    flip: false
+    holding: bread
+  lines:
+  - who: Gus
+    text: Better. Zero data leakage. Once eaten, it disappears.
+  - who: Ravi
+    text: Uncopyable encryption!
+    style: shout
+  props: []
+- room: city_street
+  shot: close
+  cast:
+  - who: Ravi
+    mood: happy
+    pos: right
+    size: medium
+    flip: false
+    holding: briefcase
+  - who: Gus
+    mood: smug
+    pos: left
+    size: small
+    flip: false
+  lines:
+  - who: Ravi
+    text: Take ten million in valuation seed funding!
+  sfx: CLINK
+  props: []
+- room: city_street
+  shot: extreme_close
+  cast:
+  - who: Gus
+    mood: smug
+    pos: center
+    size: small
+    flip: false
+    holding: bread
+  lines:
+  - who: Gus
+    text: Another venture round secured for a crust.
+  fx:
+  - sparkles
+  props: []
+caption: 'The valuation on this bagel is currently 40 million.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #startup #techbro #satire #humor'
+description:
+  summary: The valuation on this bagel is currently 40 million.
+series: Pim and Soot Reel
+record_id: strip:reel:1796074056066773060:0
+auto: true
+instagram_hashtags_rotating: []

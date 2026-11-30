@@ -1,0 +1,66 @@
+skip: false
+title: 'Writing rule: Choose strong verbs'
+beats:
+- say: Weak verbs turn technical documentation into vague descriptions.
+  caption: Weak verbs turn technical documentation into vague descriptions.
+  scene:
+    type: headline
+    text: Weak verbs obscure technical clarity
+    title: Verb Choice
+  highlight:
+  - Weak verbs
+- say: Google's developer documentation recommends replacing generic verbs like occur or happen with precise action words.
+  caption: Google's developer documentation recommends replacing generic verbs like occur or happen with precise action words.
+  scene:
+    type: stat
+    unit: ''
+    value: Use strong verbs
+    label: Google Style
+  highlight:
+  - Google's developer documentation
+- say: Writing that an exception occurs when dividing by zero hides the actual system action.
+  caption: Writing that an exception occurs when dividing by zero hides the actual system action.
+  scene:
+    type: compare
+    left_label: Weak
+    left_text: The exception occurs when dividing by zero.
+    right_label: Better
+    right_text: Dividing by zero raises the exception.
+  highlight:
+  - exception occurs
+- say: Dividing by zero raises the exception pinpoints the exact cause and effect.
+  caption: Dividing by zero raises the exception pinpoints the exact cause and effect.
+  scene:
+    type: list
+    items:
+    - Specify the actor
+    - Name the exact action
+    - Remove generic words
+    style: check
+    title: Strong Verbs
+  highlight:
+  - raises the exception
+- say: Prioritize clarity in technical writing by choosing strong, specific verbs over generic ones.
+  caption: Prioritize clarity in technical writing by choosing strong, specific verbs over generic ones.
+  scene:
+    type: quote
+    text: Prioritize clarity in technical writing by choosing strong, specific verbs over generic ones.
+    title: Rule
+  highlight:
+  - strong, specific verbs
+description:
+  what_was_fixed: Passive, generic verbs like occurs were replaced with strong action verbs like raises.
+  rule: Prioritize clarity in technical writing by choosing strong, specific verbs over generic ones.
+  sources:
+  - 'Google developer documentation: https://developers.google.com/tech-writing/one/clear-sentences'
+seo:
+  hashtags:
+  - '#TechnicalWriting'
+  - '#Documentation'
+  seeds:
+  - Google technical writing clear sentences
+  - how to choose strong verbs technical writing
+series: One Rule
+record_id: style:https://developers.google.com/tech-writing/one/clear-sentences
+auto: true
+instagram_hashtags_rotating: []

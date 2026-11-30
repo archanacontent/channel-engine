@@ -1,0 +1,84 @@
+skip: false
+title: 'Exploited now: TYPO3 CMS CVE-2026-125160'
+beats:
+- say: Attackers are actively exploiting an error message flaw in T Y P O three C M S.
+  caption: Attackers are actively exploiting an error message flaw in TYPO3 CMS.
+  scene:
+    type: headline
+    text: Active Attack on TYPO3 CMS
+    title: TYPO3 Flaw
+  highlight:
+  - actively exploiting
+- say: C V E 2026, 1 2 5 1 6 0 leaks upload storage paths when file uploads fail.
+  caption: CVE-2026-125160 leaks upload storage paths when file uploads fail.
+  scene:
+    type: card
+    rows:
+    - - CVE ID
+      - CVE-2026-125160
+    - - Product
+      - TYPO3 CMS
+    - - Added
+      - '2026-11-30'
+    - - Due Date
+      - '2026-12-14'
+    title: Vulnerability Details
+  highlight:
+  - leaks upload storage paths
+- say: This allows remote attackers to find public URLs of uploaded files and execute cross site scripting.
+  caption: This allows remote attackers to find public URLs of uploaded files and execute cross-site scripting.
+  scene:
+    type: flow
+    steps:
+    - title: Upload Failure
+      note: Leaks storage path
+    - title: Path Exposure
+      note: Reveals public URL
+    - title: Exploitation
+      note: Enables XSS
+  highlight:
+  - find public URLs
+  - cross-site scripting
+- say: Added to the C I S A catalog on November 30, federal teams must patch by December 14, 2026.
+  caption: Added to the CISA catalog on November 30, federal teams must patch by December 14, 2026.
+  scene:
+    type: stat
+    label: Remediation Due Date
+    source: CISA KEV
+    value: '2026-12-14'
+  highlight:
+  - patch by December 14, 2026
+- say: Apply vendor mitigations and ensure proper Content Security Policy configurations. Sources are in the description.
+  caption: Apply vendor mitigations and ensure proper Content Security Policy configurations. Sources are in the description.
+  scene:
+    type: list
+    items:
+    - Apply vendor mitigations
+    - Follow BOD 26-04 guidance
+    - Set Content Security Policy
+    - Evaluate internet exposure
+    style: check
+    title: Required Actions
+  highlight:
+  - vendor mitigations
+  - Content Security Policy
+description:
+  summary: TYPO3 CMS contains an information disclosure vulnerability that reveals file upload storage paths when an upload fails, enabling attackers to locate uploaded files and execute cross-site scripting.
+  affected: TYPO3 CMS instances utilizing FileUpload or ImageUpload elements.
+  action: Apply vendor mitigations according to CISA guidelines, enforce the recommended Content Security Policy, and evaluate internet exposure.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-125160'
+seo:
+  hashtags:
+  - '#Cybersecurity'
+  - '#TYPO3'
+  seeds:
+  - TYPO3 vulnerability
+  - CVE-2026-125160 patch
+  - TYPO3 cross site scripting
+  - CISA KEV TYPO3
+series: Exploited Today
+record_id: kev:CVE-2026-125160
+auto: true
+instagram_hashtags_rotating: []
