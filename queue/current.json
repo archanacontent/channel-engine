@@ -17539,12 +17539,14 @@
    "duration_s": 19.18
   },
   "srt": "",
-  "status": "ready",
+  "status": "published",
   "file": "2026-12-01-1800.mp4",
   "platform": "instagram",
   "auto_approve": true,
   "posted": null,
-  "release": "shorts-45256852957"
+  "release": "shorts-45256852957",
+  "ig_media_id": "18119259152015049",
+  "published_at": "2026-12-01T23:02:18.710575+00:00"
  },
  {
   "slug": "deep-field",
