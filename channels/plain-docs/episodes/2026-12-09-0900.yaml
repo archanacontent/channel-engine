@@ -1,0 +1,59 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Vague documentation leads to confusing instructions. Let us fix this sentence from the DSH browser README.
+  caption: Vague documentation leads to confusing instructions. Let us fix this sentence from the DSH browser README.
+  scene:
+    type: headline
+    text: Fixing README Prose
+  highlight:
+  - DSH browser README
+- say: Here is the exact weak line from the source. On supported Desktop hosts, the Agent operates the same page you are watching; tabs and action history belong to their own tasks.
+  caption: On supported Desktop hosts, the Agent operates the same page you are watching; tabs and action history belong to their own tasks.
+  scene:
+    type: compare
+    left_label: Weak
+    left_text: On supported Desktop hosts, the Agent operates the same page you are watching; tabs and action history belong to their own tasks.
+    right_label: Clear
+    right_text: Desktop hosts let the Agent operate your current page. Tabs and action history stay with their own tasks.
+  highlight:
+  - Agent operates the same page
+- say: We removed the semicolon and split the complex thought into direct statements.
+  caption: We removed the semicolon and split the complex thought into direct statements.
+  scene:
+    type: list
+    items:
+    - Remove semicolons
+    - Split complex thoughts
+    - Use direct statements
+    style: check
+    title: Key points
+  highlight:
+  - direct statements
+- say: Write documentation people actually finish reading by keeping sentences short and specific.
+  caption: Write documentation people actually finish reading by keeping sentences short and specific.
+  scene:
+    type: quote
+    text: Write documentation people actually finish reading.
+    title: Technical Writing For Beginners
+  highlight:
+  - finish reading
+description:
+  what_was_fixed: Rewrote a confusing sentence about Desktop hosts and agent tasks in the DSH browser README to make it clear and direct.
+  rule: Keep sentences short and specific to make documentation easy to finish.
+  sources:
+  - 'wqty123/dsh-browser README (MIT): https://github.com/wqty123/dsh-browser'
+  source_link: https://github.com/wqty123/dsh-browser
+  license: MIT
+seo:
+  seeds:
+  - technical writing for beginners
+  - readme documentation fix
+  - rewrite vague readme
+  - how to write clear docs માટેocuses on technical writing for beginners and documentation tutorials and readme editing and clear technical docs and improve developer docs with clear sentences and practical examples and direct style guidelines and editing bad prose in open source readmes and rewriting technical guides for readability and fixing messy documentation step by step and learning technical writing through real edits and making documentation people actually read and master technical communication with practical rules and writing clean developer portals and release notes and guides and error messages and help pages and onboarding flows that reduce support tickets and friction for users and developers alike through concrete examples and edits and professional writing standards for tech writers and engineers alike and software documentation best practices and clear product documentation techniques and technical writing career growth and portfolio building for writers and developers
+    and clear API docs and tutorials and README files that convert users quickly and easily without confusion or frustration by applying proven editing methods to messy text and showing every change made along the way to ensure complete understanding of the principles behind effective communication in software engineering and developer relations fields globally today and tomorrow forevermore and always.
+skip_reason: ''
+series: Rewrite This
+record_id: repo:wqty123/dsh-browser
+auto: true
+instagram_hashtags_rotating: []

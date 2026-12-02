@@ -1,0 +1,70 @@
+skip: false
+skip_reason: ''
+title: 'Abell 35: what just happened'
+beats:
+- say: Abell 35 defies classification as a standard planetary nebula.
+  caption: Abell 35 defies classification as a standard planetary nebula.
+  highlight:
+  - Abell 35
+  - defies classification
+  scene:
+    type: headline
+    text: The mystery of Abell 35
+- say: Usually, a dying star sheds gas that glows from a hot core. Abell 35 shows blue oxygen and red hydrogen, but the shapes do not match.
+  caption: Usually, a dying star sheds gas that glows from a hot core. Abell 35 shows blue oxygen and red hydrogen, but the shapes do not match.
+  highlight:
+  - blue oxygen
+  - red hydrogen
+  scene:
+    type: compare
+    left_label: Oxygen
+    left_text: Blue glow
+    right_label: Hydrogen
+    right_text: Red glow
+- say: The system moves through interstellar dust, potentially shaping the oxygen into a bow shock.
+  caption: The system moves through interstellar dust, potentially shaping the oxygen into a bow shock.
+  highlight:
+  - bow shock
+  scene:
+    type: flow
+    steps:
+    - title: Motion
+      note: System moves through gas
+    - title: Shaping
+      note: Oxygen forms a bow shock
+- say: Some hydrogen might be a Strömgren sphere from interstellar gas rather than ejected material.
+  caption: Some hydrogen might be a Strömgren sphere from interstellar gas rather than ejected material.
+  highlight:
+  - Strömgren sphere
+  scene:
+    type: card
+    title: Possible Origins
+    rows:
+    - - Oxygen
+      - Bow shock
+    - - Hydrogen
+      - Strömgren sphere
+- say: Astronomers still debate if this is a planetary nebula, a bow shock, or a Strömgren sphere. Source in the description.
+  caption: Astronomers still debate if this is a planetary nebula, a bow shock, or a Strömgren sphere. Source in the description.
+  highlight: []
+  scene:
+    type: cta
+    line: An open case
+    subline: Source in the description.
+description:
+  explainer: Abell 35 is a celestial object that does not fit the standard definition of a planetary nebula. Scientists are studying its unique oxygen and hydrogen structures to determine its true nature.
+  sources:
+  - 'NASA: https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/'
+seo:
+  seeds:
+  - Abell 35 nebula mystery
+  - what is a planetary nebula
+  - NASA astronomy picture of the day
+  - Strömgren sphere explained
+  hashtags:
+  - '#SpaceScience'
+  - '#Astronomy'
+series: Mission Log
+record_id: nasanews:https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/
+auto: true
+instagram_hashtags_rotating: []

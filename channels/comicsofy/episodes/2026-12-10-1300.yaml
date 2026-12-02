@@ -1,0 +1,98 @@
+format: strip
+kind: image
+tone: cozy
+title: The Art of the Negotiation
+premise: Mr Okafor drops by Nana June's apartment with a rent increase notice, but Nana June treats it like a charming dinner party game and wins completely.
+extras:
+- name: Mr Okafor
+  look: old_man
+panels:
+- room: dining_room
+  shot: medium
+  cast:
+  - who: Mr. Okafor
+    mood: proud
+    pos: left
+    size: medium
+    holding: envelope
+  - who: Nana June
+    mood: happy
+    pos: right
+    size: medium
+    holding: mug
+  lines:
+  - who: Mr. Okafor
+    text: A slight market adjustment for the spring season.
+  - who: Nana June
+    text: Sit down. Have some tea before you hallucinate.
+  props:
+  - name: envelope
+    spot: left
+  - name: mug
+    spot: right
+- room: dining_room
+  shot: close
+  cast:
+  - who: Mr. Okafor
+    mood: neutral
+    pos: center
+    size: large
+    holding: envelope
+  lines:
+  - who: Mr. Okafor
+    text: It is standard policy across the building, June.
+  props:
+  - name: envelope
+    spot: center
+- room: kitchen
+  shot: wide
+  cast:
+  - who: Nana June
+    mood: smug
+    pos: left
+    size: medium
+    holding: book
+  - who: Mr. Okafor
+    mood: tired
+    pos: right
+    size: medium
+  lines:
+  - who: Nana June
+    text: My lease was signed when gas cost a nickel.
+  - who: Mr. Okafor
+    text: That was four years ago.
+  props:
+  - name: book
+    spot: left
+- room: kitchen
+  shot: extreme_close
+  cast:
+  - who: Nana June
+    mood: happy
+    pos: center
+    size: large
+  lines:
+  - who: Nana June
+    text: Time is an illusion, dear. Eat a biscuit.
+  fx:
+  - sparkles
+  props: []
+caption: 'Never try to upsell a woman who has already seen three different centuries.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #landlord #nanajune #rent #cozy #wholesome'
+description:
+  summary: Never try to upsell a woman who has already seen three different centuries.
+series: Pim and Soot Comic
+record_id: strip:image:1796191349933282565:0
+auto: true
+instagram_hashtags_rotating: []

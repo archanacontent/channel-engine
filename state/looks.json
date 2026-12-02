@@ -130,5 +130,17 @@
   "palette": "blue_on_cream",
   "motion": "rays",
   "hook": "stat_ring"
+ },
+ {
+  "stem": "2026-12-09-0700",
+  "palette": "tricolour",
+  "motion": "bars",
+  "hook": "myth_stamp"
+ },
+ {
+  "stem": "2026-12-10-0700",
+  "palette": "saffron_on_blue",
+  "motion": "sweep",
+  "hook": "myth_stamp"
  }
 ]

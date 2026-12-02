@@ -1,0 +1,58 @@
+skip: false
+title: How big is Saturn, really?
+beats:
+- say: Saturn is massive compared to our Moon.
+  caption: Saturn is massive compared to our Moon.
+  scene:
+    type: headline
+    text: Saturn is massive compared to our Moon.
+  highlight: []
+- say: Saturn spans one hundred twenty thousand five hundred thirty six kilometers across. The Moon measures three thousand four hundred seventy five kilometers.
+  caption: Saturn spans 120536 km across. The Moon measures 3475 km.
+  scene:
+    type: sizes
+    a_label: Saturn
+    a_value: 120536.0
+    b_label: Moon
+    b_value: 3475.0
+    unit: km
+  highlight: []
+- say: The diameter of Saturn is thirty four point six nine times that of the Moon. This scale difference defines their distinct roles in our solar system.
+  caption: The diameter of Saturn is 34.69 times that of the Moon. This scale difference defines their distinct roles in our solar system.
+  scene:
+    type: stat
+    value: 34.69 times larger
+    label: Size Comparison
+  highlight: []
+- say: Saturn sits one thousand four hundred thirty two point zero million kilometers from the Sun. The Moon remains zero point three eight four million kilometers from the Sun.
+  caption: Saturn sits 1432.0 million km from the Sun. The Moon remains 0.384 million km from the Sun.
+  scene:
+    type: compare
+    left_label: Saturn Distance
+    left_text: 1432.0 million km
+    right_label: Moon Distance
+    right_text: 0.384 million km
+  highlight: []
+- say: Figures from NASA's Planetary Fact Sheet. Subscribe for daily space insights.
+  caption: Figures from NASA's Planetary Fact Sheet. Subscribe for daily space insights.
+  scene:
+    type: cta
+    line: Figures from NASA's Planetary Fact Sheet.
+    subline: Subscribe for daily space insights.
+  highlight: []
+description:
+  explainer: Saturn is a gas giant with a diameter of 120536 kilometers, making it over 34 times larger than the Moon. This video breaks down the specific scale and orbital distance of both bodies using NASA data.
+  sources:
+  - 'NASA Planetary Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/'
+seo:
+  seeds:
+  - Saturn size comparison
+  - how big is Saturn
+  - Moon vs Saturn diameter
+  - NASA planetary fact sheet data
+  - solar system scale explained
+skip_reason: ''
+series: Scale It
+record_id: scale:SATURN:MOON
+auto: true
+instagram_hashtags_rotating: []

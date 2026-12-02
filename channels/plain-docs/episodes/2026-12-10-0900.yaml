@@ -1,0 +1,75 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Vague desktop app descriptions lead to support tickets and user confusion.
+  caption: Vague desktop app descriptions lead to support tickets and user confusion.
+  highlight:
+  - Vague desktop app descriptions
+  scene:
+    type: headline
+    text: Stop vague documentation
+- say: A desktop app (Mac, Windows and Linux) for running your Claude Code, Codex, Grok, Cursor, OpenCode and Gemini threads, on the subscriptions you already have.
+  caption: A desktop app (Mac, Windows and Linux) for running your Claude Code, Codex, Grok, Cursor, OpenCode and Gemini threads, on the subscriptions you already have.
+  highlight:
+  - A desktop app
+  scene:
+    type: compare
+    left_label: Original
+    left_text: A desktop app (Mac, Windows and Linux) for running your Claude Code, Codex, Grok, Cursor, OpenCode and Gemini threads, on the subscriptions you already have.
+    right_label: Improved
+    right_text: Run Claude Code, Codex, Grok, Cursor, OpenCode, and Gemini threads on your existing subscriptions using this cross-platform desktop app.
+- say: The original starts with a weak noun phrase. Start with an active verb to tell the user exactly what they can do.
+  caption: The original starts with a weak noun phrase. Start with an active verb to tell the user exactly what they can do.
+  highlight:
+  - Start with an active verb
+  scene:
+    type: list
+    title: The Fix
+    items:
+    - Use active verbs
+    - Lead with value
+    - Remove filler
+    style: check
+- say: Moving the platform support to the end keeps the focus on the core functionality.
+  caption: Moving the platform support to the end keeps the focus on the core functionality.
+  highlight:
+  - focus on the core functionality
+  scene:
+    type: flow
+    steps:
+    - title: Identify Action
+      note: Use 'Run' instead of 'A desktop app'
+    - title: Prioritize Value
+      note: List the AI threads first
+    - title: Add Context
+      note: Mention Mac, Windows, and Linux last
+- say: Lead with the action to clarify the product purpose immediately.
+  caption: Lead with the action to clarify the product purpose immediately.
+  highlight:
+  - Lead with the action
+  scene:
+    type: quote
+    text: Lead with the action to clarify the product purpose immediately.
+    highlight:
+    - Lead with the action
+description:
+  what_was_fixed: I rewrote a vague README sentence to lead with an active verb instead of a weak noun phrase.
+  rule: Start with an active verb to tell the user exactly what the product does.
+  sources:
+  - 'mikecann/threadbear README (MIT): https://github.com/mikecann/threadbear'
+  source_link: https://github.com/mikecann/threadbear
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write documentation
+  - improving README files
+  - technical writing for beginners
+  hashtags:
+  - '#TechWriting'
+  - '#Documentation'
+series: Rewrite This
+record_id: repo:mikecann/threadbear
+auto: true
+instagram_hashtags_rotating: []

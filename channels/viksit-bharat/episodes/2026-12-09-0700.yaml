@@ -1,0 +1,92 @@
+skip: false
+skip_reason: ''
+title: Sugar supply is shrinking. The record says otherwise.
+beats:
+- say: Myth. India faces a sugar shortage.
+  caption: Myth. India faces a sugar shortage.
+  highlight:
+  - Myth
+  scene:
+    type: headline
+    kicker: Myth
+    text: India faces a sugar shortage
+- say: National Federation of Cooperative Sugar Factories data shows production rose 41 percent to nearly 6 million metric tons in October and November.
+  caption: National Federation of Cooperative Sugar Factories data shows production rose 41% to nearly 6 million metric tons in October and November.
+  highlight:
+  - rose 41%
+  - 6 million metric tons
+  scene:
+    type: headline
+    value: 6 million metric tons
+    label: Sugar production (Oct-Nov)
+    source: NFCSF
+    kicker: Sugar production (Oct-Nov)
+    text: 6 million metric tons
+- say: Maharashtra production more than doubled to 3.44 million tons. Karnataka output rose 14.6 percent to 940,000 tons.
+  caption: Maharashtra production more than doubled to 3.44 million tons. Karnataka output rose 14.6% to 940,000 tons.
+  highlight: []
+  scene:
+    type: card
+    title: State Performance
+    rows:
+    - - Maharashtra
+      - 3.44 million tons
+    - - Karnataka
+      - 940,000 tons
+- say: A total of 446 sugar mills were operational as of November 30.
+  caption: A total of 446 sugar mills were operational as of November 30.
+  highlight:
+  - 446 sugar mills
+  scene:
+    type: list
+    title: Operational Mills
+    items:
+    - 446 mills (Nov 30)
+    - 442 mills (Last year)
+    style: number
+- say: Will this production surge stabilize domestic prices? Follow for tomorrow's figure.
+  caption: Will this production surge stabilize domestic prices? Follow for tomorrow's figure.
+  highlight:
+  - Follow for tomorrow's figure
+  scene:
+    type: cta
+    line: Will this production surge stabilize domestic prices?
+    subline: Follow for tomorrow's figure.
+description:
+  summary: India's sugar production rose 41 percent in the first two months of the 2026/27 season.
+  details: Sugar output reached nearly 6 million metric tons during October and November. The National Federation of Cooperative Sugar Factories reported that Maharashtra's production more than doubled. While Uttar Pradesh saw a decline, total operational mills increased to 446.
+  key_figures: 'Total production: nearly 6 million metric tons
+
+    Maharashtra output: 3.44 million tons
+
+    Karnataka output: 940,000 tons
+
+    Operational mills: 446'
+  sources:
+  - 'Economic Times, 1 Dec 2026: https://economictimes.indiatimes.com/news/economy/agriculture/indias-sugar-output-rises-41-in-first-two-months-of-2026/27-season/articleshow/136322536.cms'
+  released: 1 Dec 2026
+  source_link: https://economictimes.indiatimes.com/news/economy/agriculture/indias-sugar-output-rises-41-in-first-two-months-of-2026/27-season/articleshow/136322536.cms
+seo:
+  seeds:
+  - India sugar production 2026
+  - National Federation of Cooperative Sugar Factories
+  - Maharashtra sugar output
+  - India sugar industry news
+  - sugar mill operations India
+  hashtags:
+  - '#SugarIndustry'
+  - '#IndianEconomy'
+  - '#Agriculture'
+  - '#ViksitBharat'
+series: Myth vs Record
+record_id: vbnews:https://economictimes.indiatimes.com/news/economy/agriculture/indias-sugar-output-rises-41-in-first-two-months-of-2026/27-season/articleshow/136322536.cms
+auto: true
+instagram_hashtags_rotating: []
+released: 1 Dec 2026
+posted: '2026-12-01'
+sector: Farming and Food
+source_label: Economic Times, 1 Dec 2026
+look:
+  palette: tricolour
+  motion: bars
+  hook: myth_stamp

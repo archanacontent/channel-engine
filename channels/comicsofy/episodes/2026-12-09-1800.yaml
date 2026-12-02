@@ -1,0 +1,99 @@
+format: strip
+kind: reel
+tone: satire
+title: Asynchronous Synergies
+premise: Brenda rebrands mandatory unpaid weekend work as an opt-out wellness retreat.
+panels:
+- room: office
+  shot: medium
+  cast:
+  - who: Brenda
+    mood: happy
+    pos: left
+    size: medium
+    holding: clipboard
+  - who: Dev
+    mood: tired
+    pos: right
+    size: medium
+    holding: coffee
+  lines:
+  - who: Brenda
+    text: Great news! We launched Sunday Strategy Retreats!
+  - who: Dev
+    text: Is that just working unpaid on Sunday?
+  focus: Brenda explains the new program.
+  fx:
+  - sparkles
+  props: []
+- room: meeting_room
+  shot: wide
+  cast:
+  - who: Brenda
+    mood: smug
+    pos: left
+    size: medium
+  - who: Dev
+    mood: deadpan
+    pos: center
+    size: medium
+    holding: laptop
+  - who: Mira
+    mood: happy
+    pos: right
+    size: medium
+  lines:
+  - who: Brenda
+    text: It is an immersion in digital synergy!
+  - who: Mira
+    text: Does it count for my wellness goal?
+  focus: Mira gets excited while Dev remains deadpan.
+  props: []
+- room: meeting_room
+  shot: close
+  cast:
+  - who: Dev
+    mood: deadpan
+    pos: center
+    size: medium
+  lines:
+  - who: Dev
+    text: What happens if I opt out?
+  focus: Dev asks the obvious question.
+  fx:
+  - gloom
+  props: []
+- room: office
+  shot: extreme_close
+  cast:
+  - who: Brenda
+    mood: happy
+    pos: center
+    size: medium
+  lines:
+  - who: Brenda
+    text: Opting out incurs a fifty dollar career-detraction fee.
+  focus: Brenda delivers the brutal corporate punchline cheerful as ever.
+  fx:
+  - impact
+  sfx: PING
+  props: []
+caption: 'Enjoy your mandatory corporate mindfulness journey this Sunday. 🧘‍♀️✨
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #corporatelife #workplacehumor #burnout #hustleculture'
+description:
+  summary: Enjoy your mandatory corporate mindfulness journey this Sunday. 🧘‍♀️✨
+series: Pim and Soot Reel
+record_id: strip:reel:1796190525345722966:0
+auto: true
+instagram_hashtags_rotating: []

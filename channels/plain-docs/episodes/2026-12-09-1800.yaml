@@ -1,0 +1,63 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Vague instructions stall developer onboarding and create unnecessary support tickets.
+  caption: Vague instructions stall developer onboarding and create unnecessary support tickets.
+  highlight:
+  - Vague instructions stall developer onboarding
+  scene:
+    type: headline
+    text: Vague docs cause friction
+- say: 'The vnlogos README says: The logos people see on Vietnamese card statements, with the data around them: brand colours, the spellings banks print, merchant category codes and a matcher that turns POS GS25 HCM into GS25.'
+  caption: 'The vnlogos README says: "The logos people see on Vietnamese card statements, with the data around them: brand colours, the spellings banks print, merchant category codes and a matcher that turns POS GS25 HCM into GS25."'
+  highlight:
+  - The logos people see
+  scene:
+    type: compare
+    left_label: Original
+    left_text: 'The logos people see on Vietnamese card statements, with the data around them: brand colours, the spellings banks print, merchant category codes and a matcher that turns `POS GS25 HCM` into GS25.'
+    right_label: Improved
+    right_text: Access Vietnamese card logos, brand colors, merchant category codes, and a matcher that converts transaction strings like "POS GS25 HCM" into "gs25".
+- say: The original uses a passive list to describe features. The rewrite uses active verbs like access and converts to tell the user exactly what the package does.
+  caption: The original uses a passive list to describe features. The rewrite uses active verbs like access and converts to tell the user exactly what the package does.
+  highlight:
+  - active verbs
+  - tell the user
+  scene:
+    type: list
+    title: Why it works
+    items:
+    - Starts with active verbs
+    - Removes wordy filler
+    - Clarifies the matcher function
+    style: check
+- say: Use active verbs to describe what your tool actually does.
+  caption: Use active verbs to describe what your tool actually does.
+  highlight:
+  - active verbs
+  scene:
+    type: quote
+    text: Use active verbs to describe what your tool actually does.
+    highlight:
+    - active verbs
+description:
+  what_was_fixed: I rewrote a wordy sentence in the vnlogos README to use active verbs and clearer structure.
+  rule: Use active verbs to describe functionality instead of passive descriptions.
+  sources:
+  - 'RinNguyens/vnlogos README (MIT): https://github.com/RinNguyens/vnlogos'
+  source_link: https://github.com/RinNguyens/vnlogos
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write documentation
+  - README best practices
+  - developer experience
+  hashtags:
+  - '#TechnicalWriting'
+  - '#DeveloperExperience'
+series: Rewrite This
+record_id: repo:RinNguyens/vnlogos
+auto: true
+instagram_hashtags_rotating: []

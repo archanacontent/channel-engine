@@ -1,0 +1,67 @@
+skip: false
+title: How big is Saturn, really?
+beats:
+- say: Saturn spans one hundred twenty thousand five hundred thirty six kilometers across.
+  caption: Saturn spans 120536 kilometers across.
+  scene:
+    type: headline
+    text: Saturn diameter is 120536 km
+  highlight:
+  - 120536 kilometers
+- say: Neptune measures forty nine thousand five hundred twenty eight kilometers in diameter.
+  caption: Neptune measures 49528 kilometers in diameter.
+  scene:
+    type: headline
+    text: Neptune diameter is 49528 km
+  highlight:
+  - 49528 kilometers
+- say: Saturn is two point four three times larger than Neptune.
+  caption: Saturn is 2.43 times larger than Neptune.
+  scene:
+    type: sizes
+    a_label: Saturn
+    a_value: 120536.0
+    b_label: Neptune
+    b_value: 49528.0
+    unit: km
+  highlight:
+  - 2.43 times larger
+- say: Saturn sits at one thousand four hundred thirty two million kilometers from the Sun.
+  caption: Saturn sits at 1432.0 million kilometers from the Sun.
+  scene:
+    type: headline
+    value: 1432.0 million km
+    kicker: ''
+    text: 1432.0 million km
+  highlight:
+  - 1432.0 million kilometers
+- say: Neptune orbits much further out at four thousand five hundred fifteen million kilometers.
+  caption: Neptune orbits much further out at 4515.0 million kilometers.
+  scene:
+    type: headline
+    value: 4515.0 million km
+    kicker: ''
+    text: 4515.0 million km
+  highlight:
+  - 4515.0 million kilometers
+- say: Figures from NASA Planetary Fact Sheet.
+  caption: Figures from NASA's Planetary Fact Sheet.
+  scene:
+    type: cta
+    line: Explore Space Science
+    subline: Figures from NASA's Planetary Fact Sheet.
+  highlight: []
+description:
+  explainer: Saturn has a diameter of 120536 km compared to Neptune at 49528 km, making Saturn 2.43 times larger based on NASA data.
+  sources:
+  - 'NASA Planetary Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/'
+seo:
+  seeds:
+  - Saturn size
+  - Neptune diameter
+  - NASA Planetary Fact Sheet
+  - Saturn vs Neptune scale
+series: Scale It
+record_id: scale:SATURN:NEPTUNE
+auto: true
+instagram_hashtags_rotating: []

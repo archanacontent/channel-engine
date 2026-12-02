@@ -1,0 +1,73 @@
+format: strip
+kind: reel
+tone: satire
+title: Unserviced
+premise: Mort tries to collect Fern the houseplant, but corporate bureaucracy and Fern's dry wit create an impasse.
+extras:
+- name: Mort
+  look: young_man
+panels:
+- room: doctor_office
+  shot: medium
+  cast:
+  - who: Mort
+    mood: neutral
+    pos: left
+    size: medium
+    holding: clipboard
+  - who: Fern
+    mood: deadpan
+    pos: right
+    size: small
+    holding: plant
+  lines:
+  - who: Mort
+    text: File says you expired three weeks ago.
+  - who: Fern
+    text: I am merely crispy. There is a difference.
+  props: []
+- room: doctor_office
+  shot: close
+  cast:
+  - who: Mort
+    mood: tired
+    pos: center
+    size: large
+    holding: clipboard
+  lines:
+  - who: Mort
+    text: My clipboard says harvest time is now.
+  fx:
+  - gloom
+  props: []
+- room: doctor_office
+  shot: extreme_close
+  cast:
+  - who: Fern
+    mood: smug
+    pos: center
+    size: large
+    holding: plant
+  lines:
+  - who: Fern
+    text: File my death requisition after you water me. Coward.
+  props: []
+caption: 'Customer service has hit a new low.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #grimreaper #houseplants #corporatehumor'
+description:
+  summary: Customer service has hit a new low.
+series: Pim and Soot Reel
+record_id: strip:reel:1796191646848385552:0
+auto: true
+instagram_hashtags_rotating: []

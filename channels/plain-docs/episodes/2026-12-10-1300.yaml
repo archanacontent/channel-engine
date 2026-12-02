@@ -1,0 +1,84 @@
+skip: false
+skip_reason: ''
+title: 'Writing rule: Use lists to organize information'
+beats:
+- say: Technical readers love lists because they turn chaos into order.
+  caption: Technical readers love lists because they turn chaos into order.
+  highlight:
+  - Technical readers love lists
+  - turn chaos into order
+  scene:
+    type: headline
+    text: Lists turn chaos into order
+- say: Prose that stuffs multiple actions into one sentence is hard to scan.
+  caption: Prose that stuffs multiple actions into one sentence is hard to scan.
+  highlight:
+  - stuffs multiple actions
+  - hard to scan
+  scene:
+    type: card
+    title: The Problem
+    rows:
+    - - Format
+      - Embedded list
+    - - Effect
+      - Hard to scan
+- say: The llamacatcher A P I enables callers to create and query llamas, analyze alpacas, delete vicunas, and track dromedaries.
+  caption: The llamacatcher API enables callers to create and query llamas, analyze alpacas, delete vicunas, and track dromedaries.
+  highlight:
+  - create and query llamas
+  - analyze alpacas
+  - delete vicunas
+  scene:
+    type: compare
+    left_label: Weak prose
+    left_text: The llamacatcher API enables callers to create and query llamas, analyze alpacas, delete vicunas, and track dromedaries.
+    right_label: Better list
+    right_text: 'The llamacatcher API enables callers to do the following: Create and query llamas. Analyze alpacas. Delete vicunas. Track dromedaries.'
+- say: Google developer documentation recommends converting embedded lists into bulleted or numbered lists for better readability.
+  caption: Google developer documentation recommends converting embedded lists into bulleted or numbered lists for better readability.
+  highlight:
+  - converting embedded lists
+  - bulleted or numbered lists
+  scene:
+    type: image
+    credit: Google developer documentation
+- say: Use bulleted lists for unordered items and numbered lists for ordered steps.
+  caption: Use bulleted lists for unordered items and numbered lists for ordered steps.
+  highlight:
+  - bulleted lists
+  - unordered items
+  - numbered lists
+  scene:
+    type: list
+    title: Choose the right type
+    items:
+    - 'Bulleted: unordered items'
+    - 'Numbered: ordered steps'
+    style: bullet
+- say: Technical writing benefits from using lists to organize information.
+  caption: Technical writing benefits from using lists to organize information.
+  highlight:
+  - organize information
+  scene:
+    type: quote
+    text: Technical writing benefits from using lists to organize information.
+    highlight:
+    - organize information
+description:
+  what_was_fixed: Embedded lists were converted into bulleted lists to improve scanability.
+  rule: Use lists to organize information by converting dense prose into bulleted or numbered formats.
+  sources:
+  - 'Google developer documentation: https://developers.google.com/tech-writing/one/lists-and-tables'
+seo:
+  seeds:
+  - technical writing tips
+  - how to write documentation
+  - using lists in technical writing
+  hashtags:
+  - '#TechnicalWriting'
+  - '#Documentation'
+series: One Rule
+record_id: style:https://developers.google.com/tech-writing/one/lists-and-tables
+auto: true
+instagram_hashtags_rotating: []

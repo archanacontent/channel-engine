@@ -1,0 +1,54 @@
+skip: false
+skip_reason: ''
+title: 'Writing rule: One idea per sentence'
+beats:
+- say: Long sentences introduce more points of failure in your documentation.
+  caption: Long sentences introduce more points of failure in your documentation.
+  highlight:
+  - points of failure
+  scene:
+    type: headline
+    text: Documentation points of failure
+- say: Google developer documentation suggests that sentences should execute a single idea.
+  caption: Google developer documentation suggests that sentences should execute a single idea.
+  highlight:
+  - execute a single idea
+  scene:
+    type: image
+    credit: Google developer documentation
+- say: In bash, use the if, then, and fi statements to implement a simple conditional branching block in which the if statement evaluates an expression, the then statement introduces a block of statements to run when the if expression is true, and the fi statement marks the end of the conditional branching block.
+  caption: In bash, use the if, then, and fi statements to implement a simple conditional branching block in which the if statement evaluates an expression, the then statement introduces a block of statements to run when the if expression is true, and the fi statement marks the end of the conditional branching block.
+  highlight:
+  - conditional branching block
+  scene:
+    type: compare
+    left_label: Weak
+    left_text: In bash, use the if, then, and fi statements to implement a simple conditional branching block in which the if statement evaluates an expression, the then statement introduces a block of statements to run when the if expression is true, and the fi statement marks the end of the conditional branching block.
+    right_label: Better
+    right_text: In bash, use an if, then, and fi statement to implement a simple conditional branching block. The if statement evaluates an expression. The then statement introduces a block of statements to run when the if expression is true. The fi statement marks the end of the conditional branching block.
+- say: Focus each sentence on a single idea, thought, or concept.
+  caption: Focus each sentence on a single idea, thought, or concept.
+  highlight:
+  - single idea
+  scene:
+    type: quote
+    text: Focus each sentence on a single idea, thought, or concept.
+    highlight:
+    - single idea
+description:
+  what_was_fixed: Complex sentences with multiple clauses were broken into shorter, single-idea sentences.
+  rule: Focus each sentence on a single idea to improve comprehension.
+  sources:
+  - 'Google developer documentation: https://developers.google.com/tech-writing/one/short-sentences'
+seo:
+  seeds:
+  - technical writing tips
+  - how to write documentation
+  - sentence structure for technical writers
+  hashtags:
+  - '#TechnicalWriting'
+  - '#Documentation'
+series: One Rule
+record_id: style:https://developers.google.com/tech-writing/one/short-sentences
+auto: true
+instagram_hashtags_rotating: []

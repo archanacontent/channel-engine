@@ -1,0 +1,78 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Vague descriptions lead to users ignoring your orchestration engine.
+  caption: Vague descriptions lead to users ignoring your orchestration engine.
+  highlight:
+  - Vague descriptions
+  - ignoring your orchestration engine
+  scene:
+    type: headline
+    text: Stop losing users to vague docs
+- say: 'This README says: Agents on different engines work together inside one task: an agent hands work to other engines itself, one model plans while another engine does the work, and a session goes on on another engine when one hits its usage limit.'
+  caption: 'This README says: Agents on different engines work together inside one task: an agent hands work to other engines itself, one model plans while another engine does the work, and a session goes on on another engine when one hits its usage limit.'
+  highlight:
+  - Agents on different engines
+  - work together inside one task
+  scene:
+    type: compare
+    left_label: Original README
+    left_text: 'Agents on different engines work together inside one task: an agent hands work to other engines itself, one model plans while another engine does the work, and a session goes on on another engine when one hits its usage limit.'
+    right_label: Rewrite
+    right_text: Claw Orchestrator coordinates multiple engines within a single task. It enables model handoffs for planning, execution, and usage limit fallbacks.
+- say: The original is a run on sentence. It repeats the word engine four times.
+  caption: The original is a run on sentence. It repeats the word engine four times.
+  highlight:
+  - run on sentence
+  - repeats the word engine
+  scene:
+    type: list
+    title: The problems
+    items:
+    - Run on sentence
+    - Repetitive word use
+    - Vague process flow
+    style: bullet
+- say: The rewrite uses active verbs like coordinates and enables. It groups the specific behaviors into categories like planning and fallbacks.
+  caption: The rewrite uses active verbs like coordinates and enables. It groups the specific behaviors into categories like planning and fallbacks.
+  highlight:
+  - active verbs
+  scene:
+    type: flow
+    steps:
+    - title: Identify
+      note: Find repetitive words
+    - title: Group
+      note: Categorize the features
+    - title: Simplify
+      note: Use active verbs
+- say: Use active verbs to define what your tool actually does.
+  caption: Use active verbs to define what your tool actually does.
+  highlight:
+  - Use active verbs
+  scene:
+    type: quote
+    text: Use active verbs to define what your tool actually does.
+    highlight:
+    - active verbs
+description:
+  what_was_fixed: I fixed a long, repetitive sentence in the Claw Orchestrator README by grouping features and using active verbs.
+  rule: Replace run-on sentences with active verbs and categorized features.
+  sources:
+  - 'Enderfga/claw-orchestrator README (MIT): https://github.com/Enderfga/claw-orchestrator'
+  source_link: https://github.com/Enderfga/claw-orchestrator
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write documentation
+  - README rewrite
+  - improving developer experience
+  hashtags:
+  - '#TechnicalWriting'
+  - '#DeveloperDocs'
+series: Rewrite This
+record_id: repo:Enderfga/claw-orchestrator
+auto: true
+instagram_hashtags_rotating: []

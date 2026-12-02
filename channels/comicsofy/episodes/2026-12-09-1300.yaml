@@ -1,0 +1,93 @@
+format: strip
+kind: image
+tone: dark
+title: Exit Strategy
+premise: Nana June outlines her flawless financial estate plan to Mira, which consists entirely of borrowing money she has zero intention of being alive to repay.
+panels:
+- room: living_room
+  shot: wide
+  cast:
+  - who: Mira
+    mood: happy
+    pos: left
+    size: medium
+    holding: laptop
+  - who: Nana June
+    mood: happy
+    pos: right
+    size: medium
+    holding: envelope
+  lines:
+  - who: Mira
+    text: Nana! I set up your 5-year financial wellness portal!
+  - who: Nana June
+    text: Lovely dear. I just opened three ultra-rewards credit cards.
+  props: []
+- room: living_room
+  shot: medium
+  cast:
+  - who: Mira
+    mood: shocked
+    pos: left
+    size: medium
+    holding: laptop
+  - who: Nana June
+    mood: smug
+    pos: right
+    size: medium
+    holding: envelope
+  lines:
+  - who: Mira
+    text: At eighty-four? The interest rate is twenty-nine percent!
+  - who: Nana June
+    text: Only if they catch me.
+  props: []
+- room: living_room
+  shot: close
+  cast:
+  - who: Mira
+    mood: panic
+    pos: left
+    size: medium
+  - who: Nana June
+    mood: happy
+    pos: right
+    size: medium
+  lines:
+  - who: Mira
+    text: Nana, that is bank fraud! Minimum payments take decades!
+  - who: Nana June
+    text: Decades are a young person problem.
+  props: []
+- room: living_room
+  shot: extreme_close
+  cast:
+  - who: Nana June
+    mood: happy
+    pos: center
+    size: large
+  lines:
+  - who: Nana June
+    text: I am booking a cruise. The collections department can call the clouds.
+  fx:
+  - sparkles
+  props: []
+caption: 'Financial advisors hate this one simple trick.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #adulting #darkhumor #grandma #personalfinance'
+description:
+  summary: Financial advisors hate this one simple trick.
+series: Pim and Soot Comic
+record_id: strip:image:1796190411302567952:0
+auto: true
+instagram_hashtags_rotating: []
