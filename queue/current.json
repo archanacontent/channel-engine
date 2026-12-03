@@ -19281,12 +19281,14 @@
    "duration_s": 25.12
   },
   "srt": "",
-  "status": "ready",
+  "status": "published",
   "file": "2026-12-03-1800.mp4",
   "platform": "instagram",
   "auto_approve": true,
   "posted": null,
-  "release": "shorts-45677214835"
+  "release": "shorts-45677214835",
+  "ig_media_id": "18368505277221454",
+  "published_at": "2026-12-03T23:02:12.981523+00:00"
  },
  {
   "slug": "deep-field",
