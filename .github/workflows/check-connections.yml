@@ -24,14 +24,22 @@ jobs:
           YT_REFRESH_DEEP_FIELD: ${{ secrets.YT_REFRESH_DEEP_FIELD }}
           YT_REFRESH_VIKSIT_BHARAT: ${{ secrets.YT_REFRESH_VIKSIT_BHARAT }}
           YT_REFRESH_DREAM_COMICS: ${{ secrets.YT_REFRESH_DREAM_COMICS }}
+          YT_REFRESH_HINDU_MYTHOLOGY: ${{ secrets.YT_REFRESH_HINDU_MYTHOLOGY }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_PAGE_ID: ${{ secrets.IG_PAGE_ID }}
           IG_PAGE_TOKEN: ${{ secrets.IG_PAGE_TOKEN }}
+          HM_IG_USER_ID: ${{ secrets.IG_USER_ID_HINDU_MYTHOLOGY }}
+          HM_IG_PAGE_ID: ${{ secrets.IG_PAGE_ID_HINDU_MYTHOLOGY }}
+          HM_IG_PAGE_TOKEN: ${{ secrets.IG_PAGE_TOKEN_HINDU_MYTHOLOGY }}
         run: |
           for s in asked-and-answered automation-shelf breach-brief plain-docs deep-field viksit-bharat; do
             echo -n "$s -> "; python -m publish.youtube whoami $s || echo "NOT CONNECTED"
           done
           echo -n "instagram -> "; python -m publish.instagram whoami || echo "NOT CONNECTED"
+          echo -n "hindu-mythology -> "; python -m publish.youtube whoami hindu-mythology || echo "NOT CONNECTED"
+          export IG_USER_ID="$HM_IG_USER_ID" IG_PAGE_ID="$HM_IG_PAGE_ID" IG_PAGE_TOKEN="$HM_IG_PAGE_TOKEN"
+          echo -n "hindu-mythology instagram -> "; python -m publish.instagram whoami || echo "NOT CONNECTED"
+          echo -n "hindu-mythology facebook -> "; python -m publish.facebook whoami || echo "NOT CONNECTED"
       - name: Does the Gemini key work?
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

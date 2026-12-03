@@ -1,0 +1,716 @@
+[
+ {
+  "scene": "hook",
+  "start": 0.4,
+  "caps": [
+   {
+    "text": "Everyone knows that as *Rama*,",
+    "start": 0.4,
+    "end": 2.57
+   },
+   {
+    "text": "Vishnu spent *fourteen years* in exile.",
+    "start": 2.57,
+    "end": 5.35
+   },
+   {
+    "text": "Far fewer know that as *Jagannath* of Puri,",
+    "start": 5.7,
+    "end": 8.449
+   },
+   {
+    "text": "he was cursed by *Lakshmi* herself,",
+    "start": 8.449,
+    "end": 10.71
+   },
+   {
+    "text": "to *twelve years* of hunger.",
+    "start": 10.71,
+    "end": 12.543
+   }
+  ],
+  "end": 13.142624999999999
+ },
+ {
+  "scene": "intro",
+  "start": 13.142624999999999,
+  "caps": [
+   {
+    "text": "This is the story",
+    "start": 13.143,
+    "end": 14.534
+   },
+   {
+    "text": "of the *Lakshmi Purana*.",
+    "start": 14.534,
+    "end": 16.257
+   },
+   {
+    "text": "Written in *Odia*",
+    "start": 16.607,
+    "end": 17.931
+   },
+   {
+    "text": "by the poet *Balaram Das*,",
+    "start": 17.931,
+    "end": 19.882
+   },
+   {
+    "text": "it is still read aloud in Odisha homes",
+    "start": 19.882,
+    "end": 22.808
+   },
+   {
+    "text": "on every *Thursday* of *Margashira*.",
+    "start": 22.808,
+    "end": 25.317
+   }
+  ],
+  "end": 25.91658333333333
+ },
+ {
+  "scene": "outing",
+  "start": 25.91658333333333,
+  "caps": [
+   {
+    "text": "One *Thursday*,",
+    "start": 25.917,
+    "end": 26.883
+   },
+   {
+    "text": "on the day of her *vrat*,",
+    "start": 26.883,
+    "end": 28.417
+   },
+   {
+    "text": "Lakshmi asked Jagannath",
+    "start": 28.417,
+    "end": 29.952
+   },
+   {
+    "text": "for leave to *go round the city*.",
+    "start": 29.952,
+    "end": 31.941
+   },
+   {
+    "text": "Disguised as an *old woman*,",
+    "start": 32.291,
+    "end": 34.123
+   },
+   {
+    "text": "she went from house to house.",
+    "start": 34.123,
+    "end": 36.138
+   }
+  ],
+  "end": 36.73758333333333
+ },
+ {
+  "scene": "shriya",
+  "start": 36.73758333333333,
+  "caps": [
+   {
+    "text": "In the quarter of the *chandalas*,",
+    "start": 36.738,
+    "end": 38.893
+   },
+   {
+    "text": "the *outcastes*,",
+    "start": 38.893,
+    "end": 39.971
+   },
+   {
+    "text": "lived a poor woman named *Shriya*,",
+    "start": 39.971,
+    "end": 42.126
+   },
+   {
+    "text": "devoted to *Vishnu*.",
+    "start": 42.126,
+    "end": 43.444
+   },
+   {
+    "text": "She had cleaned her hut",
+    "start": 43.794,
+    "end": 45.3
+   },
+   {
+    "text": "and laid out *lotus flowers* for Lakshmi.",
+    "start": 45.3,
+    "end": 47.7
+   },
+   {
+    "text": "Pleased, the goddess *appeared* before her,",
+    "start": 48.05,
+    "end": 50.694
+   },
+   {
+    "text": "and granted *every wish* she asked for,",
+    "start": 50.694,
+    "end": 53.102
+   },
+   {
+    "text": "except one.",
+    "start": 53.102,
+    "end": 53.983
+   },
+   {
+    "text": "*Immortality*.",
+    "start": 53.983,
+    "end": 54.923
+   }
+  ],
+  "end": 55.52316666666667
+ },
+ {
+  "scene": "balabhadra",
+  "start": 55.52316666666667,
+  "caps": [
+   {
+    "text": "But *Balabhadra*,",
+    "start": 55.523,
+    "end": 56.59
+   },
+   {
+    "text": "Jagannath's *elder brother*,",
+    "start": 56.59,
+    "end": 58.275
+   },
+   {
+    "text": "came to know.",
+    "start": 58.275,
+    "end": 59.23
+   },
+   {
+    "text": "To him, the goddess had entered",
+    "start": 59.58,
+    "end": 61.565
+   },
+   {
+    "text": "an *untouchable's home*,",
+    "start": 61.565,
+    "end": 63.04
+   },
+   {
+    "text": "and come back to the temple",
+    "start": 63.04,
+    "end": 64.799
+   },
+   {
+    "text": "*without bathing*.",
+    "start": 64.799,
+    "end": 65.933
+   },
+   {
+    "text": "She is *impure*, he said.",
+    "start": 66.283,
+    "end": 68.011
+   },
+   {
+    "text": "If she stays, *I leave*.",
+    "start": 68.011,
+    "end": 69.675
+   }
+  ],
+  "end": 70.27508333333333
+ },
+ {
+  "scene": "door",
+  "start": 70.27508333333333,
+  "caps": [
+   {
+    "text": "Jagannath tried to *defend* her,",
+    "start": 70.275,
+    "end": 72.379
+   },
+   {
+    "text": "and offered a *fine* instead.",
+    "start": 72.379,
+    "end": 74.296
+   },
+   {
+    "text": "Balabhadra *would not move*.",
+    "start": 74.296,
+    "end": 76.152
+   },
+   {
+    "text": "So when Lakshmi came home,",
+    "start": 76.502,
+    "end": 78.156
+   },
+   {
+    "text": "the brothers *barred the temple door*.",
+    "start": 78.156,
+    "end": 80.36
+   }
+  ],
+  "end": 80.95974999999999
+ },
+ {
+  "scene": "argue",
+  "start": 80.95974999999999,
+  "caps": [
+   {
+    "text": "Lakshmi reminded them",
+    "start": 80.96,
+    "end": 82.412
+   },
+   {
+    "text": "that they too had grown up",
+    "start": 82.412,
+    "end": 84.154
+   },
+   {
+    "text": "in a *cowherd's home*,",
+    "start": 84.154,
+    "end": 85.548
+   },
+   {
+    "text": "and eaten from *humble hands*.",
+    "start": 85.548,
+    "end": 87.406
+   },
+   {
+    "text": "*No one listened*.",
+    "start": 87.756,
+    "end": 89.084
+   }
+  ],
+  "end": 89.68416666666666
+ },
+ {
+  "scene": "curse",
+  "start": 89.68416666666666,
+  "caps": [
+   {
+    "text": "She took off her *ornaments*,",
+    "start": 89.684,
+    "end": 91.292
+   },
+   {
+    "text": "handed them back,",
+    "start": 91.292,
+    "end": 92.382
+   },
+   {
+    "text": "and spoke her *curse*.",
+    "start": 92.382,
+    "end": 93.627
+   },
+   {
+    "text": "For *twelve years*,",
+    "start": 93.977,
+    "end": 95.202
+   },
+   {
+    "text": "you will have *no food*,",
+    "start": 95.202,
+    "end": 96.718
+   },
+   {
+    "text": "*no water*, and *no clothes*.",
+    "start": 96.718,
+    "end": 98.409
+   },
+   {
+    "text": "And you will eat only",
+    "start": 98.759,
+    "end": 100.24
+   },
+   {
+    "text": "when a *chandala woman* serves you.",
+    "start": 100.24,
+    "end": 102.432
+   }
+  ],
+  "end": 103.03224999999999
+ },
+ {
+  "scene": "palace",
+  "start": 103.03224999999999,
+  "caps": [
+   {
+    "text": "She called *Vishwakarma*,",
+    "start": 103.032,
+    "end": 104.53
+   },
+   {
+    "text": "who built her a *palace of gold*",
+    "start": 104.53,
+    "end": 106.416
+   },
+   {
+    "text": "*by the sea*.",
+    "start": 106.416,
+    "end": 107.248
+   },
+   {
+    "text": "While the brothers *slept*,",
+    "start": 107.598,
+    "end": 109.086
+   },
+   {
+    "text": "she sent the *eight Vetalas*",
+    "start": 109.086,
+    "end": 110.625
+   },
+   {
+    "text": "to *empty* the temple kitchen.",
+    "start": 110.625,
+    "end": 112.268
+   },
+   {
+    "text": "And she asked *Saraswati*",
+    "start": 112.618,
+    "end": 114.154
+   },
+   {
+    "text": "to tell every home in Puri.",
+    "start": 114.154,
+    "end": 115.919
+   },
+   {
+    "text": "*Give them nothing*.",
+    "start": 115.919,
+    "end": 117.171
+   }
+  ],
+  "end": 117.77129166666664
+ },
+ {
+  "scene": "wake",
+  "start": 117.77129166666664,
+  "caps": [
+   {
+    "text": "The brothers woke",
+    "start": 117.771,
+    "end": 119.023
+   },
+   {
+    "text": "on *bare string cots*.",
+    "start": 119.023,
+    "end": 120.453
+   },
+   {
+    "text": "The kitchen was *empty*.",
+    "start": 120.453,
+    "end": 122.002
+   },
+   {
+    "text": "Even the *Indradyumna tank*",
+    "start": 122.002,
+    "end": 123.73
+   },
+   {
+    "text": "had *run dry*.",
+    "start": 123.73,
+    "end": 124.683
+   }
+  ],
+  "end": 125.28316666666665
+ },
+ {
+  "scene": "beg",
+  "start": 125.28316666666665,
+  "caps": [
+   {
+    "text": "In *torn clothes*,",
+    "start": 125.283,
+    "end": 126.438
+   },
+   {
+    "text": "under a *broken umbrella*,",
+    "start": 126.438,
+    "end": 128.054
+   },
+   {
+    "text": "the lords of Puri",
+    "start": 128.054,
+    "end": 129.266
+   },
+   {
+    "text": "went *begging* from door to door.",
+    "start": 129.266,
+    "end": 131.286
+   },
+   {
+    "text": "People took them for *thieves*.",
+    "start": 131.636,
+    "end": 133.648
+   },
+   {
+    "text": "Rice *vanished*",
+    "start": 133.998,
+    "end": 134.993
+   },
+   {
+    "text": "as it was served.",
+    "start": 134.993,
+    "end": 136.221
+   },
+   {
+    "text": "The *wind* carried off their puffed rice.",
+    "start": 136.221,
+    "end": 138.737
+   },
+   {
+    "text": "The lotus pond",
+    "start": 138.737,
+    "end": 139.79
+   },
+   {
+    "text": "turned to *mud*.",
+    "start": 139.79,
+    "end": 140.843
+   }
+  ],
+  "end": 141.4434583333333
+ },
+ {
+  "scene": "gate",
+  "start": 141.4434583333333,
+  "caps": [
+   {
+    "text": "*Starving*, they reached",
+    "start": 141.443,
+    "end": 142.878
+   },
+   {
+    "text": "a *golden palace* by the sea,",
+    "start": 142.878,
+    "end": 144.588
+   },
+   {
+    "text": "and chanted the *Vedas* at its gate.",
+    "start": 144.588,
+    "end": 146.685
+   },
+   {
+    "text": "The maids told them",
+    "start": 147.035,
+    "end": 148.582
+   },
+   {
+    "text": "this house belonged to",
+    "start": 148.582,
+    "end": 150.332
+   },
+   {
+    "text": "a *chandala woman*.",
+    "start": 150.332,
+    "end": 151.745
+   }
+  ],
+  "end": 152.34458333333328
+ },
+ {
+  "scene": "pots",
+  "start": 152.34458333333328,
+  "caps": [
+   {
+    "text": "Balabhadra asked for *new pots* and *rice*,",
+    "start": 152.345,
+    "end": 154.887
+   },
+   {
+    "text": "so they could *cook for themselves*.",
+    "start": 154.887,
+    "end": 157.133
+   },
+   {
+    "text": "Lakshmi sent them.",
+    "start": 157.483,
+    "end": 158.825
+   },
+   {
+    "text": "And told *Agni*, the god of fire,",
+    "start": 158.825,
+    "end": 160.961
+   },
+   {
+    "text": "*not to light*.",
+    "start": 160.961,
+    "end": 161.999
+   },
+   {
+    "text": "The fire *never caught*.",
+    "start": 162.349,
+    "end": 163.863
+   },
+   {
+    "text": "In anger,",
+    "start": 163.863,
+    "end": 164.62
+   },
+   {
+    "text": "Balabhadra *smashed the pots*.",
+    "start": 164.62,
+    "end": 166.484
+   }
+  ],
+  "end": 167.08362499999993
+ },
+ {
+  "scene": "feast",
+  "start": 167.08362499999993,
+  "caps": [
+   {
+    "text": "At last, the two lords agreed",
+    "start": 167.084,
+    "end": 169.108
+   },
+   {
+    "text": "to eat food cooked",
+    "start": 169.108,
+    "end": 170.457
+   },
+   {
+    "text": "by a *chandala woman*.",
+    "start": 170.457,
+    "end": 171.929
+   },
+   {
+    "text": "She served them the *same feast*",
+    "start": 172.279,
+    "end": 174.202
+   },
+   {
+    "text": "she once offered in the temple.",
+    "start": 174.202,
+    "end": 176.181
+   },
+   {
+    "text": "And they *knew that taste*",
+    "start": 176.181,
+    "end": 177.765
+   },
+   {
+    "text": "at once.",
+    "start": 177.765,
+    "end": 178.443
+   }
+  ],
+  "end": 179.04345833333326
+ },
+ {
+  "scene": "reunion",
+  "start": 179.04345833333326,
+  "caps": [
+   {
+    "text": "Balabhadra told his brother",
+    "start": 179.043,
+    "end": 180.885
+   },
+   {
+    "text": "to go in, *take her hand*,",
+    "start": 180.885,
+    "end": 182.549
+   },
+   {
+    "text": "and say *the fault was his*.",
+    "start": 182.549,
+    "end": 184.331
+   },
+   {
+    "text": "Inside, Jagannath found Lakshmi,",
+    "start": 184.681,
+    "end": 186.989
+   },
+   {
+    "text": "*smiling*.",
+    "start": 186.989,
+    "end": 187.758
+   }
+  ],
+  "end": 188.35808333333327
+ },
+ {
+  "scene": "condition",
+  "start": 188.35808333333327,
+  "caps": [
+   {
+    "text": "She agreed to *return*,",
+    "start": 188.358,
+    "end": 189.919
+   },
+   {
+    "text": "on *one condition*.",
+    "start": 189.919,
+    "end": 191.23
+   },
+   {
+    "text": "*Brahmins* and *chandalas*",
+    "start": 191.58,
+    "end": 193.05
+   },
+   {
+    "text": "would *share food*,",
+    "start": 193.05,
+    "end": 194.238
+   },
+   {
+    "text": "and accept it",
+    "start": 194.238,
+    "end": 195.199
+   },
+   {
+    "text": "from *each other's hands*.",
+    "start": 195.199,
+    "end": 196.783
+   },
+   {
+    "text": "Jagannath *agreed*.",
+    "start": 197.133,
+    "end": 198.356
+   },
+   {
+    "text": "He took her hand,",
+    "start": 198.356,
+    "end": 199.579
+   },
+   {
+    "text": "and led her *back to the temple*.",
+    "start": 199.579,
+    "end": 201.618
+   }
+  ],
+  "end": 202.21820833333325
+ },
+ {
+  "scene": "end",
+  "start": 202.21820833333325,
+  "caps": [
+   {
+    "text": "Odisha remembers it as",
+    "start": 202.218,
+    "end": 204.304
+   },
+   {
+    "text": "*Manabasa Gurubar*.",
+    "start": 204.304,
+    "end": 205.99
+   },
+   {
+    "text": "This year, it begins",
+    "start": 205.99,
+    "end": 207.915
+   },
+   {
+    "text": "on *26 November*.",
+    "start": 207.915,
+    "end": 209.44
+   },
+   {
+    "text": "The *Lakshmi Purana*,",
+    "start": 209.79,
+    "end": 211.476
+   },
+   {
+    "text": "by *Balaram Das*.",
+    "start": 211.476,
+    "end": 212.869
+   }
+  ],
+  "end": 214.66904166666657
+ }
+]

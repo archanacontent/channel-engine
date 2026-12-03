@@ -1,0 +1,431 @@
+[
+ {
+  "scene": "hook",
+  "start": 0.4,
+  "caps": [
+   {
+    "text": "Today, on *Dev Uthani Ekadashi*,",
+    "start": 0.4,
+    "end": 2.482
+   },
+   {
+    "text": "Lord Vishnu *wakes*",
+    "start": 2.482,
+    "end": 3.768
+   },
+   {
+    "text": "from his *four month sleep*.",
+    "start": 3.768,
+    "end": 5.605
+   },
+   {
+    "text": "And in homes across India,",
+    "start": 5.905,
+    "end": 7.766
+   },
+   {
+    "text": "he is *married to Tulsi*,",
+    "start": 7.766,
+    "end": 9.441
+   },
+   {
+    "text": "the holy basil,",
+    "start": 9.441,
+    "end": 10.62
+   },
+   {
+    "text": "in the form of a *black stone*.",
+    "start": 10.62,
+    "end": 12.667
+   },
+   {
+    "text": "This is *why*.",
+    "start": 12.667,
+    "end": 13.659
+   }
+  ],
+  "end": 14.209291666666667
+ },
+ {
+  "scene": "birth",
+  "start": 14.209291666666667,
+  "caps": [
+   {
+    "text": "Long ago, a *fire*",
+    "start": 14.209,
+    "end": 15.354
+   },
+   {
+    "text": "born of Lord Shiva's *anger*",
+    "start": 15.354,
+    "end": 17.07
+   },
+   {
+    "text": "fell into the *ocean*,",
+    "start": 17.07,
+    "end": 18.444
+   },
+   {
+    "text": "and became a child.",
+    "start": 18.444,
+    "end": 19.76
+   },
+   {
+    "text": "He grew into *Jalandhara*,",
+    "start": 20.06,
+    "end": 21.733
+   },
+   {
+    "text": "the asura king who drove the gods",
+    "start": 21.733,
+    "end": 23.943
+   },
+   {
+    "text": "*out of heaven*.",
+    "start": 23.943,
+    "end": 25.019
+   }
+  ],
+  "end": 25.568791666666666
+ },
+ {
+  "scene": "vrinda",
+  "start": 25.568791666666666,
+  "caps": [
+   {
+    "text": "His wife, *Vrinda*,",
+    "start": 25.569,
+    "end": 26.881
+   },
+   {
+    "text": "was one of Lord Vishnu's",
+    "start": 26.881,
+    "end": 28.63
+   },
+   {
+    "text": "*greatest devotees*.",
+    "start": 28.63,
+    "end": 30.005
+   },
+   {
+    "text": "Her devotion to her husband",
+    "start": 30.305,
+    "end": 32.109
+   },
+   {
+    "text": "was so complete,",
+    "start": 32.109,
+    "end": 33.273
+   },
+   {
+    "text": "it made him *unbeatable*.",
+    "start": 33.273,
+    "end": 34.844
+   }
+  ],
+  "end": 35.39416666666666
+ },
+ {
+  "scene": "war",
+  "start": 35.39416666666666,
+  "caps": [
+   {
+    "text": "When Jalandhara set his eyes",
+    "start": 35.394,
+    "end": 37.334
+   },
+   {
+    "text": "on *Goddess Parvati*,",
+    "start": 37.334,
+    "end": 38.729
+   },
+   {
+    "text": "Lord Shiva *went to war*.",
+    "start": 38.729,
+    "end": 40.366
+   },
+   {
+    "text": "But as long as *Vrinda's vow* held,",
+    "start": 40.666,
+    "end": 42.756
+   },
+   {
+    "text": "even Shiva",
+    "start": 42.756,
+    "end": 43.547
+   },
+   {
+    "text": "*could not kill him*.",
+    "start": 43.547,
+    "end": 44.846
+   }
+  ],
+  "end": 45.39637499999999
+ },
+ {
+  "scene": "trick",
+  "start": 45.39637499999999,
+  "caps": [
+   {
+    "text": "So Lord Vishnu went to Vrinda",
+    "start": 45.396,
+    "end": 47.584
+   },
+   {
+    "text": "*in disguise*.",
+    "start": 47.584,
+    "end": 48.645
+   },
+   {
+    "text": "He showed her a *vision*",
+    "start": 48.945,
+    "end": 50.387
+   },
+   {
+    "text": "of her husband's death.",
+    "start": 50.387,
+    "end": 51.885
+   },
+   {
+    "text": "Then he appeared before her,",
+    "start": 51.885,
+    "end": 53.66
+   },
+   {
+    "text": "in *Jalandhara's own form*.",
+    "start": 53.66,
+    "end": 55.269
+   }
+  ],
+  "end": 55.81924999999999
+ },
+ {
+  "scene": "vow",
+  "start": 55.81924999999999,
+  "caps": [
+   {
+    "text": "Believing her husband had *come home*,",
+    "start": 55.819,
+    "end": 58.086
+   },
+   {
+    "text": "Vrinda *embraced* him.",
+    "start": 58.086,
+    "end": 59.446
+   },
+   {
+    "text": "In that moment *her vow broke*.",
+    "start": 59.746,
+    "end": 61.791
+   },
+   {
+    "text": "And on the battlefield,",
+    "start": 61.791,
+    "end": 63.464
+   },
+   {
+    "text": "Lord Shiva *struck Jalandhara down*.",
+    "start": 63.464,
+    "end": 65.818
+   }
+  ],
+  "end": 66.36837499999999
+ },
+ {
+  "scene": "curse",
+  "start": 66.36837499999999,
+  "caps": [
+   {
+    "text": "When Vrinda saw who stood before her,",
+    "start": 66.368,
+    "end": 68.633
+   },
+   {
+    "text": "she *cursed her own Lord*.",
+    "start": 68.633,
+    "end": 70.18
+   },
+   {
+    "text": "You have a *heart of stone*.",
+    "start": 70.48,
+    "end": 72.148
+   },
+   {
+    "text": "*Become a stone*.",
+    "start": 72.148,
+    "end": 73.204
+   }
+  ],
+  "end": 73.75424999999998
+ },
+ {
+  "scene": "stone",
+  "start": 73.75424999999998,
+  "caps": [
+   {
+    "text": "Lord Vishnu *accepted it*,",
+    "start": 73.754,
+    "end": 75.471
+   },
+   {
+    "text": "and became the *Shaligram*,",
+    "start": 75.471,
+    "end": 77.248
+   },
+   {
+    "text": "the black stone",
+    "start": 77.248,
+    "end": 78.413
+   },
+   {
+    "text": "of the *Gandaki river*.",
+    "start": 78.413,
+    "end": 79.946
+   }
+  ],
+  "end": 80.49558333333331
+ },
+ {
+  "scene": "lakshmi",
+  "start": 80.49558333333331,
+  "caps": [
+   {
+    "text": "Goddess *Lakshmi* begged Vrinda",
+    "start": 80.496,
+    "end": 82.436
+   },
+   {
+    "text": "to *take the curse back*.",
+    "start": 82.436,
+    "end": 84.024
+   },
+   {
+    "text": "Vrinda *relented*,",
+    "start": 84.324,
+    "end": 85.445
+   },
+   {
+    "text": "and gave up her life",
+    "start": 85.445,
+    "end": 86.791
+   },
+   {
+    "text": "*in the fire*.",
+    "start": 86.791,
+    "end": 87.688
+   }
+  ],
+  "end": 88.23829166666664
+ },
+ {
+  "scene": "tulsi",
+  "start": 88.23829166666664,
+  "caps": [
+   {
+    "text": "From her ashes",
+    "start": 88.238,
+    "end": 89.35
+   },
+   {
+    "text": "grew the *Tulsi plant*.",
+    "start": 89.35,
+    "end": 90.895
+   },
+   {
+    "text": "Lord Vishnu *blessed* her.",
+    "start": 91.195,
+    "end": 92.8
+   },
+   {
+    "text": "No offering to me is complete",
+    "start": 92.8,
+    "end": 94.691
+   },
+   {
+    "text": "without *your leaves*.",
+    "start": 94.691,
+    "end": 96.066
+   },
+   {
+    "text": "And every year,",
+    "start": 96.066,
+    "end": 97.155
+   },
+   {
+    "text": "my Shaligram form",
+    "start": 97.155,
+    "end": 98.358
+   },
+   {
+    "text": "will *marry you*.",
+    "start": 98.358,
+    "end": 99.447
+   }
+  ],
+  "end": 99.99662499999997
+ },
+ {
+  "scene": "rama",
+  "start": 99.99662499999997,
+  "caps": [
+   {
+    "text": "The *Shiva Purana*",
+    "start": 99.997,
+    "end": 101.256
+   },
+   {
+    "text": "remembers a *second curse*.",
+    "start": 101.256,
+    "end": 103.081
+   },
+   {
+    "text": "You too will *lose your wife*,",
+    "start": 103.381,
+    "end": 105.365
+   },
+   {
+    "text": "and need *monkeys* to find her.",
+    "start": 105.365,
+    "end": 107.411
+   },
+   {
+    "text": "Ages later,",
+    "start": 107.411,
+    "end": 108.341
+   },
+   {
+    "text": "as *Lord Rama*, he did.",
+    "start": 108.341,
+    "end": 109.892
+   }
+  ],
+  "end": 110.44154166666662
+ },
+ {
+  "scene": "end",
+  "start": 110.44154166666662,
+  "caps": [
+   {
+    "text": "So the day Lord Vishnu *wakes*,",
+    "start": 110.442,
+    "end": 112.508
+   },
+   {
+    "text": "the wedding season begins",
+    "start": 112.508,
+    "end": 114.324
+   },
+   {
+    "text": "with *his own*.",
+    "start": 114.324,
+    "end": 115.388
+   },
+   {
+    "text": "Happy *Dev Uthani Ekadashi*.",
+    "start": 115.388,
+    "end": 117.266
+   }
+  ],
+  "end": 119.01629166666663
+ }
+]

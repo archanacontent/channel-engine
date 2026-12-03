@@ -10,6 +10,7 @@ Six faceless Shorts channels, rendered and posted from one repo at no cost. Ever
 | Plain Docs | Technical writing for beginners | Openly licensed public docs |
 | Deep Field | Space science | NASA open media and fact pages |
 | Viksit Bharat On Record | India's progress, one verified figure a day | PIB releases posted in the last 10 days |
+| Hindu Mythology | Hindu stories, festivals and temples in Hindi, twice a day | The month's topic list in `channels/hindu-mythology/topics/` |
 
 ## How A Short Is Made
 
@@ -49,7 +50,13 @@ Every script passes two checks before review: the writer's own check that each f
 
 Secrets needed: `YT_CLIENT_ID`, `YT_CLIENT_SECRET` and one `YT_REFRESH_<SLUG>` per channel.
 
+## Hindu Mythology
+
+Two videos a day at 08:30 and 19:30 India time, on YouTube, Instagram and the Facebook Page. A scheduled Claude task follows `mythology/PLAYBOOK.md` each evening: it fact-checks tomorrow's two topics, draws and voices them with the scripts in `mythology/studio/`, and adds them to `queue/hindu-mythology.json` with `mythology/queue_add.py`. That push starts `hm-upload.yml`, which uploads each video to YouTube with its slot time. `hm-post.yml` posts the Instagram Reel and the Facebook Page video at each slot. Facebook takes reels of 90 seconds or less, so `publish/facebook.py` posts longer videos as Page videos.
+
+Secrets needed: `YT_REFRESH_HINDU_MYTHOLOGY`, `IG_USER_ID_HINDU_MYTHOLOGY`, `IG_PAGE_ID_HINDU_MYTHOLOGY` and `IG_PAGE_TOKEN_HINDU_MYTHOLOGY`.
+
 ## Licences Of What Ships In The Repo
 
-- Fonts in `assets/fonts/`: SIL Open Font License, from [google/fonts](https://github.com/google/fonts).
+- Fonts in `assets/fonts/` and `mythology/fonts/` (Hind): SIL Open Font License, from [google/fonts](https://github.com/google/fonts).
 - Voice model: Apache 2.0, downloaded at run time from [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx).

@@ -1,0 +1,130 @@
+"""Hindu Mythology: posts each queued video to YouTube, Instagram and the Facebook Page.
+
+The daily Claude task renders the videos, uploads them to a GitHub release and adds
+entries to queue/hindu-mythology.json. Then:
+
+    python -m publish.hm upload   # on every queue push: YouTube upload, set to go public at its slot
+    python -m publish.hm post     # at each slot: Instagram Reel and Facebook Page
+
+Every step records its result in the queue, so a rerun never posts the same thing twice.
+"""
+import json
+import subprocess
+import sys
+import time
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+QUEUE = ROOT / "queue" / "hindu-mythology.json"
+STAGE = ROOT / "stage-hm"
+SLUG = "hindu-mythology"
+EARLY = timedelta(minutes=10)   # a slot run that starts a few minutes early still posts
+
+
+def load():
+    return json.loads(QUEUE.read_text()) if QUEUE.exists() else []
+
+
+def save(q):
+    QUEUE.write_text(json.dumps(q, indent=1, ensure_ascii=False) + "\n")
+
+
+def fetch(e, key):
+    STAGE.mkdir(exist_ok=True)
+    f = STAGE / e[key]
+    if not f.exists():
+        subprocess.run(["gh", "release", "download", e["release"], "--pattern", e[key], "--dir", str(STAGE)], check=True)
+    return f
+
+
+def yt_meta(e):
+    return {"title": e["title"][:100], "youtube_description": e["youtube_description"], "tags": e["tags"],
+            "category_id": "27", "language": "hi", "made_for_kids": False, "altered_content": "No"}
+
+
+def upload():
+    from publish import youtube
+    q, now = load(), datetime.now(timezone.utc)
+    for e in q:
+        if e.get("youtube_id"):
+            continue
+        at = datetime.fromisoformat(e["publish_at"].replace("Z", "+00:00"))
+        try:
+            vid = youtube.upload_private(SLUG, str(fetch(e, "video")), yt_meta(e),
+                                         publish_at=e["publish_at"] if at > now + timedelta(minutes=15) else None)
+            if at <= now + timedelta(minutes=15):
+                youtube.publish(SLUG, vid, yt_meta(e))
+            e["youtube_id"] = vid
+            print("youtube", e["id"], vid)
+        except Exception as ex:
+            e["youtube_error"] = str(ex)[:300]
+            print("youtube failed", e["id"], ex)
+        save(q)
+
+
+def ig_reel_with_cover(video, cover, caption):
+    from publish.instagram import call, env, multipart, wait_ready, V
+    ig, page, token = env()
+    cover_url, photo = None, None
+    try:   # Instagram wants the cover as a URL: park it as an unpublished Page photo for a moment
+        body, hdr = multipart({"published": "false", "temporary": "true", "access_token": token}, "source", cover)
+        photo = call("POST", f"{page}/photos", data=body, headers=hdr)["id"]
+        cover_url = max(call("GET", photo, {"fields": "images", "access_token": token})["images"],
+                        key=lambda i: i["width"])["source"]
+    except RuntimeError as ex:
+        print("cover skipped:", str(ex)[:160])
+    params = {"media_type": "REELS", "upload_type": "resumable", "caption": caption, "share_to_feed": "true",
+              "access_token": token}
+    params.update({"cover_url": cover_url} if cover_url else {"thumb_offset": "1500"})
+    c = call("POST", f"{ig}/media", params)["id"]
+    data = Path(video).read_bytes()
+    call("POST", f"ig-api-upload/{V}/{c}", data=data, base="https://rupload.facebook.com",
+         headers={"Authorization": f"OAuth {token}", "offset": "0", "file_size": str(len(data))})
+    wait_ready(c, token)
+    mid = call("POST", f"{ig}/media_publish", {"creation_id": c, "access_token": token})["id"]
+    if photo:
+        try:
+            call("DELETE", photo, {"access_token": token})
+        except RuntimeError:
+            pass
+    return mid
+
+
+def retry(fn, *a):
+    try:
+        return fn(*a)
+    except RuntimeError as ex:   # Meta sometimes rejects an upload once and accepts it on a fresh try
+        print("retrying in 45s:", str(ex)[:160])
+        time.sleep(45)
+        return fn(*a)
+
+
+def post():
+    from publish import facebook
+    q, now = load(), datetime.now(timezone.utc)
+    for e in sorted(q, key=lambda x: x["publish_at"]):
+        if datetime.fromisoformat(e["publish_at"].replace("Z", "+00:00")) > now + EARLY:
+            continue
+        if not e.get("instagram_id"):
+            try:
+                e["instagram_id"] = retry(ig_reel_with_cover, fetch(e, "video"), fetch(e, "cover"), e["caption"])
+                print("instagram", e["id"], e["instagram_id"])
+            except Exception as ex:
+                e["instagram_error"] = str(ex)[:300]
+                print("instagram failed", e["id"], ex)
+            save(q)
+        if not e.get("facebook_id"):
+            try:
+                e["facebook_id"] = retry(facebook.publish, fetch(e, "video"), e["caption"], e["title"][:90],
+                                         fetch(e, "cover"), e["seconds"])
+                print("facebook", e["id"], e["facebook_id"])
+            except Exception as ex:
+                e["facebook_error"] = str(ex)[:300]
+                print("facebook failed", e["id"], ex)
+            save(q)
+    upload()   # catches any YouTube upload that failed on the push run
+
+
+if __name__ == "__main__":
+    {"upload": upload, "post": post}[sys.argv[1]]()

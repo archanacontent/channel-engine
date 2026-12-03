@@ -1,0 +1,285 @@
+[
+ {
+  "scene": "hook",
+  "start": 0.4,
+  "caps": [
+   {
+    "text": "Everyone knows *Hanuman*",
+    "start": 0.4,
+    "end": 2.191
+   },
+   {
+    "text": "as Rama's *greatest devotee*.",
+    "start": 2.191,
+    "end": 4.327
+   },
+   {
+    "text": "Few know that the *first time* they met,",
+    "start": 4.677,
+    "end": 7.286
+   },
+   {
+    "text": "Hanuman came *in disguise*.",
+    "start": 7.286,
+    "end": 9.087
+   }
+  ],
+  "end": 9.687249999999999
+ },
+ {
+  "scene": "lake",
+  "start": 9.687249999999999,
+  "caps": [
+   {
+    "text": "After *Sita* was taken,",
+    "start": 9.687,
+    "end": 11.108
+   },
+   {
+    "text": "Rama and *Lakshmana*",
+    "start": 11.108,
+    "end": 12.358
+   },
+   {
+    "text": "searched the forests of the south,",
+    "start": 12.358,
+    "end": 14.517
+   },
+   {
+    "text": "and reached *Lake Pampa*.",
+    "start": 14.517,
+    "end": 16.051
+   }
+  ],
+  "end": 16.65075
+ },
+ {
+  "scene": "sugriva",
+  "start": 16.65075,
+  "caps": [
+   {
+    "text": "On Mount *Rishyamuka* above them,",
+    "start": 16.651,
+    "end": 18.929
+   },
+   {
+    "text": "the exiled monkey king, *Sugriva*,",
+    "start": 18.929,
+    "end": 21.272
+   },
+   {
+    "text": "watched *in fear*.",
+    "start": 21.272,
+    "end": 22.574
+   },
+   {
+    "text": "Two *armed strangers*,",
+    "start": 22.924,
+    "end": 24.289
+   },
+   {
+    "text": "dressed like *hermits*.",
+    "start": 24.289,
+    "end": 25.71
+   },
+   {
+    "text": "He feared his brother *Vali*",
+    "start": 25.71,
+    "end": 27.416
+   },
+   {
+    "text": "had sent them *to kill him*.",
+    "start": 27.416,
+    "end": 29.122
+   }
+  ],
+  "end": 29.721958333333333
+ },
+ {
+  "scene": "send",
+  "start": 29.721958333333333,
+  "caps": [
+   {
+    "text": "So he sent his *wisest minister*",
+    "start": 29.722,
+    "end": 31.665
+   },
+   {
+    "text": "to find out *who they were*.",
+    "start": 31.665,
+    "end": 33.38
+   }
+  ],
+  "end": 33.980375
+ },
+ {
+  "scene": "disguise",
+  "start": 33.980375,
+  "caps": [
+   {
+    "text": "Hanuman set aside",
+    "start": 33.98,
+    "end": 35.269
+   },
+   {
+    "text": "his *monkey form*,",
+    "start": 35.269,
+    "end": 36.497
+   },
+   {
+    "text": "and came down the mountain",
+    "start": 36.497,
+    "end": 38.338
+   },
+   {
+    "text": "as a *wandering ascetic*.",
+    "start": 38.338,
+    "end": 39.996
+   }
+  ],
+  "end": 40.59558333333334
+ },
+ {
+  "scene": "meet",
+  "start": 40.59558333333334,
+  "caps": [
+   {
+    "text": "He *bowed*, praised the two brothers,",
+    "start": 40.596,
+    "end": 42.664
+   },
+   {
+    "text": "and asked *who they were*.",
+    "start": 42.664,
+    "end": 44.148
+   },
+   {
+    "text": "Then he told them *the truth*.",
+    "start": 44.498,
+    "end": 46.413
+   },
+   {
+    "text": "He was *Sugriva's minister*,",
+    "start": 46.413,
+    "end": 48.209
+   },
+   {
+    "text": "the son of the *wind god*.",
+    "start": 48.209,
+    "end": 49.884
+   }
+  ],
+  "end": 50.484375
+ },
+ {
+  "scene": "praise",
+  "start": 50.484375,
+  "caps": [
+   {
+    "text": "Rama turned to Lakshmana, *amazed*.",
+    "start": 50.484,
+    "end": 53.237
+   },
+   {
+    "text": "No one could speak like this, he said,",
+    "start": 53.587,
+    "end": 55.995
+   },
+   {
+    "text": "without knowing the *Rig*,",
+    "start": 55.995,
+    "end": 57.6
+   },
+   {
+    "text": "the *Yajur*",
+    "start": 57.6,
+    "end": 58.345
+   },
+   {
+    "text": "and the *Sama Vedas*.",
+    "start": 58.345,
+    "end": 59.664
+   },
+   {
+    "text": "He spoke at length,",
+    "start": 60.014,
+    "end": 61.365
+   },
+   {
+    "text": "without a *single error*.",
+    "start": 61.365,
+    "end": 62.952
+   },
+   {
+    "text": "His voice was *clear and pleasing*.",
+    "start": 62.952,
+    "end": 65.127
+   },
+   {
+    "text": "Even an enemy with a *raised sword*",
+    "start": 65.127,
+    "end": 67.302
+   },
+   {
+    "text": "would be *won over*.",
+    "start": 67.302,
+    "end": 68.595
+   }
+  ],
+  "end": 69.19479166666666
+ },
+ {
+  "scene": "carry",
+  "start": 69.19479166666666,
+  "caps": [
+   {
+    "text": "Then Hanuman took his *true form*,",
+    "start": 69.195,
+    "end": 71.387
+   },
+   {
+    "text": "lifted *both brothers* onto his back,",
+    "start": 71.387,
+    "end": 73.762
+   },
+   {
+    "text": "and carried them *to Sugriva*.",
+    "start": 73.762,
+    "end": 75.711
+   }
+  ],
+  "end": 76.31054166666667
+ },
+ {
+  "scene": "end",
+  "start": 76.31054166666667,
+  "caps": [
+   {
+    "text": "That meeting began the *friendship*",
+    "start": 76.311,
+    "end": 78.449
+   },
+   {
+    "text": "that would one day",
+    "start": 78.449,
+    "end": 79.721
+   },
+   {
+    "text": "lead Hanuman to *Lanka*.",
+    "start": 79.721,
+    "end": 81.224
+   },
+   {
+    "text": "*Valmiki Ramayana*",
+    "start": 81.574,
+    "end": 83.118
+   },
+   {
+    "text": "Kishkindha Kanda, chapters *3 and 4*.",
+    "start": 83.118,
+    "end": 86.13
+   }
+  ],
+  "end": 87.93045833333333
+ }
+]

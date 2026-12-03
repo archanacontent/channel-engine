@@ -1,0 +1,38 @@
+name: Hindu Mythology upload
+
+# Runs when the daily Claude task queues new videos. Uploads each to YouTube as
+# private with its slot time, so YouTube itself makes it public at the slot.
+on:
+  push:
+    branches: [main]
+    paths: [queue/hindu-mythology.json]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hm-queue
+  cancel-in-progress: false
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q google-api-python-client google-auth
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_HINDU_MYTHOLOGY: ${{ secrets.YT_REFRESH_HINDU_MYTHOLOGY }}
+        run: python -m publish.hm upload
+      - name: Save queue
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add queue/hindu-mythology.json
+          git diff --cached --quiet || git commit -m "Hindu Mythology: YouTube uploads"
+          for i in 1 2 3; do git pull --rebase --autostash -q && git push && break; sleep 5; done

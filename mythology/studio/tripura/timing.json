@@ -1,0 +1,277 @@
+[
+ {
+  "scene": "ghats",
+  "start": 0.4,
+  "caps": [
+   {
+    "text": "Every year, on the *full moon* of *Kartik*,",
+    "start": 0.4,
+    "end": 3.108
+   },
+   {
+    "text": "the ghats of *Varanasi* glow",
+    "start": 3.108,
+    "end": 4.913
+   },
+   {
+    "text": "with *countless lamps*.",
+    "start": 4.913,
+    "end": 6.371
+   },
+   {
+    "text": "People call it the *Diwali of the gods*.",
+    "start": 6.721,
+    "end": 9.253
+   },
+   {
+    "text": "And it began with *three brothers*.",
+    "start": 9.253,
+    "end": 11.451
+   }
+  ],
+  "end": 12.050875000000001
+ },
+ {
+  "scene": "brothers",
+  "start": 12.050875000000001,
+  "caps": [
+   {
+    "text": "Long ago, the *three sons*",
+    "start": 12.051,
+    "end": 13.961
+   },
+   {
+    "text": "of the asura *Tarakasura*",
+    "start": 13.961,
+    "end": 15.792
+   },
+   {
+    "text": "won a *boon* from Lord *Brahma*.",
+    "start": 15.792,
+    "end": 18.021
+   }
+  ],
+  "end": 18.621458333333333
+ },
+ {
+  "scene": "cities",
+  "start": 18.621458333333333,
+  "caps": [
+   {
+    "text": "The great architect *Maya*",
+    "start": 18.621,
+    "end": 20.286
+   },
+   {
+    "text": "built them *three flying cities*.",
+    "start": 20.286,
+    "end": 22.436
+   },
+   {
+    "text": "One of *gold* in the heavens.",
+    "start": 22.786,
+    "end": 24.67
+   },
+   {
+    "text": "One of *silver* in the sky.",
+    "start": 24.67,
+    "end": 26.414
+   },
+   {
+    "text": "And one of *iron* on the earth.",
+    "start": 26.414,
+    "end": 28.438
+   }
+  ],
+  "end": 29.03775
+ },
+ {
+  "scene": "align",
+  "start": 29.03775,
+  "caps": [
+   {
+    "text": "But the boon had *one condition*.",
+    "start": 29.038,
+    "end": 31.361
+   },
+   {
+    "text": "The cities could fall only",
+    "start": 31.711,
+    "end": 33.516
+   },
+   {
+    "text": "to a *single arrow*,",
+    "start": 33.516,
+    "end": 34.767
+   },
+   {
+    "text": "at the moment all three",
+    "start": 34.767,
+    "end": 36.364
+   },
+   {
+    "text": "stood *in a line*.",
+    "start": 36.364,
+    "end": 37.475
+   },
+   {
+    "text": "A moment that came",
+    "start": 37.825,
+    "end": 39.158
+   },
+   {
+    "text": "once in a *thousand years*.",
+    "start": 39.158,
+    "end": 41.01
+   }
+  ],
+  "end": 41.609875
+ },
+ {
+  "scene": "cruel",
+  "start": 41.609875,
+  "caps": [
+   {
+    "text": "Safe inside their cities,",
+    "start": 41.61,
+    "end": 43.33
+   },
+   {
+    "text": "the brothers grew *cruel*.",
+    "start": 43.33,
+    "end": 44.982
+   }
+  ],
+  "end": 45.58229166666667
+ },
+ {
+  "scene": "shiva",
+  "start": 45.58229166666667,
+  "caps": [
+   {
+    "text": "So the gods turned to *Shiva*.",
+    "start": 45.582,
+    "end": 47.715
+   }
+  ],
+  "end": 48.315250000000006
+ },
+ {
+  "scene": "weapon",
+  "start": 48.315250000000006,
+  "caps": [
+   {
+    "text": "The whole *universe*",
+    "start": 48.315,
+    "end": 49.608
+   },
+   {
+    "text": "became his *weapon*.",
+    "start": 49.608,
+    "end": 50.9
+   },
+   {
+    "text": "The *earth* became his chariot.",
+    "start": 51.25,
+    "end": 53.248
+   },
+   {
+    "text": "The *sun* and the *moon*, its wheels.",
+    "start": 53.248,
+    "end": 55.52
+   },
+   {
+    "text": "Mount *Meru*, his bow.",
+    "start": 55.52,
+    "end": 56.897
+   },
+   {
+    "text": "And *Vishnu* himself, the arrow.",
+    "start": 56.897,
+    "end": 58.964
+   }
+  ],
+  "end": 59.563500000000005
+ },
+ {
+  "scene": "strike",
+  "start": 59.563500000000005,
+  "caps": [
+   {
+    "text": "When the three cities",
+    "start": 59.564,
+    "end": 61.061
+   },
+   {
+    "text": "finally *aligned*,",
+    "start": 61.061,
+    "end": 62.202
+   },
+   {
+    "text": "Shiva *let go*.",
+    "start": 62.202,
+    "end": 63.129
+   },
+   {
+    "text": "One arrow. *Three cities.* Gone.",
+    "start": 63.479,
+    "end": 66.026
+   }
+  ],
+  "end": 66.62608333333334
+ },
+ {
+  "scene": "lamps",
+  "start": 66.62608333333334,
+  "caps": [
+   {
+    "text": "It was the *full moon* of Kartik.",
+    "start": 66.626,
+    "end": 68.776
+   },
+   {
+    "text": "The gods *lit lamps*",
+    "start": 68.776,
+    "end": 70.025
+   },
+   {
+    "text": "across the *heavens*,",
+    "start": 70.025,
+    "end": 71.342
+   },
+   {
+    "text": "and Shiva became *Tripurari*,",
+    "start": 71.692,
+    "end": 73.629
+   },
+   {
+    "text": "the *destroyer*",
+    "start": 73.629,
+    "end": 74.561
+   },
+   {
+    "text": "of the three cities.",
+    "start": 74.561,
+    "end": 75.996
+   }
+  ],
+  "end": 76.59566666666667
+ },
+ {
+  "scene": "end",
+  "start": 76.59566666666667,
+  "caps": [
+   {
+    "text": "That is *Dev Deepawali*.",
+    "start": 76.596,
+    "end": 78.48
+   },
+   {
+    "text": "Happy *Kartik Purnima*.",
+    "start": 78.48,
+    "end": 80.278
+   }
+  ],
+  "end": 82.07837500000001
+ }
+]

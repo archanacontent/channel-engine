@@ -1,0 +1,39 @@
+name: Hindu Mythology
+slug: hindu-mythology
+description: >-
+  हिंदू पौराणिक कथाएँ, त्योहारों के पीछे की कहानियाँ, मंदिरों का इतिहास और पूजा की परंपराएँ, हिंदी में छोटे
+  एनिमेटेड वीडियो के रूप में। हर कथा के साथ उसका स्रोत बताया जाता है, चाहे वह शास्त्र हो, लोकप्रिय ग्रंथ हो
+  या लोक परंपरा। हर दिन दो नई कथाएँ।
+language: hi
+voice: { model: kokoro-82m, voice: hf_alpha, speed: 1.0, lang: hi }
+music: { bed: synth_bed, gain_db: -22 }
+fonts: { caption: Hind-Bold.ttf }
+# Two videos a day, India time. Stored in the queue as UTC.
+slots:
+  morning: { ist: "08:30", utc: "03:00" }
+  evening: { ist: "19:30", utc: "14:00" }
+max_seconds: 179
+# One palette per deity or theme. The daily task picks by topic and never uses the
+# same palette on two videos in a row (see mythology/used.json).
+palettes:
+  shiva:     { sky: ["#141238", "#2E2260", "#5A3A7A"], ground: "#3E3A6A", accent: "#9AD8F0" }
+  krishna:   { sky: ["#0E1438", "#1E3A8A", "#2E7DBA"], ground: "#2E6B4A", accent: "#F2C230" }
+  vishnu:    { sky: ["#0B2447", "#19376D", "#576CBC"], ground: "#24508A", accent: "#F7D060" }
+  rama:      { sky: ["#3A2A1A", "#8A5A2E", "#E8B06A"], ground: "#6B8F3A", accent: "#F2C230" }
+  devi:      { sky: ["#3A0A14", "#8E1B2A", "#D9363E"], ground: "#5A1A2A", accent: "#F2C230" }
+  ganesha:   { sky: ["#3A1A0A", "#B8502A", "#F2A65A"], ground: "#8A3A1A", accent: "#FFD54A" }
+  hanuman:   { sky: ["#4A1A0A", "#C8501E", "#F7A04A"], ground: "#7A3A1A", accent: "#FFE7B0" }
+  temple:    { sky: ["#3A2E2A", "#7A6250", "#D9B07A"], ground: "#8A6A4A", accent: "#E8C060" }
+  ekadashi:  { sky: ["#0E2A1E", "#1E5A3A", "#6FAF6A"], ground: "#2E6B3A", accent: "#F7E07A" }
+  surya:     { sky: ["#7A2A0A", "#E8702A", "#FFD27A"], ground: "#B8602A", accent: "#FFF2C0" }
+  sages:     { sky: ["#1E2A2A", "#3E5A5A", "#9AB8A8"], ground: "#4A5A3A", accent: "#F2E2B0" }
+youtube:
+  category_id: "27"
+  title_max: 100
+  hashtags: ["#HinduMythology", "#PauranikKatha", "#Shorts"]
+  tag_pool: [hindu mythology, hindu mythology in hindi, पौराणिक कथा, pauranik katha, dharmik kahani, puran katha,
+             mahabharat katha, ramayan katha, shiv puran, vishnu puran, bhagwat katha, vrat katha, hindu festivals,
+             temple history, pooja vidhi, sanatan dharma, hindu stories, animated mythology]
+instagram:
+  max_hashtags: 5
+  anchors: ["#hindumythology"]
