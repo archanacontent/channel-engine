@@ -1,0 +1,86 @@
+format: strip
+kind: image
+tone: dark
+title: Corporate Wellness
+premise: Dev asks Brenda if his burnout qualifies for a remote work stipend or just an immediate burial.
+panels:
+- room: meeting_room
+  shot: medium
+  cast:
+  - who: Brenda
+    mood: happy
+    pos: left
+    size: medium
+    holding: clipboard
+  - who: Dev
+    mood: tired
+    pos: right
+    size: medium
+    holding: mug
+  lines:
+  - who: Brenda
+    text: We need more synergy before Friday.
+  props: []
+- room: meeting_room
+  shot: close
+  cast:
+  - who: Dev
+    mood: deadpan
+    pos: center
+    size: large
+    holding: mug
+  lines:
+  - who: Dev
+    text: Does burnout cover the burial costs too?
+  fx:
+  - gloom
+  props: []
+- room: meeting_room
+  shot: medium
+  cast:
+  - who: Brenda
+    mood: neutral
+    pos: left
+    size: medium
+    holding: clipboard
+  - who: Dev
+    mood: tired
+    pos: right
+    size: medium
+    holding: mug
+  lines:
+  - who: Brenda
+    text: That comes out of your PTO balance.
+  props: []
+- room: meeting_room
+  shot: extreme_close
+  cast:
+  - who: Dev
+    mood: deadpan
+    pos: center
+    size: large
+  lines:
+  - who: Dev
+    text: Fair enough.
+  fx:
+  - spotlight
+  props: []
+caption: 'The quarterly review is killer this year.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #corporate #burnout #office #humor #workplace'
+description:
+  summary: The quarterly review is killer this year.
+series: Pim and Soot Comic
+record_id: strip:image:1796293629522841153:0
+auto: true
+instagram_hashtags_rotating: []

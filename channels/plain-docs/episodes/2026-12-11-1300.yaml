@@ -1,0 +1,68 @@
+skip: false
+skip_reason: ''
+title: 'Writing rule: Effective opening sentences'
+beats:
+- say: Busy readers often skip everything after the first sentence.
+  caption: Busy readers often skip everything after the first sentence.
+  highlight:
+  - skip everything after the first sentence
+  scene:
+    type: headline
+    text: The power of the first sentence
+- say: Google developer documentation suggests that opening sentences must clearly establish the central point. A weak opening can send readers in the wrong direction.
+  caption: Google developer documentation suggests that opening sentences must clearly establish the central point. A weak opening can send readers in the wrong direction.
+  highlight:
+  - establish the central point
+  - wrong direction
+  scene:
+    type: image
+    credit: Google developer documentation
+- say: 'Different clustering algorithms measure distances differently. This paragraph focuses on clustering algorithms. Instead, a paragraph might start with: The Pythagorean Theorem states the sum of the squares of both legs of a right triangle is equal to the square of the hypotenuse. This implies the paragraph is about the theorem, not clustering.'
+  caption: 'Different clustering algorithms measure distances differently. This paragraph focuses on clustering algorithms. Instead, a paragraph might start with: The Pythagorean Theorem states the sum of the squares of both legs of a right triangle is equal to the square of the hypotenuse. This implies the paragraph is about the theorem, not clustering.'
+  highlight:
+  - Different clustering algorithms
+  scene:
+    type: compare
+    left_label: Defective
+    left_text: The Pythagorean Theorem states the sum of the squares of both legs of a right triangle is equal to the square of the hypotenuse.
+    right_label: Effective
+    right_text: Different clustering algorithms measure distances differently.
+- say: To maintain focus, restrict each paragraph to a single topic. Remove any sentences that deviate from it. Aim for three to five sentences per paragraph to provide context and actionable insights.
+  caption: To maintain focus, restrict each paragraph to a single topic. Remove any sentences that deviate from it. Aim for three to five sentences per paragraph to provide context and actionable insights.
+  highlight:
+  - single topic
+  - three to five sentences
+  scene:
+    type: list
+    title: Paragraph focus
+    items:
+    - Stick to one topic
+    - Three to five sentences
+    - Provide actionable insights
+    style: check
+- say: Write effective opening sentences that clearly establish the paragraph's central point.
+  caption: Write effective opening sentences that clearly establish the paragraph's central point.
+  highlight:
+  - establish the paragraph's central point
+  scene:
+    type: quote
+    text: Write effective opening sentences that clearly establish the paragraph's central point.
+    highlight:
+    - establish the paragraph's central point
+description:
+  what_was_fixed: The opening sentence was updated to match the actual topic of the paragraph.
+  rule: Write opening sentences that clearly establish the paragraph's central point.
+  sources:
+  - 'Google developer documentation: https://developers.google.com/tech-writing/one/paragraphs'
+seo:
+  seeds:
+  - technical writing tips
+  - how to write paragraphs
+  - documentation best practices
+  hashtags:
+  - '#TechnicalWriting'
+  - '#WritingTips'
+series: One Rule
+record_id: style:https://developers.google.com/tech-writing/one/paragraphs
+auto: true
+instagram_hashtags_rotating: []

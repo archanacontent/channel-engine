@@ -1,0 +1,78 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Vague instructions cause users to abandon your documentation immediately.
+  caption: Vague instructions cause users to abandon your documentation immediately.
+  highlight:
+  - Vague instructions
+  - abandon your documentation
+  scene:
+    type: headline
+    text: Documentation kills onboarding
+- say: 'This README says: Prefer to run it yourself? The full self-host setup is documented below.'
+  caption: 'This README says: Prefer to run it yourself? The full self-host setup is documented below.'
+  highlight:
+  - Prefer to run it yourself?
+  - documented below
+  scene:
+    type: compare
+    left_label: Original
+    left_text: Prefer to run it yourself? The full self-host setup is documented below.
+    right_label: Improved
+    right_text: Follow the self-hosting guide below.
+- say: The original version is conversational but non specific. Use direct commands to guide the user.
+  caption: The original version is conversational but non specific. Use direct commands to guide the user.
+  highlight:
+  - conversational
+  - non specific
+  - direct commands
+  scene:
+    type: list
+    title: Why it failed
+    items:
+    - Too conversational
+    - Lacks direct action
+    - Vague direction
+    style: bullet
+- say: Replacing questions with imperative verbs makes the next step unmistakable.
+  caption: Replacing questions with imperative verbs makes the next step unmistakable.
+  highlight:
+  - imperative verbs
+  - unmistakable
+  scene:
+    type: flow
+    steps:
+    - title: Identify question
+      note: Remove conversational filler
+    - title: Apply verb
+      note: Use an imperative command
+- say: Use imperative verbs for technical instructions.
+  caption: Use imperative verbs for technical instructions.
+  highlight:
+  - Use imperative verbs
+  scene:
+    type: quote
+    text: Use imperative verbs for technical instructions.
+    highlight:
+    - imperative verbs
+description:
+  what_was_fixed: I replaced conversational questions in a README with direct imperative commands to improve clarity.
+  rule: Use imperative verbs to tell users exactly what to do next.
+  sources:
+  - 'proxy-intell/facebook-ads-library-mcp README (MIT): https://github.com/proxy-intell/facebook-ads-library-mcp'
+  source_link: https://github.com/proxy-intell/facebook-ads-library-mcp
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write documentation
+  - README best practices
+  - improving technical communication
+  hashtags:
+  - '#TechnicalWriting'
+  - '#DeveloperExperience'
+series: Rewrite This
+record_id: repo:proxy-intell/facebook-ads-library-mcp
+auto: true
+instagram_hashtags_rotating: []

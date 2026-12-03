@@ -1,0 +1,67 @@
+skip: false
+skip_reason: ''
+title: How big is Uranus, really?
+beats:
+- say: Uranus is over ten times wider than the planet Mercury.
+  caption: Uranus is over ten times wider than the planet Mercury.
+  highlight:
+  - ten times wider
+  scene:
+    type: headline
+    text: Uranus vs Mercury
+- say: Mercury has a diameter of 4 8 7 9 kilometers. Uranus measures 5 1 1 1 8 kilometers across.
+  caption: Mercury has a diameter of 4,879 km. Uranus measures 51,118 km across.
+  highlight:
+  - 4,879 km
+  - 51,118 km
+  scene:
+    type: sizes
+    a_label: Uranus
+    a_value: 51118.0
+    b_label: Mercury
+    b_value: 4879.0
+    unit: km
+- say: The diameter ratio between these two worlds is 10.48.
+  caption: The diameter ratio between these two worlds is 10.48.
+  highlight: []
+  scene:
+    type: stat
+    value: '10.48'
+    label: Diameter Ratio
+- say: Mercury sits 5 7.9 million kilometers from the Sun. Uranus orbits much further at 2 8 6 7.0 million kilometers.
+  caption: Mercury sits 57.9 million km from the Sun. Uranus orbits much further at 2,867.0 million km.
+  highlight:
+  - 57.9 million km
+  - 2,867.0 million km
+  scene:
+    type: compare
+    left_label: Mercury
+    left_text: 57.9 million km from Sun
+    right_label: Uranus
+    right_text: 2,867.0 million km from Sun
+- say: Figures from NASA's Planetary Fact Sheet.
+  caption: Figures from NASA's Planetary Fact Sheet.
+  highlight:
+  - NASA's Planetary Fact Sheet
+  scene:
+    type: quote
+    text: Figures from NASA's Planetary Fact Sheet.
+    highlight:
+    - NASA's Planetary Fact Sheet
+description:
+  explainer: Uranus is more than ten times the diameter of Mercury. This comparison shows the massive scale difference between the smallest planet and an ice giant.
+  sources:
+  - 'NASA Planetary Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/'
+seo:
+  seeds:
+  - size of Uranus vs Mercury
+  - Uranus diameter comparison
+  - how big is Uranus
+  - Mercury distance from Sun
+  hashtags:
+  - '#Space'
+  - '#Uranus'
+series: Scale It
+record_id: scale:URANUS:MERCURY
+auto: true
+instagram_hashtags_rotating: []

@@ -1,0 +1,78 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Vague reasoning loops stall agentic workflows and burn tokens.
+  caption: Vague reasoning loops stall agentic workflows and burn tokens.
+  highlight:
+  - Vague reasoning loops
+  - burn tokens
+  scene:
+    type: headline
+    text: Stop burning tokens on vague reasoning
+- say: 'The Socratic README says: Socratic is not a 697-question checklist and it is not an endless reasoning loop.'
+  caption: 'The Socratic README says: Socratic is not a 697-question checklist and it is not an endless reasoning loop.'
+  highlight:
+  - 697-question checklist
+  - endless reasoning loop
+  scene:
+    type: compare
+    left_label: Original
+    left_text: Socratic is not a 697-question checklist and it is not an endless reasoning loop.
+    right_label: Rewrite
+    right_text: Socratic avoids endless reasoning loops and massive checklists by asking only the smallest set of relevant questions.
+- say: The original uses double negatives to define what the tool is not. This forces the reader to do mental math.
+  caption: The original uses double negatives to define what the tool is not. This forces the reader to do mental math.
+  highlight:
+  - double negatives
+  - mental math
+  scene:
+    type: list
+    title: Why it fails
+    items:
+    - Uses double negatives
+    - Defines by absence
+    - Requires mental effort
+    style: bullet
+- say: 'The rewrite focuses on the actual value: asking the smallest set of relevant questions.'
+  caption: 'The rewrite focuses on the actual value: asking the smallest set of relevant questions.'
+  highlight:
+  - actual value
+  - smallest set of relevant questions
+  scene:
+    type: card
+    title: The Fix
+    rows:
+    - - Strategy
+      - Positive phrasing
+    - - Focus
+      - Relevance
+- say: Define what your tool does, not just what it is not.
+  caption: Define what your tool does, not just what it is not.
+  highlight:
+  - what your tool does
+  scene:
+    type: quote
+    text: Define what your tool does, not just what it is not.
+    highlight:
+    - what your tool does
+description:
+  what_was_fixed: This video fixes a vague README sentence that used double negatives to describe the Socratic project.
+  rule: Write what a tool does instead of what it is not.
+  sources:
+  - 'm4vic/socratic README (MIT): https://github.com/m4vic/socratic'
+  source_link: https://github.com/m4vic/socratic
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write documentation
+  - README best practices
+  - improving developer docs
+  hashtags:
+  - '#TechnicalWriting'
+  - '#DeveloperExperience'
+series: Rewrite This
+record_id: repo:m4vic/socratic
+auto: true
+instagram_hashtags_rotating: []

@@ -1,0 +1,69 @@
+skip: false
+skip_reason: ''
+title: 'Curiosity: what just happened'
+beats:
+- say: Sedimentary layers in the Tolhuaca butte reveal how Mars once had huge deserts.
+  caption: Sedimentary layers in the Tolhuaca butte reveal how Mars once had huge deserts.
+  highlight:
+  - Sedimentary layers
+  - huge deserts
+  scene:
+    type: headline
+    text: Ancient Martian deserts revealed
+- say: On Sol 5, 0 7 7, the Curiosity rover captured images of these beautiful stripes. These distinct layers were created by sediment moving across the crater floor billions of years ago.
+  caption: On Sol 5077, the Curiosity rover captured images of these beautiful stripes. These distinct layers were created by sediment moving across the crater floor billions of years ago.
+  highlight:
+  - distinct layers
+  - billions of years ago
+  scene:
+    type: image
+    credit: NASA/JPL-Caltech/MSSS
+- say: The layers extend for hundreds of meters across the projected Mount Sharp Ascent Route. Scientists are looking for meter scale trough cross bedding, which is a structure associated with migrating dunes.
+  caption: The layers extend for hundreds of meters across the projected Mount Sharp Ascent Route. Scientists are looking for meter scale trough cross bedding, which is a structure associated with migrating dunes.
+  highlight:
+  - Mount Sharp Ascent Route
+  - migrating dunes
+  scene:
+    type: headline
+    value: hundreds of meters
+    label: Layer extent
+    kicker: Layer extent
+    text: hundreds of meters
+- say: Investigating how these layers fit together helps reconstruct how the ancient Martian climate evolved through time.
+  caption: Investigating how these layers fit together helps reconstruct how the ancient Martian climate evolved through time.
+  highlight:
+  - reconstruct
+  - ancient Martian climate
+  scene:
+    type: card
+    title: Mission Goal
+    rows:
+    - - Focus
+      - Climate evolution
+    - - Method
+      - Layer analysis
+- say: Source in the description.
+  caption: Source in the description.
+  highlight:
+  - Source in the description
+  scene:
+    type: cta
+    line: Follow for daily space updates
+    subline: Source in the description.
+description:
+  explainer: NASA's Curiosity rover is investigating sedimentary layers in the Tolhuaca butte to understand ancient Martian climate evolution. The rover is studying these stripes to find evidence of past deserts and migrating dunes.
+  sources:
+  - 'NASA: https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/'
+seo:
+  seeds:
+  - Curiosity rover Mars layers
+  - Mars sedimentary rock
+  - Mount Sharp Ascent Route
+  - ancient Mars climate
+  hashtags:
+  - '#Mars'
+  - '#NASA'
+series: Mission Log
+record_id: nasanews:https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/
+auto: true
+instagram_hashtags_rotating: []

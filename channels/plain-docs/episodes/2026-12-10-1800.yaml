@@ -1,0 +1,62 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: V S Rustium is a native Rust port of V S Code 1.148.0.
+  caption: VSRustium is a native Rust port of VS Code 1.148.0.
+  highlight:
+  - native Rust port
+  scene:
+    type: headline
+    text: 'VSRustium: VS Code in Rust'
+- say: This sentence is too dense. Same look, keyboard, mouse, settings and extension A P I, checked part by part against the upstream source.
+  caption: This sentence is too dense. Same look, keyboard, mouse, settings and extension API, checked part by part against the upstream source.
+  highlight:
+  - too dense
+  scene:
+    type: compare
+    left_label: Original
+    left_text: Same look, keyboard, mouse, settings and extension API, checked part by part against the upstream source.
+    right_label: Rewritten
+    right_text: It matches the upstream look, settings, and API exactly.
+- say: The original lists too many nouns. Grouping them into a single concept makes the claim more confident.
+  caption: The original lists too many nouns. Grouping them into a single concept makes the claim more confident.
+  highlight:
+  - lists too many nouns
+  - more confident
+  scene:
+    type: list
+    title: Why it was wordy
+    items:
+    - Excessive noun lists
+    - Weak sentence structure
+    style: bullet
+- say: Avoid long lists of features when one strong verb or noun works better.
+  caption: Avoid long lists of features when one strong verb or noun works better.
+  highlight:
+  - Avoid long lists
+  scene:
+    type: quote
+    text: Avoid long lists of features when one strong verb or noun works better.
+    highlight:
+    - Avoid long lists
+description:
+  what_was_fixed: I simplified a wordy list of UI elements in the VSRustium README to make the compatibility claim clearer.
+  rule: Group related items to avoid noun fatigue.
+  sources:
+  - 'rokartur/vsrustium README (MIT): https://github.com/rokartur/vsrustium'
+  source_link: https://github.com/rokartur/vsrustium
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write documentation
+  - README rewrite
+  - technical communication
+  hashtags:
+  - '#TechWriting'
+  - '#Documentation'
+series: Rewrite This
+record_id: repo:rokartur/vsrustium
+auto: true
+instagram_hashtags_rotating: []

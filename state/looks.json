@@ -142,5 +142,11 @@
   "palette": "saffron_on_blue",
   "motion": "sweep",
   "hook": "myth_stamp"
+ },
+ {
+  "stem": "2026-12-11-0700",
+  "palette": "blue_on_saffron",
+  "motion": "rings",
+  "hook": "stat_ring"
  }
 ]

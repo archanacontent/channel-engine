@@ -1,0 +1,72 @@
+skip: false
+skip_reason: ''
+title: 'Curiosity: what just happened'
+beats:
+- say: Curiosity has officially completed five thousand sols on the surface of Mars.
+  caption: Curiosity has officially completed 5,000 sols on the surface of Mars.
+  highlight: []
+  scene:
+    type: headline
+    text: 5,000 Sols on Mars
+- say: The rover has also climbed past a one kilometer elevation gain mark.
+  caption: The rover has also climbed past a 1 kilometer elevation gain mark.
+  highlight: []
+  scene:
+    type: stat
+    value: 1 km
+    label: Elevation Gain
+- say: During this mission, the team reached the boxwork unit and drilled forty nine holes.
+  caption: During this mission, the team reached the boxwork unit and drilled 49 holes.
+  highlight:
+  - reached the boxwork unit
+  scene:
+    type: card
+    title: Mission Milestones
+    rows:
+    - - Drill holes
+      - '49'
+    - - Target reached
+      - Boxwork unit
+- say: Recent research has identified seven carbon containing molecules and native sulfur on Mars.
+  caption: Recent research has identified seven carbon containing molecules and native sulfur on Mars.
+  highlight:
+  - seven carbon containing molecules
+  - native sulfur
+  scene:
+    type: list
+    title: Key Discoveries
+    items:
+    - Seven carbon molecules
+    - Native sulfur
+    style: bullet
+- say: The current workspace features rocky bedrock surrounded by sand.
+  caption: The current workspace features rocky bedrock surrounded by sand.
+  highlight:
+  - rocky bedrock
+  - surrounded by sand
+  scene:
+    type: image
+    credit: NASA/JPL-Caltech
+- say: Source in the description.
+  caption: Source in the description.
+  highlight: []
+  scene:
+    type: cta
+    line: Learn more about Curiosity
+    subline: Source in the description.
+description:
+  explainer: NASA's Curiosity rover has reached several major mission milestones including 5,000 sols on Mars. The mission continues to uncover groundbreaking chemical discoveries on the red planet.
+  sources:
+  - 'NASA: https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/'
+seo:
+  seeds:
+  - Curiosity rover Mars milestones
+  - Mars mission 5000 sols
+  - NASA Curiosity discoveries
+  hashtags:
+  - '#Mars'
+  - '#NASA'
+series: Mission Log
+record_id: nasanews:https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/
+auto: true
+instagram_hashtags_rotating: []

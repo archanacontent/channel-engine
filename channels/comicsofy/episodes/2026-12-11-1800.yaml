@@ -1,0 +1,75 @@
+format: strip
+kind: reel
+tone: cozy
+title: The Valuation of a Stick
+premise: Biscuit brings a fine stick to Ravi, and Ravi tries to find its venture value
+panels:
+- room: park
+  shot: medium
+  cast:
+  - who: Biscuit
+    mood: happy
+    pos: left
+    size: medium
+    holding: bread
+  - who: Ravi
+    mood: scheming
+    pos: right
+    size: medium
+    holding: phone
+  lines:
+  - who: Biscuit
+    text: Look at this stick! It is majestic.
+  - who: Ravi
+    text: Tree-derived assets. Decentralized timber. I love it.
+  focus: Biscuit showing the stick
+  props:
+  - name: bread
+    spot: left
+- room: park
+  shot: close
+  cast:
+  - who: Ravi
+    mood: proud
+    pos: center
+    size: large
+    holding: phone
+  lines:
+  - who: Ravi
+    text: We can pivot into organic bark distribution by Tuesday.
+  focus: Ravi pitching on his phone
+  fx:
+  - sparkles
+  props: []
+- room: park
+  shot: extreme_close
+  cast:
+  - who: Biscuit
+    mood: happy
+    pos: center
+    size: large
+    holding: bread
+  lines:
+  - who: Biscuit
+    text: Can I throw it now?
+  focus: Biscuit ignoring the business plan entirely
+  props: []
+caption: 'Quarterly stick projections are looking green.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #dogs #startups #wholesome #comedy #comic'
+description:
+  summary: Quarterly stick projections are looking green.
+series: Pim and Soot Reel
+record_id: strip:reel:1796293918087086965:0
+auto: true
+instagram_hashtags_rotating: []

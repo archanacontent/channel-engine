@@ -1,0 +1,98 @@
+skip: false
+skip_reason: ''
+title: While the world stabilizes, India hits series-high factory output growth
+beats:
+- say: India's factory output grew thirteen point two percent in October.
+  caption: India's factory output grew 13.2% in October.
+  highlight:
+  - 13.2% in October
+  scene:
+    type: stat
+    value: 13.2%
+    label: October IIP Year-on-Year Growth
+- say: Official data released on Monday shows the Index of Industrial Production hit its fastest pace in the current data series. Manufacturing jumped fourteen point three percent while electricity and gas supply rose twenty-one percent.
+  caption: Official data released on Monday shows the Index of Industrial Production hit its fastest pace in the current data series. Manufacturing jumped 14.3% while electricity and gas supply rose 21%.
+  highlight:
+  - fastest pace
+  - Manufacturing jumped 14.3%
+  scene:
+    type: card
+    title: October Growth Drivers
+    rows:
+    - - Manufacturing
+      - 14.3%
+    - - Electricity and Gas
+      - 21%
+    - - Capital Goods
+      - 22.5%
+- say: Capital goods output grew twenty-two point five percent, the highest in thirty-one months. Between April and October, capital goods production jumped sixteen point two percent compared to eight point two percent a year earlier.
+  caption: Capital goods output grew 22.5%, the highest in 31 months. Between April and October, capital goods production jumped 16.2% compared to 8.2% a year earlier.
+  highlight:
+  - highest in 31 months
+  - jumped 16.2%
+  scene:
+    type: compare
+    left_label: April to October Growth
+    left_text: 16.2%
+    right_label: Previous Year Period
+    right_text: 8.2%
+- say: For the first time since January twenty-twenty-five, all twenty-three manufacturing groups recorded positive growth. Between April and October, the total Index of Industrial Production grew seven point six percent.
+  caption: For the first time since January 2025, all 23 manufacturing groups recorded positive growth. Between April and October, the total Index of Industrial Production grew 7.6%.
+  highlight:
+  - all 23 manufacturing groups
+  - grew 7.6%
+  scene:
+    type: list
+    title: April to October IIP Growth
+    items:
+    - 'Manufacturing: 8.4%'
+    - 'Electricity and Gas: 11.2%'
+    - 'Water Supply: 6%'
+    - 'Mining: -2.2%'
+    style: number
+- say: Will this industrial momentum continue through the marriage season? Follow for tomorrow's figure.
+  caption: Will this industrial momentum continue through the marriage season? Follow for tomorrow's figure.
+  highlight:
+  - industrial momentum
+  scene:
+    type: cta
+    line: Will this industrial momentum continue through the marriage season?
+    subline: Follow for tomorrow's figure.
+description:
+  summary: India's factory output grew 13.2% in October, marking a series high.
+  details: Official data released on November 30, 2026, shows the Index of Industrial Production rose 13.2% year-on-year in October. This growth was driven by a 14.3% jump in manufacturing and a 21% rise in electricity and gas supply. Capital goods output reached a 31 month high with 22.5% growth. Between April and October, the IIP grew 7.6% compared to 3.7% in the previous year.
+  key_figures: 'October IIP Growth: 13.2%
+
+    Manufacturing Growth: 14.3%
+
+    Electricity and Gas: 21%
+
+    Capital Goods: 22.5%'
+  sources:
+  - 'Mint, 30 Nov 2026: https://www.livemint.com/economy/factory-output-series-high-october-festive-shift-base-effect-diwaly-holiday-manufacturing-capital-goods-economists-11796030017507.html'
+  released: 30 Nov 2026
+  source_link: https://www.livemint.com/economy/factory-output-series-high-october-festive-shift-base-effect-diwaly-holiday-manufacturing-capital-goods-economists-11796030017507.html
+seo:
+  seeds:
+  - Index of Industrial Production India
+  - India manufacturing growth October 2026
+  - India factory output data
+  - India capital goods production
+  - IIP growth India
+  hashtags:
+  - '#IndiaEconomy'
+  - '#Manufacturing'
+  - '#IndustrialGrowth'
+  - '#ViksitBharat'
+series: While the World
+record_id: vbnews:https://www.livemint.com/economy/factory-output-series-high-october-festive-shift-base-effect-diwaly-holiday-manufacturing-capital-goods-economists-11796030017507.html
+auto: true
+instagram_hashtags_rotating: []
+released: 30 Nov 2026
+posted: '2026-11-30'
+sector: Electronics and Manufacturing
+source_label: Mint, 30 Nov 2026
+look:
+  palette: blue_on_saffron
+  motion: rings
+  hook: stat_ring
