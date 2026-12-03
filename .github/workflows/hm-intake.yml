@@ -1,0 +1,71 @@
+name: Hindu Mythology intake
+
+# The daily Claude task pushes each finished video to a branch hm-drop/<id>
+# (Claude sessions can't create releases). This moves the files into a release,
+# queues the entry, uploads to YouTube, posts anything already due and deletes
+# the branch.
+on:
+  push:
+    branches: ["hm-drop/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hm-queue
+  cancel-in-progress: false
+
+jobs:
+  intake:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q google-api-python-client google-auth
+      - name: Move the drop into a release and the queue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DROP: ${{ github.ref_name }}
+        run: |
+          git fetch -q --depth 1 origin "$DROP"
+          mkdir -p drop
+          git archive FETCH_HEAD | tar -x -C drop
+          python - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          e = json.loads(Path("drop/entry.json").read_text())
+          rel = e["release"]
+          if subprocess.run(["gh", "release", "view", rel], capture_output=True).returncode:
+              subprocess.run(["gh", "release", "create", rel, "--title", rel, "--prerelease",
+                              "--notes", "Hindu Mythology videos"], check=True)
+          subprocess.run(["gh", "release", "upload", rel, "--clobber", f"drop/{e['video']}", f"drop/{e['cover']}"], check=True)
+          q = Path("queue/hindu-mythology.json")
+          items = [x for x in json.loads(q.read_text()) if x["id"] != e["id"]] + [e]
+          items.sort(key=lambda x: x["publish_at"])
+          q.write_text(json.dumps(items, indent=1, ensure_ascii=False) + "\n")
+          print("queued", e["id"], e["publish_at"])
+          PY
+          rm -rf drop
+      - name: Upload to YouTube and post anything due
+        env:
+          GH_TOKEN: ${{ github.token }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_HINDU_MYTHOLOGY: ${{ secrets.YT_REFRESH_HINDU_MYTHOLOGY }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID_HINDU_MYTHOLOGY }}
+          IG_PAGE_ID: ${{ secrets.IG_PAGE_ID_HINDU_MYTHOLOGY }}
+          IG_PAGE_TOKEN: ${{ secrets.IG_PAGE_TOKEN_HINDU_MYTHOLOGY }}
+        run: python -m publish.hm post
+      - name: Save queue and remove the drop branch
+        if: always()
+        env:
+          DROP: ${{ github.ref_name }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add queue/hindu-mythology.json
+          git diff --cached --quiet || git commit -m "Hindu Mythology: queued"
+          for i in 1 2 3; do git pull --rebase --autostash -q origin main && git push -q origin HEAD:main && break; sleep 5; done
+          git push -q origin --delete "$DROP" || true

@@ -94,9 +94,11 @@ python mythology/queue_add.py /tmp/entry-am.json
 python mythology/queue_add.py /tmp/entry-pm.json
 ```
 
-`publish_at` is `<date>T03:00:00Z` for AM and `<date>T14:00:00Z` for PM. Update `used.json`, then commit and push to `main` as `Archana Panda <103558334+archanacontent@users.noreply.github.com>` with the message `Hindu Mythology: <date>`. No co-author line.
+`publish_at` is `<date>T03:00:00Z` for AM and `<date>T14:00:00Z` for PM. Each call pushes the video, cover and entry to a temporary branch `hm-drop/<id>`. `hm-intake.yml` moves them into the release and the queue, uploads to YouTube with the slot time and deletes the branch. Don't try to create releases from the session: they're blocked there.
 
-The push starts `hm-upload.yml`, which uploads to YouTube with the slot time. `hm-post.yml` posts to Instagram and the Facebook Page at each slot.
+Then copy the new folder's `voice.py`, `scenes.py`, `render.py`, `cover.py` and `timing.json` to `mythology/studio/<folder>/`, update `used.json`, and commit and push those to `main` as `Archana Panda <103558334+archanacontent@users.noreply.github.com>` with the message `Hindu Mythology: <date>`. No co-author line. Never commit video or image files to `main`.
+
+`hm-post.yml` posts to Instagram and the Facebook Page at each slot.
 
 ## 9. Report
 

@@ -52,7 +52,7 @@ Secrets needed: `YT_CLIENT_ID`, `YT_CLIENT_SECRET` and one `YT_REFRESH_<SLUG>` p
 
 ## Hindu Mythology
 
-Two videos a day at 08:30 and 19:30 India time, on YouTube, Instagram and the Facebook Page. A scheduled Claude task follows `mythology/PLAYBOOK.md` each evening: it fact-checks tomorrow's two topics, draws and voices them with the scripts in `mythology/studio/`, and adds them to `queue/hindu-mythology.json` with `mythology/queue_add.py`. That push starts `hm-upload.yml`, which uploads each video to YouTube with its slot time. `hm-post.yml` posts the Instagram Reel and the Facebook Page video at each slot. Facebook takes reels of 90 seconds or less, so `publish/facebook.py` posts longer videos as Page videos.
+Two videos a day at 08:30 and 19:30 India time, on YouTube, Instagram and the Facebook Page. A scheduled Claude task follows `mythology/PLAYBOOK.md` each evening: it fact-checks tomorrow's two topics, draws and voices them with the scripts in `mythology/studio/`, and hands each one to GitHub with `mythology/queue_add.py`, which pushes it to a temporary `hm-drop/<id>` branch because Claude sessions can't create releases. That starts `hm-intake.yml`, which moves the files into a release, adds the entry to `queue/hindu-mythology.json`, uploads the video to YouTube with its slot time and deletes the branch. `hm-post.yml` posts the Instagram Reel and the Facebook Page video at each slot. Facebook takes reels of 90 seconds or less, so `publish/facebook.py` posts longer videos as Page videos.
 
 Secrets needed: `YT_REFRESH_HINDU_MYTHOLOGY`, `IG_USER_ID_HINDU_MYTHOLOGY`, `IG_PAGE_ID_HINDU_MYTHOLOGY` and `IG_PAGE_TOKEN_HINDU_MYTHOLOGY`.
 
