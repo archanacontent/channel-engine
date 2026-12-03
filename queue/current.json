@@ -5141,30 +5141,6 @@
  {
   "slug": "comicsofy",
   "channel": "Comicsofy",
-  "series": "Pim and Soot Reel",
-  "title": "The Patient",
-  "stem": "2026-11-11-1800",
-  "record_id": "strip:reel:1794396840464550217:0",
-  "publish_at": "2026-11-11T18:00:00-05:00",
-  "meta": {
-   "channel": "Comicsofy",
-   "series": "Pim and Soot Reel",
-   "title": "The Patient",
-   "instagram_caption": "He is doing his best as a plant parent.\n\n#comics #webcomic #pimandsoot",
-   "kind": "reel",
-   "duration_s": 21.39
-  },
-  "srt": "",
-  "status": "published",
-  "file": "2026-11-11-1800.mp4",
-  "platform": "instagram",
-  "release": "shorts-43012696543",
-  "ig_media_id": "18105813392038836",
-  "published_at": "2026-11-12T19:32:17.190058+00:00"
- },
- {
-  "slug": "comicsofy",
-  "channel": "Comicsofy",
   "series": "Pim and Soot Comic",
   "title": "Cozy Goals",
   "stem": "2026-11-12-1300",
