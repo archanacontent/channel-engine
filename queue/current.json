@@ -19930,12 +19930,14 @@
    "duration_s": 15.95
   },
   "srt": "",
-  "status": "ready",
+  "status": "published",
   "file": "2026-12-04-1800.mp4",
   "platform": "instagram",
   "auto_approve": true,
   "posted": null,
-  "release": "shorts-45875703516"
+  "release": "shorts-45875703516",
+  "ig_media_id": "18150694936571890",
+  "published_at": "2026-12-04T23:01:55.794519+00:00"
  },
  {
   "slug": "deep-field",
