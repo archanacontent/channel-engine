@@ -1,0 +1,70 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Long prose hides OS prerequisites when developers try to set up a new tool quickly.
+  caption: Long prose hides OS prerequisites when developers try to set up a new tool quickly.
+  scene:
+    type: headline
+    kicker: README Edit
+    text: Long prose hides setup prerequisites
+  highlight:
+  - OS prerequisites
+  - set up a new tool
+- say: The Nitro U I README combines separate target OS requirements into one sentence.
+  caption: The NitroUI README combines separate target OS requirements into one sentence.
+  scene:
+    type: stat
+    value: NitroUI README prose
+    label: Original Draft
+  highlight:
+  - NitroUI README
+  - target OS requirements
+- say: 'We quote the original line: iOS needs an Apple Silicon Mac with Xcode twenty seven, and Android builds on a Mac, x eighty six sixty four Linux or x eighty six sixty four Windows.'
+  caption: 'We quote the original line: iOS needs an Apple Silicon Mac with Xcode 27, and Android builds on a Mac, x86-64 Linux or x86-64 Windows.'
+  scene:
+    type: compare
+    left_label: Original
+    left_text: iOS needs an Apple Silicon Mac with Xcode 27, and Android builds on a Mac, x86-64 Linux or x86-64 Windows.
+    right_label: Clearer
+    right_text: 'iOS: Apple Silicon Mac with Xcode 27.
+
+      Android: Mac, x86-64 Linux, or x86-64 Windows.'
+  highlight:
+  - Apple Silicon Mac
+  - Xcode 27
+- say: Restructure the sentence into clear target categories. Place iOS and Android prerequisites on distinct lines so users do not miss operating system constraints.
+  caption: Restructure the sentence into clear target categories. Place iOS and Android prerequisites on distinct lines so users do not miss operating system constraints.
+  scene:
+    type: list
+    title: Clearer Layout
+    unit: steps
+    items:
+    - 2 platform rules
+  highlight:
+  - target categories
+  - operating system constraints
+- say: Clear documentation formats prerequisites by environment to save setup time.
+  caption: Clear documentation formats prerequisites by environment to save setup time.
+  scene:
+    type: quote
+    text: Format prerequisites by environment to save setup time.
+  highlight:
+  - Clear documentation
+  - prerequisites by environment
+description:
+  what_was_fixed: Rewrote dense OS prerequisites in the NitroUI README into structured platform requirements.
+  rule: Format system prerequisites by target platform to make environment rules scannable.
+  sources:
+  - 'margelo/nitro-ui README (MIT): https://github.com/margelo/nitro-ui'
+  source_link: https://github.com/margelo/nitro-ui
+  license: MIT
+seo:
+  seeds:
+  - technical writing README rewrite
+  - NitroUI documentation
+  - how to write README prerequisites
+  - technical writing tips
+series: Rewrite This
+record_id: repo:margelo/nitro-ui
+auto: true
+instagram_hashtags_rotating: []

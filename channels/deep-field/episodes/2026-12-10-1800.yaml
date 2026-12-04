@@ -1,0 +1,68 @@
+skip: false
+title: How big is Saturn, really?
+beats:
+- say: Saturn is nearly eighteen times wider than the planet Mars.
+  caption: Saturn is nearly eighteen times wider than the planet Mars.
+  scene:
+    type: headline
+    text: Saturn vs Mars size comparison
+  highlight:
+  - eighteen times wider
+- say: The diameter of Mars measures six thousand seven hundred ninety two kilometers. In stark contrast, the gas giant Saturn stretches one hundred twenty thousand five hundred thirty six kilometers across.
+  caption: The diameter of Mars measures 6792 km. In stark contrast, the gas giant Saturn stretches 120536 km across.
+  scene:
+    type: sizes
+    a_label: Saturn
+    a_value: 120536.0
+    b_label: Mars
+    b_value: 6792.0
+    unit: km
+  highlight:
+  - 6792 km
+  - 120536 km
+- say: This difference in size is massive. If you could somehow stack planets, you would need nearly eighteen Mars planets to match the width of just one Saturn.
+  caption: This difference in size is massive. If you could somehow stack planets, you would need nearly eighteen Mars planets to match the width of just one Saturn.
+  scene:
+    type: headline
+    value: 17.75 to 1 ratio
+    kicker: ''
+    text: 17.75 to 1 ratio
+  highlight: []
+- say: Their distances from the Sun also vary greatly. Mars orbits at two hundred twenty eight million kilometers, while Saturn sits much further away at one thousand four hundred thirty two million kilometers.
+  caption: Their distances from the Sun also vary greatly. Mars orbits at 228.0 million km, while Saturn sits much further away at 1432.0 million km.
+  scene:
+    type: stat
+    value: million km
+    label: Distance from Sun
+  highlight:
+  - 228.0 million km
+  - 1432.0 million km
+- say: Figures from NASA's Planetary Fact Sheet.
+  caption: Figures from NASA's Planetary Fact Sheet.
+  scene:
+    type: cta
+    line: Subscribe for more space scale comparisons.
+    subline: Figures from NASA's Planetary Fact Sheet.
+  highlight:
+  - NASA's Planetary Fact Sheet
+description:
+  explainer: Saturn is a gas giant significantly larger than the rocky planet Mars. This video provides a direct size comparison using diameters from NASA data.
+  sources:
+  - 'NASA Planetary Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/'
+seo:
+  seeds:
+  - Saturn vs Mars size
+  - how big is Saturn
+  - planet diameters compared
+  - NASA planetary data factsheet
+  - space science scale comparison
+  - Mars diameter vs Saturn diameter
+  - gas giant size comparison
+  - astronomy facts for students
+  - planetary scale explained
+  - size of planets in our solar system
+skip_reason: ''
+series: Scale It
+record_id: scale:SATURN:MARS
+auto: true
+instagram_hashtags_rotating: []

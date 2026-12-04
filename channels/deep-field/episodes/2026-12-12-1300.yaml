@@ -1,0 +1,72 @@
+skip: false
+skip_reason: ''
+title: 'Moon Base: what just happened'
+beats:
+- say: NASA and Italy are sharing new progress on plans for a sustained lunar presence.
+  caption: NASA and Italy are sharing new progress on plans for a sustained lunar presence.
+  highlight:
+  - new progress
+  - sustained lunar presence
+  scene:
+    type: headline
+    text: NASA and Italy update Moon Base plans
+- say: The Moon Base initiative aims to establish an enduring human presence on the lunar surface.
+  caption: The Moon Base initiative aims to establish an enduring human presence on the lunar surface.
+  highlight:
+  - enduring human presence
+  - lunar surface
+  scene:
+    type: card
+    title: Moon Base Goals
+    rows:
+    - - Objective
+      - Enduring human presence
+    - - Activity
+      - Scientific and commercial
+- say: This work builds the groundwork for future missions deeper into the solar system, including Mars.
+  caption: This work builds the groundwork for future missions deeper into the solar system, including Mars.
+  highlight:
+  - groundwork for future missions
+  - including Mars
+  scene:
+    type: flow
+    steps:
+    - title: Moon Base
+      note: Establish lunar presence
+    - title: Deep Space
+      note: Missions to Mars
+- say: International partnerships are essential to reaching these goals by the end of the decade.
+  caption: International partnerships are essential to reaching these goals by the end of the decade.
+  highlight:
+  - essential
+  - end of the decade
+  scene:
+    type: headline
+    value: End of decade
+    label: Target for sustainable presence
+    kicker: Target for sustainable presence
+    text: End of decade
+- say: Source in the description.
+  caption: Source in the description.
+  highlight:
+  - Source in the description
+  scene:
+    type: cta
+    line: Learn more about Moon Base
+    subline: Source in the description
+description:
+  explainer: NASA and the Italian Space Agency are providing updates on the Moon Base initiative. This project aims to establish a sustainable human presence on the Moon by the end of the decade.
+  sources:
+  - 'NASA: https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/'
+seo:
+  seeds:
+  - NASA Moon Base update
+  - lunar exploration plans
+  - NASA Italy partnership
+  hashtags:
+  - '#MoonBase'
+  - '#NASA'
+series: Mission Log
+record_id: nasanews:https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/
+auto: true
+instagram_hashtags_rotating: []

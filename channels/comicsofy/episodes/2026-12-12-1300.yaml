@@ -1,0 +1,87 @@
+format: strip
+kind: image
+tone: satire
+title: Sub-Crumb-Scription Model
+premise: Gus the pigeon tries to sell Lottie a recurring sidewalk subscription for premium breadcrumbs, but 7-year-old Lottie brutally negotiates him into bankruptcy.
+panels:
+- room: city_street
+  shot: wide
+  cast:
+  - who: Gus
+    mood: scheming
+    pos: left
+    size: small
+    holding: bread
+  - who: Lottie
+    mood: neutral
+    pos: right
+    size: medium
+  lines:
+  - who: Gus
+    text: First crumb is free kid! Then it's nine bucks a month.
+  props:
+  - name: bread
+    spot: left
+- room: city_street
+  shot: medium
+  cast:
+  - who: Lottie
+    mood: smug
+    pos: right
+    size: medium
+  - who: Gus
+    mood: shocked
+    pos: left
+    size: small
+  lines:
+  - who: Lottie
+    text: Is this artisanal crust auto-renewing?
+  - who: Gus
+    text: Of course! Plus a three dollar cancellation fee.
+  props: []
+- room: city_street
+  shot: close
+  cast:
+  - who: Lottie
+    mood: deadpan
+    pos: center
+    size: medium
+  lines:
+  - who: Lottie
+    text: I am seven. I do not have a credit card.
+  fx:
+  - gloom
+  props: []
+- room: city_street
+  shot: extreme_close
+  cast:
+  - who: Gus
+    mood: panic
+    pos: center
+    size: small
+  lines:
+  - who: Gus
+    text: Wait! Take the whole bagel! Just give five stars!
+  fx:
+  - speed_lines
+  sfx: FLAP
+  props: []
+caption: 'The subscription economy has reached the sidewalk.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #satire #hustleculture #pigeons #webcomics'
+description:
+  summary: The subscription economy has reached the sidewalk.
+series: Pim and Soot Comic
+record_id: strip:image:1796403570534679364:0
+auto: true
+instagram_hashtags_rotating: []

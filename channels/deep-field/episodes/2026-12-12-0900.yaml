@@ -1,0 +1,71 @@
+skip: false
+skip_reason: ''
+title: 'What you''re looking at: Giant impacts on ancient Mars'
+beats:
+- say: Giant impacts four point five billion years ago injected debris deep into the Martian mantle.
+  caption: Giant impacts 4.5 billion years ago injected debris deep into the Martian mantle.
+  highlight:
+  - Giant impacts
+  - injected debris deep into the Martian mantle
+  scene:
+    type: headline
+    text: 'Mars: 4.5 Billion Years Ago'
+- say: Large asteroids or comets struck the young planet with enough energy to melt continent size swaths of the crust and mantle into magma oceans.
+  caption: Large asteroids or comets struck the young planet with enough energy to melt continent size swaths of the crust and mantle into magma oceans.
+  highlight:
+  - melt continent size swaths
+  - into magma oceans
+  scene:
+    type: image
+    credit: NASA/JPL
+- say: Smaller impactors surround this giant collision in this artist's concept.
+  caption: Smaller impactors surround this giant collision in this artist's concept.
+  highlight:
+  - Smaller impactors
+  - giant collision
+  scene:
+    type: stat
+    value: '4.5'
+    label: billion years ago
+- say: NASA's InSight lander detected this debris before its mission ended in 2022.
+  caption: NASA's InSight lander detected this debris before its mission ended in 2022.
+  highlight:
+  - InSight lander
+  - detected this debris
+  scene:
+    type: card
+    title: InSight Mission Findings
+    rows:
+    - - Debris detected
+      - In Martian mantle
+    - - Mission end
+      - '2022'
+- say: These findings were published in the journal Science on August 28, 2025. Image credit in the description.
+  caption: These findings were published in the journal Science on August 28, 2025. Image credit in the description.
+  highlight:
+  - August 28, 2025
+  scene:
+    type: cta
+    line: Discover more space science
+    subline: Subscribe for daily images
+description:
+  explainer: This image depicts giant impacts on ancient Mars that injected debris into the mantle. Scientists used data from the InSight lander to understand these early solar system collisions.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/PIA26635'
+  credit: NASA
+seo:
+  seeds:
+  - Mars giant impacts
+  - InSight lander Mars debris
+  - ancient Mars magma oceans
+  - Mars mantle formation
+  hashtags:
+  - '#Mars'
+  - '#SpaceScience'
+series: Look Closer
+record_id: nasa:PIA26635
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2026-12-12-0900.jpg
+  credit: NASA

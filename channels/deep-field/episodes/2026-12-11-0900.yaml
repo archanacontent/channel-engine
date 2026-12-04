@@ -1,0 +1,51 @@
+skip: false
+title: 'What you''re looking at: Moon to Mars Architecture Workshop'
+beats:
+- say: Clark Esty speaks at the Moon to Mars Architecture Workshop in Washington on February 12, 2025.
+  caption: Clark Esty speaks at the Moon to Mars Architecture Workshop in Washington on February 12, 2025.
+  scene:
+    type: headline
+    text: Moon to Mars Architecture Workshop
+  highlight:
+  - Moon to Mars Architecture Workshop
+- say: NASA held this event at the National Academy of Sciences to engage the broader space community.
+  caption: NASA held this event at the National Academy of Sciences to engage the broader space community.
+  scene:
+    type: image
+    credit: NASA/Joel Kowsky
+  highlight:
+  - National Academy of Sciences
+- say: The workshop collected feedback from industry, academia, and international partners.
+  caption: The workshop collected feedback from industry, academia, and international partners.
+  scene:
+    type: stat
+    value: Industry, academia, partners
+    label: Participants
+  highlight:
+  - international partners
+- say: This feedback informs the agency roadmap for human exploration of the Moon and Mars.
+  caption: This feedback informs the agency roadmap for human exploration of the Moon and Mars.
+  scene:
+    type: cta
+    line: Image credit in the description.
+    subline: NASA/Joel Kowsky
+  highlight:
+  - human exploration
+description:
+  explainer: This NASA image shows the Moon to Mars Architecture Workshop held at the National Academy of Sciences in Washington on February 12, 2025, where leaders gathered to collect feedback for human exploration.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/NHQ202502120001'
+  credit: (NASA/Joel Kowsky)
+seo:
+  seeds:
+  - Moon to Mars Architecture
+  - NASA workshop
+  - human space exploration
+  - NASA Joel Kowsky image code N H Q 2 0 2 5 0 2 1 2 0 0 0 1
+series: Look Closer
+record_id: nasa:NHQ202502120001
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2026-12-11-0900.jpg
+  credit: (NASA/Joel Kowsky)

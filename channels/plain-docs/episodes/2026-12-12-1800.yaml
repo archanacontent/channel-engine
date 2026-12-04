@@ -1,0 +1,70 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Vague project descriptions turn technical docs into a confusing wall of text.
+  caption: Vague project descriptions turn technical docs into a confusing wall of text.
+  scene:
+    type: headline
+    kicker: README Rewrite
+    text: Fixing a vague README intro
+  highlight:
+  - confusing wall of text
+- say: Notice how this README sentence rambles about personal background before explaining what the tool actually does.
+  caption: Notice how this README sentence rambles about personal background before explaining what the tool actually does.
+  scene:
+    type: compare
+    left_label: Original
+    left_text: I kept running into new benchmarks while doing benchmark research, so I built a crawler that continuously collects benchmark-related signals from across the web.
+    right_label: Clear
+    right_text: Benchmark Radar continuously crawls 41 public sources to track new AI benchmarks.
+  highlight:
+  - personal background
+  - what the tool actually does
+- say: State the tool name and its exact function first. Replace generic signals with specific public sources and daily automated tracking.
+  caption: State the tool name and its exact function first. Replace generic signals with specific public sources and daily automated tracking.
+  scene:
+    type: flow
+    steps:
+    - title: Name the tool
+      note: Benchmark Radar
+    - title: Specify sources
+      note: 41 public sources
+    - title: Define function
+      note: Daily tracking
+  highlight:
+  - exact function first
+  - specific public sources
+- say: Researchers at OpenAI, Google, and Meta use this data to track model evaluations across dataset pages and technical reports.
+  caption: Researchers at OpenAI, Google, and Meta use this data to track model evaluations across dataset pages and technical reports.
+  scene:
+    type: stat
+    value: 41 sources daily
+    label: Key Details
+  highlight:
+  - model evaluations
+  - technical reports
+- say: Lead with what your software does, not how you felt before building it.
+  caption: Lead with what your software does, not how you felt before building it.
+  scene:
+    type: quote
+    text: Lead with what your software does, not how you felt before building it.
+    title: Documentation Rule
+  highlight:
+  - what your software does
+description:
+  what_was_fixed: Rewrote a vague README intro sentence from benchmark-radar to state the project name, source count, and daily tracking mechanism up front.
+  rule: Lead with what your software does, not how you felt before building it.
+  sources:
+  - 'ktwu01/benchmark-radar README (MIT): https://github.com/ktwu01/benchmark-radar'
+  source_link: https://github.com/ktwu01/benchmark-radar
+  license: MIT
+seo:
+  seeds:
+  - how to write a readme
+  - technical writing documentation
+  - benchmark radar readme fix
+  - open source documentation tips
+series: Rewrite This
+record_id: repo:ktwu01/benchmark-radar
+auto: true
+instagram_hashtags_rotating: []

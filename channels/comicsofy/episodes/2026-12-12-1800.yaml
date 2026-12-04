@@ -1,0 +1,94 @@
+format: strip
+kind: reel
+tone: dark
+title: Equity in the afterlife
+premise: Mr. Okafor announces that due to inflation, tenant existence now incurs an hourly maintenance fee, which Nana June finds hilariously irrelevant.
+panels:
+- room: living_room
+  shot: medium
+  cast:
+  - who: Mr. Okafor
+    mood: happy
+    pos: left
+    size: medium
+    holding: clipboard
+  - who: Dev
+    mood: tired
+    pos: center
+    size: medium
+    holding: coffee
+  - who: Nana June
+    mood: smug
+    pos: right
+    size: medium
+  lines:
+  - who: Mr. Okafor
+    text: Good news! I added an existing-in-room fee.
+  - who: Dev
+    text: You're charging us for being alive?
+  props: []
+- room: living_room
+  shot: wide
+  cast:
+  - who: Mr. Okafor
+    mood: proud
+    pos: left
+    size: medium
+    holding: clipboard
+  - who: Dev
+    mood: deadpan
+    pos: center
+    size: medium
+  - who: Nana June
+    mood: happy
+    pos: right
+    size: medium
+  lines:
+  - who: Mr. Okafor
+    text: It covers ambient wear and tear on oxygen!
+  - who: Dev
+    text: I can only afford four more breaths.
+  props: []
+- room: living_room
+  shot: close
+  cast:
+  - who: Nana June
+    mood: laughing
+    pos: center
+    size: medium
+  lines:
+  - who: Nana June
+    text: Bill it to my estate, darling!
+  fx:
+  - sparkles
+  props: []
+- room: living_room
+  shot: extreme_close
+  cast:
+  - who: Nana June
+    mood: smug
+    pos: center
+    size: medium
+  lines:
+  - who: Nana June
+    text: The check will bounce from beyond.
+  props: []
+caption: 'The market rate for existing is currently out of my price range.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #rentproblems #adulting #darkhumor #landlordlife #comicsofinstagram'
+description:
+  summary: The market rate for existing is currently out of my price range.
+series: Pim and Soot Reel
+record_id: strip:reel:1796403696066432853:0
+auto: true
+instagram_hashtags_rotating: []

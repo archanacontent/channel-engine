@@ -1,0 +1,74 @@
+skip: false
+title: Indian agriculture is stagnant. The record says otherwise.
+beats:
+- say: Indian agriculture is rapidly adapting to new sowing timelines.
+  caption: Indian agriculture is rapidly adapting to new sowing timelines.
+  scene:
+    type: headline
+    kicker: Myth
+    text: Indian agriculture is stagnant.
+  highlight:
+  - rapidly adapting
+- say: BusinessLine data confirms that sales of di ammonium phosphate fertilizer surged 16 point 7 percent in November compared to last year.
+  caption: BusinessLine data confirms that sales of di-ammonium phosphate fertilizer surged 16.7% in November compared to last year.
+  scene:
+    type: headline
+    label: DAP sales growth in November
+    value: 16.7%  year-on-year increase
+    kicker: DAP sales growth in November
+    text: 16.7%  year-on-year increase
+  highlight:
+  - surged 16.7%
+- say: Wheat acreage deficits narrowed to 12 percent by late November while mustard planting area increased by 3 percent.
+  caption: Wheat acreage deficits narrowed to 12% by late November while mustard planting area increased by 3%.
+  scene:
+    type: stat
+    value: 12% deficit reduction
+    label: Sowing Progress
+  highlight:
+  - narrowed to 12%
+  - increased by 3%
+- say: Agriculture Ministry data shows wheat planting crossed 200 lakh hectares by November 27, signaling a strong recovery in sowing.
+  caption: Agriculture Ministry data shows wheat planting crossed 200 lakh hectares by November 27, signaling a strong recovery in sowing.
+  scene:
+    type: list
+    title: Acreage Recovery
+    items:
+    - 200 lakh hectares reached
+  highlight:
+  - crossed 200 lakh hectares
+- say: How does this agricultural shift influence food security? Follow for tomorrow's figure.
+  caption: How does this agricultural shift influence food security? Follow for tomorrow's figure.
+  scene:
+    type: cta
+    line: How does this agricultural shift influence food security?
+    subline: Follow for tomorrow's figure.
+  highlight: []
+description:
+  summary: DAP sales surged 16.7% in November as farmers stepped up sowing, with wheat and mustard acreage showing recovery.
+  details: BusinessLine reports that di-ammonium phosphate (DAP) sales reached 15.46 lakh tonnes in November, a 16.7% increase year-on-year. Agriculture Ministry data indicates that wheat acreage crossed 200 lakh hectares by November 27, significantly narrowing early season deficits. This reflects an active rabi sowing season across the country.
+  key_figures: 'DAP sales growth: 16.7% | Wheat acreage: 200 lakh hectares | Mustard acreage increase: 3%'
+  sources:
+  - 'BusinessLine, 4 Dec 2026: https://www.thehindubusinessline.com/economy/dap-sales-surge-17-in-november-but-farmers-lift-5-less-urea/article71776968.ece'
+  released: 4 Dec 2026
+  source_link: https://www.thehindubusinessline.com/economy/dap-sales-surge-17-in-november-but-farmers-lift-5-less-urea/article71776968.ece
+seo:
+  seeds:
+  - Indian agriculture news
+  - DAP fertilizer sales growth
+  - rabi season sowing update
+  - wheat acreage 2026
+  - Agriculture Ministry data
+skip_reason: ''
+series: Myth vs Record
+record_id: vbnews:https://www.thehindubusinessline.com/economy/dap-sales-surge-17-in-november-but-farmers-lift-5-less-urea/article71776968.ece
+auto: true
+instagram_hashtags_rotating: []
+released: 4 Dec 2026
+posted: '2026-12-04'
+sector: Electronics and Manufacturing
+source_label: BusinessLine, 4 Dec 2026
+look:
+  palette: green_on_cream
+  motion: grid
+  hook: myth_stamp

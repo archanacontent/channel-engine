@@ -1,0 +1,79 @@
+skip: false
+title: 'Writing rule: Define your audience'
+beats:
+- say: Good documentation equals what your audience needs minus what they already know.
+  caption: Good documentation equals what your audience needs minus what they already know.
+  scene:
+    type: headline
+    text: Good docs = what audience needs - what they know
+    title: The Core Equation
+  highlight:
+  - Good documentation
+  - what they already know
+- say: Roles help you estimate baseline skills, but roles alone are not enough.
+  caption: Roles help you estimate baseline skills, but roles alone are not enough.
+  scene:
+    type: list
+    items:
+    - Identify roles first
+    - Roles share base skills
+    - Knowledge quickly diverges
+    style: bullet
+    title: Audience Baselines
+  highlight:
+  - baseline skills
+  - roles alone
+- say: Software engineers know O of n, but non technical roles might not.
+  caption: Software engineers know O(n), but non-technical roles might not.
+  scene:
+    type: compare
+    left_label: Engineers
+    left_text: Understand O(n) notation
+    right_label: Non-Technical
+    right_text: May not know O(n) notation
+  highlight:
+  - Software engineers
+  - O(n)
+- say: Google's developer documentation emphasizes that you must also evaluate proximity to the project.
+  caption: Google's developer documentation emphasizes that you must also evaluate proximity to the project.
+  scene:
+    type: card
+    rows:
+    - - Source
+      - Google Developer Docs
+    - - Factor 1
+      - Role base skills
+    - - Factor 2
+      - Project proximity
+    title: Audience Analysis
+  highlight:
+  - Google's developer documentation
+  - proximity
+- say: Write what your audience needs, and leave out what they already have.
+  caption: Write what your audience needs, and leave out what they already have.
+  scene:
+    type: quote
+    highlight:
+    - needs
+    - already have
+    text: Provide information your audience needs but does not already have.
+  highlight:
+  - needs
+  - already have
+description:
+  what_was_fixed: Technical documentation often fails when writers do not account for their audience's exact role and proximity to a project.
+  rule: Provide the knowledge and skills your audience needs minus what they already know.
+  sources:
+  - 'Google developer documentation: https://developers.google.com/tech-writing/one/audience'
+seo:
+  hashtags:
+  - '#TechnicalWriting'
+  - '#DocsLikeCode'
+  seeds:
+  - google tech writing audience
+  - how to define documentation audience
+  - technical writing audience analysis
+series: One Rule
+record_id: style:https://developers.google.com/tech-writing/one/audience
+auto: true
+instagram_hashtags_rotating: []

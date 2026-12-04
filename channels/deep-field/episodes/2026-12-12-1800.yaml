@@ -1,0 +1,86 @@
+skip: false
+title: How big is Uranus, really?
+beats:
+- say: Uranus is over four times wider than Venus.
+  caption: Uranus is over four times wider than Venus.
+  scene:
+    type: headline
+    kicker: Scale It
+    text: Uranus vs Venus
+  highlight: []
+- say: Venus measures twelve thousand one hundred four kilometers in diameter. Uranus spans fifty-one thousand one hundred eighteen kilometers.
+  caption: Venus measures 12,104 km in diameter. Uranus spans 51,118 km.
+  scene:
+    type: sizes
+    a_label: Uranus
+    a_value: 51118.0
+    b_label: Venus
+    b_value: 12104.0
+    unit: km
+  highlight: []
+- say: That makes Uranus exactly four point two two times larger across than its inner solar system neighbor. It is a massive difference in physical scale.
+  caption: That makes Uranus exactly 4.22 times larger across than its inner solar system neighbor. It is a massive difference in physical scale.
+  scene:
+    type: headline
+    value: 4.22x wider than Venus
+    kicker: ''
+    text: 4.22x wider than Venus
+  highlight:
+  - 4.22 times larger across
+- say: Venus sits one hundred eight point two million kilometers from the Sun. Uranus orbits much further out at two thousand eight hundred sixty-seven million kilometers away.
+  caption: Venus sits 108.2 million km from the Sun. Uranus orbits much further out at 2,867.0 million km away.
+  scene:
+    type: stat
+    value: Distance from Sun comparison
+    label: Distance from Sun
+  highlight:
+  - 108.2 million km
+  - 2,867.0 million km
+- say: These measurements come directly from the NASA Planetary Fact Sheet. Subscribe for daily space science.
+  caption: These measurements come directly from the NASA Planetary Fact Sheet. Subscribe for daily space science.
+  scene:
+    type: cta
+    line: Subscribe for daily space science
+    subline: Figures from NASA's Planetary Fact Sheet
+  highlight: []
+description:
+  explainer: Uranus is significantly larger than Venus, with a diameter over four times greater. This video compares their physical sizes and orbital distances using official NASA data.
+  sources:
+  - 'NASA Planetary Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/'
+seo:
+  seeds:
+  - Uranus size comparison
+  - Venus vs Uranus
+  - Planetary dimensions
+  - NASA planetary fact sheet
+  - Solar system scales
+  - Uranus diameter
+  - Venus diameter
+  - Planetary distances from sun
+  - Space science education
+  - Astronomy facts for beginners
+  - How big is Uranus compared to Venus
+  - Solar system planet sizes
+  - NASA fact sheet data
+  - Planetary science facts
+  - Learning about the solar system
+  - Educational space videos
+  - Space science channel
+  - Uranus and Venus facts
+  - Scale of planets in solar system
+  - Planetary comparison guide
+  - Diameter of planets
+  - Uranus distance from sun
+  - Venus distance from sun
+  - Solar system planet comparison
+  - Astronomy basics for students
+  - Science explained daily
+  - Space facts explained
+  - Uranus vs Venus size difference
+  - Planetary data explained
+  - NASA planetary data
+skip_reason: ''
+series: Scale It
+record_id: scale:URANUS:VENUS
+auto: true
+instagram_hashtags_rotating: []
