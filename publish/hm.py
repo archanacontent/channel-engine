@@ -112,11 +112,23 @@ def fb_source(fb_id):
     raise RuntimeError("Facebook video has no source URL yet")
 
 
+def ig_ready(video):
+    """Instagram rejected our studio files (mono 24 kHz audio, index at the end of the file).
+    Make a copy with 48 kHz stereo audio and the index at the front, like the other channels' videos."""
+    import imageio_ffmpeg
+    out = Path(video).with_name(Path(video).stem + "-ig.mp4")
+    if not out.exists():
+        subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-v", "error", "-y", "-i", str(video), "-c:v", "copy",
+                        "-c:a", "aac", "-ar", "48000", "-ac", "2", "-b:a", "160k", "-movflags", "+faststart", str(out)],
+                       check=True)
+    return out
+
+
 def ig_post(video, cover, caption, fb_id=None):
     """Our cover first. If Instagram rejects the direct upload, let Instagram fetch the
     copy already posted on the Facebook Page instead."""
     try:
-        return ig_reel_with_cover(video, cover, caption)
+        return ig_reel_with_cover(ig_ready(video), cover, caption)
     except RuntimeError as ex:
         print("direct upload rejected:", str(ex)[:200])
     if not fb_id:
