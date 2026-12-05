@@ -33,7 +33,9 @@
   "youtube_id": "agRIMkxRyls",
   "instagram_error": "every Instagram route was rejected",
   "facebook_id": "1453905243617151",
-  "instagram_id": "18103098779408608"
+  "instagram_id": "18103098779408608",
+  "youtube_cover": true,
+  "facebook_cover": true
  },
  {
   "id": "2026-12-05-pm-kedarnath",
@@ -68,6 +70,8 @@
   "youtube_id": "TUeEj_r0p7Y",
   "facebook_id": "3091830317831750",
   "instagram_error": "every Instagram route was rejected",
-  "instagram_id": "18111409787252684"
+  "instagram_id": "18111409787252684",
+  "youtube_cover": true,
+  "facebook_cover": true
  }
 ]
