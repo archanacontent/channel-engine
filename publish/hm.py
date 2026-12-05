@@ -134,7 +134,6 @@ def ig_post(video, cover, caption, fb_id=None):
     is printed, so the run log shows exactly which route Instagram refuses."""
     from publish.instagram import env
     _, _, page_token = env()
-    user_token = os.environ["IG_PAGE_TOKEN"].strip()
     from publish.instagram import call
     ig = os.environ["IG_USER_ID"]
     for path, fields in [(ig, "username,media_count"), (f"{ig}/content_publishing_limit", "config,quota_usage")]:
@@ -144,7 +143,7 @@ def ig_post(video, cover, caption, fb_id=None):
             print("instagram account check failed:", str(ex)[:300])
     v = ig_ready(video)
     routes = [("upload with cover, Page token", lambda: ig_reel_with_cover(v, cover, caption)),
-              ("upload, User token", lambda: ig_resumable(v, caption, user_token))]
+              ("upload in 4 MB pieces, Page token", lambda: ig_resumable(v, caption, page_token))]
     if fb_id:
         routes.append(("fetch from Facebook copy", lambda: ig_from_url(fb_source(fb_id), caption)))
     for name, fn in routes:

@@ -28,6 +28,8 @@ jobs:
           ff=$(python -c "import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())")
           $ff -v error -y -f lavfi -i testsrc2=size=1080x1920:rate=30 -f lavfi -i sine=frequency=440:sample_rate=48000 -t 10 \
             -c:v libx264 -profile:v high -level 4.1 -pix_fmt yuv420p -g 60 -c:a aac -b:a 128k -ac 2 -movflags +faststart stage-hm/plain.mp4
+          $ff -v error -y -i stage-hm/${{ inputs.id }}-ig.mp4 -t 15 -c copy -movflags +faststart stage-hm/short.mp4
+          ls -la stage-hm
       - name: Comics account, same video (dry run)
         continue-on-error: true
         env:
@@ -36,7 +38,16 @@ jobs:
           IG_PAGE_TOKEN: ${{ secrets.IG_PAGE_TOKEN }}
         run: |
           python -c "from publish.instagram import post_reel; print('COMICS our video:', post_reel('stage-hm/${{ inputs.id }}-ig.mp4', 'test', dry=True))" || true
-          python -c "from publish.instagram import post_reel; print('COMICS plain test clip:', post_reel('stage-hm/plain.mp4', 'test', dry=True))"
+          python -c "from publish.instagram import post_reel; print('COMICS plain test clip:', post_reel('stage-hm/plain.mp4', 'test', dry=True))" || true
+          python -c "from publish.instagram import post_reel; print('COMICS our video, first 15 s:', post_reel('stage-hm/short.mp4', 'test', dry=True))" || true
+          python -c "
+          from publish.instagram import call, env, wait_ready, V
+          from pathlib import Path
+          ig, _, tok = env(); data = Path('stage-hm/${{ inputs.id }}-ig.mp4').read_bytes()
+          c = call('POST', f'{ig}/media', {'media_type': 'REELS', 'upload_type': 'resumable', 'caption': 'test', 'access_token': tok})['id']
+          for off in range(0, len(data), 4*1024*1024):
+              call('POST', f'ig-api-upload/{V}/{c}', data=data[off:off+4*1024*1024], base='https://rupload.facebook.com', headers={'Authorization': f'OAuth {tok}', 'offset': str(off), 'file_size': str(len(data))})
+          wait_ready(c, tok); print('COMICS our video in 4 MB pieces: dry run ok', c)"
       - name: Hindu Mythology account (dry run)
         continue-on-error: true
         env:
@@ -45,4 +56,13 @@ jobs:
           IG_PAGE_TOKEN: ${{ secrets.IG_PAGE_TOKEN_HINDU_MYTHOLOGY }}
         run: |
           python -c "from publish.instagram import post_reel; print('HINDU MYTHOLOGY our video:', post_reel('stage-hm/${{ inputs.id }}-ig.mp4', 'test', dry=True))" || true
-          python -c "from publish.instagram import post_reel; print('HINDU MYTHOLOGY plain test clip:', post_reel('stage-hm/plain.mp4', 'test', dry=True))"
+          python -c "from publish.instagram import post_reel; print('HINDU MYTHOLOGY plain test clip:', post_reel('stage-hm/plain.mp4', 'test', dry=True))" || true
+          python -c "from publish.instagram import post_reel; print('HINDU MYTHOLOGY our video, first 15 s:', post_reel('stage-hm/short.mp4', 'test', dry=True))" || true
+          python -c "
+          from publish.instagram import call, env, wait_ready, V
+          from pathlib import Path
+          ig, _, tok = env(); data = Path('stage-hm/${{ inputs.id }}-ig.mp4').read_bytes()
+          c = call('POST', f'{ig}/media', {'media_type': 'REELS', 'upload_type': 'resumable', 'caption': 'test', 'access_token': tok})['id']
+          for off in range(0, len(data), 4*1024*1024):
+              call('POST', f'ig-api-upload/{V}/{c}', data=data[off:off+4*1024*1024], base='https://rupload.facebook.com', headers={'Authorization': f'OAuth {tok}', 'offset': str(off), 'file_size': str(len(data))})
+          wait_ready(c, tok); print('HINDU MYTHOLOGY our video in 4 MB pieces: dry run ok', c)"
