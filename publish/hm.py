@@ -114,19 +114,33 @@ def fb_source(fb_id):
 
 
 def ig_ready(video):
-    """Re-encode to Instagram's Reels spec: H.264 High 4.1, yuv420p, 30 fps, a keyframe every
-    2 seconds, capped bitrate, AAC 128 kbps 48 kHz stereo, index at the front. Instagram's
-    upload server answers ProcessingFailedError to files outside this, even when Facebook takes them."""
+    """Instagram's upload refused our 21 MB 90-second files but took 4 to 9 MB files on
+    both accounts (dry-run test, 5 Dec 2026). So Instagram gets a 720x1280 copy capped at
+    about 650 kbps, which keeps a 90-second reel near 8.5 MB."""
     import imageio_ffmpeg
     out = Path(video).with_name(Path(video).stem + "-ig.mp4")
     if not out.exists():
         subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-v", "error", "-y", "-i", str(video),
-                        "-c:v", "libx264", "-profile:v", "high", "-level", "4.1", "-pix_fmt", "yuv420p",
-                        "-r", "30", "-g", "60", "-keyint_min", "60", "-sc_threshold", "0",
-                        "-preset", "medium", "-crf", "20", "-maxrate", "6M", "-bufsize", "12M",
-                        "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2",
+                        "-vf", "scale=720:1280:flags=lanczos", "-c:v", "libx264", "-profile:v", "high",
+                        "-level", "4.1", "-pix_fmt", "yuv420p", "-r", "30", "-g", "60", "-keyint_min", "60",
+                        "-sc_threshold", "0", "-preset", "medium", "-crf", "23", "-maxrate", "650k",
+                        "-bufsize", "1300k", "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2",
                         "-movflags", "+faststart", str(out)], check=True)
+    print("instagram copy:", out.name, round(out.stat().st_size / 1e6, 1), "MB")
     return out
+
+
+def ig_resumable(video, caption, token):
+    """The plain one-piece upload Comics uses, without a custom cover."""
+    from publish.instagram import call, wait_ready, V
+    ig = os.environ["IG_USER_ID"]
+    c = call("POST", f"{ig}/media", {"media_type": "REELS", "upload_type": "resumable", "caption": caption,
+                                     "share_to_feed": "true", "thumb_offset": "1500", "access_token": token})["id"]
+    data = Path(video).read_bytes()
+    call("POST", f"ig-api-upload/{V}/{c}", data=data, base="https://rupload.facebook.com",
+         headers={"Authorization": f"OAuth {token}", "offset": "0", "file_size": str(len(data))})
+    wait_ready(c, token)
+    return call("POST", f"{ig}/media_publish", {"creation_id": c, "access_token": token})["id"]
 
 
 def ig_post(video, cover, caption, fb_id=None):
@@ -143,7 +157,7 @@ def ig_post(video, cover, caption, fb_id=None):
             print("instagram account check failed:", str(ex)[:300])
     v = ig_ready(video)
     routes = [("upload with cover, Page token", lambda: ig_reel_with_cover(v, cover, caption)),
-              ("upload in 4 MB pieces, Page token", lambda: ig_resumable(v, caption, page_token))]
+              ("upload without cover, Page token", lambda: ig_resumable(v, caption, page_token))]
     if fb_id:
         routes.append(("fetch from Facebook copy", lambda: ig_from_url(fb_source(fb_id), caption)))
     for name, fn in routes:
