@@ -1,0 +1,63 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: A broken sentence in your documentation confuses readers before they even install your software.
+  caption: A broken sentence in your documentation confuses readers before they even install your software.
+  scene:
+    type: headline
+    kicker: README Audit
+    text: Clean up broken sentences
+  highlight:
+  - confuses readers
+- say: The Stream Tube README has a sentence with a missing clause right in the architecture overview.
+  caption: The Stream Tube README has a sentence with a missing clause right in the architecture overview.
+  scene:
+    type: stat
+    value: Architecture text error
+    label: Stream Tube README
+  highlight:
+  - missing clause
+- say: Here is the original text next to the direct fix.
+  caption: Here is the original text next to the direct fix.
+  scene:
+    type: compare
+    left_label: Original
+    left_text: the UI is drawn on the GPU with goes through libmpv, so it starts fast and scrolls smoothly even with big feeds.
+    right_label: Rewrite
+    right_text: The UI is drawn on the GPU and video playback runs through libmpv, so the app starts fast and scrolls smoothly even with large feeds.
+  highlight:
+  - Original
+- say: The phrase with goes through dropped its subject. Adding video playback restores the technical meaning instantly.
+  caption: The phrase with goes through dropped its subject. Adding video playback restores the technical meaning instantly.
+  scene:
+    type: list
+    title: Edits Made
+    items:
+    - Key changes made to the sentence
+  highlight:
+  - dropped its subject
+  - restores the technical meaning
+- say: Never let editing artifacts hide how your stack works.
+  caption: Never let editing artifacts hide how your stack works.
+  scene:
+    type: quote
+    text: Never let editing artifacts hide how your stack works.
+    value: Documentation clarity rule
+  highlight:
+  - Never let editing artifacts hide
+description:
+  what_was_fixed: A garbled technical overview sentence in the Stream Tube README was rewritten to clearly state how GPU rendering and libmpv work together.
+  rule: Complete every clause so readers do not have to guess which component performs the action.
+  sources:
+  - 'Avaneesh-Inamdar/Stream-Tube-Desktop README (MIT): https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop'
+  source_link: https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop
+  license: MIT
+seo:
+  seeds:
+  - how to write a good README
+  - technical writing edit by edit
+  - developer documentation tips
+series: Rewrite This
+record_id: repo:Avaneesh-Inamdar/Stream-Tube-Desktop
+auto: true
+instagram_hashtags_rotating: []

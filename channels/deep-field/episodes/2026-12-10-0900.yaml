@@ -1,0 +1,278 @@
+skip: false
+title: 'What you''re looking at: NASA''s Moon to Mars Architecture Workshop'
+beats:
+- say: NASA gathered space leaders to shape its roadmap for human exploration of Mars.
+  caption: NASA gathered space leaders to shape its roadmap for human exploration of Mars.
+  scene:
+    type: headline
+    kicker: HUMAN EXPLORATION
+    text: Moon to Mars Roadmap
+  highlight:
+  - shape its roadmap
+  - human exploration
+- say: Taken on January twenty-first, twenty twenty-six at the National Academy of Sciences, this photo shows Sarah Luna speaking at the workshop.
+  caption: Taken on January 21, 2026 at the National Academy of Sciences, this photo shows Sarah Luna speaking at the workshop.
+  scene:
+    type: image
+    credit: NASA/Joel Kowsky
+  highlight:
+  - Sarah Luna speaking
+  - workshop
+- say: Luna serves as executive officer for NASA's Exploration Systems Development Mission Directorate.
+  caption: Luna serves as executive officer for NASA's Exploration Systems Development Mission Directorate.
+  scene:
+    type: stat
+    value: Sarah Luna
+    label: Speaker Profile
+  highlight:
+  - executive officer
+  - Exploration Systems
+- say: NASA held the event to collect feedback from U S industry, academia, and international partners.
+  caption: NASA held the event to collect feedback from U.S. industry, academia, and international partners.
+  scene:
+    type: list
+    title: Feedback Partners
+    unit: groups
+    items:
+    - 3 key sectors
+  highlight:
+  - collect feedback
+  - international partners
+- say: This input directly informs the agency's official roadmap for exploring the Moon and Mars. Image credit in the description.
+  caption: This input directly informs the agency's official roadmap for exploring the Moon and Mars. Image credit in the description.
+  scene:
+    type: cta
+    line: Moon to Mars Architecture
+    subline: Image credit in the description.
+  highlight:
+  - official roadmap
+  - Moon and Mars
+description:
+  explainer: NASA executive officer Sarah Luna speaks at the Moon to Mars Architecture Workshop at the National Academy of Sciences. The event gathered feedback from U.S. industry, academia, and international partners to inform NASA's roadmap for human exploration of the Moon and Mars.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/NHQ202601210001'
+  credit: (NASA/Joel Kowsky)
+seo:
+  seeds:
+  - Moon to Mars Architecture Workshop
+  - NASA Sarah Luna
+  - NASA Moon to Mars roadmap
+  - human exploration of Mars
+  - NASA Washington workshop
+  - Exploration Systems Development
+  - NASA architecture news
+  - National Academy of Sciences NASA
+  - NASA Moon to Mars strategy
+  - space community feedback
+  - international space partners
+  - NASA human spaceflight
+  - Moon to Mars exploration
+  - NASA space exploration roadmap
+  - NASA conference 2026
+  - Joel Kowsky NASA
+  - NASA mission directorate
+  - Moon and Mars exploration
+  - NASA industry feedback
+  - Space Science NASA images
+  - real space images explained
+  - NASA architecture overview
+  - Mars mission planning
+  - Lunar exploration roadmap
+  - NASA partner workshop
+  - NASA space news
+  - space technology development
+  - NASA leadership speakers
+  - Exploration Systems Mission Directorate
+  - Moon to Mars concept
+  - NASA space science shorts
+  - explained space photos
+  - NASA press workshop
+  - space policy and planning
+  - NASA deep space roadmap
+  - NASA academy presentation
+  - Sarah Luna presentation
+  - NASA Washington DC event
+  - Moon to Mars architecture
+  - NASA exploration roadmap
+  - space exploration explained
+  - NASA real images explained
+  - NASA human spaceflight roadmap
+  - Moon to Mars overview
+  - NASA industry partner workshop
+  - NASA mission architecture
+  - NASA science explained
+  - space exploration news
+  - NASA workshop 2026
+  - Space Science YouTube
+  - NASA image explainer
+  - human spaceflight plan
+  - NASA Mars architecture
+  - NASA Moon architecture
+  - space research updates
+  - NASA strategic planning
+  - Moon to Mars vision
+  - Space Science shorts
+  - space video explainer
+  - NASA official photo
+  - National Academy of Sciences event
+  - NASA Artemis Moon to Mars
+  - NASA mission strategy
+  - space exploration facts
+  - NASA space policy
+  - NASA partner collaboration
+  - Moon to Mars strategy
+  - NASA speaker Sarah Luna
+  - space science channel
+  - NASA space flight plans
+  - NASA deep space exploration
+  - NASA architecture update
+  - space exploration targets
+  - NASA space agency roadmap
+  - NASA mission planning 2026
+  - Space Science video
+  - NASA photo breakdown
+  - NASA space image explained
+  - Moon to Mars explanation
+  - NASA science photo
+  - NASA agency roadmap
+  - Sarah Luna speaker
+  - NASA official presentation
+  - NASA space workshop
+  - Moon to Mars initiative
+  - NASA deep space mission
+  - NASA exploration strategy
+  - space industry collaboration
+  - NASA human exploration vision
+  - NASA photo credit Joel Kowsky
+  - Moon to Mars presentation
+  - space science explainer
+  - NASA space images
+  - NASA exploration news
+  - NASA mission updates
+  - Space Science YouTube shorts
+  - NASA photography explained
+  - NASA architecture framework
+  - NASA roadmap for Mars
+  - NASA Moon exploration
+  - NASA Mars roadmap
+  - NASA space updates
+  - NASA exploration program
+  - NASA deep space strategy
+  - NASA Moon to Mars presentation
+  - NASA space community
+  - space science education
+  - NASA mission blueprint
+  - NASA space facts
+  - NASA human exploration roadmap
+  - Moon to Mars plan
+  - NASA space conference
+  - NASA architecture detail
+  - NASA official press image
+  - Space Science context
+  - NASA image context
+  - NASA real space photo
+  - NASA science education
+  - Moon to Mars blueprint
+  - NASA human exploration goals
+  - NASA exploration vision
+  - NASA mission outline
+  - NASA human spaceflight plan
+  - NASA Mars exploration plan
+  - NASA Moon exploration plan
+  - space technology roadmap
+  - NASA deep space architecture
+  - NASA presentation 2026
+  - NASA speaker presentation
+  - Space Science facts
+  - NASA space technology
+  - NASA exploration framework
+  - Moon to Mars architecture overview
+  - NASA human spaceflight strategy
+  - NASA official space photo
+  - NASA space mission roadmap
+  - Space Science short video
+  - NASA space image context
+  - NASA Moon to Mars update
+  - NASA human space exploration
+  - NASA space program roadmap
+  - NASA architecture feedback
+  - space agency roadmap
+  - NASA exploration update
+  - NASA Moon to Mars event
+  - NASA official image credit
+  - Space Science channel shorts
+  - NASA image analysis
+  - NASA photo contextualized
+  - Moon to Mars architecture breakdown
+  - NASA space development
+  - NASA deep space plans
+  - NASA human spaceflight vision
+  - Space Science astronomy news
+  - NASA mission context
+  - NASA space photos explained
+  - Moon to Mars strategy overview
+  - NASA roadmap explained
+  - NASA exploration plans
+  - NASA deep space goals
+  - Space Science image breakdown
+  - NASA official video library photo
+  - NASA Moon to Mars architecture details
+  - NASA space exploration updates
+  - NASA spaceflight roadmap
+  - Space Science quick facts
+  - NASA space news 2026
+  - NASA mission roadmap
+  - NASA human spaceflight targets
+  - NASA Moon to Mars goals
+  - Space Science daily shorts
+  - NASA photo explainer
+  - NASA image breakdown
+  - Moon to Mars space architecture
+  - NASA exploration strategy overview
+  - NASA human exploration blueprint
+  - Space Science daily space images
+  - NASA official space image
+  - NASA exploration photo context
+  - Moon to Mars vision overview
+  - NASA human mission strategy
+  - Space Science image explainer
+  - NASA press photo explained
+  - NASA Moon to Mars strategy breakdown
+  - NASA exploration planning
+  - Space Science fast facts
+  - NASA space exploration roadmap explained
+  - NASA Moon to Mars plan breakdown
+  - NASA official space photos explained
+  - Space Science daily context
+  - NASA image facts
+  - NASA Moon to Mars architecture explainer
+  - NASA exploration news breakdown
+  - Space Science image context
+  - NASA official photo explainer
+  - NASA Moon to Mars roadmap explained
+  - Space Science daily space content
+  - NASA photo context video
+  - NASA space architecture explainer
+  - Space Science real space images
+  - NASA photo analysis video
+  - NASA Moon to Mars event breakdown
+  - Space Science space facts
+  - NASA official image context
+  - NASA Moon to Mars framework explained
+  - Space Science video explainer
+  - NASA press image breakdown
+  - NASA Moon to Mars blueprint explained
+  - Space Science daily upload
+  - NASA official space content
+  - NASA exploration strategy breakdown
+  - Space Science short explainer
+  - NASA photo breakdown video
+  - NASA Moon to Mars strategy context
+  - Space Science space video
+series: Look Closer
+record_id: nasa:NHQ202601210001
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2026-12-10-0900.jpg
+  credit: (NASA/Joel Kowsky)

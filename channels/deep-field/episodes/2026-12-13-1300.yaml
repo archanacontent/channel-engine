@@ -1,0 +1,63 @@
+skip: false
+title: 'MESSENGER: what just happened'
+beats:
+- say: A single solar day on Mercury lasts about one hundred seventy-six Earth days.
+  caption: A single solar day on Mercury lasts about 176 Earth days.
+  scene:
+    type: headline
+    value: 176 Days宿 Earth Equivalent
+    kicker: ''
+    text: 176 Days宿 Earth Equivalent
+  highlight:
+  - 176 Earth days
+- say: Beginning in April 2011, NASA's MESSENGER spacecraft mapped nearly the entire planet during its first Mercury solar day in orbit.
+  caption: Beginning in April 2011, NASA's MESSENGER spacecraft mapped nearly the entire planet during its first Mercury solar day in orbit.
+  scene:
+    type: stat
+    value: Map Mercury's Surface
+    label: MESSENGER Mission
+  highlight:
+  - MESSENGER spacecraft
+  - April 2011
+- say: Thousands of images under uniform lighting created a global monochrome map at two hundred fifty meters per pixel and a color map at one kilometer per pixel.
+  caption: Thousands of images under uniform lighting created a global monochrome map at 250 meters per pixel and a color map at 1 kilometer per pixel.
+  scene:
+    type: compare
+    left_label: Monochrome Map
+    left_text: 250 meters per pixel
+    right_label: Color Map
+    right_text: 1 kilometer per pixel
+  highlight:
+  - monochrome map
+  - color map
+- say: After more than four years exploring the rocky terrestrial world, MESSENGER impacted Mercury's surface on April 30, 2015.
+  caption: After more than 4 years exploring the rocky terrestrial world, MESSENGER impacted Mercury's surface on April 30, 2015.
+  scene:
+    type: headline
+    kicker: Mission Conclusion
+    text: Impacted Mercury on April 30, 2015
+  highlight:
+  - more than 4 years
+  - April 30, 2015
+- say: Source in the description.
+  caption: Source in the description.
+  scene:
+    type: cta
+    line: Discover Space Science
+    subline: Source in the description.
+  highlight:
+  - Source in the description.
+description:
+  explainer: NASA's MESSENGER spacecraft spent over four years orbiting Mercury, completing global monochrome and color maps before ending its mission in 2015.
+  sources:
+  - 'NASA: https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/'
+seo:
+  seeds:
+  - messenger mercury mission
+  - mercury solar day length
+  - nasa messanger spacecraft apod
+  - mercury monochrome color map nasa
+series: Mission Log
+record_id: nasanews:https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/
+auto: true
+instagram_hashtags_rotating: []

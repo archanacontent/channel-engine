@@ -1,0 +1,111 @@
+format: strip
+kind: image
+tone: cozy
+title: Uncapped Angel
+premise: Ravi tries to pitch a relentless startup hustle inside a quiet Saturday cafe, but Biscuit gently rests his heavy chin on Ravi's knee, solving all of Ravi's existential problems for free.
+panels:
+- room: cafe
+  shot: wide
+  cast:
+  - who: Ravi
+    mood: proud
+    pos: left
+    size: medium
+    flip: false
+    holding: laptop
+  - who: Biscuit
+    mood: happy
+    pos: right
+    size: medium
+    flip: false
+  lines:
+  - who: Ravi
+    text: Saturday sprint! I am scaling organic community touchpoints.
+  - who: Biscuit
+    text: Hello knee! You are shaped like friend.
+  focus: Ravi opening his laptop proudly at a cafe table while Biscuit trotts over happily.
+  props:
+  - name: coffee
+    spot: left
+- room: cafe
+  shot: medium
+  cast:
+  - who: Ravi
+    mood: scheming
+    pos: left
+    size: medium
+    flip: false
+    holding: briefcase
+  - who: Biscuit
+    mood: love
+    pos: center
+    size: medium
+    flip: false
+  lines:
+  - who: Ravi
+    text: Pitching round one. What is your liquidity status?
+  - who: Biscuit
+    text: I am resting my giant heavy skull now.
+  focus: Biscuit leans his whole head onto Ravi's leg with utter devotion.
+  fx:
+  - hearts
+  props: []
+- room: plain_warm
+  shot: close
+  cast:
+  - who: Ravi
+    mood: shocked
+    pos: center
+    size: large
+    flip: false
+  lines:
+  - who: Ravi
+    text: Wait. The dopamine return on this chin is immediate.
+    style: thought
+  focus: Ravi freezing as all his tech hustle anxiety vanishes from Biscuit's warmth.
+  fx:
+  - sparkles
+  narration: Total system reboot.
+  props: []
+- room: cafe
+  shot: extreme_close
+  cast:
+  - who: Ravi
+    mood: happy
+    pos: left
+    size: large
+    flip: false
+  - who: Biscuit
+    mood: sleeping
+    pos: right
+    size: large
+    flip: false
+  lines:
+  - who: Ravi
+    text: We are pivoting our entire roadmap to ear scritches.
+  - who: Biscuit
+    text: Best business meeting ever.
+    style: thought
+  focus: Ravi happily petting Biscuit while Biscuit snoozes on his knee.
+  fx:
+  - sparkles
+  props: []
+caption: 'The valuation is zero dollars and priceless happiness.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #goldenretriever #startupculture #wholesomehumor #dogsoftiktok'
+description:
+  summary: The valuation is zero dollars and priceless happiness.
+series: Pim and Soot Comic
+record_id: strip:image:1796490778050212721:0
+auto: true
+instagram_hashtags_rotating: []

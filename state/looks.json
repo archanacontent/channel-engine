@@ -154,5 +154,11 @@
   "palette": "green_on_cream",
   "motion": "grid",
   "hook": "myth_stamp"
+ },
+ {
+  "stem": "2026-12-13-0700",
+  "palette": "cream_on_navy",
+  "motion": "waves",
+  "hook": "myth_stamp"
  }
 ]

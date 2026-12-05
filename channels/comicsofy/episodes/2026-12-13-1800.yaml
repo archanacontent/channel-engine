@@ -1,0 +1,110 @@
+format: strip
+kind: reel
+tone: satire
+title: Optimized Gains
+premise: Mira drags an exhausted Dev to an aggressive new biometric gym where the equipment has integrated corporate KPIs and micro-transactions.
+panels:
+- room: gym
+  shot: wide
+  cast:
+  - who: Mira
+    mood: proud
+    pos: left
+    size: medium
+    flip: false
+    holding: dumbbell
+  - who: Dev
+    mood: tired
+    pos: right
+    size: medium
+    flip: true
+  lines:
+  - who: Mira
+    text: This smart gym syncs with our enterprise Slack!
+  - who: Dev
+    text: I came here specifically to suffer alone.
+  focus: Mira eagerly shows off the gym environment while Dev stands slumped in exhaustion.
+  fx:
+  - sparkles
+  props: []
+- room: gym
+  shot: medium
+  cast:
+  - who: Mira
+    mood: smug
+    pos: left
+    size: medium
+    flip: false
+    holding: phone
+  - who: Brenda
+    mood: happy
+    pos: right
+    size: medium
+    flip: true
+    holding: clipboard
+  lines:
+  - who: Mira
+    text: Every squat logs fifteen minutes of billable agility!
+  - who: Brenda
+    text: Great hustle! Core strength is company property now.
+  focus: Brenda materializes with a clipboard to audit their physical workout metrics.
+  narration: Saturday 6:00 AM
+  props: []
+- room: gym
+  shot: close
+  cast:
+  - who: Dev
+    mood: deadpan
+    pos: left
+    size: medium
+    flip: false
+  - who: Brenda
+    mood: smug
+    pos: right
+    size: medium
+    flip: true
+    holding: clipboard
+  lines:
+  - who: Dev
+    text: What happens if I simply collapse on the mat?
+  - who: Brenda
+    text: That triggers an unapproved personal leave deduction.
+  focus: Dev questions the dystopian rules with complete flat resignation.
+  fx:
+  - gloom
+  props: []
+- room: gym
+  shot: extreme_close
+  cast:
+  - who: Dev
+    mood: tired
+    pos: center
+    size: large
+    flip: false
+    holding: dumbbell
+  lines:
+  - who: Dev
+    text: Can I expense this cardiac arrest as team building?
+  focus: Tight shot on Dev's hollow eyes as he holds a tiny dumbbell in defeat.
+  fx:
+  - spotlight
+  props: []
+caption: 'Your rest day has been rescheduled to Q3 pending stakeholder review.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #hustleculture #corporatelife #gymmemes #workplacehumor #burnout'
+description:
+  summary: Your rest day has been rescheduled to Q3 pending stakeholder review.
+series: Pim and Soot Reel
+record_id: strip:reel:1796490833896019808:0
+auto: true
+instagram_hashtags_rotating: []

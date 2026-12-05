@@ -1,0 +1,78 @@
+skip: false
+title: India lacks foreign exchange reserves. The record says otherwise.
+beats:
+- say: India's foreign currency cushion is weakening under global uncertainty.
+  caption: India's foreign currency cushion is weakening under global uncertainty.
+  scene:
+    type: headline
+    kicker: Myth
+    text: India lacks foreign exchange reserves
+  highlight:
+  - weakening under global uncertainty
+- say: Reserve Bank of India data shows total reserves reached 699.39 billion dollars as of November 27, 2026.
+  caption: Reserve Bank of India data shows total reserves reached $699.39 billion as of November 27, 2026.
+  scene:
+    type: headline
+    value: $699.39 billionBytes
+    kicker: ''
+    text: $699.39 billionBytes
+  highlight:
+  - November 27, 2026
+- say: That is an increase of 13.16 billion dollars compared with the same period last year.
+  caption: That is an increase of $13.16 billion compared with the same period last year.
+  scene:
+    type: stat
+    value: +$13.16 billion
+    label: Year-on-Year Growth
+  highlight:
+  - same period last year
+- say: Foreign currency assets rose to 585.04 billion dollars, up 28.01 billion dollars year on year.
+  caption: Foreign currency assets rose to $585.04 billion, up $28.01 billion year on year.
+  scene:
+    type: headline
+    value: $585.04 billion
+    kicker: ''
+    text: $585.04 billion
+  highlight: []
+- say: How resilient is India's financial shield against global market shifts?
+  caption: How resilient is India's financial shield against global market shifts?
+  scene:
+    type: cta
+    line: How strong is India's shield?
+    subline: Follow for tomorrow's figure.
+  highlight:
+  - resilient is India's financial shield
+description:
+  summary: India's foreign exchange reserves rose $13.16 billion year-on-year to reach $699.39 billion as of November 27, 2026.
+  details: Reserve Bank of India data shows total foreign exchange reserves climbed to $699.39 billion as of November 27, 2026, marking an increase of $13.16 billion from the same period last year. Foreign currency assets, the largest component, rose to $585.04 billion, representing an annual gain of $28.01 billion. In domestic currency terms, the reserves stood at ₹65.03 lakh crore, supplying an external buffer against market volatility.
+  key_figures: 'Total Forex Reserves: $699.39 billion
+
+    Year-on-Year Increase: $13.16 billion
+
+    Foreign Currency Assets: $585.04 billion
+
+    Total Reserves in Rupee Terms: ₹65.03 lakh crore'
+  sources:
+  - 'BusinessLine, 5 Dec 2026: https://www.thehindubusinessline.com/economy/indias-forex-reserves-rise-1316-billion-y-o-y-to-69939-billion-rbi/article71779946.ece'
+  released: 5 Dec 2026
+  source_link: https://www.thehindubusinessline.com/economy/indias-forex-reserves-rise-1316-billion-y-o-y-to-69939-billion-rbi/article71779946.ece
+seo:
+  seeds:
+  - India forex reserves
+  - RBI weekly statistical supplement
+  - foreign exchange reserves November 2026
+  - India foreign currency assets
+  - RBI forex reserves update
+  - India external buffer
+series: Myth vs Record
+record_id: vbnews:https://www.thehindubusinessline.com/economy/indias-forex-reserves-rise-1316-billion-y-o-y-to-69939-billion-rbi/article71779946.ece
+auto: true
+instagram_hashtags_rotating: []
+released: 5 Dec 2026
+posted: '2026-12-05'
+sector: Electronics and Manufacturing
+source_label: BusinessLine, 5 Dec 2026
+look:
+  palette: cream_on_navy
+  motion: waves
+  hook: myth_stamp

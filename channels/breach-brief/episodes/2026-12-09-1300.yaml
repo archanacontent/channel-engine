@@ -1,0 +1,58 @@
+skip: false
+title: 'Exploited now: Acronis Backup CVE-2026-87887'
+beats:
+- say: Attackers are actively exploiting an authorization flaw in Acronis Backup plugins.
+  caption: Attackers are actively exploiting an authorization flaw in Acronis Backup plugins.
+  scene:
+    type: headline
+    kicker: Active Exploit
+    text: Acronis Backup plugins under active attack
+  highlight:
+  - actively exploiting
+  - Acronis Backup
+- say: The vulnerability lets attackers access sensitive information on hosting servers running Linux.
+  caption: The vulnerability lets attackers access sensitive information on hosting servers running Linux.
+  scene:
+    type: stat
+    unit: ''
+    value: 7.5 High CVSS score across targeted hosting setups.
+    label: Vulnerability Details
+  highlight:
+  - sensitive information
+  - hosting servers
+- say: C I S A added C V E 2026 8 7 8 8 7 to the catalog on December 3, 2026.
+  caption: CISA added CVE-2026-87887 to the catalog on December 3, 2026.
+  scene:
+    type: stat
+    unit: ''
+    value: Federal remediation due date is December 17, 2026.
+    label: CISA Catalog Entry
+  highlight:
+  - CVE-2026-87887
+  - December 3, 2026
+- say: Apply vendor mitigations, update builds, or discontinue use if mitigations are unavailable. Sources are in the description.
+  caption: Apply vendor mitigations, update builds, or discontinue use if mitigations are unavailable. Sources are in the description.
+  scene:
+    type: cta
+    line: Apply vendor mitigations immediately
+    subline: Sources are in the description
+  highlight:
+  - vendor mitigations
+  - Sources are in the description.
+description:
+  summary: CISA has added CVE-2026-87887 to its Known Exploited Vulnerabilities catalog following active exploitation of an improper authorization flaw in Acronis Backup plugins.
+  affected: Affected products include the Acronis Backup plugin for cPanel & WHM Linux before build 1.9.3.1031, version 1.9.4, and the Acronis Backup extension for Plesk Linux before build 1.8.12.659.
+  action: Apply mitigations according to vendor instructions, follow CISA BOD 26-04 guidance, or discontinue use of the product if mitigations are unavailable.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-87887'
+seo:
+  seeds:
+  - Acronis Backup vulnerability
+  - CVE-2026-87887 exploit
+  - cPanel Acronis patch
+  - CISA KEV Acronis Backup
+series: Exploited Today
+record_id: kev:CVE-2026-87887
+auto: true
+instagram_hashtags_rotating: []

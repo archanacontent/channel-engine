@@ -1,0 +1,65 @@
+skip: false
+title: 'Writing rule: Define non-scope'
+beats:
+- say: A strong technical document defines what it does not cover.
+  caption: A strong technical document defines what it does not cover.
+  scene:
+    type: headline
+    kicker: DOCUMENT SCOPE
+    text: Define what your document does not cover.
+  highlight:
+  - does not cover
+- say: Google's developer documentation teaches writers to state both scope and non-scope up front.
+  caption: Google's developer documentation teaches writers to state both scope and non-scope up front.
+  scene:
+    type: stat
+    value: State non-scope
+    label: Google Developer Guidance
+  highlight:
+  - Google's developer documentation
+  - non-scope
+- say: Never list irrelevant exclusions that no reasonable reader would anticipate.
+  caption: Never list irrelevant exclusions that no reasonable reader would anticipate.
+  scene:
+    type: compare
+    left_label: Irrelevant non-scope
+    left_text: This API guide does not cover the history of Linux.
+    right_label: Reasonable non-scope
+    right_text: This API guide does not cover deleting widgets.
+  highlight:
+  - irrelevant exclusions
+  - reasonable reader
+- say: If a draft veers into excluded topics, either refocus the text or modify the scope statement.
+  caption: If a draft veers into excluded topics, either refocus the text or modify the scope statement.
+  scene:
+    type: list
+    title: When Draft Veers Off Scope
+    unit: steps
+    items:
+    - 2 options
+  highlight:
+  - refocus the text
+  - modify the scope
+- say: Only state non-scope topics that your target audience might reasonably expect you to cover.
+  caption: Only state non-scope topics that your target audience might reasonably expect you to cover.
+  scene:
+    type: quote
+    text: The non-scope should only include information that users would reasonably expect the document to cover.
+    value: Google Tech Writing
+  highlight:
+  - reasonably expect
+description:
+  what_was_fixed: A scope section was refined to remove absurd exclusions and focus strictly on related tasks readers expect.
+  rule: Define non-scope by stating only topics that the target audience might reasonably expect the document to cover.
+  sources:
+  - 'Google developer documentation: https://developers.google.com/tech-writing/one/documents'
+seo:
+  seeds:
+  - how to define document scope
+  - google technical writing non-scope
+  - technical writing scope statement
+  - setting audience expectations in docs
+series: One Rule
+record_id: style:https://developers.google.com/tech-writing/one/documents
+auto: true
+instagram_hashtags_rotating: []
