@@ -2,10 +2,14 @@ name: Hindu Mythology post
 
 # Slots: 08:30 and 19:30 India time (03:00 and 14:00 UTC). Posts each due video
 # as an Instagram Reel and on the Facebook Page. YouTube releases on its own.
+# GitHub often starts scheduled runs hours late, so a Claude scheduled task starts
+# this at each slot. The crons below are only a backup; a run with nothing due exits.
 on:
   schedule:
-    - cron: "7 3 * * *"
-    - cron: "7 14 * * *"
+    - cron: "17 3 * * *"
+    - cron: "47 4 * * *"
+    - cron: "17 14 * * *"
+    - cron: "47 15 * * *"
   workflow_dispatch:
 
 permissions:

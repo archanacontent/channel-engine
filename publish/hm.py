@@ -91,6 +91,17 @@ def ig_reel_with_cover(video, cover, caption):
     return mid
 
 
+def ig_post(video, cover, caption):
+    """Reel with our cover first. If Instagram rejects that upload, post it the way
+    publish.instagram does for the other channel, with a frame from the video as cover."""
+    from publish import instagram
+    try:
+        return ig_reel_with_cover(video, cover, caption)
+    except RuntimeError as ex:
+        print("cover upload rejected, posting without it:", str(ex)[:200])
+        return instagram.post_reel(str(video), caption)
+
+
 def retry(fn, *a):
     try:
         return fn(*a)
@@ -108,7 +119,7 @@ def post():
             continue
         if not e.get("instagram_id"):
             try:
-                e["instagram_id"] = retry(ig_reel_with_cover, fetch(e, "video"), fetch(e, "cover"), e["caption"])
+                e["instagram_id"] = retry(ig_post, fetch(e, "video"), fetch(e, "cover"), e["caption"])
                 print("instagram", e["id"], e["instagram_id"])
             except Exception as ex:
                 e["instagram_error"] = str(ex)[:300]
