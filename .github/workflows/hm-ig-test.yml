@@ -1,0 +1,41 @@
+name: Hindu Mythology Instagram test
+
+# Uploads one queued Hindu Mythology video to Instagram on both accounts as a dry
+# run: the upload and processing happen, nothing is published. Shows whether a
+# failure belongs to one account or to Instagram as a whole.
+on:
+  workflow_dispatch:
+    inputs:
+      id: { description: "Queue id of the video", required: true, default: "2026-12-05-am-neelkanth" }
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q imageio-ffmpeg
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          rel=$(python -c "import json;print([e for e in json.load(open('queue/hindu-mythology.json')) if e['id']=='${{ inputs.id }}'][0]['release'])")
+          gh release download "$rel" --pattern "${{ inputs.id }}.mp4" --dir stage-hm
+          python -c "from publish.hm import ig_ready; print(ig_ready('stage-hm/${{ inputs.id }}.mp4'))"
+      - name: Comics account, same video (dry run)
+        continue-on-error: true
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_PAGE_ID: ${{ secrets.IG_PAGE_ID }}
+          IG_PAGE_TOKEN: ${{ secrets.IG_PAGE_TOKEN }}
+        run: python -c "from publish.instagram import post_reel; print('COMICS:', post_reel('stage-hm/${{ inputs.id }}-ig.mp4', 'test', dry=True))"
+      - name: Hindu Mythology account (dry run)
+        continue-on-error: true
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID_HINDU_MYTHOLOGY }}
+          IG_PAGE_ID: ${{ secrets.IG_PAGE_ID_HINDU_MYTHOLOGY }}
+          IG_PAGE_TOKEN: ${{ secrets.IG_PAGE_TOKEN_HINDU_MYTHOLOGY }}
+        run: python -c "from publish.instagram import post_reel; print('HINDU MYTHOLOGY:', post_reel('stage-hm/${{ inputs.id }}-ig.mp4', 'test', dry=True))"
