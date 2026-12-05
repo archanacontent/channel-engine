@@ -74,10 +74,9 @@ def ig_reel_with_cover(video, cover, caption):
         cover_url = max(call("GET", photo, {"fields": "images", "access_token": token})["images"],
                         key=lambda i: i["width"])["source"]
     except RuntimeError as ex:
-        print("cover skipped:", str(ex)[:160])
+        raise RuntimeError(f"cover image could not be staged: {str(ex)[:160]}") from None
     params = {"media_type": "REELS", "upload_type": "resumable", "caption": caption, "share_to_feed": "true",
-              "access_token": token}
-    params.update({"cover_url": cover_url} if cover_url else {"thumb_offset": "1500"})
+              "cover_url": cover_url, "access_token": token}
     c = call("POST", f"{ig}/media", params)["id"]
     data = Path(video).read_bytes()
     call("POST", f"ig-api-upload/{V}/{c}", data=data, base="https://rupload.facebook.com",
@@ -156,18 +155,19 @@ def ig_post(video, cover, caption, fb_id=None):
         except Exception as ex:
             print("instagram account check failed:", str(ex)[:300])
     v = ig_ready(video)
-    routes = [("upload with cover, Page token", lambda: ig_reel_with_cover(v, cover, caption)),
-              ("upload without cover, Page token", lambda: ig_resumable(v, caption, page_token))]
-    if fb_id:
-        routes.append(("fetch from Facebook copy", lambda: ig_from_url(fb_source(fb_id), caption)))
-    for name, fn in routes:
+    # Instagram's upload refuses a file now and then and takes the same file a minute later,
+    # so the cover route gets several fresh tries. A reel never goes up without its cover:
+    # if every try fails, the next post run tries again.
+    for attempt in range(1, 5):
         try:
-            mid = fn()
-            print("instagram route worked:", name)
+            mid = ig_reel_with_cover(v, cover, caption)
+            print(f"instagram posted with cover on try {attempt}")
             return mid
         except Exception as ex:
-            print(f"instagram route failed: {name}: {str(ex)[:300]}")
-    raise RuntimeError("every Instagram route was rejected")
+            print(f"instagram try {attempt} refused: {str(ex)[:300]}")
+            if attempt < 4:
+                time.sleep(60 * attempt)
+    raise RuntimeError("Instagram refused 4 tries; the next post run tries again")
 
 
 def retry(fn, *a):
