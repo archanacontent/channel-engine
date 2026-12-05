@@ -25,17 +25,24 @@ jobs:
           rel=$(python -c "import json;print([e for e in json.load(open('queue/hindu-mythology.json')) if e['id']=='${{ inputs.id }}'][0]['release'])")
           gh release download "$rel" --pattern "${{ inputs.id }}.mp4" --dir stage-hm
           python -c "from publish.hm import ig_ready; print(ig_ready('stage-hm/${{ inputs.id }}.mp4'))"
+          ff=$(python -c "import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())")
+          $ff -v error -y -f lavfi -i testsrc2=size=1080x1920:rate=30 -f lavfi -i sine=frequency=440:sample_rate=48000 -t 10 \
+            -c:v libx264 -profile:v high -level 4.1 -pix_fmt yuv420p -g 60 -c:a aac -b:a 128k -ac 2 -movflags +faststart stage-hm/plain.mp4
       - name: Comics account, same video (dry run)
         continue-on-error: true
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_PAGE_ID: ${{ secrets.IG_PAGE_ID }}
           IG_PAGE_TOKEN: ${{ secrets.IG_PAGE_TOKEN }}
-        run: python -c "from publish.instagram import post_reel; print('COMICS:', post_reel('stage-hm/${{ inputs.id }}-ig.mp4', 'test', dry=True))"
+        run: |
+          python -c "from publish.instagram import post_reel; print('COMICS our video:', post_reel('stage-hm/${{ inputs.id }}-ig.mp4', 'test', dry=True))" || true
+          python -c "from publish.instagram import post_reel; print('COMICS plain test clip:', post_reel('stage-hm/plain.mp4', 'test', dry=True))"
       - name: Hindu Mythology account (dry run)
         continue-on-error: true
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID_HINDU_MYTHOLOGY }}
           IG_PAGE_ID: ${{ secrets.IG_PAGE_ID_HINDU_MYTHOLOGY }}
           IG_PAGE_TOKEN: ${{ secrets.IG_PAGE_TOKEN_HINDU_MYTHOLOGY }}
-        run: python -c "from publish.instagram import post_reel; print('HINDU MYTHOLOGY:', post_reel('stage-hm/${{ inputs.id }}-ig.mp4', 'test', dry=True))"
+        run: |
+          python -c "from publish.instagram import post_reel; print('HINDU MYTHOLOGY our video:', post_reel('stage-hm/${{ inputs.id }}-ig.mp4', 'test', dry=True))" || true
+          python -c "from publish.instagram import post_reel; print('HINDU MYTHOLOGY plain test clip:', post_reel('stage-hm/plain.mp4', 'test', dry=True))"

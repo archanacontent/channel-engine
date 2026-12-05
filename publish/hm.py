@@ -114,28 +114,19 @@ def fb_source(fb_id):
 
 
 def ig_ready(video):
-    """Instagram rejected our studio files (mono 24 kHz audio, index at the end of the file).
-    Make a copy with 48 kHz stereo audio and the index at the front, like the other channels' videos."""
+    """Re-encode to Instagram's Reels spec: H.264 High 4.1, yuv420p, 30 fps, a keyframe every
+    2 seconds, capped bitrate, AAC 128 kbps 48 kHz stereo, index at the front. Instagram's
+    upload server answers ProcessingFailedError to files outside this, even when Facebook takes them."""
     import imageio_ffmpeg
     out = Path(video).with_name(Path(video).stem + "-ig.mp4")
     if not out.exists():
-        subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-v", "error", "-y", "-i", str(video), "-c:v", "copy",
-                        "-c:a", "aac", "-ar", "48000", "-ac", "2", "-b:a", "160k", "-movflags", "+faststart", str(out)],
-                       check=True)
+        subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-v", "error", "-y", "-i", str(video),
+                        "-c:v", "libx264", "-profile:v", "high", "-level", "4.1", "-pix_fmt", "yuv420p",
+                        "-r", "30", "-g", "60", "-keyint_min", "60", "-sc_threshold", "0",
+                        "-preset", "medium", "-crf", "20", "-maxrate", "6M", "-bufsize", "12M",
+                        "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2",
+                        "-movflags", "+faststart", str(out)], check=True)
     return out
-
-
-def ig_resumable(video, caption, token):
-    """The plain upload the Comics channel uses, with a chosen token."""
-    from publish.instagram import call, wait_ready, V
-    ig = os.environ["IG_USER_ID"]
-    c = call("POST", f"{ig}/media", {"media_type": "REELS", "upload_type": "resumable", "caption": caption,
-                                     "share_to_feed": "true", "thumb_offset": "1500", "access_token": token})["id"]
-    data = Path(video).read_bytes()
-    call("POST", f"ig-api-upload/{V}/{c}", data=data, base="https://rupload.facebook.com",
-         headers={"Authorization": f"OAuth {token}", "offset": "0", "file_size": str(len(data))})
-    wait_ready(c, token)
-    return call("POST", f"{ig}/media_publish", {"creation_id": c, "access_token": token})["id"]
 
 
 def ig_post(video, cover, caption, fb_id=None):

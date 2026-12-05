@@ -41,7 +41,7 @@ Read `channels/hindu-mythology/brand.yaml`, the month's file in `channels/hindu-
 - Minimal on-screen text: captions plus at most one tag and one source card per scene.
 - Captions at y=1640, never over faces. Font `Hind` via `VFONT=Hind`.
 - Before the full render, draw 8 to 12 still frames at the busiest moments and look at them. Fix overlaps first.
-- Render with the folder's `render.py`, join scenes with ffmpeg concat (`-c copy`), and mix the voice with `synth_bed` at -22 dB using `render/audio.py`. Mux the final file with `-c:a aac -ar 48000 -ac 2 -b:a 160k -movflags +faststart`, the same audio format as the other channels, which Instagram accepts.
+- Render with the folder's `render.py`, join scenes with ffmpeg concat (`-c copy`), and mix the voice with `synth_bed` at -22 dB using `render/audio.py`. Mux the final file with `-c:a aac -ar 48000 -ac 2 -b:a 128k -movflags +faststart`. The post step re-encodes a copy to Instagram's Reels spec anyway.
 
 ## 6. Cover
 
