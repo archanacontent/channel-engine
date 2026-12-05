@@ -91,15 +91,37 @@ def ig_reel_with_cover(video, cover, caption):
     return mid
 
 
-def ig_post(video, cover, caption):
-    """Reel with our cover first. If Instagram rejects that upload, post it the way
-    publish.instagram does for the other channel, with a frame from the video as cover."""
-    from publish import instagram
+def ig_from_url(video_url, caption):
+    """Reel created from a public video URL, so Instagram fetches the file itself."""
+    from publish.instagram import call, env, wait_ready
+    ig, _, token = env()
+    c = call("POST", f"{ig}/media", {"media_type": "REELS", "video_url": video_url, "caption": caption,
+                                     "share_to_feed": "true", "thumb_offset": "1500", "access_token": token})["id"]
+    wait_ready(c, token)
+    return call("POST", f"{ig}/media_publish", {"creation_id": c, "access_token": token})["id"]
+
+
+def fb_source(fb_id):
+    from publish.instagram import call, env
+    _, _, token = env()
+    for _ in range(18):   # Facebook needs a little time before the file URL is ready
+        src = call("GET", fb_id, {"fields": "source", "access_token": token}).get("source")
+        if src:
+            return src
+        time.sleep(10)
+    raise RuntimeError("Facebook video has no source URL yet")
+
+
+def ig_post(video, cover, caption, fb_id=None):
+    """Our cover first. If Instagram rejects the direct upload, let Instagram fetch the
+    copy already posted on the Facebook Page instead."""
     try:
         return ig_reel_with_cover(video, cover, caption)
     except RuntimeError as ex:
-        print("cover upload rejected, posting without it:", str(ex)[:200])
-        return instagram.post_reel(str(video), caption)
+        print("direct upload rejected:", str(ex)[:200])
+    if not fb_id:
+        raise RuntimeError("direct upload rejected and no Facebook copy to fetch from")
+    return ig_from_url(fb_source(fb_id), caption)
 
 
 def retry(fn, *a):
@@ -117,14 +139,6 @@ def post():
     for e in sorted(q, key=lambda x: x["publish_at"]):
         if datetime.fromisoformat(e["publish_at"].replace("Z", "+00:00")) > now + EARLY:
             continue
-        if not e.get("instagram_id"):
-            try:
-                e["instagram_id"] = retry(ig_post, fetch(e, "video"), fetch(e, "cover"), e["caption"])
-                print("instagram", e["id"], e["instagram_id"])
-            except Exception as ex:
-                e["instagram_error"] = str(ex)[:300]
-                print("instagram failed", e["id"], ex)
-            save(q)
         if not e.get("facebook_id"):
             try:
                 e["facebook_id"] = retry(facebook.publish, fetch(e, "video"), e["caption"], e["title"][:90],
@@ -133,6 +147,14 @@ def post():
             except Exception as ex:
                 e["facebook_error"] = str(ex)[:300]
                 print("facebook failed", e["id"], ex)
+            save(q)
+        if not e.get("instagram_id"):
+            try:
+                e["instagram_id"] = ig_post(fetch(e, "video"), fetch(e, "cover"), e["caption"], e.get("facebook_id"))
+                print("instagram", e["id"], e["instagram_id"])
+            except Exception as ex:
+                e["instagram_error"] = str(ex)[:300]
+                print("instagram failed", e["id"], ex)
             save(q)
     upload()   # catches any YouTube upload that failed on the push run
 
