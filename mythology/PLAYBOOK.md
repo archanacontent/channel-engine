@@ -60,8 +60,6 @@ Read `channels/hindu-mythology/brand.yaml`, the month's file in `channels/hindu-
 
 <greeting> 🙏
 
-Hashtags
-
 #h1 #h2 #h3 #h4 #h5
 
 .
@@ -77,7 +75,7 @@ Hashtags
 <keyword list without #: topic words, then: explore explorepage explorepage✨ viral viralreels trending trendingreels reels reelsinstagram reelitfeelit reelkarofeelkaro instareels instagood instadaily instagram fyp foryou foryoupage viralvideo trendingnow reelsindia indianreels instaindia reelsvideo reelstrending explorereels feedfeed igreels dailyreels contentcreator>
 ```
 
-- Exactly 5 hashtags, the first is `#hindumythology`.
+- Exactly 5 hashtags, the first is `#hindumythology`. No "Hashtags" label line above them.
 - For a story not tied to an event, the greeting line is the topic banner plus 🙏, for example "महाभारत कथा 🙏".
 
 **YouTube**:
