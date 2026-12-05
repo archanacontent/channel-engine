@@ -9,6 +9,7 @@ entries to queue/hindu-mythology.json. Then:
 Every step records its result in the queue, so a rerun never posts the same thing twice.
 """
 import json
+import os
 import subprocess
 import sys
 import time
@@ -124,16 +125,45 @@ def ig_ready(video):
     return out
 
 
+def ig_resumable(video, caption, token):
+    """The plain upload the Comics channel uses, with a chosen token."""
+    from publish.instagram import call, wait_ready, V
+    ig = os.environ["IG_USER_ID"]
+    c = call("POST", f"{ig}/media", {"media_type": "REELS", "upload_type": "resumable", "caption": caption,
+                                     "share_to_feed": "true", "thumb_offset": "1500", "access_token": token})["id"]
+    data = Path(video).read_bytes()
+    call("POST", f"ig-api-upload/{V}/{c}", data=data, base="https://rupload.facebook.com",
+         headers={"Authorization": f"OAuth {token}", "offset": "0", "file_size": str(len(data))})
+    wait_ready(c, token)
+    return call("POST", f"{ig}/media_publish", {"creation_id": c, "access_token": token})["id"]
+
+
 def ig_post(video, cover, caption, fb_id=None):
-    """Our cover first. If Instagram rejects the direct upload, let Instagram fetch the
-    copy already posted on the Facebook Page instead."""
-    try:
-        return ig_reel_with_cover(ig_ready(video), cover, caption)
-    except RuntimeError as ex:
-        print("direct upload rejected:", str(ex)[:200])
-    if not fb_id:
-        raise RuntimeError("direct upload rejected and no Facebook copy to fetch from")
-    return ig_from_url(fb_source(fb_id), caption)
+    """Tries each way of posting a reel and stops at the first that works. Every rejection
+    is printed, so the run log shows exactly which route Instagram refuses."""
+    from publish.instagram import env
+    _, _, page_token = env()
+    user_token = os.environ["IG_PAGE_TOKEN"].strip()
+    from publish.instagram import call
+    ig = os.environ["IG_USER_ID"]
+    for path, fields in [(ig, "username,media_count"), (f"{ig}/content_publishing_limit", "config,quota_usage")]:
+        try:
+            print("instagram account check:", call("GET", path, {"fields": fields, "access_token": page_token}))
+        except Exception as ex:
+            print("instagram account check failed:", str(ex)[:300])
+    v = ig_ready(video)
+    routes = [("upload with cover, Page token", lambda: ig_reel_with_cover(v, cover, caption)),
+              ("upload, User token", lambda: ig_resumable(v, caption, user_token))]
+    if fb_id:
+        routes.append(("fetch from Facebook copy", lambda: ig_from_url(fb_source(fb_id), caption)))
+    for name, fn in routes:
+        try:
+            mid = fn()
+            print("instagram route worked:", name)
+            return mid
+        except Exception as ex:
+            print(f"instagram route failed: {name}: {str(ex)[:300]}")
+    raise RuntimeError("every Instagram route was rejected")
 
 
 def retry(fn, *a):
