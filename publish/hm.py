@@ -44,6 +44,56 @@ def yt_meta(e):
             "category_id": "27", "language": "hi", "made_for_kids": False, "altered_content": "No"}
 
 
+def yt_cover(e):
+    """Sets the cover as the Short's thumbnail once YouTube has finished processing it.
+    Returns True when set, False when YouTube is still processing (the next run tries again)."""
+    from googleapiclient.http import MediaFileUpload
+    from publish import youtube
+    yt = youtube.client(SLUG)
+    st = yt.videos().list(part="processingDetails", id=e["youtube_id"]).execute()["items"][0]
+    if st.get("processingDetails", {}).get("processingStatus") != "succeeded":
+        return False
+    yt.thumbnails().set(videoId=e["youtube_id"],
+                        media_body=MediaFileUpload(str(fetch(e, "cover")), mimetype="image/jpeg")).execute()
+    return True
+
+
+def fb_cover(e):
+    """Facebook reels take no cover at upload, so the cover is added to the posted reel."""
+    from publish.instagram import call, env, multipart
+    _, _, token = env()
+    body, hdr = multipart({"is_preferred": "true", "access_token": token}, "source", fetch(e, "cover"))
+    call("POST", f"{e['facebook_id']}/thumbnails", data=body, headers=hdr)
+
+
+def covers(q):
+    """Every platform carries the cover. Each run fills in any cover still missing.
+    Returns how many Shorts YouTube is still processing."""
+    waiting = 0
+    for e in q:
+        if e.get("youtube_id") and not e.get("youtube_cover"):
+            try:
+                if yt_cover(e):
+                    e["youtube_cover"] = True
+                    print("youtube cover set", e["id"])
+                else:
+                    waiting += 1
+                    print("youtube still processing", e["id"])
+            except Exception as ex:
+                e["youtube_cover_error"] = str(ex)[:300]
+                print("youtube cover failed", e["id"], ex)
+        if e.get("facebook_id") and not e.get("facebook_cover"):
+            try:
+                fb_cover(e)
+                e["facebook_cover"] = True
+                print("facebook cover set", e["id"])
+            except Exception as ex:
+                e["facebook_cover_error"] = str(ex)[:300]
+                print("facebook cover failed", e["id"], ex)
+        save(q)
+    return waiting
+
+
 def upload():
     from publish import youtube
     q, now = load(), datetime.now(timezone.utc)
@@ -62,6 +112,10 @@ def upload():
             e["youtube_error"] = str(ex)[:300]
             print("youtube failed", e["id"], ex)
         save(q)
+    for _ in range(12):   # YouTube usually finishes processing a Short within a few minutes
+        if not covers(q):
+            break
+        time.sleep(30)
 
 
 def ig_reel_with_cover(video, cover, caption):
@@ -202,7 +256,8 @@ def post():
                 e["instagram_error"] = str(ex)[:300]
                 print("instagram failed", e["id"], ex)
             save(q)
-    upload()   # catches any YouTube upload that failed on the push run
+    upload()   # catches any YouTube upload that failed on the push run, and sets missing covers
+    covers(q := load())
 
 
 if __name__ == "__main__":

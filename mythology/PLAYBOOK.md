@@ -45,6 +45,8 @@ Read `channels/hindu-mythology/brand.yaml`, the month's file in `channels/hindu-
 
 ## 6. Cover
 
+The cover is mandatory on all three platforms. The post code sets it as the YouTube thumbnail, the Instagram reel cover and the Facebook thumbnail, and keeps retrying any that are missing.
+
 - `common_v.cover()`, 1080x1920.
 - Yellow banner on top with the day's greeting, for example "गीता जयंती की शुभकामनाएँ". If the topic is not tied to that day's event, use a topic banner such as "महाभारत कथा", "शिव पुराण कथा" or "मंदिर कथा". Never a greeting for an unrelated festival.
 - Big two-line hook text in the centre, the main character in the middle third.
