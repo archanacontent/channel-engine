@@ -209,17 +209,22 @@ def fb_source(fb_id):
 
 
 def ig_ready(video):
-    """Instagram's upload refused our 21 MB 90-second files but took 4 to 9 MB files on
-    both accounts (dry-run test, 5 Dec 2026). So Instagram gets a 720x1280 copy capped at
-    about 650 kbps, which keeps a 90-second reel near 8.5 MB."""
+    """Instagram's upload has taken every copy of 9 MB or less and refused every copy of
+    9.8 MB or more (5 to 6 Dec 2026). So the Instagram copy is sized to stay near 7 MB
+    whatever the length: 720x1280, AAC 96 kbps, and a video bitrate worked out from the duration."""
     import imageio_ffmpeg
     out = Path(video).with_name(Path(video).stem + "-ig.mp4")
     if not out.exists():
-        subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-v", "error", "-y", "-i", str(video),
+        ff = imageio_ffmpeg.get_ffmpeg_exe()
+        probe = subprocess.run([ff, "-i", str(video)], capture_output=True, text=True).stderr
+        h, m, sec = probe.split("Duration: ", 1)[1].split(",", 1)[0].split(":")
+        dur = int(h) * 3600 + int(m) * 60 + float(sec)
+        vk = max(250, int(7.0e6 * 8 / dur / 1000) - 96 - 20)   # kbps left for video after audio and overhead
+        subprocess.run([ff, "-v", "error", "-y", "-i", str(video),
                         "-vf", "scale=720:1280:flags=lanczos", "-c:v", "libx264", "-profile:v", "high",
                         "-level", "4.1", "-pix_fmt", "yuv420p", "-r", "30", "-g", "60", "-keyint_min", "60",
-                        "-sc_threshold", "0", "-preset", "medium", "-crf", "23", "-maxrate", "650k",
-                        "-bufsize", "1300k", "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2",
+                        "-sc_threshold", "0", "-preset", "slow", "-b:v", f"{vk}k", "-maxrate", f"{vk}k",
+                        "-bufsize", f"{2 * vk}k", "-c:a", "aac", "-b:a", "96k", "-ar", "48000", "-ac", "2",
                         "-movflags", "+faststart", str(out)], check=True)
     print("instagram copy:", out.name, round(out.stat().st_size / 1e6, 1), "MB")
     return out
