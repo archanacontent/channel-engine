@@ -39,6 +39,48 @@ def fetch(e, key):
     return f
 
 
+def intake(branch):
+    """Moves one hm-drop branch (video, cover, entry.json) into its release and the queue,
+    then deletes the branch. Returns the queue id."""
+    import shutil
+    drop = ROOT / "drop-tmp"
+    shutil.rmtree(drop, ignore_errors=True)
+    drop.mkdir()
+    subprocess.run(["git", "-C", str(ROOT), "fetch", "-q", "--depth", "1", "origin", branch], check=True)
+    tar = subprocess.run(["git", "-C", str(ROOT), "archive", "FETCH_HEAD"], capture_output=True, check=True).stdout
+    subprocess.run(["tar", "-x", "-C", str(drop)], input=tar, check=True)
+    e = json.loads((drop / "entry.json").read_text())
+    rel = e["release"]
+    if subprocess.run(["gh", "release", "view", rel], capture_output=True).returncode:
+        subprocess.run(["gh", "release", "create", rel, "--title", rel, "--prerelease",
+                        "--notes", "Hindu Mythology videos"], check=True)
+    subprocess.run(["gh", "release", "upload", rel, "--clobber", str(drop / e["video"]), str(drop / e["cover"])],
+                   check=True)
+    q = [x for x in load() if x["id"] != e["id"]]
+    old = next((x for x in load() if x["id"] == e["id"]), {})
+    e.update({k: v for k, v in old.items() if k not in e})   # keep anything already posted
+    q.append(e)
+    q.sort(key=lambda x: x["publish_at"])
+    save(q)
+    shutil.rmtree(drop, ignore_errors=True)
+    subprocess.run(["git", "-C", str(ROOT), "push", "-q", "origin", "--delete", branch])
+    print("queued", e["id"], e["publish_at"], "from", branch)
+    return e["id"]
+
+
+def sweep():
+    """Takes in every hm-drop branch still waiting. GitHub sometimes doesn't start the
+    intake run for a pushed branch, so every post run checks for leftovers too."""
+    out = subprocess.run(["git", "-C", str(ROOT), "ls-remote", "--heads", "origin", "hm-drop/*"],
+                         capture_output=True, text=True, check=True).stdout
+    for line in out.splitlines():
+        branch = line.split("refs/heads/", 1)[1]
+        try:
+            intake(branch)
+        except Exception as ex:
+            print("intake failed", branch, ex)
+
+
 def yt_meta(e):
     return {"title": e["title"][:100], "youtube_description": e["youtube_description"], "tags": e["tags"],
             "category_id": "27", "language": "hi", "made_for_kids": False, "altered_content": "No"}
@@ -261,4 +303,7 @@ def post():
 
 
 if __name__ == "__main__":
-    {"upload": upload, "post": post}[sys.argv[1]]()
+    if sys.argv[1] == "intake":
+        intake(sys.argv[2])
+    else:
+        {"upload": upload, "post": post, "sweep": sweep}[sys.argv[1]]()

@@ -27,27 +27,7 @@ jobs:
       - name: Move the drop into a release and the queue
         env:
           GH_TOKEN: ${{ github.token }}
-          DROP: ${{ github.ref_name }}
-        run: |
-          git fetch -q --depth 1 origin "$DROP"
-          mkdir -p drop
-          git archive FETCH_HEAD | tar -x -C drop
-          python - <<'PY'
-          import json, subprocess
-          from pathlib import Path
-          e = json.loads(Path("drop/entry.json").read_text())
-          rel = e["release"]
-          if subprocess.run(["gh", "release", "view", rel], capture_output=True).returncode:
-              subprocess.run(["gh", "release", "create", rel, "--title", rel, "--prerelease",
-                              "--notes", "Hindu Mythology videos"], check=True)
-          subprocess.run(["gh", "release", "upload", rel, "--clobber", f"drop/{e['video']}", f"drop/{e['cover']}"], check=True)
-          q = Path("queue/hindu-mythology.json")
-          items = [x for x in json.loads(q.read_text()) if x["id"] != e["id"]] + [e]
-          items.sort(key=lambda x: x["publish_at"])
-          q.write_text(json.dumps(items, indent=1, ensure_ascii=False) + "\n")
-          print("queued", e["id"], e["publish_at"])
-          PY
-          rm -rf drop
+        run: python -m publish.hm intake "${{ github.ref_name }}"
       - name: Upload to YouTube and post anything due
         env:
           GH_TOKEN: ${{ github.token }}
@@ -58,14 +38,11 @@ jobs:
           IG_PAGE_ID: ${{ secrets.IG_PAGE_ID_HINDU_MYTHOLOGY }}
           IG_PAGE_TOKEN: ${{ secrets.IG_PAGE_TOKEN_HINDU_MYTHOLOGY }}
         run: python -m publish.hm post
-      - name: Save queue and remove the drop branch
+      - name: Save queue
         if: always()
-        env:
-          DROP: ${{ github.ref_name }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add queue/hindu-mythology.json
           git diff --cached --quiet || git commit -m "Hindu Mythology: queued"
           for i in 1 2 3; do git pull --rebase --autostash -q origin main && git push -q origin HEAD:main && break; sleep 5; done
-          git push -q origin --delete "$DROP" || true

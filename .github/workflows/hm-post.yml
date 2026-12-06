@@ -35,7 +35,9 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID_HINDU_MYTHOLOGY }}
           IG_PAGE_ID: ${{ secrets.IG_PAGE_ID_HINDU_MYTHOLOGY }}
           IG_PAGE_TOKEN: ${{ secrets.IG_PAGE_TOKEN_HINDU_MYTHOLOGY }}
-        run: python -m publish.hm post
+        run: |
+          python -m publish.hm sweep
+          python -m publish.hm post
       - name: Save queue
         if: always()
         run: |
