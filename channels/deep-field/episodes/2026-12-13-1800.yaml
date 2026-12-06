@@ -1,0 +1,73 @@
+skip: false
+skip_reason: ''
+title: How big is Saturn, really?
+beats:
+- say: Saturn is twenty four point seven one times wider than Mercury.
+  caption: Saturn is 24.71 times wider than Mercury.
+  highlight:
+  - 24.71 times wider
+  scene:
+    type: headline
+    text: Saturn vs Mercury
+- say: Mercury sits only fifty seven point nine million kilometers from the Sun.
+  caption: Mercury is 57.9 million km from the Sun.
+  highlight:
+  - 57.9 million km
+  scene:
+    type: headline
+    value: 57.9 million km
+    label: Mercury distance from Sun
+    kicker: Mercury distance from Sun
+    text: 57.9 million km
+- say: Saturn orbits much further out at one thousand four hundred thirty two million kilometers.
+  caption: Saturn is 1,432.0 million km from the Sun.
+  highlight:
+  - 1,432.0 million km
+  scene:
+    type: image
+    credit: NASA
+- say: Mercury has a diameter of four thousand eight hundred seventy nine kilometers.
+  caption: 'Mercury diameter: 4,879 km'
+  highlight:
+  - 4,879 km
+  scene:
+    type: card
+    title: Mercury Diameter
+    rows:
+    - - Diameter
+      - 4,879 km
+- say: Saturn measures one hundred twenty thousand five hundred thirty six kilometers across.
+  caption: 'Saturn diameter: 120,536 km'
+  highlight:
+  - 120,536 km
+  scene:
+    type: sizes
+    a_label: Saturn
+    a_value: 120536.0
+    b_label: Mercury
+    b_value: 4879.0
+    unit: km
+- say: Figures from NASA's Planetary Fact Sheet.
+  caption: Figures from NASA's Planetary Fact Sheet.
+  highlight:
+  - NASA's Planetary Fact Sheet
+  scene:
+    type: cta
+    line: Follow Space Science
+    subline: Daily space images explained
+description:
+  explainer: Saturn is significantly larger than Mercury. This video compares the diameters and solar distances of these two planets.
+  sources:
+  - 'NASA Planetary Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/'
+seo:
+  seeds:
+  - Saturn vs Mercury size
+  - Saturn diameter km
+  - Mercury distance from sun
+  hashtags:
+  - '#Space'
+  - '#Saturn'
+series: Scale It
+record_id: scale:SATURN:MERCURY
+auto: true
+instagram_hashtags_rotating: []

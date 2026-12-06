@@ -1,0 +1,94 @@
+format: strip
+kind: image
+tone: cozy
+title: Executive Retreat
+premise: Lottie invites Gus the city pigeon to a high-end breadcrumb tea party, and the street hustler treats the cozy setup like a corporate takeover.
+panels:
+- room: outdoors_autumn
+  shot: wide
+  cast:
+  - who: Lottie
+    mood: happy
+    pos: left
+    size: medium
+    holding: bread
+  - who: Gus
+    mood: scheming
+    pos: right
+    size: small
+  lines:
+  - who: Lottie
+    text: Welcome to my VIP bread tea party, Gus!
+  - who: Gus
+    text: Look kid, I do not do tea. Time is crumbs.
+  narration: Sunny Sunday afternoon
+  props: []
+- room: plain_warm
+  shot: medium
+  cast:
+  - who: Lottie
+    mood: smug
+    pos: left
+    size: medium
+    holding: bread
+  - who: Gus
+    mood: neutral
+    pos: right
+    size: small
+  lines:
+  - who: Lottie
+    text: I have warm sourdough crusts from the fancy bakery.
+  - who: Gus
+    text: The organic place? Go on. I am listening.
+  props: []
+- room: plain_warm
+  shot: medium
+  cast:
+  - who: Lottie
+    mood: happy
+    pos: left
+    size: medium
+  - who: Gus
+    mood: love
+    pos: right
+    size: small
+    holding: bread
+  lines:
+  - who: Lottie
+    text: Here is your cozy napkin blanket and your toast.
+  - who: Gus
+    text: This acquisition is highly favorable to my portfolio.
+  props: []
+- room: outdoors_autumn
+  shot: close
+  cast:
+  - who: Gus
+    mood: happy
+    pos: center
+    size: small
+    holding: bread
+  lines:
+  - who: Gus
+    text: Tell my 3 o'clock pigeon I am in executive retreat.
+  fx:
+  - sparkles
+  props: []
+caption: 'The breadcrumb market is booming today.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #cozyvibes #wholesomecomics #pigeonlife #humor'
+description:
+  summary: The breadcrumb market is booming today.
+series: Pim and Soot Comic
+record_id: strip:image:1796576765732902722:0
+auto: true
+instagram_hashtags_rotating: []

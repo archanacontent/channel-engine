@@ -1,0 +1,56 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Meta instructions in documentation waste reader attention before the technical facts ever begin.
+  caption: Meta instructions in documentation waste reader attention before the technical facts ever begin.
+  scene:
+    type: headline
+    kicker: README REWRITE
+    text: Cut meta instructions from technical docs
+  highlight:
+  - Meta instructions
+  - reader attention
+- say: A real plugin read me uses an entire paragraph just to announce its audience.
+  caption: A real plugin README uses an entire paragraph just to announce its audience.
+  scene:
+    type: compare
+    left_label: ORIGINAL
+    left_text: This paragraph is for anyone reviewing what the plugin does to a machine, including the Claude directory's security scan.
+    right_label: REWRITE
+    right_text: 'Security review: what the plugin does to your machine'
+  highlight:
+  - announce its audience
+- say: Skip framing the reader. Turn the purpose straight into a clear section heading.
+  caption: Skip framing the reader. Turn the purpose straight into a clear section heading.
+  scene:
+    type: list
+    title: Why the rewrite works
+    unit: ''
+    items:
+    - 2 edits made
+  highlight:
+  - Skip framing
+  - section heading
+- say: Do not explain who a section is for when a heading can state what it covers.
+  caption: Do not explain who a section is for when a heading can state what it covers.
+  scene:
+    type: quote
+    text: Name the topic directly instead of describing the reader.
+    value: Rule
+  highlight: []
+description:
+  what_was_fixed: The adlc-toolkit README used a meta-sentence to introduce a security review instead of a clean heading.
+  rule: Replace sentences that announce your intended audience with direct headings describing the content.
+  sources:
+  - 'atelier-fashion/adlc-toolkit README (MIT): https://github.com/atelier-fashion/adlc-toolkit'
+  source_link: https://github.com/atelier-fashion/adlc-toolkit
+  license: MIT
+seo:
+  seeds:
+  - technical writing readme rewrite
+  - how to write better documentation
+  - developer documentation tips
+series: Rewrite This
+record_id: repo:atelier-fashion/adlc-toolkit
+auto: true
+instagram_hashtags_rotating: []

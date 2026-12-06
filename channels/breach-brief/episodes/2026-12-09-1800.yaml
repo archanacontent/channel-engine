@@ -1,0 +1,75 @@
+skip: false
+skip_reason: ''
+title: 'Exploited now: Ping Identity PingIDM CVE-2026-80325'
+beats:
+- say: Authenticated users can execute arbitrary scripts on Ping Identity PingI D M servers.
+  caption: Authenticated users can execute arbitrary scripts on Ping Identity PingIDM servers.
+  highlight:
+  - execute arbitrary scripts
+  scene:
+    type: headline
+    text: Arbitrary Script Execution
+- say: The flaw in C V E 2 0 2 6 8 0 3 2 5 allows unauthorized control over the application.
+  caption: The flaw in CVE-2026-80325 allows unauthorized control over the application.
+  highlight:
+  - unauthorized control
+  scene:
+    type: card
+    title: Vulnerability Details
+    rows:
+    - - CVE ID
+      - CVE-2026-80325
+    - - Product
+      - PingIDM
+    - - Added
+      - '2026-12-04'
+    - - Due Date
+      - '2026-12-07'
+- say: This critical vulnerability has a CVSS base score of 9.3.
+  caption: This critical vulnerability has a CVSS base score of 9.3.
+  highlight:
+  - '9.3'
+  scene:
+    type: stat
+    value: '9.3'
+    label: CVSS Base Score
+- say: Apply vendor mitigations immediately or discontinue use if patches are unavailable.
+  caption: Apply vendor mitigations immediately or discontinue use if patches are unavailable.
+  highlight:
+  - Apply vendor mitigations
+  scene:
+    type: list
+    title: Required Actions
+    items:
+    - Apply vendor mitigations
+    - Follow BOD 26-04 guidance
+    - Evaluate internet exposure
+    - Discontinue use if unpatched
+    style: check
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  highlight: []
+  scene:
+    type: cta
+    line: Protect your infrastructure
+    subline: Check the description for sources
+description:
+  summary: Authenticated users can execute arbitrary scripts on Ping Identity PingIDM via CVE-2026-80325.
+  affected: Ping Identity PingIDM is affected by this critical permission assignment flaw.
+  action: Apply vendor mitigations or discontinue use in accordance with CISA BOD 26-04.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-80325'
+seo:
+  seeds:
+  - CVE-2026-80325 exploit
+  - Ping Identity PingIDM vulnerability
+  - CISA KEV PingIDM
+  - PingIDM security patch
+  hashtags:
+  - '#Cybersecurity'
+  - '#PingIdentity'
+series: Exploited Today
+record_id: kev:CVE-2026-80325
+auto: true
+instagram_hashtags_rotating: []

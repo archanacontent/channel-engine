@@ -1,0 +1,79 @@
+skip: false
+skip_reason: ''
+title: 'Parker: what just happened'
+beats:
+- say: NASA is translating data from the Parker Solar Probe into sound.
+  caption: NASA is translating data from the Parker Solar Probe into sound.
+  highlight:
+  - translating data
+  - into sound
+  scene:
+    type: headline
+    text: Translating solar wind into sound
+- say: A wind of fast moving particles blows out from our Sun. Space transmits sound poorly, but particle impact and variable field data provide the audio.
+  caption: A wind of fast moving particles blows out from our Sun. Space transmits sound poorly, but particle impact and variable field data provide the audio.
+  highlight:
+  - fast moving particles
+  - variable field data
+  scene:
+    type: image
+    credit: NASA, JHUAPL, Naval Research Lab, Parker Solar Probe
+- say: The audio track features spooky plasma oscillations, hurricane sounding whistler mode waves, and dispersive chirping waves.
+  caption: The audio track features spooky plasma oscillations, hurricane sounding whistler mode waves, and dispersive chirping waves.
+  highlight:
+  - plasma oscillations
+  - whistler mode waves
+  - chirping waves
+  scene:
+    type: list
+    title: Solar wind sounds
+    items:
+    - Plasma oscillations
+    - Whistler mode waves
+    - Dispersive chirping waves
+    style: bullet
+- say: Visuals show the view from the side of the sun shield. Earth, Jupiter, Mercury, and Venus appear in succession during the time lapse.
+  caption: Visuals show the view from the side of the sun shield. Earth, Jupiter, Mercury, and Venus appear in succession during the time lapse.
+  highlight:
+  - side of the sun shield
+  scene:
+    type: card
+    title: Planetary sequence
+    rows:
+    - - Order
+      - Earth, Jupiter, Mercury, Venus
+- say: The solar wind near Mercury is surprisingly different from near the Earth. Scientists are studying these differences now.
+  caption: The solar wind near Mercury is surprisingly different from near the Earth. Scientists are studying these differences now.
+  highlight:
+  - surprisingly different
+  - studying these differences
+  scene:
+    type: compare
+    left_label: Near Earth
+    left_text: Standard solar wind
+    right_label: Near Mercury
+    right_text: Surprisingly different
+- say: Source in the description.
+  caption: Source in the description.
+  highlight:
+  - Source in the description
+  scene:
+    type: cta
+    line: Discover more space science
+    subline: Source in the description
+description:
+  explainer: NASA's Parker Solar Probe is translating particle data into sound. This mission captures the audio of the solar wind near the Sun.
+  sources:
+  - 'NASA: https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/'
+seo:
+  seeds:
+  - Parker Solar Probe sounds
+  - NASA solar wind audio
+  - what does solar wind sound like
+  hashtags:
+  - '#NASA'
+  - '#SpaceScience'
+series: Mission Log
+record_id: nasanews:https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/
+auto: true
+instagram_hashtags_rotating: []

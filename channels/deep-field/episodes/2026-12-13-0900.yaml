@@ -1,0 +1,72 @@
+skip: false
+skip_reason: ''
+title: 'What you''re looking at: Moon to Mars Architecture Workshop'
+beats:
+- say: NASA is building a roadmap for human exploration of the Moon and Mars.
+  caption: NASA is building a roadmap for human exploration of the Moon and Mars.
+  highlight:
+  - roadmap for human exploration
+  scene:
+    type: headline
+    text: NASA's Moon to Mars Roadmap
+- say: This image shows Colleen Hartman, director of the Space Studies Board at the National Academy of Sciences, speaking at a workshop in Washington.
+  caption: This image shows Colleen Hartman, director of the Space Studies Board at the National Academy of Sciences, speaking at a workshop in Washington.
+  highlight:
+  - Colleen Hartman
+  - Space Studies Board
+  scene:
+    type: image
+    credit: NASA/Joel Kowsky
+- say: The agency held the Moon to Mars Architecture Workshop on February 12, 2025, to gather feedback from experts.
+  caption: The agency held the Moon to Mars Architecture Workshop on February 12, 2025, to gather feedback from experts.
+  highlight:
+  - February 12, 2025
+  - gather feedback
+  scene:
+    type: headline
+    value: February 12, 2025
+    label: Workshop Date
+    kicker: Workshop Date
+    text: February 12, 2025
+- say: NASA engaged U.S. industry, academia, and international partners to inform their plans.
+  caption: NASA engaged U.S. industry, academia, and international partners to inform their plans.
+  highlight:
+  - U.S. industry
+  - academia
+  - international partners
+  scene:
+    type: list
+    title: Engaged Communities
+    items:
+    - U.S. industry
+    - Academia
+    - International partners
+    style: bullet
+- say: This collaboration helps shape the future of human spaceflight to the Moon and Mars.
+  caption: This collaboration helps shape the future of human spaceflight to the Moon and Mars.
+  highlight:
+  - future of human spaceflight
+  scene:
+    type: cta
+    line: Follow for more space science.
+    subline: Image credit in the description.
+description:
+  explainer: This image shows Colleen Hartman at NASA's Moon to Mars Architecture Workshop. The event was held to collect feedback from industry and academia to inform NASA's roadmap for human exploration of the Moon and Mars.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/NHQ202502120002'
+  credit: (NASA/Joel Kowsky)
+seo:
+  seeds:
+  - NASA Moon to Mars roadmap
+  - Moon to Mars Architecture Workshop
+  - NASA human exploration plans
+  hashtags:
+  - '#NASA'
+  - '#SpaceExploration'
+series: Look Closer
+record_id: nasa:NHQ202502120002
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2026-12-13-0900.jpg
+  credit: (NASA/Joel Kowsky)

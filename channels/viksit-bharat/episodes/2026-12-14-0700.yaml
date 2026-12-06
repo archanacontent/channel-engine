@@ -1,0 +1,99 @@
+skip: false
+title: India avoids major trade deals. The record says otherwise.
+beats:
+- say: India avoids deep bilateral trade deals with Western economies.
+  caption: India avoids deep bilateral trade deals with Western economies.
+  scene:
+    type: headline
+    kicker: Myth
+    text: India avoids deep bilateral trade pacts
+  highlight:
+  - India avoids
+- say: Commerce Ministry data confirms India and the United States are actively negotiating a bilateral trade agreement.
+  caption: Commerce Ministry data confirms India and the United States are actively negotiating a bilateral trade agreement.
+  scene:
+    type: headline
+    value: BTA talks active across tech, defence, and critical minerals
+    kicker: ''
+    text: BTA talks active across tech, defence, and critical minerals
+  highlight:
+  - bilateral trade agreement
+- say: Chief negotiators completed a three-day round of talks in New Delhi with an American team led by Brendan Lynch.
+  caption: Chief negotiators completed a three-day round of talks in New Delhi with an American team led by Brendan Lynch.
+  scene:
+    type: stat
+    value: Three-day New Delhi talks completed
+    label: India-US Trade Discussions
+  highlight: []
+- say: India is also concluding comprehensive trade talks with Canada, maintaining full protection for domestic dairy and farming.
+  caption: India is also concluding comprehensive trade talks with Canada, maintaining full protection for domestic dairy and farming.
+  scene:
+    type: list
+    title: Protected Sectors in CEPA
+    items:
+    - Dairy completely protected for farmers
+  highlight: []
+- say: How will expanding trade ties with North America reshape domestic industries?
+  caption: How will expanding trade ties with North America reshape domestic industries?
+  scene:
+    type: cta
+    text: Follow for tomorrow's figure.
+    value: Will these deals expand export reach?
+    line: Follow for tomorrow's figure.
+  highlight: []
+description:
+  summary: India is actively negotiating major trade pacts with the US and Canada while safeguarding domestic farming and dairy sectors.
+  details: The Commerce and Industry Ministry announced ongoing bilateral trade talks between India and the United States, targeting the first tranche of an agreement. Chief negotiators wrapped up a three-day meeting in New Delhi focused on key sectors including technology, defence, and critical minerals. Simultaneously, India reviewed negotiations with Canada on a Comprehensive Economic Partnership Agreement. The proposed pact strictly safeguards Indian farmers and keeps the dairy sector closed to foreign access.
+  key_figures: 'Talks duration: Three-day chief negotiator meeting in New Delhi
+
+    Targeted Canadian trade volume: 70 billion dollars by 2030'
+  sources:
+  - 'Economic Times, 6 Dec 2026: https://economictimes.indiatimes.com/news/economy/foreign-trade/will-soon-finalise-good-first-tranche-of-india-us-bilateral-trade-pact-piyush-goyal/articleshow/136499880.cms'
+  released: 6 Dec 2026
+  source_link: https://economictimes.indiatimes.com/news/economy/foreign-trade/will-soon-finalise-good-first-tranche-of-india-us-bilateral-trade-pact-piyush-goyal/articleshow/136499880.cms
+seo:
+  seeds:
+  - India US bilateral trade agreement
+  - Commerce Ministry trade pacts
+  - India Canada CEPA negotiations
+  - Piyush Goyal trade pact announcement
+  - India critical minerals trade agreement
+  - India trade deal protections dairy farmers
+  - India US trade chief negotiators meeting New Delhi
+  - Bilateral trade agreement BTA India US updates 2026
+  - Comprehensive Economic Partnership Agreement Canada India
+  - Trade opportunities for Indian MSMEs exports 2026
+  - Ministry of Commerce and Industry trade deals record
+  - India foreign trade talks update 2026 December 6
+  - India US technology defence critical minerals cooperation
+  - Protecting Indian agriculture in foreign trade agreements
+  - India export expansion through bilateral trade pacts
+  - India trade partnership records and official announcements
+  - India bilateral economic talks first tranche agreement
+  - New Delhi trade delegation discussions US Canada 2026
+  - Indian artisans and MSMEs global export opportunities
+  - India US bilateral pact negotiations overview 2026 update
+  - Viksit Bharat trade records official figures analysis
+  - India trade strategy myth vs record analysis 2026
+  - Global economic partnership agreements India dairy sector
+  - India international trade negotiations record and progress
+  - Commerce Ministry official statement on bilateral deals
+  - India trade record facts and official figures 2026
+  - India US Canada free trade negotiations summary
+  - How India negotiates global bilateral trade agreements
+  - Trade deals safeguarding domestic agriculture industry India
+  - December 2026 foreign trade announcements Commerce Ministry
+  - India global economic integration through bilateral pacts
+  - Indian trade agreements analysis Viksit Bharat On Record
+series: Myth vs Record
+record_id: vbnews:https://economictimes.indiatimes.com/news/economy/foreign-trade/will-soon-finalise-good-first-tranche-of-india-us-bilateral-trade-pact-piyush-goyal/articleshow/136499880.cms
+auto: true
+instagram_hashtags_rotating: []
+released: 6 Dec 2026
+posted: '2026-12-06'
+sector: Electronics and Manufacturing
+source_label: Economic Times, 6 Dec 2026
+look:
+  palette: blue_on_cream
+  motion: rays
+  hook: myth_stamp

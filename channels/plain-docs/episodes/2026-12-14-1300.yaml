@@ -1,0 +1,68 @@
+skip: false
+skip_reason: ''
+title: 'Writing rule: Progressive disclosure'
+beats:
+- say: Revealing information gradually improves reader comprehension.
+  caption: Revealing information gradually improves reader comprehension.
+  highlight:
+  - improves reader comprehension
+  scene:
+    type: headline
+    text: Improve comprehension with progressive disclosure
+- say: A single page containing every command, flag, and configuration detail overwhelms new users.
+  caption: A single page containing every command, flag, and configuration detail overwhelms new users.
+  highlight:
+  - overwhelms new users
+  scene:
+    type: card
+    title: The Overwhelming Page
+    rows:
+    - - Content
+      - All details
+    - - Result
+      - User confusion
+- say: Break the content into shorter interconnected documents. Start with an introductory overview and use progressive disclosure to introduce concepts incrementally.
+  caption: Break the content into shorter interconnected documents. Start with an introductory overview and use progressive disclosure to introduce concepts incrementally.
+  highlight:
+  - shorter interconnected documents
+  - introduce concepts incrementally
+  scene:
+    type: compare
+    left_label: Single Document
+    left_text: One massive, dense page.
+    right_label: Interconnected Set
+    right_text: Short guides and overviews.
+- say: Google developer documentation suggests using shorter documents for how-to guides and introductory overviews.
+  caption: Google developer documentation suggests using shorter documents for how-to guides and introductory overviews.
+  highlight:
+  - shorter documents
+  - how-to guides
+  scene:
+    type: image
+    credit: Google developer documentation
+- say: Use progressive disclosure to reveal information gradually.
+  caption: Use progressive disclosure to reveal information gradually.
+  highlight:
+  - reveal information gradually
+  scene:
+    type: quote
+    text: Use progressive disclosure to reveal information gradually.
+    highlight:
+    - progressive disclosure
+description:
+  what_was_fixed: This video explains how to use progressive disclosure to prevent reader overwhelm.
+  rule: Break large topics into shorter, interconnected documents to introduce concepts incrementally.
+  sources:
+  - 'Google developer documentation: https://developers.google.com/tech-writing/two/large-docs'
+seo:
+  seeds:
+  - technical writing progressive disclosure
+  - how to organize documentation
+  - technical writing for beginners
+  hashtags:
+  - '#TechnicalWriting'
+  - '#Documentation'
+series: One Rule
+record_id: style:https://developers.google.com/tech-writing/two/large-docs
+auto: true
+instagram_hashtags_rotating: []

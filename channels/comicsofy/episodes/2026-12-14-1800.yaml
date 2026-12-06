@@ -1,0 +1,105 @@
+format: strip
+kind: reel
+tone: dark
+title: Sunday Audit
+premise: Mort arrives to collect excess soul vitality from the weekend office, only to find Dev and Fern already at negative balance.
+panels:
+- room: office
+  shot: wide
+  cast:
+  - who: Mort
+    mood: neutral
+    pos: left
+    size: medium
+    flip: false
+    holding: clipboard
+  - who: Dev
+    mood: tired
+    pos: center
+    size: medium
+    flip: true
+    holding: coffee
+  - who: Fern
+    mood: deadpan
+    pos: right
+    size: small
+    flip: false
+  lines:
+  - who: Mort
+    text: Routine audit. Collecting unspent weekend vitality.
+  - who: Dev
+    text: It is Sunday afternoon. Check my monitor.
+  narration: Sunday, 4:12 PM
+  props:
+  - name: laptop
+    spot: center
+- room: meeting_room
+  shot: medium
+  cast:
+  - who: Mort
+    mood: shocked
+    pos: left
+    size: medium
+    flip: false
+    holding: clipboard
+  - who: Fern
+    mood: smug
+    pos: right
+    size: small
+    flip: false
+  lines:
+  - who: Mort
+    text: Sir, your soul balance is negative twelve.
+  - who: Fern
+    text: Told you. Even my chlorophyll filed bankruptcy.
+  fx:
+  - gloom
+  props: []
+- room: meeting_room
+  shot: close
+  cast:
+  - who: Dev
+    mood: deadpan
+    pos: center
+    size: medium
+    flip: false
+    holding: mug
+  lines:
+  - who: Dev
+    text: Can you just evict my spirit now?
+  focus: Dev
+  props: []
+- room: office
+  shot: extreme_close
+  cast:
+  - who: Mort
+    mood: neutral
+    pos: center
+    size: medium
+    flip: false
+    holding: clipboard
+  lines:
+  - who: Mort
+    text: Policy says you must work off the deficit.
+  fx:
+  - impact
+  props: []
+caption: 'Customer service says my soul balance is currently overdrawn.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #corporatehumor #adulting #officelife #existentialism #darkhumor'
+description:
+  summary: Customer service says my soul balance is currently overdrawn.
+series: Pim and Soot Reel
+record_id: strip:reel:1796576972040311093:0
+auto: true
+instagram_hashtags_rotating: []
