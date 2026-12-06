@@ -21,6 +21,7 @@ QUEUE = ROOT / "queue" / "hindu-mythology.json"
 STAGE = ROOT / "stage-hm"
 SLUG = "hindu-mythology"
 EARLY = timedelta(minutes=10)   # a slot run that starts a few minutes early still posts
+IG_MAX_SECONDS = 92   # Instagram's API took reels up to 1:31 and refused every one from 1:51 up
 
 
 def load():
@@ -295,7 +296,11 @@ def post():
                 e["facebook_error"] = str(ex)[:300]
                 print("facebook failed", e["id"], ex)
             save(q)
-        if not e.get("instagram_id"):
+        if not e.get("instagram_id") and e.get("seconds", 0) > IG_MAX_SECONDS and not e.get("instagram_skipped"):
+            e["instagram_skipped"] = f"{e['seconds']:.0f}s is over Instagram's {IG_MAX_SECONDS}s API limit"
+            print("instagram skipped", e["id"], e["instagram_skipped"])
+            save(q)
+        if not e.get("instagram_id") and not e.get("instagram_skipped"):
             try:
                 e["instagram_id"] = ig_post(fetch(e, "video"), fetch(e, "cover"), e["caption"], e.get("facebook_id"))
                 print("instagram", e["id"], e["instagram_id"])
