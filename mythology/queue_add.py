@@ -4,6 +4,7 @@
 
 ENTRY.json holds: id, publish_at (UTC, ...Z), video (path to .mp4), cover (path to .jpg),
 title, youtube_description, tags (list) and caption (Instagram and Facebook).
+For a video over 90 seconds, also ig_video: the path to its Instagram cut (75 to 88 seconds).
 
 Claude sessions can't create GitHub releases, so the files go to a temporary branch
 hm-drop/<id>. hm-intake.yml moves them into the release hm-<date>, adds the entry to
@@ -28,9 +29,12 @@ secs = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=
 entry = {"id": e["id"], "publish_at": e["publish_at"], "release": "hm-" + e["publish_at"][:10],
          "video": f"{e['id']}.mp4", "cover": f"{e['id']}-cover.jpg", "seconds": round(secs, 2),
          "title": e["title"], "youtube_description": e["youtube_description"], "tags": e["tags"], "caption": e["caption"]}
+if e.get("ig_video"):
+    entry["ig_video"] = f"{e['id']}-ig-cut.mp4"
 blobs = {
     entry["video"]: git("hash-object", "-w", e["video"]),
     entry["cover"]: git("hash-object", "-w", e["cover"]),
+    **({entry["ig_video"]: git("hash-object", "-w", e["ig_video"])} if e.get("ig_video") else {}),
     "entry.json": git("hash-object", "-w", "--stdin", inp=json.dumps(entry, ensure_ascii=False, indent=1).encode()),
 }
 tree = git("mktree", inp="".join(f"100644 blob {h}\t{n}\n" for n, h in blobs.items()).encode())

@@ -20,14 +20,14 @@ Read `channels/hindu-mythology/brand.yaml`, the month's file in `channels/hindu-
 ## 3. Fact-Check Before Writing
 
 - Search the story in at least two sources before writing a line. Prefer the original text (Valmiki Ramayana, Mahabharata Critical Edition, the named Purana) over blogs.
-- Label each beat as scripture (name the text and book or chapter), popular text (Ramcharitmanas, vrat katha) or tradition (लोक परंपरा / मान्यता) in the caption and YouTube description. In the voiceover, say "कथा है" or "मान्यता है" for anything that is not scripture, without naming texts.
+- Label each beat as scripture (name the text and book or chapter), popular text (Ramcharitmanas, vrat katha) or tradition (लोक परंपरा / मान्यता). Use "कथा है" or "मान्यता है" in the voiceover for anything that is not scripture.
 - Never invent a fact, a quote, a date or a ritual. If a detail can't be verified, leave it out.
 - Spellings: माणबसा and माण with ण.
 
 ## 4. Write The Script
 
-- Hindi voiceover in Devanagari, female voice `hf_alpha`, **75 to 88 seconds, never over 90**. Instagram's API refuses reels over about 90 seconds (every one over 1:31 was refused on 5 and 6 Dec 2026), and Facebook only posts 90 seconds or less as a reel.
-- Keep the story full and intact. To fit, drop the source mention from the voiceover and the source card from the video: sources go only in the caption and the YouTube description. Then tighten wording, never cut story beats.
+- Hindi voiceover in Devanagari, female voice `hf_alpha`, under 2:59. This full video goes to YouTube and Facebook.
+- **Instagram cut**: Instagram's API refuses reels over about 90 seconds (every one over 1:31 was refused on 5 and 6 Dec 2026). When the full video is over 88 seconds, also make a 75 to 88 second cut for Instagram. Keep the story full and intact: drop the source scene and any source mention, then tighten the wording sentence by sentence. Never cut a story beat. Copy the folder to `<folder>-ig`, rewrite the `SCRIPT` in its `voice.py` (paths pointing at the new folder), remove the source scene from its `scenes.py` `SCENES` and fix its timing path, then voice, render and mix it the same way. Pass the result as `ig_video` to `queue_add.py`.
 - **Hook first**: the opening line is the curiosity question, never the event name. Example: "गणेश भगवान ने चंद्रमा को श्राप क्यों दिया? और क्या है गणाधिप संकष्टी चतुर्थी का महत्व?"
 - Use "Lord" and "Goddess" in English captions. In Hindi use भगवान and देवी.
 - **Two-part topics** (marked "Part 1/2" in the topic file): part 1 must be a complete story on its own. The last line can say "भाग 2: आज शाम" or "भाग 2: कल". Never "follow for part 2".
@@ -39,7 +39,7 @@ Read `channels/hindu-mythology/brand.yaml`, the month's file in `channels/hindu-
 - Reuse characters through `importlib` from the past folders (`ganesha()` in `ganesha/scenes.py`, `krishna()` in `draupadi/scenes.py`, `brahma()` in `brahma/scenes.py`, `woman()`, `deity()`, `prince()`, `monkey()`, `ascetic()`, `asura()` in the shared libs). Add a new character only when a topic needs one, and give it its own function so later videos can reuse it.
 - **Motion every few seconds**: camera push and pan from `common_v.Story.cam`, a flash on each cut, and at least one action in every scene (falling, flying, glowing, waning, walking).
 - **Palette**: use the palette in `brand.yaml` for the topic's deity or theme. If the previous video used the same palette, use the next closest one. Record it in `used.json > recent_palettes` (keep the last 6).
-- Minimal on-screen text: captions plus at most one tag per scene. No source card in the video.
+- Minimal on-screen text: captions plus at most one tag and one source card per scene. No source card in the Instagram cut.
 - Captions at y=1640, never over faces. Font `Hind` via `VFONT=Hind`.
 - Before the full render, draw 8 to 12 still frames at the busiest moments and look at them. Fix overlaps first.
 - Render with the folder's `render.py`, join scenes with ffmpeg concat (`-c copy`), and mix the voice with `synth_bed` at -22 dB using `render/audio.py`. Mux the final file with `-c:a aac -ar 48000 -ac 2 -b:a 128k -movflags +faststart`. The post step re-encodes a copy to Instagram's Reels spec anyway.
