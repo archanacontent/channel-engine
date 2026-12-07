@@ -1,0 +1,68 @@
+skip: false
+skip_reason: ''
+title: 'What you''re looking at: Jupiter''s northern high latitudes'
+beats:
+- say: Winds moving in different directions create turbulence along the edges of Jupiter's belts and zones.
+  caption: Winds moving in different directions create turbulence along the edges of Jupiter's belts and zones.
+  highlight:
+  - Winds moving in different directions
+  - turbulence along the edges
+  scene:
+    type: image
+    credit: NASA/JPL
+- say: This view shows the northern high latitudes of the giant planet.
+  caption: This view shows the northern high latitudes of the giant planet.
+  highlight:
+  - northern high latitudes
+  - giant planet
+  scene:
+    type: headline
+    text: Jupiter's Northern High Latitudes
+- say: The JunoCam imager captured this perspective from an altitude of thirty six thousand miles above the cloud tops.
+  caption: The JunoCam imager captured this perspective from an altitude of 36,000 miles above the cloud tops.
+  highlight:
+  - above the cloud tops
+  scene:
+    type: stat
+    value: 36,000
+    label: miles above cloud tops
+- say: Enhanced colors make the distinct belts and zones stand out.
+  caption: Enhanced colors make the distinct belts and zones stand out.
+  highlight:
+  - Enhanced colors
+  - belts and zones
+  scene:
+    type: list
+    title: Visual Features
+    items:
+    - Distinct belts
+    - Zones
+    - Edge turbulence
+    style: bullet
+- say: Image credit in the description.
+  caption: Image credit in the description.
+  highlight: []
+  scene:
+    type: cta
+    line: Follow Space Science
+    subline: Daily space discoveries
+description:
+  explainer: 'This NASA image shows the turbulent atmosphere of Jupiter''s northern high latitudes. The JunoCam captured these belts and zones from 36,000 miles above the cloud tops. Image credit: Jackie Branc / NASA/JPL.'
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/PIA26595'
+  credit: NASA
+seo:
+  seeds:
+  - Jupiter atmosphere turbulence
+  - NASA JunoCam Jupiter image
+  - Jupiter belts and zones
+  hashtags:
+  - '#Jupiter'
+  - '#NASA'
+series: Look Closer
+record_id: nasa:PIA26595
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2026-12-15-0900.jpg
+  credit: NASA

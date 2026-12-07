@@ -166,5 +166,11 @@
   "palette": "blue_on_cream",
   "motion": "rays",
   "hook": "myth_stamp"
+ },
+ {
+  "stem": "2026-12-15-0700",
+  "palette": "cream_on_green",
+  "motion": "ribbon",
+  "hook": "stat_punch"
  }
 ]

@@ -1,0 +1,78 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Vague README prose causes support tickets and stalled onboarding.
+  caption: Vague README prose causes support tickets and stalled onboarding.
+  highlight:
+  - Vague README prose
+  - stalled onboarding
+  scene:
+    type: headline
+    text: Vague README prose kills onboarding
+- say: 'The Violin README says: to keep it easy to find and help other security engineers discover supervised agentic pentesting.'
+  caption: 'The Violin README says: to keep it easy to find and help other security engineers discover supervised agentic pentesting.'
+  highlight:
+  - to keep it easy to find
+  scene:
+    type: compare
+    left_label: Original
+    left_text: to keep it easy to find and help other security engineers discover supervised agentic pentesting.
+    right_label: Rewrite
+    right_text: Violin is listed in community collections to improve discoverability for security engineers.
+- say: The original sentence is a fragment with no clear subject. It lacks a reason for being there.
+  caption: The original sentence is a fragment with no clear subject. It lacks a reason for being there.
+  highlight:
+  - fragment
+  - no clear subject
+  scene:
+    type: list
+    title: The Fix
+    items:
+    - Add a subject
+    - Remove wordy filler
+    - State the purpose
+    style: check
+- say: The rewrite connects the action to the goal. It uses the fact that Violin is listed in community collections.
+  caption: The rewrite connects the action to the goal. It uses the fact that Violin is listed in community collections.
+  highlight:
+  - connects the action
+  - uses the fact
+  scene:
+    type: flow
+    steps:
+    - title: Identify Fragment
+      note: Find sentences without subjects
+    - title: Add Context
+      note: Use existing facts
+    - title: Refine Goal
+      note: Focus on discoverability
+- say: Write complete sentences to ensure clarity.
+  caption: Write complete sentences to ensure clarity.
+  highlight:
+  - complete sentences
+  - ensure clarity
+  scene:
+    type: quote
+    text: Write complete sentences to ensure clarity.
+    highlight:
+    - complete sentences
+description:
+  what_was_fixed: I fixed a sentence fragment in the Violin README that lacked a subject and clear purpose.
+  rule: Always include a clear subject to avoid vague, fragmented prose.
+  sources:
+  - 'Strategic-Automation/violin README (MIT): https://github.com/Strategic-Automation/violin'
+  source_link: https://github.com/Strategic-Automation/violin
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write a README
+  - improving documentation clarity
+  hashtags:
+  - '#TechnicalWriting'
+  - '#Documentation'
+series: Rewrite This
+record_id: repo:Strategic-Automation/violin
+auto: true
+instagram_hashtags_rotating: []

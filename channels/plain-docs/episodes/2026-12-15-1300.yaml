@@ -1,0 +1,71 @@
+skip: false
+skip_reason: ''
+title: 'Writing rule: Sample code is the best documentation'
+beats:
+- say: Programmers often prefer good sample code over clear text and lists.
+  caption: Programmers often prefer good sample code over clear text and lists.
+  highlight:
+  - prefer good sample code
+  scene:
+    type: headline
+    text: Code is the best documentation
+- say: Describing code with text is like trying to explain an Italian poem in English.
+  caption: Describing code with text is like trying to explain an Italian poem in English.
+  highlight:
+  - Italian poem in English
+  scene:
+    type: image
+    credit: Google developer documentation
+- say: A vague explanation says the function returns a list of users. Good sample code shows the specific function call and the expected output.
+  caption: A vague explanation says the function returns a list of users. Good sample code shows the specific function call and the expected output.
+  highlight:
+  - vague explanation
+  - Good sample code
+  scene:
+    type: compare
+    left_label: Vague Text
+    left_text: The function returns a list of users.
+    right_label: Sample Code
+    right_text: 'users = get_user_list()
+
+      print(users)'
+- say: Sample code must be correct, concise, and reusable. It should be built without errors and follow language specific conventions.
+  caption: Sample code must be correct, concise, and reusable. It should be built without errors and follow language-specific conventions.
+  highlight:
+  - correct, concise, and reusable
+  - built without errors
+  scene:
+    type: list
+    title: Sample code criteria
+    items:
+    - Build without errors
+    - Perform intended task
+    - Follow conventions
+    - Be production ready
+    style: check
+- say: Good sample code is correct, concise, understandable, and reusable.
+  caption: Good sample code is correct, concise, understandable, and reusable.
+  highlight:
+  - correct, concise, understandable, and reusable
+  scene:
+    type: quote
+    text: Good sample code is correct, concise, understandable, and reusable.
+    highlight:
+    - correct, concise, understandable, and reusable
+description:
+  what_was_fixed: We replaced vague text descriptions with functional sample code to improve clarity.
+  rule: Use correct and concise sample code to demonstrate functionality instead of relying solely on text.
+  sources:
+  - 'Google developer documentation: https://developers.google.com/tech-writing/two/sample-code'
+seo:
+  seeds:
+  - technical writing sample code
+  - how to write developer docs
+  - improving documentation with code
+  hashtags:
+  - '#TechnicalWriting'
+  - '#DeveloperExperience'
+series: One Rule
+record_id: style:https://developers.google.com/tech-writing/two/sample-code
+auto: true
+instagram_hashtags_rotating: []

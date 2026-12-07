@@ -1,0 +1,113 @@
+format: strip
+kind: reel
+tone: satire
+title: Freemium Comfort
+premise: Ravi launches an enterprise ergonomic chair startup that degrades comfort levels unless employees pay a monthly subscription fee.
+panels:
+- room: meeting_room
+  shot: wide
+  cast:
+  - who: Ravi
+    mood: smug
+    pos: left
+    size: medium
+    flip: false
+    holding: laptop
+  - who: Dev
+    mood: tired
+    pos: center
+    size: medium
+    flip: false
+  - who: Brenda
+    mood: happy
+    pos: right
+    size: medium
+    flip: false
+    holding: clipboard
+  lines:
+  - who: Ravi
+    text: Introducing Ergonomix. Your chair is now SaaS.
+  - who: Brenda
+    text: It aligns with our quarterly wellness synergies!
+  focus: Ravi pitches his app to Dev and Brenda in the meeting room.
+  props: []
+- room: meeting_room
+  shot: medium
+  cast:
+  - who: Dev
+    mood: deadpan
+    pos: left
+    size: medium
+    flip: false
+  - who: Ravi
+    mood: proud
+    pos: right
+    size: medium
+    flip: false
+    holding: phone
+  lines:
+  - who: Dev
+    text: Why is my seat tilted forty degrees forward?
+  - who: Ravi
+    text: Free tier. Horizontal posture requires Tier 2.
+  focus: Dev slides off his chair while Ravi points at his app.
+  props: []
+- room: meeting_room
+  shot: close
+  cast:
+  - who: Mira
+    mood: happy
+    pos: left
+    size: medium
+    flip: false
+    holding: phone
+  - who: Dev
+    mood: angry
+    pos: right
+    size: medium
+    flip: false
+  lines:
+  - who: Mira
+    text: I upgraded to Pro! Lumbar support feels amazing!
+  - who: Dev
+    text: You spent real money to sit normally?
+  fx:
+  - sparkles
+  narration: 10 minutes later
+  sfx: BEEP
+  props: []
+- room: meeting_room
+  shot: extreme_close
+  cast:
+  - who: Ravi
+    mood: scheming
+    pos: center
+    size: medium
+    flip: false
+    holding: phone
+  lines:
+  - who: Ravi
+    text: Or try Ultra. We unlock your legs.
+  fx:
+  - gloom
+  sfx: CLICK
+  props: []
+caption: 'Your back pain is just an un-monetised asset. link in bio to upgrade.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #hustleculture #techsatire #corporatelife #freemium #startup'
+description:
+  summary: Your back pain is just an un-monetised asset. link in bio to upgrade.
+series: Pim and Soot Reel
+record_id: strip:reel:1796680550816518141:0
+auto: true
+instagram_hashtags_rotating: []

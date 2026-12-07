@@ -1,0 +1,70 @@
+skip: false
+skip_reason: ''
+title: How big is Uranus, really?
+beats:
+- say: Uranus is nearly fifteen times wider than our Moon.
+  caption: Uranus is nearly fifteen times wider than our Moon.
+  highlight:
+  - nearly fifteen times wider
+  scene:
+    type: headline
+    text: Uranus vs. The Moon
+- say: The Moon has a diameter of three thousand four hundred seventy five kilometers.
+  caption: The Moon has a diameter of 3,475 km.
+  highlight: []
+  scene:
+    type: stat
+    value: 3,475
+    label: Moon diameter in km
+- say: Uranus measures fifty one thousand one hundred eighteen kilometers across.
+  caption: Uranus measures 51,118 km across.
+  highlight: []
+  scene:
+    type: stat
+    value: 51,118
+    label: Uranus diameter in km
+- say: Uranus sits two thousand eight hundred sixty seven million kilometers from the Sun.
+  caption: Uranus is 2,867.0 million km from the Sun.
+  highlight: []
+  scene:
+    type: card
+    title: Distance from Sun
+    rows:
+    - - Uranus
+      - 2,867.0 million km
+    - - Moon
+      - 0.384 million km
+- say: The Moon orbits just zero point three eight four million kilometers from the Sun.
+  caption: The Moon is 0.384 million km from the Sun.
+  highlight: []
+  scene:
+    type: compare
+    left_label: Moon distance
+    left_text: 0.384 million km
+    right_label: Uranus distance
+    right_text: 2,867.0 million km
+- say: Figures from NASA's Planetary Fact Sheet.
+  caption: Figures from NASA's Planetary Fact Sheet.
+  highlight:
+  - NASA's Planetary Fact Sheet
+  scene:
+    type: cta
+    line: Subscribe to Space Science
+    subline: Daily space facts
+description:
+  explainer: Uranus is a massive ice giant located far from the Sun. This video compares its diameter and distance from the Sun to our Moon.
+  sources:
+  - 'NASA Planetary Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/'
+seo:
+  seeds:
+  - size of Uranus vs Moon
+  - Uranus diameter
+  - Uranus distance from Sun
+  - space scale comparison
+  hashtags:
+  - '#Space'
+  - '#Uranus'
+series: Scale It
+record_id: scale:URANUS:MOON
+auto: true
+instagram_hashtags_rotating: []

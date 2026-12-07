@@ -1,0 +1,73 @@
+skip: false
+skip_reason: ''
+title: 'Nancy Grace Roman Space Telescope: what just happened'
+beats:
+- say: NASA has released the first images from the Nancy Grace Roman Space Telescope.
+  caption: NASA has released the first images from the Nancy Grace Roman Space Telescope.
+  highlight:
+  - first images
+  - Nancy Grace Roman Space Telescope
+  scene:
+    type: headline
+    text: First images from Nancy Grace Roman Space Telescope
+- say: The telescope can survey the universe with massive scale and speed.
+  caption: The telescope can survey the universe with massive scale and speed.
+  highlight:
+  - massive scale
+  - speed
+  scene:
+    type: stat
+    value: 10 billion
+    label: pixels in largest image
+    source: NASA
+- say: Roman assembled a mini mosaic of the Carina Nebula Complex in only nine hours.
+  caption: Roman assembled a mini mosaic of the Carina Nebula Complex in only nine hours.
+  highlight:
+  - nine hours
+  - Carina Nebula Complex
+  scene:
+    type: compare
+    left_label: Roman
+    left_text: 9 hours
+    right_label: Previous telescopes
+    right_text: Over one month
+- say: An image of the Large Magellanic Cloud shows a galaxy twice as tall and ten times wider than a full moon.
+  caption: An image of the Large Magellanic Cloud shows a galaxy twice as tall and ten times wider than a full moon.
+  highlight:
+  - twice as tall
+  - ten times wider
+  scene:
+    type: card
+    title: Large Magellanic Cloud Data
+    rows:
+    - - Observation time
+      - 28 hours
+    - - Data amassed
+      - 2.5 terabytes
+    - - Stars captured
+      - 10 to 15 million
+- say: These images prove new technologies that will eventually image planets outside our solar system. Source in the description.
+  caption: These images prove new technologies that will eventually image planets outside our solar system. Source in the description.
+  highlight:
+  - image planets outside our solar system
+  scene:
+    type: cta
+    line: Exploring the cosmos
+    subline: Source in the description.
+description:
+  explainer: NASA has released the first images from the Nancy Grace Roman Space Telescope. These views show the power of surveying the universe in high resolution at massive scale and speed.
+  sources:
+  - 'NASA: https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/'
+seo:
+  seeds:
+  - Nancy Grace Roman Space Telescope first images
+  - NASA Roman telescope Carina Nebula
+  - Large Magellanic Cloud NASA image
+  - space telescope high resolution survey
+  hashtags:
+  - '#NASA'
+  - '#SpaceScience'
+series: Mission Log
+record_id: nasanews:https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/
+auto: true
+instagram_hashtags_rotating: []

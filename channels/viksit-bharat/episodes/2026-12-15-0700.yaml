@@ -1,0 +1,95 @@
+skip: false
+skip_reason: ''
+title: While the world seeks coffee, India grows its exports by 22 percent
+beats:
+- say: Twenty two percent.
+  caption: 22% growth in coffee exports.
+  highlight:
+  - 22% growth
+  scene:
+    type: stat
+    value: 22%
+    label: India coffee export growth
+    source: Coffee Board
+- say: India's coffee exports reached 4.28 lakh tonnes from January to November 2026.
+  caption: India's coffee exports reached 4.28 lakh tonnes from January to November 2026.
+  highlight:
+  - 4.28 lakh tonnes
+  scene:
+    type: headline
+    text: Coffee exports hit 4.28 lakh tonnes
+- say: Coffee Board data shows total export value rose to 19,339 crore rupees.
+  caption: Coffee Board data shows total export value rose to Rs 19,339 crore.
+  highlight: []
+  scene:
+    type: card
+    title: Export Value Growth
+    rows:
+    - - 2026 Value
+      - Rs 19,339 crore
+    - - Year-ago Value
+      - Rs 16,424.91 crore
+- say: Arabica shipments rose 35 percent to 60,586 tonnes. Robusta exports climbed 18.26 percent to 1.99 lakh tonnes.
+  caption: Arabica shipments rose 35% to 60,586 tonnes. Robusta exports climbed 18.26% to 1.99 lakh tonnes.
+  highlight: []
+  scene:
+    type: list
+    title: Variety Growth
+    items:
+    - 'Arabica: up 35%'
+    - 'Robusta: up 18.26%'
+    style: number
+- say: Europe remains the top destination, with Italy and Germany as key importers.
+  caption: Europe remains the top destination, with Italy and Germany as key importers.
+  highlight:
+  - Europe remains the top destination
+  scene:
+    type: compare
+    left_label: Top Markets
+    left_text: Italy, Germany
+    right_label: Key Regions
+    right_text: Europe
+- say: Will coffee demand continue this pace? Follow for tomorrow's figure.
+  caption: Will coffee demand continue this pace? Follow for tomorrow's figure.
+  highlight:
+  - Follow for tomorrow's figure
+  scene:
+    type: cta
+    line: Will coffee demand continue this pace?
+    subline: Follow for tomorrow's figure.
+description:
+  summary: India's coffee exports rose 22 percent to 4.28 lakh tonnes between January and November 2026.
+  details: Coffee Board data shows India's coffee exports reached 4.28 lakh tonnes from January to November 2026. Total export value increased to Rs 19,339 crore, up from Rs 16,424.91 crore in the previous year. Growth was driven by robusta and arabica shipments, with Europe remaining the leading market.
+  key_figures:
+  - 'Total Exports: 4.28 lakh tonnes'
+  - 'Total Value: Rs 19,339 crore'
+  - 'Arabica Shipments: 60,586 tonnes'
+  - 'Robusta Shipments: 1.99 lakh tonnes'
+  sources:
+  - 'Economic Times, 7 Dec 2026: https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-coffee-exports-jump-22-pc-on-strong-robusta-and-instant-coffee-demand/articleshow/136525044.cms'
+  released: 7 Dec 2026
+  source_link: https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-coffee-exports-jump-22-pc-on-strong-robusta-and-instant-coffee-demand/articleshow/136525044.cms
+seo:
+  seeds:
+  - India coffee exports 2026
+  - Coffee Board of India data
+  - Robusta coffee shipments India
+  - India arabica coffee growth
+  - Indian coffee export value
+  hashtags:
+  - '#CoffeeExports'
+  - '#IndianEconomy'
+  - '#Agriculture'
+  - '#ViksitBharat'
+series: While the World
+record_id: vbnews:https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-coffee-exports-jump-22-pc-on-strong-robusta-and-instant-coffee-demand/articleshow/136525044.cms
+auto: true
+instagram_hashtags_rotating: []
+released: 7 Dec 2026
+posted: '2026-12-07'
+sector: Jobs and the Economy
+source_label: Economic Times, 7 Dec 2026
+look:
+  palette: cream_on_green
+  motion: ribbon
+  hook: stat_punch

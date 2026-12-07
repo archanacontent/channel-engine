@@ -1,0 +1,96 @@
+format: strip
+kind: image
+tone: cozy
+title: Warm Terms
+premise: Mr. Okafor visits to announce a absurd new building fee, but Nana June overpowers him with grand-maternal warmth and a hand-knitted gift.
+panels:
+- room: dining_room
+  shot: medium
+  cast:
+  - who: Mr. Okafor
+    mood: smug
+    pos: left
+    size: medium
+    holding: clipboard
+  - who: Nana June
+    mood: happy
+    pos: right
+    size: medium
+    holding: pie
+  lines:
+  - who: Mr. Okafor
+    text: I am introducing a fee for winter sunlight.
+  - who: Nana June
+    text: Sit down, sonny. You look famished.
+  props: []
+- room: dining_room
+  shot: wide
+  cast:
+  - who: Mr. Okafor
+    mood: shocked
+    pos: left
+    size: medium
+    holding: clipboard
+  - who: Nana June
+    mood: happy
+    pos: center
+    size: medium
+  - who: Biscuit
+    mood: happy
+    pos: right
+    size: medium
+  lines:
+  - who: Nana June
+    text: I knitted you a scarf. Extra long.
+  - who: Biscuit
+    text: Woof!
+  props: []
+- room: dining_room
+  shot: close
+  cast:
+  - who: Mr. Okafor
+    mood: love
+    pos: center
+    size: medium
+  lines:
+  - who: Mr. Okafor
+    text: Nobody has knitted for me since 1994.
+  fx:
+  - hearts
+  - sparkles
+  props: []
+- room: dining_room
+  shot: extreme_close
+  cast:
+  - who: Mr. Okafor
+    mood: happy
+    pos: left
+    size: medium
+    holding: pie
+  - who: Nana June
+    mood: smug
+    pos: right
+    size: medium
+  lines:
+  - who: Mr. Okafor
+    text: Sunlight is free this month. And next month.
+  props: []
+caption: 'Grandma care beats property management every single time.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #wholesome #cozyvibes #grandma #kindness'
+description:
+  summary: Grandma care beats property management every single time.
+series: Pim and Soot Comic
+record_id: strip:image:1796680276301293898:0
+auto: true
+instagram_hashtags_rotating: []

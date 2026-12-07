@@ -1,0 +1,73 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Vague roles in a README cause confusion during onboarding.
+  caption: Vague roles in a README cause confusion during onboarding.
+  highlight:
+  - Vague roles
+  - confusion during onboarding
+  scene:
+    type: headline
+    text: Vague roles cause confusion
+- say: Every team member is an A I agent with a clear job, its own folder, and its own memory.
+  caption: Every team member is an AI agent with a clear job, its own folder, and its own memory.
+  highlight:
+  - Every team member
+  - clear job
+  scene:
+    type: compare
+    left_label: Original
+    left_text: Every team member is an AI agent with a clear job, its own folder, and its own memory.
+    right_label: Rewrite
+    right_text: Each AI agent has a dedicated folder and memory for its specific role.
+- say: The original uses a list of three features to describe a person. Use specific nouns instead.
+  caption: The original uses a list of three features to describe a person. Use specific nouns instead.
+  highlight:
+  - use specific nouns
+  scene:
+    type: list
+    title: The Problem
+    items:
+    - Wordy structure
+    - Vague agent description
+    style: bullet
+- say: Focus on the agent's function. This makes the setup process much clearer for new users.
+  caption: Focus on the agent's function. This makes the setup process much clearer for new users.
+  highlight: []
+  scene:
+    type: card
+    title: Improvement
+    rows:
+    - - Focus
+      - Function
+    - - Result
+      - Clarity
+- say: Replace generic descriptions with functional specifics.
+  caption: Replace generic descriptions with functional specifics.
+  highlight:
+  - functional specifics
+  scene:
+    type: quote
+    text: Replace generic descriptions with functional specifics.
+    highlight:
+    - functional specifics
+description:
+  what_was_fixed: The README description of AI agents was rewritten to focus on their functional components.
+  rule: Replace vague lists with specific, functional descriptions.
+  sources:
+  - 'agentvivekkumar/dontbemichael README (MIT): https://github.com/agentvivekkumar/dontbemichael'
+  source_link: https://github.com/agentvivekkumar/dontbemichael
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write README documentation
+  - improving software documentation
+  hashtags:
+  - '#TechnicalWriting'
+  - '#Documentation'
+series: Rewrite This
+record_id: repo:agentvivekkumar/dontbemichael
+auto: true
+instagram_hashtags_rotating: []
