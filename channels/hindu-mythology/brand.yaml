@@ -13,7 +13,6 @@ slots:
   morning: { ist: "08:30", utc: "03:00" }
   evening: { ist: "19:30", utc: "14:00" }
 max_seconds: 179
-instagram_cut_seconds: [75, 88]
 # One palette per deity or theme. The daily task picks by topic and never uses the
 # same palette on two videos in a row (see mythology/used.json).
 palettes:

@@ -21,8 +21,6 @@ QUEUE = ROOT / "queue" / "hindu-mythology.json"
 STAGE = ROOT / "stage-hm"
 SLUG = "hindu-mythology"
 EARLY = timedelta(minutes=10)   # a slot run that starts a few minutes early still posts
-IG_MAX_SECONDS = 92   # Instagram's API took reels up to 1:31 and refused every one from 1:51 up,
-                      # so a longer video goes to Instagram as its separate short cut (ig_video)
 
 
 def load():
@@ -258,19 +256,20 @@ def ig_post(video, cover, caption, fb_id=None):
         except Exception as ex:
             print("instagram account check failed:", str(ex)[:300])
     v = ig_ready(video)
-    # Instagram's upload refuses a file now and then and takes the same file a minute later,
-    # so the cover route gets several fresh tries. A reel never goes up without its cover:
-    # if every try fails, the next post run tries again.
-    for attempt in range(1, 5):
+    # Instagram's upload refuses files for hours at a time and then takes the same file
+    # (2:02 and 1:51 reels refused all evening on 6 Dec, both accepted at 03:25 IST).
+    # So each run makes two tries, a reel never goes up without its cover, and the
+    # retry runs every few hours keep trying until Instagram takes it.
+    for attempt in range(1, 3):
         try:
             mid = ig_reel_with_cover(v, cover, caption)
             print(f"instagram posted with cover on try {attempt}")
             return mid
         except Exception as ex:
             print(f"instagram try {attempt} refused: {str(ex)[:300]}")
-            if attempt < 4:
-                time.sleep(60 * attempt)
-    raise RuntimeError("Instagram refused 4 tries; the next post run tries again")
+            if attempt < 2:
+                time.sleep(60)
+    raise RuntimeError("Instagram refused 2 tries; the next retry run tries again")
 
 
 def retry(fn, *a):
@@ -297,12 +296,8 @@ def post():
                 e["facebook_error"] = str(ex)[:300]
                 print("facebook failed", e["id"], ex)
             save(q)
-        # Instagram gets the short cut when there is one. A full video over Instagram's limit
-        # with no cut yet waits for its cut; YouTube and Facebook never wait for Instagram.
+        # Instagram gets the short cut when there is one, otherwise the full video.
         ig_key = "ig_video" if e.get("ig_video") else "video"
-        if not e.get("instagram_id") and ig_key == "video" and e.get("seconds", 0) > IG_MAX_SECONDS:
-            print("instagram waiting for its short cut", e["id"])
-            continue
         if not e.get("instagram_id"):
             try:
                 e["instagram_id"] = ig_post(fetch(e, ig_key), fetch(e, "cover"), e["caption"], e.get("facebook_id"))

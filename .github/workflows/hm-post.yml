@@ -10,6 +10,12 @@ on:
     - cron: "47 4 * * *"
     - cron: "17 14 * * *"
     - cron: "47 15 * * *"
+    # Instagram retries through the night and morning; a run with nothing pending exits in seconds
+    - cron: "37 18 * * *"
+    - cron: "37 21 * * *"
+    - cron: "37 0 * * *"
+    - cron: "37 7 * * *"
+    - cron: "37 10 * * *"
   workflow_dispatch:
 
 permissions:
