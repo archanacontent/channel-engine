@@ -187,7 +187,7 @@
   "youtube_id": "wAjiCnXDu44",
   "youtube_cover": true,
   "facebook_id": "1951190426033701",
-  "instagram_error": "Instagram refused 4 tries; the next post run tries again",
+  "instagram_error": "Instagram refused 2 tries; the next retry run tries again",
   "facebook_cover": true
  },
  {
