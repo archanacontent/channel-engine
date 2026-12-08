@@ -205,8 +205,12 @@ def wait_for_container(c, token, size):
         code = st.get("status_code")
         if code == "FINISHED":
             got = (((st.get("video_status") or {}).get("uploading_phase") or {}).get("bytes_transferred"))
-            if got is not None and int(got) != size:
+            # Instagram reports 0 bytes on containers that finished after the 400. Archana chose
+            # (8 Dec 2026) to test-publish one; until she confirms it plays, only a manual run
+            # with HM_ALLOW_ZERO=1 publishes these.
+            if got is not None and int(got) != size and os.environ.get("HM_ALLOW_ZERO") != "1":
                 raise RuntimeError(f"container {c} finished with {got} of {size} bytes, not publishing")
+            print(f"container {c} finished, bytes reported {got} of {size}: publishing")
             return
         if code in ("ERROR", "EXPIRED"):
             raise RuntimeError(f"container {c}: {st}")
@@ -311,7 +315,10 @@ def retry(fn, *a):
 def post():
     from publish import facebook
     q, now = load(), datetime.now(timezone.utc)
+    only = os.environ.get("HM_ONLY", "").strip()   # a manual run can be limited to one video
     for e in sorted(q, key=lambda x: x["publish_at"]):
+        if only and e["id"] != only:
+            continue
         if datetime.fromisoformat(e["publish_at"].replace("Z", "+00:00")) > now + EARLY:
             continue
         if not e.get("facebook_id"):

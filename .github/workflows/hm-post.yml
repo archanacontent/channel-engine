@@ -17,6 +17,9 @@ on:
     - cron: "37 7 * * *"
     - cron: "37 10 * * *"
   workflow_dispatch:
+    inputs:
+      only: { description: "Queue id to post (empty = everything due)", required: false, default: "" }
+      allow_zero: { description: "Publish containers Instagram reports with 0 bytes (1 = yes)", required: false, default: "" }
 
 permissions:
   contents: write
@@ -42,6 +45,8 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID_HINDU_MYTHOLOGY }}
           IG_PAGE_ID: ${{ secrets.IG_PAGE_ID_HINDU_MYTHOLOGY }}
           IG_PAGE_TOKEN: ${{ secrets.IG_PAGE_TOKEN_HINDU_MYTHOLOGY }}
+          HM_ONLY: ${{ inputs.only }}
+          HM_ALLOW_ZERO: ${{ inputs.allow_zero }}
         run: |
           python -m publish.hm sweep
           python -m publish.hm post
