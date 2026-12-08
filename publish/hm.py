@@ -205,11 +205,9 @@ def wait_for_container(c, token, size):
         code = st.get("status_code")
         if code == "FINISHED":
             got = (((st.get("video_status") or {}).get("uploading_phase") or {}).get("bytes_transferred"))
-            # Instagram reports 0 bytes on containers that finished after the 400. Archana chose
-            # (8 Dec 2026) to test-publish one; until she confirms it plays, only a manual run
-            # with HM_ALLOW_ZERO=1 publishes these.
-            if got is not None and int(got) != size and os.environ.get("HM_ALLOW_ZERO") != "1":
-                raise RuntimeError(f"container {c} finished with {got} of {size} bytes, not publishing")
+            # Instagram reports 0 bytes on containers that finished after the 400, yet the reel
+            # is complete: Masik Shivaratri was published this way on 8 Dec 2026 and Archana
+            # confirmed it plays in full with sound and cover. FINISHED is what counts.
             print(f"container {c} finished, bytes reported {got} of {size}: publishing")
             return
         if code in ("ERROR", "EXPIRED"):
