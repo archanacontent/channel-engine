@@ -175,9 +175,18 @@ def ig_reel_with_cover(video, cover, caption):
               "cover_url": cover_url, "access_token": token}
     c = call("POST", f"{ig}/media", params)["id"]
     data = Path(video).read_bytes()
-    call("POST", f"ig-api-upload/{V}/{c}", data=data, base="https://rupload.facebook.com",
-         headers={"Authorization": f"OAuth {token}", "offset": "0", "file_size": str(len(data))})
-    wait_ready(c, token)
+    try:
+        call("POST", f"ig-api-upload/{V}/{c}", data=data, base="https://rupload.facebook.com",
+             headers={"Authorization": f"OAuth {token}", "offset": "0", "file_size": str(len(data))})
+    except RuntimeError as ex:
+        # Since Oct 2026 rupload often answers 400 ProcessingFailedError for reels over about
+        # 30 to 40 seconds even though it kept the file, and the container still reaches
+        # FINISHED. So the container decides, not the 400 (seen by other projects, e.g.
+        # waleedse/zaviya.pk#90). It's only published once every byte has arrived.
+        if "ProcessingFailedError" not in str(ex):
+            raise
+        print("upload answered ProcessingFailedError, checking whether Instagram kept the file:", c)
+    wait_for_container(c, token, len(data))
     mid = call("POST", f"{ig}/media_publish", {"creation_id": c, "access_token": token})["id"]
     if photo:
         try:
@@ -185,6 +194,24 @@ def ig_reel_with_cover(video, cover, caption):
         except RuntimeError:
             pass
     return mid
+
+
+def wait_for_container(c, token, size):
+    """Waits up to 10 minutes for the container to finish. Publishing is allowed only when
+    Instagram reports FINISHED and has received the whole file."""
+    from publish.instagram import call
+    for _ in range(40):
+        st = call("GET", c, {"fields": "status_code,status,video_status", "access_token": token})
+        code = st.get("status_code")
+        if code == "FINISHED":
+            got = (((st.get("video_status") or {}).get("uploading_phase") or {}).get("bytes_transferred"))
+            if got is not None and int(got) != size:
+                raise RuntimeError(f"container {c} finished with {got} of {size} bytes, not publishing")
+            return
+        if code in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"container {c}: {st}")
+        time.sleep(15)
+    raise RuntimeError(f"container {c} still processing after 10 minutes")
 
 
 def ig_from_url(video_url, caption):
