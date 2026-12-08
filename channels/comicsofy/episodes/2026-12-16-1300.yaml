@@ -1,0 +1,99 @@
+format: strip
+kind: image
+tone: cozy
+title: Shift Over
+premise: Mort takes a rare break from his reaper duties to spend a cozy afternoon moving Fern the houseplant into the perfect beam of sunlight.
+panels:
+- room: living_room
+  shot: medium
+  cast:
+  - who: Mort
+    mood: neutral
+    pos: left
+    size: medium
+  - who: Fern
+    mood: neutral
+    pos: right
+    size: small
+  lines:
+  - who: Mort
+    text: I am officially off shift.
+  - who: Fern
+    text: And you chose this window?
+  props:
+  - name: plant
+    spot: right
+- room: living_room
+  shot: close
+  cast:
+  - who: Mort
+    mood: happy
+    pos: center
+    size: medium
+    holding: mug
+  lines:
+  - who: Mort
+    text: My job is usually the end.
+  - who: Mort
+    text: Helping things grow is a nice change.
+  props: []
+- room: living_room
+  shot: wide
+  cast:
+  - who: Mort
+    mood: proud
+    pos: left
+    size: medium
+  - who: Fern
+    mood: happy
+    pos: right
+    size: small
+  lines:
+  - who: Mort
+    text: I rotated your pot toward the sun.
+  - who: Fern
+    text: I am photosynthesizing in luxury.
+  fx:
+  - sparkles
+  props:
+  - name: plant
+    spot: right
+- room: living_room
+  shot: extreme_close
+  cast:
+  - who: Mort
+    mood: happy
+    pos: left
+    size: medium
+    holding: mug
+  - who: Fern
+    mood: love
+    pos: right
+    size: small
+  lines:
+  - who: Fern
+    text: Will you stay awhile?
+  - who: Mort
+    text: Until the sun moves.
+  fx:
+  - hearts
+  props: []
+caption: 'Even temp reapers need a warm spot to recharge.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #cozyvibes #wholesome #houseplants #sliceoflife'
+description:
+  summary: Even temp reapers need a warm spot to recharge.
+series: Pim and Soot Comic
+record_id: strip:image:1796761443494878518:0
+auto: true
+instagram_hashtags_rotating: []

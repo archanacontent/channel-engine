@@ -1,0 +1,63 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Cluttered README prose slows down job seekers who just need basic contribution details.
+  caption: Cluttered README prose slows down job seekers who just need basic contribution details.
+  scene:
+    type: headline
+    kicker: README Rewrite
+    text: Cluttered README prose slows down users
+  highlight:
+  - Cluttered README prose
+- say: Here is the original README text from a repository tracking entry level software jobs for 2026 and 2027 graduates.
+  caption: Here is the original README text from a repository tracking entry level software jobs for 2026 and 2027 graduates.
+  scene:
+    type: stat
+    value: New Grad Jobs Repo
+    label: Project Info
+  highlight:
+  - original README text
+- say: Use this repo to share and keep track of entry-level software, tech, CS, PM, quant jobs for 2026 & 2027 new graduates.
+  caption: Use this repo to share and keep track of entry-level software, tech, CS, PM, quant jobs for 2026 & 2027 new graduates.
+  scene:
+    type: compare
+    left_label: Original
+    left_text: Use this repo to share and keep track of entry-level software, tech, CS, PM, quant jobs for 2026 & 2027 new graduates.
+    right_label: Rewrite
+    right_text: Track 2026 and 2027 entry-level tech roles for U.S., Canada, and remote applicants.
+  highlight:
+  - entry-level software
+- say: We trim redundant field names and turn vague role lists into a single direct action.
+  caption: We trim redundant field names and turn vague role lists into a single direct action.
+  scene:
+    type: list
+    title: Edits Made
+    items:
+    - Edits List
+  highlight:
+  - single direct action
+- say: Clear documentation states the goal in one concise sentence without unnecessary emojis.
+  caption: Clear documentation states the goal in one concise sentence without unnecessary emojis.
+  scene:
+    type: quote
+    text: Clear documentation states the goal in one concise sentence.
+    value: Rule
+  highlight:
+  - one concise sentence
+description:
+  what_was_fixed: Rewrote cluttered introductory prose in the New-Grad-2027 project README to make the target audience and location scope clear immediately.
+  rule: Lead with the exact purpose of the project in one direct sentence.
+  sources:
+  - 'vanshb03/New-Grad-2027 README (MIT): https://github.com/vanshb03/New-Grad-2027'
+  source_link: https://github.com/vanshb03/New-Grad-2027
+  license: MIT
+seo:
+  seeds:
+  - how to write a readme
+  - technical writing edit
+  - readme tutorial beginners
+  - open source documentation
+series: Rewrite This
+record_id: repo:vanshb03/New-Grad-2027
+auto: true
+instagram_hashtags_rotating: []

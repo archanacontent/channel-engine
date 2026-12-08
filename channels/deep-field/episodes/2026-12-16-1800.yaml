@@ -1,0 +1,68 @@
+skip: false
+skip_reason: ''
+title: How big is Uranus, really?
+beats:
+- say: Uranus is four times wider than Earth.
+  caption: Uranus is four times wider than Earth.
+  highlight:
+  - four times wider
+  scene:
+    type: headline
+    text: Uranus is 4x wider than Earth
+- say: While Earth has a diameter of 12,756 kilometers, Uranus measures 51,118 kilometers across.
+  caption: While Earth has a diameter of 12,756 kilometers, Uranus measures 51,118 kilometers across.
+  highlight:
+  - 12,756 kilometers
+  - 51,118 kilometers
+  scene:
+    type: sizes
+    a_label: Uranus
+    a_value: 51118.0
+    b_label: Earth
+    b_value: 12756.0
+    unit: km
+- say: This massive size is matched by its distance from the Sun. Uranus sits 2,867.0 million kilometers away.
+  caption: This massive size is matched by its distance from the Sun. Uranus sits 2,867.0 million kilometers away.
+  highlight:
+  - 2,867.0 million kilometers
+  scene:
+    type: headline
+    value: 2,867.0 million km
+    label: Uranus distance from Sun
+    kicker: Uranus distance from Sun
+    text: 2,867.0 million km
+- say: By comparison, Earth orbits much closer at 149.6 million kilometers from the Sun.
+  caption: By comparison, Earth orbits much closer at 149.6 million kilometers from the Sun.
+  highlight:
+  - 149.6 million kilometers
+  scene:
+    type: compare
+    left_label: Earth Distance
+    left_text: 149.6 million km
+    right_label: Uranus Distance
+    right_text: 2,867.0 million km
+- say: Figures from NASA's Planetary Fact Sheet.
+  caption: Figures from NASA's Planetary Fact Sheet.
+  highlight:
+  - NASA's Planetary Fact Sheet
+  scene:
+    type: quote
+    text: Figures from NASA's Planetary Fact Sheet.
+    highlight:
+    - NASA's Planetary Fact Sheet
+description:
+  explainer: Uranus is a massive planet with a diameter over four times that of Earth. It orbits the Sun at a distance of 2,867.0 million kilometers.
+  sources:
+  - 'NASA Planetary Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/'
+seo:
+  seeds:
+  - size of Uranus vs Earth
+  - Uranus diameter km
+  - distance of Uranus from sun
+  hashtags:
+  - '#Space'
+  - '#Uranus'
+series: Scale It
+record_id: scale:URANUS:EARTH
+auto: true
+instagram_hashtags_rotating: []

@@ -1,0 +1,66 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Vague claims like every AI model on every hardware obscure what your software actually does.
+  caption: Vague claims like every AI model on every hardware obscure what your software actually does.
+  scene:
+    type: headline
+    kicker: README FIX
+    text: Vague claims obscure actual features
+  highlight:
+  - Vague claims
+  - obscure
+- say: 'The original text states: Tessera is an incredibly fast engine that runs every kind of AI model on every kind of hardware.'
+  caption: 'The original text states: "Tessera is an incredibly fast engine that runs every kind of AI model on every kind of hardware."'
+  scene:
+    type: compare
+    left_label: ORIGINAL
+    left_text: Tessera is an incredibly fast engine that runs every kind of AI model on every kind of hardware.
+    right_label: REWRITE
+    right_text: Tessera is a Rust engine that runs and optimizes AI models.
+  highlight:
+  - incredibly fast engine
+  - every kind of hardware
+- say: Drop buzzwords like incredibly fast and vague generalizations like every kind of hardware.
+  caption: Drop buzzwords like incredibly fast and vague generalizations like every kind of hardware.
+  scene:
+    type: list
+    title: Why it fails
+    items:
+    - Weak points in original prose
+  highlight:
+  - buzzwords
+  - vague generalizations
+- say: State concrete details from the codebase, such as being a Rust engine.
+  caption: State concrete details from the codebase, such as being a Rust engine.
+  scene:
+    type: stat
+    value: 100% Rust codebase
+    label: Concrete Details
+  highlight:
+  - concrete details
+  - Rust engine
+- say: Specific technical details build credibility faster than hype.
+  caption: Specific technical details build credibility faster than hype.
+  scene:
+    type: quote
+    text: Specific technical details build credibility faster than hype.
+  highlight:
+  - credibility faster than hype
+description:
+  what_was_fixed: We edited the opening line of the Tessera README to remove hype and state exact technology details.
+  rule: Replace broad claims with concrete technical facts to build trust immediately.
+  sources:
+  - 'kindlingai/tessera README (MIT): https://github.com/kindlingai/tessera'
+  source_link: https://github.com/kindlingai/tessera
+  license: MIT
+seo:
+  seeds:
+  - technical writing tutorial
+  - how to write a readme
+  - tessera readme edit
+  - developer documentation tips
+series: Rewrite This
+record_id: repo:kindlingai/tessera
+auto: true
+instagram_hashtags_rotating: []

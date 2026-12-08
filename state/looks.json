@@ -172,5 +172,11 @@
   "palette": "cream_on_green",
   "motion": "ribbon",
   "hook": "stat_punch"
+ },
+ {
+  "stem": "2026-12-16-0700",
+  "palette": "saffron_on_charcoal",
+  "motion": "tiles",
+  "hook": "challenge"
  }
 ]

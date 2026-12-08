@@ -1,0 +1,65 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Vague README introductions force developers to wade through noise before finding core details.
+  caption: Vague README introductions force developers to wade through noise before finding core details.
+  scene:
+    type: headline
+    kicker: README Rewrite
+    text: Clear product introductions save reader time.
+  highlight:
+  - Vague README introductions
+- say: The original sentence crams five file formats and extra buzzwords into a single opening thought.
+  caption: The original sentence crams five file formats and extra buzzwords into a single opening thought.
+  scene:
+    type: compare
+    left_label: Original
+    left_text: ByeTunes is a native iOS app that lets you inject music (MP3, M4A, FLAC, WAV, Opus) directly into your device's media library, without needing a computer connection for every sync.
+    right_label: Clearer
+    right_text: ByeTunes is an iOS app that syncs audio directly to your device library without a computer.
+  highlight:
+  - five file formats
+- say: First, state the main value proposition clearly. Next, move secondary details like M P three or FLAC support into a separate list.
+  caption: First, state the main value proposition clearly. Next, move secondary details like MP3 or FLAC support into a separate list.
+  scene:
+    type: flow
+    steps:
+    - title: Lead with action
+      note: Explain core function
+    - title: Isolate specs
+      note: Move formats to list
+  highlight:
+  - main value proposition
+- say: This edit reduces cognitive load and helps new users understand the project instantly.
+  caption: This edit reduces cognitive load and helps new users understand the project instantly.
+  scene:
+    type: stat
+    value: Higher readability
+    label: Editing Impact
+  highlight:
+  - cognitive load
+- say: Lead with the primary function of your tool before adding feature lists.
+  caption: Lead with the primary function of your tool before adding feature lists.
+  scene:
+    type: quote
+    text: Lead with the primary function of your tool before adding feature lists.
+    title: Documentation Rule
+  highlight:
+  - primary function
+description:
+  what_was_fixed: Rewrote the ByeTunes README intro sentence to remove inline file extension clutter.
+  rule: Lead with the core function of your software before listing supported formats or secondary technical specs.
+  sources:
+  - 'EduAlexxis/ByeTunes README (MIT): https://github.com/EduAlexxis/ByeTunes'
+  source_link: https://github.com/EduAlexxis/ByeTunes
+  license: MIT
+seo:
+  seeds:
+  - how to write a good README
+  - technical writing README example
+  - ByeTunes iOS documentation
+  - software docs intro rewrite
+series: Rewrite This
+record_id: repo:EduAlexxis/ByeTunes
+auto: true
+instagram_hashtags_rotating: []

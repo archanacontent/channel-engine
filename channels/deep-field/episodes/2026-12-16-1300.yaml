@@ -1,0 +1,69 @@
+skip: false
+skip_reason: ''
+title: 'Perseverance: what just happened'
+beats:
+- say: Perseverance captured a mosaic of the layered slopes in Singing Canyon.
+  caption: Perseverance captured a mosaic of the layered slopes in Singing Canyon.
+  highlight:
+  - layered slopes
+  - Singing Canyon
+  scene:
+    type: headline
+    text: Perseverance views Singing Canyon
+- say: Light toned rocky outcrops and boulders trace across broad rising hillsides.
+  caption: Light toned rocky outcrops and boulders trace across broad rising hillsides.
+  highlight:
+  - rocky outcrops
+  - rising hillsides
+  scene:
+    type: image
+    credit: NASA/JPL-Caltech/ASU/MSSS/L. Mehall
+- say: This terrain predates the impact that formed Jezero Crater billions of years ago.
+  caption: This terrain predates the impact that formed Jezero Crater billions of years ago.
+  highlight:
+  - predates the impact
+  - Jezero Crater
+  scene:
+    type: headline
+    value: Billions of years
+    label: Age of terrain relative to Jezero Crater
+    kicker: Age of terrain relative to Jezero Crater
+    text: Billions of years
+- say: Examining these exposed layers helps scientists investigate early Martian crustal formation and past alteration by water.
+  caption: Examining these exposed layers helps scientists investigate early Martian crustal formation and past alteration by water.
+  highlight:
+  - crustal formation
+  - alteration by water
+  scene:
+    type: list
+    title: Science goals
+    items:
+    - Crustal formation
+    - Large impact events
+    - Past water alteration
+    style: bullet
+- say: Singing Canyon is one of the upcoming science stops for the rover.
+  caption: Singing Canyon is one of the upcoming science stops for the rover.
+  highlight:
+  - upcoming science stops
+  scene:
+    type: cta
+    line: Source in the description.
+    subline: Space Science
+description:
+  explainer: NASA's Perseverance rover captured a new mosaic of the layered slopes in Singing Canyon. This highland terrain offers a look at Martian crustal formation and ancient water history.
+  sources:
+  - 'NASA: https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/'
+seo:
+  seeds:
+  - Perseverance Mars rover Singing Canyon
+  - NASA Mars images
+  - Jezero Crater geology
+  - Mars exploration updates
+  hashtags:
+  - '#Mars'
+  - '#NASA'
+series: Mission Log
+record_id: nasanews:https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/
+auto: true
+instagram_hashtags_rotating: []

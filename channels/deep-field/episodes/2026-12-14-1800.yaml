@@ -1,0 +1,73 @@
+skip: false
+skip_reason: ''
+title: How big is Saturn, really?
+beats:
+- say: Saturn is fifty point seven three times wider than Pluto.
+  caption: Saturn is 50.73 times wider than Pluto.
+  highlight:
+  - 50.73 times wider
+  scene:
+    type: headline
+    text: Saturn vs Pluto
+- say: Saturn has a diameter of one hundred twenty thousand, five hundred thirty six kilometers.
+  caption: 'Saturn diameter: 120,536 km'
+  highlight:
+  - 120,536 km
+  scene:
+    type: stat
+    value: 120,536
+    label: Saturn diameter (km)
+- say: Pluto is much smaller with a diameter of only two thousand, three hundred seventy six kilometers.
+  caption: 'Pluto diameter: 2,376 km'
+  highlight:
+  - 2,376 km
+  scene:
+    type: stat
+    value: 2,376
+    label: Pluto diameter (km)
+- say: Saturn sits one thousand, four hundred thirty two million kilometers from the Sun.
+  caption: 'Saturn distance from Sun: 1,432.0 million km'
+  highlight:
+  - 1,432.0 million km
+  scene:
+    type: card
+    title: Saturn Distance
+    rows:
+    - - From Sun
+      - 1,432.0 million km
+- say: Pluto orbits much further out at five thousand, nine hundred six point four million kilometers.
+  caption: 'Pluto distance from Sun: 5,906.4 million km'
+  highlight:
+  - 5,906.4 million km
+  scene:
+    type: sizes
+    a_label: Saturn
+    a_value: 120536.0
+    b_label: Pluto
+    b_value: 2376.0
+    unit: km
+- say: Figures from NASA's Planetary Fact Sheet.
+  caption: Figures from NASA's Planetary Fact Sheet.
+  highlight:
+  - NASA's Planetary Fact Sheet
+  scene:
+    type: cta
+    line: Space Science
+    subline: Figures from NASA's Planetary Fact Sheet
+description:
+  explainer: Saturn is much larger than Pluto. This video compares the diameters and distances from the Sun for both bodies.
+  sources:
+  - 'NASA Planetary Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/'
+seo:
+  seeds:
+  - Saturn vs Pluto size comparison
+  - How big is Saturn
+  - Saturn diameter km
+  - Pluto distance from sun
+  hashtags:
+  - '#Space'
+  - '#Saturn'
+series: Scale It
+record_id: scale:SATURN:PLUTO
+auto: true
+instagram_hashtags_rotating: []

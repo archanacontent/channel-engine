@@ -1,0 +1,103 @@
+format: strip
+kind: reel
+tone: dark
+title: Debt Free
+premise: 'Nana June outlines her financial strategy to Mort: taking out massive 30-year loans at 84 years old because the bank''s risk assessment is their own problem.'
+panels:
+- room: kitchen
+  shot: medium
+  cast:
+  - who: Nana June
+    mood: happy
+    pos: left
+    size: medium
+    holding: mug
+  - who: Mort
+    mood: tired
+    pos: right
+    size: medium
+    holding: clipboard
+  lines:
+  - who: Mort
+    text: June, your 30-year mortgage was approved yesterday.
+  - who: Nana June
+    text: Isn't modern banking wonderful?
+  focus: Nana June celebrating her approval
+  props: []
+- room: kitchen
+  shot: close
+  cast:
+  - who: Mort
+    mood: deadpan
+    pos: right
+    size: medium
+    holding: clipboard
+  - who: Nana June
+    mood: smug
+    pos: left
+    size: medium
+  lines:
+  - who: Mort
+    text: You are 84 years old.
+  - who: Nana June
+    text: That is the bank's mathematical gamble, dear.
+  focus: Mort pointing out the obvious paradox
+  props: []
+- room: city_street
+  shot: wide
+  cast:
+  - who: Nana June
+    mood: happy
+    pos: left
+    size: medium
+    holding: envelope
+  - who: Lottie
+    mood: happy
+    pos: center
+    size: small
+    holding: balloon
+  - who: Mort
+    mood: deadpan
+    pos: right
+    size: medium
+  lines:
+  - who: Nana June
+    text: I bought Lottie a jet ski on installment payments.
+  - who: Lottie
+    text: I can't reach the pedals!
+  focus: Nana June giving away expensive gifts on debt
+  props: []
+- room: plain_cool
+  shot: extreme_close
+  cast:
+  - who: Nana June
+    mood: happy
+    pos: center
+    size: medium
+    holding: mug
+  lines:
+  - who: Nana June
+    text: What are they gonna do? Follow me?
+  fx:
+  - sparkles
+  sfx: SIP
+  props: []
+caption: 'The ultimate loophole is just outliving your creditors.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #darkhumor #adulting #finance #nanajune'
+description:
+  summary: The ultimate loophole is just outliving your creditors.
+series: Pim and Soot Reel
+record_id: strip:reel:1796761643483286895:0
+auto: true
+instagram_hashtags_rotating: []

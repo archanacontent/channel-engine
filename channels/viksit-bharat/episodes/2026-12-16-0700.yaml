@@ -1,0 +1,94 @@
+skip: false
+skip_reason: ''
+title: Residential rooftop solar is slow to scale. The record says otherwise.
+beats:
+- say: India relies only on large solar farms. Myth.
+  caption: India relies only on large solar farms. Myth.
+  highlight:
+  - large solar farms
+  scene:
+    type: headline
+    kicker: Myth
+    text: India relies only on large solar farms
+- say: Residential rooftop solar capacity crossed 20 gigawatts in November 2026. Ministry of New and Renewable Energy data shows this milestone.
+  caption: Residential rooftop solar capacity crossed 20 GW in November 2026. Ministry of New and Renewable Energy data shows this milestone.
+  highlight:
+  - crossed 20 GW
+  - November 2026
+  scene:
+    type: stat
+    value: 20.58 GW
+    label: Residential rooftop solar capacity
+    source: MNRE
+- say: This capacity covers 70 lakh, 23 thousand, 560 households. Maharashtra, Uttar Pradesh, and Andhra Pradesh led new installations in November.
+  caption: This capacity covers 7,023,560 households. Maharashtra, Uttar Pradesh, and Andhra Pradesh led new installations in November.
+  highlight:
+  - 7,023,560 households
+  - led new installations
+  scene:
+    type: card
+    title: November 2026 Leaders
+    rows:
+    - - Maharashtra
+      - 214.74 MW
+    - - Uttar Pradesh
+      - 184.71 MW
+    - - Andhra Pradesh
+      - 182.49 MW
+- say: The total subsidy disbursed so far is 38 thousand, 845 crore, 35 lakh rupees.
+  caption: The total subsidy disbursed so far is ₹38,845.35 crore.
+  highlight:
+  - ₹38,845.35 crore
+  scene:
+    type: list
+    title: Cumulative Progress
+    items:
+    - 87.28 lakh applications
+    - 60.89 lakh installations
+    - 20,960 MW capacity
+    style: bullet
+- say: Will your rooftop join the clean energy transition? Follow for tomorrow's figure.
+  caption: Will your rooftop join the clean energy transition? Follow for tomorrow's figure.
+  highlight:
+  - clean energy transition
+  scene:
+    type: cta
+    line: Will your rooftop join the clean energy transition?
+    subline: Follow for tomorrow's figure.
+description:
+  summary: India's residential rooftop solar capacity has surpassed 20 GW.
+  details: 'As of November 2026, residential rooftop solar under the PM Surya Ghar: Muft Bijli Yojana reached 20.58 GW. This capacity covers over 70 lakh households across the country. Maharashtra, Uttar Pradesh, and Andhra Pradesh were the top performing states in November 2026. The Ministry of New and Renewable Energy is working with banks to accelerate loan sanctions.'
+  key_figures: 'Total Capacity: 20.58 GW
+
+    Households Covered: 7,023,560
+
+    Total Subsidy: ₹38,845.35 crore
+
+    November Installations: 1,388 MW'
+  sources:
+  - 'BusinessLine, 8 Dec 2026: https://www.thehindubusinessline.com/economy/residential-rooftop-solar-capacity-crosses-20-gw-led-by-ap-up-maharashtra/article71790814.ece'
+  released: 8 Dec 2026
+  source_link: https://www.thehindubusinessline.com/economy/residential-rooftop-solar-capacity-crosses-20-gw-led-by-ap-up-maharashtra/article71790814.ece
+seo:
+  seeds:
+  - PM Surya Ghar Muft Bijli Yojana
+  - residential rooftop solar India
+  - MNRE solar capacity
+  - rooftop solar subsidy India
+  hashtags:
+  - '#SolarEnergy'
+  - '#RenewableEnergy'
+  - '#ViksitBharat'
+  - '#GreenIndia'
+series: Myth vs Record
+record_id: vbnews:https://www.thehindubusinessline.com/economy/residential-rooftop-solar-capacity-crosses-20-gw-led-by-ap-up-maharashtra/article71790814.ece
+auto: true
+instagram_hashtags_rotating: []
+released: 8 Dec 2026
+posted: '2026-12-08'
+sector: Jobs and the Economy
+source_label: BusinessLine, 8 Dec 2026
+look:
+  palette: saffron_on_charcoal
+  motion: tiles
+  hook: challenge

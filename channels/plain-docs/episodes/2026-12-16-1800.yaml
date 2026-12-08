@@ -1,0 +1,66 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Unclear permission documentation forces developers to guess how a system handles access control.
+  caption: Unclear permission documentation forces developers to guess how a system handles access control.
+  scene:
+    type: headline
+    kicker: README REWRITE
+    text: Clear permission docs prevent configuration errors
+  highlight:
+  - Unclear permission documentation
+- say: Long parenthetical clauses inside setup instructions hide the default security settings.
+  caption: Long parenthetical clauses inside setup instructions hide the default security settings.
+  scene:
+    type: stat
+    unit: ''
+    value: 3 Modes Available
+    label: Access Modes
+  highlight:
+  - default security settings
+- say: '"Connected agents start in Supervised mode unless you pick Auto or Full access, and see only what you granted them (everything else looks as if it does not exist)."'
+  caption: '"Connected agents start in Supervised mode unless you pick Auto or Full access, and see only what you granted them (everything else looks as if it does not exist)."'
+  scene:
+    type: compare
+    left_label: Original
+    left_text: Connected agents start in Supervised mode unless you pick Auto or Full access, and see only what you granted them (everything else looks as if it does not exist).
+    right_label: Clearer
+    right_text: By default, connected agents start in Supervised mode and only access granted resources.
+  highlight:
+  - Supervised mode
+- say: Cut inline exceptions. Stating the baseline rule first helps users understand permission scope faster.
+  caption: Cut inline exceptions. Stating the baseline rule first helps users understand permission scope faster.
+  scene:
+    type: flow
+    steps:
+    - title: State Default
+      note: Supervised mode
+    - title: List Overrides
+      note: Auto or Full access
+  highlight:
+  - baseline rule first
+- say: State default security behavior clearly before introducing optional access overrides.
+  caption: State default security behavior clearly before introducing optional access overrides.
+  scene:
+    type: quote
+    text: State default security behavior clearly before introducing optional access overrides.
+    unit: ''
+  highlight:
+  - State default security behavior
+description:
+  what_was_fixed: Rewrote a wordy sentence in the Opensteer README explaining agent access modes and permissions.
+  rule: State default behavior clearly before introducing optional overrides.
+  sources:
+  - 'steerlabs/opensteer README (MIT): https://github.com/steerlabs/opensteer'
+  source_link: https://github.com/steerlabs/opensteer
+  license: MIT
+seo:
+  seeds:
+  - how to write clear documentation
+  - README writing tips
+  - technical writing permissions
+  - Opensteer README edit
+series: Rewrite This
+record_id: repo:steerlabs/opensteer
+auto: true
+instagram_hashtags_rotating: []

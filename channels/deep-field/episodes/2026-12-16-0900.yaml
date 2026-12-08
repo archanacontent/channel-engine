@@ -1,0 +1,67 @@
+skip: false
+skip_reason: ''
+title: 'What you''re looking at: Jupiter''s north pole cyclone'
+beats:
+- say: This grainy view shows a cyclone at Jupiter's north pole.
+  caption: This grainy view shows a cyclone at Jupiter's north pole.
+  highlight:
+  - cyclone at Jupiter's north pole
+  scene:
+    type: image
+    credit: NASA/JPL
+- say: The JunoCam imager captured this from ten thousand eight hundred eighty miles above the planet.
+  caption: The JunoCam imager captured this from 10,880 miles above the planet.
+  highlight: []
+  scene:
+    type: stat
+    value: 10,880
+    label: miles altitude
+    source: NASA
+- say: Horizontal lines and graininess are not weather patterns. They are radiation damage on the camera.
+  caption: Horizontal lines and graininess are not weather patterns. They are radiation damage on the camera.
+  highlight:
+  - radiation damage on the camera
+  scene:
+    type: compare
+    left_label: Visuals
+    left_text: Lines and grain
+    right_label: Cause
+    right_text: Radiation damage
+- say: The Juno team uses annealing to address this damage and restore image quality.
+  caption: The Juno team uses annealing to address this damage and restore image quality.
+  highlight:
+  - uses annealing to address this damage
+  scene:
+    type: flow
+    steps:
+    - title: Radiation
+      note: Damages camera
+    - title: Annealing
+      note: Restores quality
+- say: Image credit in the description.
+  caption: Image credit in the description.
+  highlight: []
+  scene:
+    type: cta
+    line: Subscribe for more space science.
+    subline: Daily real images explained.
+description:
+  explainer: This image shows a circumpolar cyclone on Jupiter's north pole. The graininess in the photo is actually radiation damage to the JunoCam imager.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/PIA26642'
+  credit: NASA
+seo:
+  seeds:
+  - Jupiter north pole cyclone
+  - NASA Juno mission images
+  - Jupiter radiation damage camera
+  hashtags:
+  - '#Jupiter'
+  - '#NASA'
+series: Look Closer
+record_id: nasa:PIA26642
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2026-12-16-0900.jpg
+  credit: NASA
