@@ -1,0 +1,69 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Vague intro sentences confuse readers before they even start installing your software.
+  caption: Vague intro sentences confuse readers before they even start installing your software.
+  scene:
+    type: headline
+    kicker: README Rewrite
+    text: State purpose clearly from the start
+  highlight:
+  - Vague intro sentences
+  - confuse readers
+- say: 'This README opens with: Chasing 100 percent in a map the size of a whole state is where most playthroughs quietly die.'
+  caption: 'This README opens with: Chasing 100% in a map the size of a whole state is where most playthroughs quietly die.'
+  scene:
+    type: compare
+    left_label: Original
+    left_text: Chasing 100% in a map the size of a whole state is where most playthroughs quietly die.
+    right_label: Rewrite
+    right_text: ViceCompass tracks collectibles and plans optimal route loops across Leonida.
+  highlight:
+  - Chasing 100%
+  - quietly die
+- say: The original line describes a problem using informal narrative fluff. Readers need a direct product definition right away, not a story about dying playthroughs.
+  caption: The original line describes a problem using informal narrative fluff. Readers need a direct product definition right away, not a story about dying playthroughs.
+  scene:
+    type: stat
+    value: Clean Definition
+    label: Editorial Changes
+  highlight:
+  - informal narrative fluff
+  - direct product definition
+- say: State the tool name and primary function in your opening sentence so users know exactly what it does.
+  caption: State the tool name and primary function in your opening sentence so users know exactly what it does.
+  scene:
+    type: flow
+    steps:
+    - title: Name tool
+      note: ViceCompass
+    - title: State action
+      note: Tracks and routes
+  highlight:
+  - tool name
+  - primary function
+- say: Lead with what your tool does before explaining why someone needs it.
+  caption: Lead with what your tool does before explaining why someone needs it.
+  scene:
+    type: quote
+    text: Lead with what your tool does before explaining why someone needs it.
+    title: Rule
+  highlight:
+  - what your tool does
+description:
+  what_was_fixed: Replaced narrative intro text in the ViceCompass README with a direct definition of the tool.
+  rule: Lead with what your tool does before explaining why someone needs it.
+  sources:
+  - 'lironcoomo1979/vicecompass README (MIT): https://github.com/lironcoomo1979/vicecompass'
+  source_link: https://github.com/lironcoomo1979/vicecompass
+  license: MIT
+seo:
+  seeds:
+  - technical writing readme rewrite
+  - how to write documentation
+  - open source readme best practices
+  - technical writing beginners
+series: Rewrite This
+record_id: repo:lironcoomo1979/vicecompass
+auto: true
+instagram_hashtags_rotating: []

@@ -1,0 +1,94 @@
+format: strip
+kind: image
+tone: cozy
+title: Sunbeam Economics
+premise: On a warm afternoon, Mira tries to teach Gus the city pigeon how to optimize his daily grind, but Gus reveals his loafing routine already beats her life goals.
+panels:
+- room: rooftop_night
+  shot: wide
+  cast:
+  - who: Mira
+    mood: proud
+    pos: left
+    size: medium
+    holding: clipboard
+  - who: Gus
+    mood: deadpan
+    pos: right
+    size: small
+    holding: bread
+  lines:
+  - who: Mira
+    text: Gus, with a 5am routine you could scale this roof.
+  - who: Gus
+    text: I already own the warm tile, kid.
+  focus: Mira pitches her productivity plan to Gus on the rooftop terrace.
+  props: []
+- room: plain_warm
+  shot: medium
+  cast:
+  - who: Mira
+    mood: smug
+    pos: left
+    size: medium
+    holding: clipboard
+  - who: Gus
+    mood: scheming
+    pos: right
+    size: small
+  lines:
+  - who: Mira
+    text: Think passive crumbs. Maximum output. Zero downtime!
+  - who: Gus
+    text: Downtime is my core product.
+  focus: Gus calmly defends resting in the sun.
+  props: []
+- room: rooftop_night
+  shot: close
+  cast:
+  - who: Mira
+    mood: shocked
+    pos: center
+    size: medium
+    holding: clipboard
+  lines:
+  - who: Mira
+    text: Wait. You do zero work and eat fresh carbs daily?
+  focus: Mira realizes Gus's lifestyle has no flaws.
+  fx:
+  - speed_lines
+  props: []
+- room: plain_warm
+  shot: extreme_close
+  cast:
+  - who: Gus
+    mood: happy
+    pos: center
+    size: medium
+    holding: bread
+  lines:
+  - who: Gus
+    text: I am fully retired in the sunbeam, boss.
+  focus: Gus basks contentedly with his crust.
+  fx:
+  - sparkles
+  props: []
+caption: 'Work smart, nap harder.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #hustleculture #cozyvibes #webcomics #pigeonlife'
+description:
+  summary: Work smart, nap harder.
+series: Pim and Soot Comic
+record_id: strip:image:1796858827876337176:0
+auto: true
+instagram_hashtags_rotating: []

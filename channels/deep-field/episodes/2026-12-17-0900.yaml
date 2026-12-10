@@ -1,0 +1,66 @@
+skip: false
+title: 'What you''re looking at: Psyche''s View of Jupiter'
+beats:
+- say: NASA's Psyche spacecraft pointed its primary camera directly at Jupiter from deep space.
+  caption: NASA's Psyche spacecraft pointed its primary camera directly at Jupiter from deep space.
+  scene:
+    type: headline
+    kicker: Deep Space Calibration
+    text: Psyche's View of Jupiter
+  highlight:
+  - primary camera
+  - Jupiter from deep space
+- say: In January twenty twenty-five, the imager captured this five second exposure during a routine calibration test.
+  caption: In January 2025, the imager captured this five-second exposure during a routine calibration test.
+  scene:
+    type: image
+    credit: NASA/JPL-Caltech/ASU
+  highlight:
+  - five-second exposure
+  - routine calibration test
+- say: Overexposing bright Jupiter revealed the background stars of the Taurus constellation along with four faint Galilean moons.
+  caption: Over-exposing bright Jupiter revealed the background stars of the Taurus constellation along with four faint Galilean moons.
+  scene:
+    type: stat
+    value: Jupiter System
+    label: Captured Targets
+  highlight:
+  - Taurus constellation
+  - four faint Galilean moons
+- say: Scientists used these images to test camera sensitivity to sunlight reflected off solar system objects, preparing for asteroid Psyche.
+  caption: Scientists used these images to test camera sensitivity to sunlight reflected off solar system objects, preparing for asteroid Psyche.
+  scene:
+    type: headline
+    value: Imager-A Primary Camera
+    kicker: ''
+    text: Imager-A Primary Camera
+  highlight:
+  - sunlight reflected
+  - asteroid Psyche
+- say: The test also evaluated minor wiggles in the spacecraft pointing system. Image credit in the description.
+  caption: The test also evaluated minor wiggles in the spacecraft pointing system. Image credit in the description.
+  scene:
+    type: cta
+    line: Space Science
+    subline: Discover space through real images
+  highlight:
+  - pointing system
+  - Image credit in the description
+description:
+  explainer: NASA's Psyche spacecraft captured this image of Jupiter and its Galilean moons during a camera calibration test in January 2025. Over-exposing the planet allowed scientists to view faint background stars in the Taurus constellation while checking how the spacecraft's imagers respond to reflected sunlight.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/PIA26563'
+  credit: NASA
+seo:
+  seeds:
+  - NASA Psyche Jupiter image
+  - Psyche spacecraft calibration test
+  - Jupiter moons background stars image
+  - NASA JPL Psyche imager PIA26563
+series: Look Closer
+record_id: nasa:PIA26563
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2026-12-17-0900.jpg
+  credit: NASA

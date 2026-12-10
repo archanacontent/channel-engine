@@ -1,0 +1,69 @@
+skip: false
+title: 'Exploited now: WhatsApp CVE-2026-23871'
+beats:
+- say: Attackers can expose your I P address through a crafted WhatsApp ad reply message.
+  caption: Attackers can expose your IP address through a crafted WhatsApp ad-reply message.
+  scene:
+    type: headline
+    kicker: Zero-Click Info Leak
+    text: WhatsApp ad-reply flaw leaks target IP addresses
+  highlight:
+  - expose your IP address
+- say: Incomplete validation lets an attacker send media from an external URL that leaks device data when rendered.
+  caption: Incomplete validation lets an attacker send media from an external URL that leaks device data when rendered.
+  scene:
+    type: flow
+    steps:
+    - title: Crafted Ad-Reply
+      note: Attacker sends link
+    - title: Message Rendered
+      note: Loads external URL
+    - title: IP Exposed
+      note: Device data revealed
+  highlight:
+  - Incomplete validation
+  - leaks device data
+- say: C I S A added C V E 2026, 2 3 8 7 1 to the Known Exploited catalog today.
+  caption: CISA added CVE-2026-23871 to the Known Exploited catalog today.
+  scene:
+    type: stat
+    unit: ''
+    value: CVE-2026-23871 Added Today
+    label: CISA KEV Entry
+  highlight:
+  - CVE-2026-23871
+- say: Apply vendor mitigations according to B O D 26, 0 4, or discontinue use if unavailable.
+  caption: Apply vendor mitigations according to BOD 26-04, or discontinue use if unavailable.
+  scene:
+    type: list
+    title: Remediation Steps
+    unit: ''
+    items:
+    - Apply mitigations or discontinue product
+  highlight:
+  - Apply vendor mitigations
+  - discontinue use
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  scene:
+    type: cta
+    line: Update WhatsApp Immediately
+    subline: Sources in description
+  highlight:
+  - description
+description:
+  summary: CISA has added CVE-2026-23871 to its Known Exploited Vulnerabilities catalog following active exploitation against WhatsApp. Improper input validation allows an attacker to expose a target device's IP address when rendering crafted ad-reply media.
+  affected: WhatsApp for Android and WhatsApp Business for Android versions prior to 2.26.17.4.
+  action: Apply mitigations per vendor instructions under CISA BOD 26-04 guidelines by December 23, 2026, or discontinue use of the application.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-23871'
+seo:
+  seeds:
+  - WhatsApp CVE-2026-23871 vulnerability
+  - WhatsApp IP address leak exploit
+  - CISA KEV WhatsApp update
+series: Exploited Today
+record_id: kev:CVE-2026-23871
+auto: true
+instagram_hashtags_rotating: []

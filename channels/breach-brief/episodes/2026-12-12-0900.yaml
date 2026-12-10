@@ -1,0 +1,66 @@
+skip: false
+title: 'Exploited now: Cisco Secure Email Gateway CVE-2026-131530'
+beats:
+- say: Attackers are actively exploiting a critical flaw in Cisco Secure Email Gateway.
+  caption: Attackers are actively exploiting a critical flaw in Cisco Secure Email Gateway.
+  scene:
+    type: headline
+    kicker: CISA KEV ALERT
+    text: Critical flaw under active attack in Cisco Secure Email Gateway
+  highlight:
+  - actively exploiting
+  - Cisco Secure Email Gateway
+- say: The flaw is tracked as C V E 2026, 1 3 1 5 3 0.
+  caption: The flaw is tracked as CVE-2026-131530.
+  scene:
+    type: stat
+    unit: ''
+    value: CVE-2026-131530 Details
+    label: Vulnerability Details
+  highlight:
+  - CVE-2026-131530
+- say: Unauthenticated attackers send crafted emails with arbitrary code hidden inside S M T P headers.
+  caption: Unauthenticated attackers send crafted emails with arbitrary code hidden inside SMTP headers.
+  scene:
+    type: compare
+    left_label: Attack Vector
+    left_text: Crafted SMTP headers sent remotely
+    right_label: Impact
+    right_text: Root command execution on the system
+  highlight:
+  - crafted emails
+  - SMTP headers
+- say: The anti-spam engine parses the message, granting the attacker root command execution.
+  caption: The anti-spam engine parses the message, granting the attacker root command execution.
+  scene:
+    type: stat
+    value: CISA KEV Status
+    label: CISA KEV Details
+  highlight:
+  - anti-spam engine
+  - root command execution
+- say: Apply vendor mitigations immediately, follow C I S A guidance, or discontinue product use. Sources are in the description.
+  caption: Apply vendor mitigations immediately, follow CISA guidance, or discontinue product use. Sources are in the description.
+  scene:
+    type: cta
+    line: Patch Cisco Secure Email Gateway
+    subline: Sources are in the description
+  highlight:
+  - Apply vendor mitigations immediately
+  - discontinue product use
+description:
+  summary: CISA has added CVE-2026-131530 in Cisco Secure Email Gateway to its Known Exploited Vulnerabilities catalog. The flaw allows unauthenticated remote attackers to execute arbitrary commands with root privileges via crafted email headers.
+  affected: Cisco AsyncOS Software for Cisco Secure Email Gateway is affected.
+  action: Apply vendor mitigations following CISA BOD 26-04 guidance and Forensics Triage Requirements, or discontinue use if mitigations are unavailable.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-131530'
+seo:
+  seeds:
+  - cisco secure email gateway cve 2026 131530
+  - cisco asyncos root execution vulnerability
+  - cisa kev cisco email gateway exploit
+series: Exploited Today
+record_id: kev:CVE-2026-131530
+auto: true
+instagram_hashtags_rotating: []

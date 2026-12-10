@@ -1,0 +1,101 @@
+format: strip
+kind: reel
+tone: satire
+title: Kinetic Monetization
+premise: Ravi pitches Brenda an enterprise wellness treadmill desk at the gym that charges micro-transactions per pause, until Biscuit exposes the real business model.
+panels:
+- room: gym
+  shot: wide
+  cast:
+  - who: Ravi
+    mood: proud
+    pos: left
+    size: medium
+    flip: false
+    holding: clipboard
+  - who: Brenda
+    mood: smug
+    pos: right
+    size: medium
+    flip: false
+  lines:
+  - who: Ravi
+    text: Behold the GrindMill. It syncs stride cadence with Q4 deliverables.
+  - who: Brenda
+    text: Fabulous synergy. How do we drive non-optional compliance?
+  focus: Ravi pitching a dystopian gym machine to Brenda
+  props: []
+- room: gym
+  shot: medium
+  cast:
+  - who: Ravi
+    mood: scheming
+    pos: center
+    size: medium
+    flip: false
+    holding: phone
+  lines:
+  - who: Ravi
+    text: If a worker stops jogging, their credit card is billed five dollars.
+  - who: Ravi
+    text: We call it panic-driven enterprise stamina.
+  focus: Ravi tapping his phone screen with high confidence
+  fx:
+  - sparkles
+  props: []
+- room: gym
+  shot: close
+  cast:
+  - who: Brenda
+    mood: happy
+    pos: right
+    size: medium
+    flip: false
+  - who: Biscuit
+    mood: happy
+    pos: left
+    size: small
+    flip: false
+  lines:
+  - who: Brenda
+    text: Let our Chief Morale Officer test the retention loop.
+  - who: Biscuit
+    text: I am standing on the fast carpet!
+  focus: Brenda placing Biscuit onto the machine
+  sfx: BZZT
+  props: []
+- room: plain_cool
+  shot: extreme_close
+  cast:
+  - who: Biscuit
+    mood: sleeping
+    pos: center
+    size: large
+    flip: false
+  lines:
+  - who: Biscuit
+    text: I lay down. The machine owes me thirty dollars.
+  focus: Biscuit happily asleep on the stopped belt while alerts chime
+  fx:
+  - impact
+  sfx: CHA-CHING
+  props: []
+caption: 'Why run for free when you can monetize your own panic.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #hustleculture #corporatelife #wellnesshumor #startuplife #doglogic'
+description:
+  summary: Why run for free when you can monetize your own panic.
+series: Pim and Soot Reel
+record_id: strip:reel:1796858868104292124:0
+auto: true
+instagram_hashtags_rotating: []

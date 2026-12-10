@@ -1,0 +1,67 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: A good README states what the software does before offering an imagined scenario.
+  caption: A good README states what the software does before offering an imagined scenario.
+  scene:
+    type: headline
+    kicker: Technical Writing For Beginners
+    text: Lead with software utility, not story setup.
+  highlight:
+  - states what the software does
+- say: Here is the opening line from the Rabi Route project.
+  caption: Here is the opening line from the RabiRoute project.
+  scene:
+    type: compare
+    left_label: Original README
+    left_text: You're on your laptop, picking up yesterday's failed build. The discussion is in chat, the Codex session is on a test machine, and the GPU you need for rendering is on another PC. **RabiRoute gives you and your agents a place to find those records, machines and services.**
+    right_label: Direct Revision
+    right_text: RabiRoute provides a shared hub where you and your agents can find records, machines, and services across multiple computers.
+  highlight: []
+- say: The draft opens with a multi clause narrative about laptops, chat, and rendering machines before stating its core utility.
+  caption: The draft opens with a multi-clause narrative about laptops, chat, and rendering machines before stating its core utility.
+  scene:
+    type: list
+    title: What to Cut
+    unit: steps
+    items:
+    - '2 problems removed: setting scenes and buried products.'
+  highlight:
+  - multi-clause narrative
+  - core utility
+- say: We move Rabi Route straight to the subject position and make the capability active and concise.
+  caption: We move RabiRoute straight to the subject position and make the capability active and concise.
+  scene:
+    type: stat
+    unit: changes
+    value: '2 key edits made: subject fronted and fluff cut.'
+    label: Edit Breakdown
+  highlight:
+  - subject position
+  - active and concise
+- say: Start with what the tool provides, not where the user sits.
+  caption: Start with what the tool provides, not where the user sits.
+  scene:
+    type: quote
+    text: Start with what the tool provides, not where the user sits.
+    unit: rule
+    value: 'Principle: put capability first.'
+  highlight:
+  - what the tool provides
+description:
+  what_was_fixed: The original RabiRoute README opened with an indirect scenario about laptops, chat, and remote hardware before identifying the software.
+  rule: Lead documentation with what the software does instead of narrating the reader's day.
+  sources:
+  - 'vb2250158/RabiRoute README (MIT): https://github.com/vb2250158/RabiRoute'
+  source_link: https://github.com/vb2250158/RabiRoute
+  license: MIT
+seo:
+  seeds:
+  - how to write a software readme
+  - technical writing for developers
+  - open source readme documentation rewrite
+  - developer documentation best practices
+series: Rewrite This
+record_id: repo:vb2250158/RabiRoute
+auto: true
+instagram_hashtags_rotating: []

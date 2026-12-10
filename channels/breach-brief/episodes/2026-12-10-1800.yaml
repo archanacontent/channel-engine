@@ -1,0 +1,100 @@
+skip: false
+title: 'Exploited now: Linux Kernel CVE-2026-52910'
+beats:
+- say: Attackers are actively exploiting a race condition in the Linux kernel to gain root access.
+  caption: Attackers are actively exploiting a race condition in the Linux kernel to gain root access.
+  scene:
+    type: headline
+    text: Linux Kernel Race Condition Under Active Attack
+    value: Privilege Escalation
+  highlight:
+  - race condition
+  - root access
+- say: In the B P F reuseport mechanism, detaching a program improperly triggers memory corruption and use-after-free flaws.
+  caption: In the BPF reuseport mechanism, detaching a program improperly triggers memory corruption and use-after-free flaws.
+  scene:
+    type: stat
+    value: Kernel Race Condition
+    label: CVE-2026-52910 Overview
+  highlight:
+  - BPF reuseport mechanism
+  - use-after-free
+- say: C I S A added C V E 2026, 5 2 9 1 0 to the Known Exploited Vulnerabilities catalog on December 9, 2026.
+  caption: CISA added CVE-2026-52910 to the Known Exploited Vulnerabilities catalog on December 9, 2026.
+  scene:
+    type: stat
+    value: CVE-2026-52910
+    label: Catalog Details
+  highlight:
+  - CVE-2026-52910
+  - December 9, 2026
+- say: Federal agencies must remediate this flaw by December 12, 2026.
+  caption: Federal agencies must remediate this flaw by December 12, 2026.
+  scene:
+    type: stat
+    label: Remediation Due Date
+    source: CISA KEV
+    value: '2026-12-12'
+  highlight:
+  - December 12, 2026
+- say: Apply mitigations following vendor instructions, comply with B O D 26-04 guidance, or discontinue use.
+  caption: Apply mitigations following vendor instructions, comply with BOD 26-04 guidance, or discontinue use.
+  scene:
+    type: list
+    title: Required Actions
+    items:
+    - Remediation Steps
+  highlight:
+  - vendor instructions
+  - BOD 26-04
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  scene:
+    type: cta
+    value: Cybersecurity Daily
+    line: Sources are in the description.
+  highlight:
+  - Sources are in the description.
+description:
+  summary: A local privilege escalation vulnerability in the Linux Kernel is now under active exploitation.
+  affected: Linux Kernel BPF reuseport mechanism.
+  action: Apply mitigations per vendor instructions and comply with CISA BOD 26-04 guidelines by December 12, 2026.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-52910'
+seo:
+  seeds:
+  - CVE-2026-52910 exploit
+  - Linux kernel privilege escalation
+  - CISA KEV Linux update
+  - BPF reuseport vulnerability fix
+  - December 2026 KEV additions
+  - Linux kernel security patch 2026
+  - Linux CVE 2026 52910 remediation
+  - CISA BOD 26-04 requirements
+  - Linux root exploit patch
+  - Linux reuseport memory corruption
+  - Linux kernel UAF vulnerability
+  - CVE-2026-52910 mitigation guide
+  - how to patch CVE-2026-52910
+  - Linux local root exploit 2026
+  - CISA emergency directive Linux
+  - cybersecurity daily exploited today
+  - Linux kernel vulnerability patch
+  - actively exploited Linux bug
+  - Linux kernel BPF bug fix
+  - Linux kernel patch December 2026
+  - protect Linux against CVE-2026-52910
+  - Linux use after free exploit
+  - CVE-2026-52910 due date
+  - kernel privilege escalation alert
+  - patch Linux kernel reuseport flaw
+  - Linux CVE-2026-52910 advisory
+  - CISA warning Linux kernel
+  - how to secure Linux against CVE-2026-52910
+  - Linux server privilege escalation 2026
+  - remediate CVE-2026-52910 vulnerability
+series: Exploited Today
+record_id: kev:CVE-2026-52910
+auto: true
+instagram_hashtags_rotating: []

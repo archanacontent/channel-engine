@@ -1,0 +1,73 @@
+skip: false
+title: 'Exploited now: F5 AI Guardrails CVE-2026-144435'
+beats:
+- say: Attackers are actively exploiting a high-severity flaw in F5 AI Guardrails and Red Team.
+  caption: Attackers are actively exploiting a high-severity flaw in F5 AI Guardrails and Red Team.
+  scene:
+    type: headline
+    kicker: Active Threat
+    text: Active Attack on F5 AI Guardrails and Red Team
+  highlight:
+  - actively exploiting
+  - F5 AI Guardrails
+- say: C I S A added C V E 2026, 1 4 4 4 3 5 to the Known Exploited Vulnerabilities catalog today.
+  caption: CISA added CVE-2026-144435 to the Known Exploited Vulnerabilities catalog today.
+  scene:
+    type: stat
+    unit: ''
+    value: 8.5 Base Score (High)
+    label: Vulnerability Details
+  highlight:
+  - CVE-2026-144435
+  - Known Exploited Vulnerabilities catalog
+- say: When a non-default setting is turned on, authenticated admins can trigger requests to local network services.
+  caption: When a non-default setting is turned on, authenticated admins can trigger requests to local network services.
+  scene:
+    type: flow
+    steps:
+    - title: Enable Private URL
+      note: Non-default setting
+    - title: Admin Exploit
+      note: SSRF trigger
+    - title: Local Access
+      note: Internal HTTP reach
+  highlight:
+  - non-default setting
+  - requests to local network services
+- say: Apply vendor mitigations, check internet exposure, or discontinue product use if mitigations are unavailable.
+  caption: Apply vendor mitigations, check internet exposure, or discontinue product use if mitigations are unavailable.
+  scene:
+    type: list
+    title: Remediation Requirements
+    unit: ''
+    items:
+    - 'Due: Dec 23, 2026'
+  highlight:
+  - Apply vendor mitigations
+  - discontinue product use
+- say: Federal agencies must remediate by December 23, 2026. Sources are in the description.
+  caption: Federal agencies must remediate by December 23, 2026. Sources are in the description.
+  scene:
+    type: cta
+    line: Sources in the description.
+    subline: Remediation due December 23, 2026
+  highlight:
+  - December 23, 2026
+  - description
+description:
+  summary: CISA has added CVE-2026-144435 to its Known Exploited Vulnerabilities catalog after observing active exploitation of a server-side request forgery flaw.
+  affected: F5 AI Guardrails and F5 AI Red Team configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled.
+  action: Apply mitigations in accordance with vendor instructions, follow applicable BOD 26-04 guidance, or discontinue use if mitigations are unavailable.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-144435'
+seo:
+  seeds:
+  - F5 AI Guardrails vulnerability
+  - CVE-2026-144435 exploit
+  - F5 SSRF KEV CISA
+  - F5 AI Red Team patch
+series: Exploited Today
+record_id: kev:CVE-2026-144435
+auto: true
+instagram_hashtags_rotating: []

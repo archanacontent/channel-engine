@@ -1,0 +1,70 @@
+skip: false
+title: 'Exploited now: F5 BIG-IP APM CVE-2026-145717'
+beats:
+- say: Attackers are actively exploiting a critical code execution flaw in F five BIG-IP Access Policy Manager.
+  caption: Attackers are actively exploiting a critical code execution flaw in F5 BIG-IP Access Policy Manager.
+  scene:
+    type: headline
+    kicker: CISA KEV Alert
+    text: Active attacks target F5 BIG-IP APM remote code flaw.
+  highlight:
+  - critical code execution flaw
+  - F5 BIG-IP Access Policy Manager
+- say: An unauthenticated remote attacker sends crafted requests to execute code in the Traffic Management Microkernel.
+  caption: An unauthenticated remote attacker sends crafted requests to execute code in the Traffic Management Microkernel.
+  scene:
+    type: compare
+    left_label: Exposure
+    left_text: Data plane only
+    right_label: Control Plane
+    right_text: No exposure
+  highlight:
+  - unauthenticated remote attacker
+  - Traffic Management Microkernel
+- say: The vulnerability affects systems where APM is provisioned and a Virtual Desktop Infrastructure profile is configured.
+  caption: The vulnerability affects systems where APM is provisioned and a Virtual Desktop Infrastructure profile is configured.
+  scene:
+    type: stat
+    unit: ''
+    value: 9.3 Critical
+    label: Vulnerability Details
+  highlight:
+  - APM is provisioned
+  - Virtual Desktop Infrastructure profile
+- say: CISA added C V E 2026 145717 to the catalog today with federal remediation due December 12th, 2026.
+  caption: CISA added CVE-2026-145717 to the catalog today with federal remediation due December 12, 2026.
+  scene:
+    type: stat
+    unit: days
+    value: 3 days
+    label: Tracking Record
+  highlight:
+  - CVE-2026-145717
+  - December 12, 2026
+- say: Apply vendor mitigations, follow forensic triage requirements, or discontinue use if mitigations are unavailable. Sources are in the description.
+  caption: Apply vendor mitigations, follow forensic triage requirements, or discontinue use if mitigations are unavailable. Sources are in the description.
+  scene:
+    type: cta
+    line: Mitigate or discontinue
+    subline: Follow BOD 26-04 guidance
+  highlight:
+  - vendor mitigations
+  - forensic triage requirements
+  - Sources are in the description
+description:
+  summary: CISA added CVE-2026-145717 to its Known Exploited Vulnerabilities catalog following active exploitation against F5 BIG-IP Access Policy Manager.
+  affected: F5 BIG-IP APM systems where APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured.
+  action: Apply vendor-provided mitigations under BOD 26-04 and forensic triage requirements, or discontinue use if mitigations cannot be applied.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-145717'
+seo:
+  seeds:
+  - F5 BIG-IP APM vulnerability
+  - CVE-2026-145717
+  - F5 VDI profile exploit
+  - CISA KEV F5 BIG-IP
+series: Exploited Today
+record_id: kev:CVE-2026-145717
+auto: true
+instagram_hashtags_rotating: []

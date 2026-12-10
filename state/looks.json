@@ -178,5 +178,11 @@
   "palette": "saffron_on_charcoal",
   "motion": "tiles",
   "hook": "challenge"
+ },
+ {
+  "stem": "2026-12-17-0700",
+  "palette": "tricolour",
+  "motion": "bars",
+  "hook": "challenge"
  }
 ]

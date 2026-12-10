@@ -1,0 +1,63 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Vague documentation hides default settings behind quick parenthetical notes.
+  caption: Vague documentation hides default settings behind quick parenthetical notes.
+  scene:
+    type: headline
+    kicker: Documentation Edit
+    text: Default settings belong in clear prose
+  highlight:
+  - default settings
+- say: 'The original line reads: Jars you drop into mods/ itself are moved there on launch (legacy.autoSortMods=false turns that off).'
+  caption: 'The original line reads: "Jars you drop into `mods/` itself are moved there on launch (`legacy.autoSortMods=false` turns that off)."'
+  scene:
+    type: compare
+    left_label: Original Prose
+    left_text: Jars you drop into `mods/` itself are moved there on launch (`legacy.autoSortMods=false` turns that off).
+    right_label: Clear Edit
+    right_text: Legacy Connector automatically sorts jar files in mods/ on launch. To disable auto-sorting, set legacy.autoSortMods=false.
+  highlight: []
+- say: Dropping configuration flags into parenthetical comments makes default behaviors look like an afterthought.
+  caption: Dropping configuration flags into parenthetical comments makes default behaviors look like an afterthought.
+  scene:
+    type: stat
+    value: Hidden Configs
+    label: Prose Issues
+  highlight:
+  - parenthetical comments
+- say: State the default behavior clearly in the main sentence, then provide the precise key to override it.
+  caption: State the default behavior clearly in the main sentence, then provide the precise key to override it.
+  scene:
+    type: list
+    title: Clear Structure
+    items:
+    - Key steps
+  highlight:
+  - precise key to override
+- say: State the default system behavior before explaining how to override it.
+  caption: State the default system behavior before explaining how to override it.
+  scene:
+    type: quote
+    text: State the default system behavior before explaining how to override it.
+    value: Rule
+  highlight:
+  - default system behavior
+description:
+  what_was_fixed: Rewrote a buried configuration setting in the Legacy Connector README to state the default auto-sort behavior explicitly.
+  rule: State default system behaviors before showing users how to override them.
+  sources:
+  - 'kylepitcock/Legacy-Connector README (MIT): https://github.com/kylepitcock/Legacy-Connector'
+  source_link: https://github.com/kylepitcock/Legacy-Connector
+  license: MIT
+seo:
+  seeds:
+  - technical writing readme rewrite
+  - legacy connector documentation
+  - minecraft mod docs writing
+  - how to write technical documentation
+  - hashtags
+series: Rewrite This
+record_id: repo:kylepitcock/Legacy-Connector
+auto: true
+instagram_hashtags_rotating: []
