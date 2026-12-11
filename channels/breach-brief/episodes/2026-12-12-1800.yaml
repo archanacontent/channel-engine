@@ -1,0 +1,65 @@
+skip: false
+title: 'Exploited now: Fortinet FortiManager CVE-2026-147577'
+beats:
+- say: Attackers are actively exploiting a critical flaw in Fortinet FortiManager and FortiAnalyzer.
+  caption: Attackers are actively exploiting a critical flaw in Fortinet FortiManager and FortiAnalyzer.
+  scene:
+    type: headline
+    kicker: Active Attack
+    text: Critical Fortinet Flaw Actively Exploited in the Wild
+  highlight:
+  - actively exploiting a critical flaw
+- say: Tracked as C V E 2026, 1 4 7 5 7 7, this vulnerability carries a C V S S score of nine point eight.
+  caption: Tracked as CVE-2026-147577, this vulnerability carries a CVSS score of 9.8.
+  scene:
+    type: stat
+    value: CVE-2026-147577
+    label: CISA KEV Addition
+  highlight:
+  - CVSS score of 9.8
+- say: An unauthenticated remote attacker can send crafted H T T P or H T T P S requests to run unauthorized administrative commands.
+  caption: An unauthenticated remote attacker can send crafted HTTP or HTTPS requests to run unauthorized administrative commands.
+  scene:
+    type: quote
+    text: Allows unauthenticated attackers to execute administrative commands via crafted HTTP requests.
+    value: Remote Command Execution
+  highlight:
+  - unauthenticated remote attacker
+  - run unauthorized administrative commands
+- say: Impacted versions include FortiManager and FortiAnalyzer 8 point 0 point 1 through 8 point 0 point 2, as well as 7 point 6 point 8, including their cloud editions.
+  caption: Impacted versions include FortiManager and FortiAnalyzer 8.0.1 through 8.0.2, as well as 7.6.8, including their cloud editions.
+  scene:
+    type: list
+    title: Affected Versions
+    items:
+    - Vulnerable Systems
+  highlight:
+  - 8.0.1 through 8.0.2
+  - 7.6.8
+  - cloud editions
+- say: Apply mitigations per vendor guidance immediately or discontinue product use. Sources are in the description.
+  caption: Apply mitigations per vendor guidance immediately or discontinue product use. Sources are in the description.
+  scene:
+    type: cta
+    line: Mitigate or Discontinue
+    subline: 'CISA remediation deadline: Dec 13, 2026'
+  highlight:
+  - Apply mitigations
+  - discontinue product use
+description:
+  summary: CISA added CVE-2026-147577 to its Known Exploited Vulnerabilities catalog following active exploitation against Fortinet products.
+  affected: Fortinet FortiAnalyzer and FortiManager versions 8.0.1 through 8.0.2 and 7.6.8, including FortiAnalyzer Cloud and FortiManager Cloud.
+  action: Apply mitigations according to vendor instructions, adhere to CISA guidance, or discontinue use if mitigations are unavailable.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-147577'
+seo:
+  seeds:
+  - CVE-2026-147577
+  - Fortinet vulnerability
+  - FortiManager exploit
+  - FortiAnalyzer authentication flaw
+series: Exploited Today
+record_id: kev:CVE-2026-147577
+auto: true
+instagram_hashtags_rotating: []

@@ -1,0 +1,78 @@
+skip: false
+title: Railways to extend PNG to 1.5 lakh homes. The record says otherwise.
+beats:
+- say: 'Myth: Indian Railways relies only on traditional fuels for its massive residential colonies.'
+  caption: 'Myth: Indian Railways relies only on traditional fuels for its massive residential colonies.'
+  scene:
+    type: headline
+    kicker: Myth
+    text: Indian Railways relies only on traditional fuels
+  highlight:
+  - traditional fuels
+- say: 'Record: Indian Railways has earmarked 200 crore rupees to provide piped natural gas to 1.52 lakh homes in the first phase.'
+  caption: 'Record: Indian Railways has earmarked 200 crore rupees to provide piped natural gas to 1.52 lakh homes in the first phase.'
+  scene:
+    type: headline
+    value: 200 crore rupees / 1.52 lakh homes
+    kicker: ''
+    text: 200 crore rupees / 1.52 lakh homes
+  highlight:
+  - 200 crore rupees
+  - 1.52 lakh homes
+- say: This transition programme covers 1,320 railway colonies across seven zones, replacing LPG cylinders with cleaner piped gas.
+  caption: This transition programme covers 1,320 railway colonies across seven zones, replacing LPG cylinders with cleaner piped gas.
+  scene:
+    type: stat
+    value: 1,320 railway colonies
+    label: Phase 1 Coverage
+  highlight:
+  - 1,320 railway colonies
+  - replacing LPG cylinders
+- say: Officials have identified three lakh potential household connections, leaving significant room for further expansion beyond this initial phase.
+  caption: Officials have identified three lakh potential household connections, leaving significant room for further expansion beyond this initial phase.
+  scene:
+    type: headline
+    value: 3 lakh connections
+    kicker: ''
+    text: 3 lakh connections
+  highlight:
+  - three lakh potential household connections
+- say: Will this shift to piped gas improve energy security in your area? Follow for tomorrow's figure.
+  caption: Will this shift to piped gas improve energy security in your area? Follow for tomorrow's figure.
+  scene:
+    type: cta
+    line: Will this shift to piped gas improve energy security in your area?
+    subline: Follow for tomorrow's figure.
+  highlight: []
+description:
+  summary: Indian Railways is rolling out piped natural gas to 1.52 lakh homes across 29 divisions in its first phase.
+  details: The initiative, part of the PNG Drive 3.0 programme, aims to replace LPG cylinders in railway colonies with piped natural gas. Indian Railways has allocated 200 crore rupees for this transition. The project is being implemented in collaboration with the Ministry of Petroleum and Natural Gas, the Petroleum and Natural Gas Regulatory Board, and city gas distribution companies.
+  key_figures: 'Phase 1 homes: 1.52 lakh
+
+    Total investment: 200 crore rupees
+
+    Railway colonies covered: 1,320
+
+    Total identified potential: 3 lakh connections'
+  sources:
+  - 'BusinessLine, 10 Dec 2026: https://www.thehindubusinessline.com/economy/logistics/railways-to-extend-png-to-15-lakh-homes-in-first-phase-200-crore-earmarked-for-rollout/article71799276.ece'
+  released: 10 Dec 2026
+  source_link: https://www.thehindubusinessline.com/economy/logistics/railways-to-extend-png-to-15-lakh-homes-in-first-phase-200-crore-earmarked-for-rollout/article71799276.ece
+seo:
+  seeds:
+  - Indian Railways PNG connection
+  - piped natural gas residential rollout
+  - PNG Drive 3.0 details
+  - Indian Railways energy transition
+series: Myth vs Record
+record_id: vbnews:https://www.thehindubusinessline.com/economy/logistics/railways-to-extend-png-to-15-lakh-homes-in-first-phase-200-crore-earmarked-for-rollout/article71799276.ece
+auto: true
+instagram_hashtags_rotating: []
+released: 10 Dec 2026
+posted: '2026-12-10'
+sector: Tourism, Culture and Heritage
+source_label: BusinessLine, 10 Dec 2026
+look:
+  palette: blue_on_saffron
+  motion: rings
+  hook: myth_stamp

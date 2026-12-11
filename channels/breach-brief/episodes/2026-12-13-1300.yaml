@@ -1,0 +1,76 @@
+skip: false
+title: 'Exploited now: Microsoft Windows CVE-2026-105519'
+beats:
+- say: Attackers are actively exploiting a remote code execution flaw in Microsoft Windows I I S.
+  caption: Attackers are actively exploiting a remote code execution flaw in Microsoft Windows IIS.
+  scene:
+    type: headline
+    kicker: CISA KEV Alert
+    text: Active network code execution flaw hits Microsoft Windows IIS
+  highlight:
+  - Microsoft Windows IIS
+  - remote code execution
+- say: An unauthenticated attacker over a network can execute code by exploiting path equivalence.
+  caption: An unauthenticated attacker over a network can execute code by exploiting path equivalence.
+  scene:
+    type: headline
+    value: '8.1 HIGHBase score: 8.1 HIGH.'
+    kicker: ''
+    text: '8.1 HIGHBase score: 8.1 HIGH.'
+  highlight:
+  - unauthenticated attacker
+  - execute code
+- say: C I S A added C V E 2026, 105519 to the catalog on December 10, 2026.
+  caption: CISA added CVE-2026-105519 to the catalog on December 10, 2026.
+  scene:
+    type: stat
+    value: 'CISA KEV Entry rows: [["CVE", "CVE-2026-105519"], ["Product", "Microsoft Windows"], ["Added", "2026-12-10"], ["Due Date", "2026-12-13"]]'
+    label: Vulnerability Profile
+  highlight:
+  - CVE-2026-105519
+  - December 10, 2026
+- say: Exploitation requires A S P dot net Forms authentication and configuration based access restrictions on a protected endpoint.
+  caption: Exploitation requires ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.
+  scene:
+    type: quote
+    text: Requires ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.
+    value: 'ASP.NET Forms authentication highlight: ["ASP.NET Forms authentication", "access restrictions"]'
+  highlight:
+  - ASP.NET Forms authentication
+  - protected endpoint
+- say: Apply mitigations per vendor instructions, follow B O D 26 04 guidance, or discontinue product use.
+  caption: Apply mitigations per vendor instructions, follow BOD 26-04 guidance, or discontinue product use.
+  scene:
+    type: list
+    title: Required Actions
+    items:
+    - 'Remediation Steps items: ["Apply vendor mitigations", "Follow BOD 26-04 guidelines", "Meet Forensics Triage Requirements", "Discontinue use if unmitigated"], style: "check"'
+  highlight:
+  - Apply mitigations
+  - discontinue product use
+- say: Federal agencies must remediate by December 13, 2026. Sources are in the description.
+  caption: Federal agencies must remediate by December 13, 2026. Sources are in the description.
+  scene:
+    type: cta
+    line: Remediate by December 13, 2026
+    subline: Sources are in the description
+  highlight:
+  - December 13, 2026
+  - Sources are in the description
+description:
+  summary: CISA added CVE-2026-105519 to its Known Exploited Vulnerabilities catalog following active exploitation of Microsoft Windows IIS. The flaw allows unauthenticated remote attackers to execute code over a network.
+  affected: Microsoft Windows IIS applications that use ASP.NET Forms authentication and configuration-based access restrictions on protected endpoints are affected.
+  action: Apply vendor mitigations in compliance with CISA BOD 26-04 guidance and Forensics Triage Requirements, or discontinue using the product if mitigations are unavailable.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-105519'
+seo:
+  seeds:
+  - CVE-2026-105519 exploit
+  - Microsoft Windows IIS vulnerability
+  - CISA KEV Microsoft Windows
+  - ASP.NET Forms authentication flaw
+series: Exploited Today
+record_id: kev:CVE-2026-105519
+auto: true
+instagram_hashtags_rotating: []

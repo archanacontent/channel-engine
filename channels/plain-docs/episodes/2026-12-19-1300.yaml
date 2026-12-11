@@ -1,0 +1,67 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Long documentation sentences hide what an AI agent actually does for your workflow.
+  caption: Long documentation sentences hide what an AI agent actually does for your workflow.
+  scene:
+    type: headline
+    kicker: README REWRITE
+    text: Long sentences hide core tool workflow
+  highlight:
+  - workflow
+- say: The original sentence crams candidate shortlists, design files, three frameworks, and code preservation into one sentence.
+  caption: The original sentence crams candidate shortlists, design files, three frameworks, and code preservation into one sentence.
+  scene:
+    type: compare
+    left_label: Original
+    left_text: Your agent shortlists 10 contrasting light/dark candidates on a live `?pick=` board, locks the chosen numerical `DESIGN.md`, and ships clean SwiftUI / Expo / Flutter code without deleting existing features.
+    right_label: Rewrite
+    right_text: Your agent previews candidates on a live board, locks your chosen design file, and generates code without altering existing features.
+  highlight:
+  - one sentence
+- say: 'We rewrite it by grouping the sequence into three clear stages: previewing design choices, locking the configuration file, and delivering code without deleting existing features.'
+  caption: 'We rewrite it by grouping the sequence into three clear stages: previewing design choices, locking the configuration file, and delivering code without deleting existing features.'
+  scene:
+    type: flow
+    steps:
+    - title: Preview candidates
+      note: Live pick board
+    - title: Lock design file
+      note: DESIGN.md
+    - title: Deliver code
+      note: Preserves features
+  highlight:
+  - three clear stages
+- say: This edit removes extra slash notation while keeping the technical promise clear and direct.
+  caption: This edit removes extra slash notation while keeping the technical promise clear and direct.
+  scene:
+    type: stat
+    value: Clarity Focus
+    label: Editing Goals
+  highlight:
+  - clear and direct
+- say: Good technical writing presents complex tool workflows in simple sequential steps.
+  caption: Good technical writing presents complex tool workflows in simple sequential steps.
+  scene:
+    type: quote
+    text: Present complex tool workflows in simple sequential steps.
+    title: Documentation Rule
+  highlight:
+  - simple sequential steps
+description:
+  what_was_fixed: A crowded sentence in the stringers README was rewritten into a clear sequence of developer actions.
+  rule: Group multi-step agent workflows into plain sequential actions rather than packing frameworks and parameters into a single sentence.
+  sources:
+  - 'komako-workshop/stringers README (MIT): https://github.com/komako-workshop/stringers'
+  source_link: https://github.com/komako-workshop/stringers
+  license: MIT
+seo:
+  seeds:
+  - technical writing for beginners
+  - how to write a clear README
+  - stringers github readme edit
+  - developer documentation tutorial
+series: Rewrite This
+record_id: repo:komako-workshop/stringers
+auto: true
+instagram_hashtags_rotating: []

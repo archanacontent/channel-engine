@@ -184,5 +184,17 @@
   "palette": "tricolour",
   "motion": "bars",
   "hook": "challenge"
+ },
+ {
+  "stem": "2026-12-18-0700",
+  "palette": "saffron_on_blue",
+  "motion": "sweep",
+  "hook": "stat_ring"
+ },
+ {
+  "stem": "2026-12-19-0700",
+  "palette": "blue_on_saffron",
+  "motion": "rings",
+  "hook": "myth_stamp"
  }
 ]

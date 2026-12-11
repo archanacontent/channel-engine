@@ -1,0 +1,58 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Vague documentation forces users to guess how tools interact. Clear technical prose names the mechanism explicitly.
+  caption: Vague documentation forces users to guess how tools interact. Clear technical prose names the mechanism explicitly.
+  scene:
+    type: headline
+    kicker: DOCUMENTATION REWRITE
+    text: Clear prose names the exact technical mechanism
+  highlight: []
+- say: This open source README sentence explains prompt caching. Model services cache the start of a chat. When a request begins exactly like the one before, that part is read from the cache, which is faster and much cheaper.
+  caption: This open source README sentence explains prompt caching. Model services cache the start of a chat. When a request begins exactly like the one before, that part is read from the cache, which is faster and much cheaper.
+  scene:
+    type: compare
+    left_label: Original README
+    left_text: Model services cache the start of a chat. When a request begins exactly like the one before, that part is read from the cache, which is faster and much cheaper.
+    right_label: Clear Edit
+    right_text: Model services reuse cached prompt prefixes when identical requests repeat, reducing latency and API costs.
+  highlight: []
+- say: The original relies on vague phrases like how a request begins. The rewrite specifies prompt prefixes and concrete benefits like lower latency and reduced API costs.
+  caption: The original relies on vague phrases like how a request begins. The rewrite specifies prompt prefixes and concrete benefits like lower latency and reduced API costs.
+  scene:
+    type: list
+    items:
+    - Replaces fuzzy phrases
+    - Names prompt prefixes
+    - States latency benefits
+    - Identifies API cost savings
+    style: check
+    title: Why the edit works
+  highlight: []
+- say: Replace conversational filler with exact system behavior.
+  caption: Replace conversational filler with exact system behavior.
+  scene:
+    type: quote
+    highlight:
+    - exact system behavior
+    text: Replace conversational filler with exact system behavior.
+  highlight: []
+description:
+  what_was_fixed: Rewrote vague prose explaining prompt caching mechanisms in the context attachment manager README.
+  rule: Replace conversational filler with exact system behavior.
+  sources:
+  - 'chipfighter/context-attachment-manager README (MIT): https://github.com/chipfighter/context-attachment-manager'
+  source_link: https://github.com/chipfighter/context-attachment-manager
+  license: MIT
+seo:
+  hashtags:
+  - '#TechnicalWriting'
+  - '#Documentation'
+  seeds:
+  - technical writing tutorial
+  - how to write readme
+  - developer documentation tips
+series: Rewrite This
+record_id: repo:chipfighter/context-attachment-manager
+auto: true
+instagram_hashtags_rotating: []

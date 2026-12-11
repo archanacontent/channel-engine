@@ -1,0 +1,67 @@
+skip: false
+title: 'Exploited now: PAN-OS CVE-2026-0342'
+beats:
+- say: Attackers are actively targeting a high severity flaw in Palo Alto Networks PAN O S.
+  caption: Attackers are actively targeting a high severity flaw in Palo Alto Networks PAN-OS.
+  scene:
+    type: headline
+    kicker: Active Exploitation
+    text: Palo Alto Networks PAN-OS Flaw Under Active Attack
+  highlight:
+  - Palo Alto Networks
+  - PAN-OS
+- say: C V E 2026 0342 allows an unauthenticated attacker to exploit S A M L authentication.
+  caption: CVE-2026-0342 allows an unauthenticated attacker to exploit SAML authentication.
+  scene:
+    type: stat
+    value: CVE-2026-0342 Details
+    label: Vulnerability Details
+  highlight:
+  - CVE-2026-0342
+  - SAML authentication
+- say: This triggers denial of service reboots into maintenance mode or forces unauthorized internal requests.
+  caption: This triggers denial of service reboots into maintenance mode or forces unauthorized internal requests.
+  scene:
+    type: stat
+    value: CVE-2026-0342 Details
+    label: Vulnerability Summary
+  highlight:
+  - denial of service
+  - maintenance mode
+  - unauthorized internal requests
+- say: Apply vendor mitigations, align with B O D 26 04, and restrict management access.
+  caption: Apply vendor mitigations, align with BOD 26-04, and restrict management access.
+  scene:
+    type: list
+    title: Required Actions
+    items:
+    - Required Actions
+  highlight:
+  - Apply vendor mitigations
+  - BOD 26-04
+  - restrict management access
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  scene:
+    type: cta
+    line: Sources are in the description.
+    subline: Cybersecurity Daily
+  highlight:
+  - Sources are in the description.
+description:
+  summary: CISA has added CVE-2026-0342 in Palo Alto Networks PAN-OS to its Known Exploited Vulnerabilities catalog.
+  affected: PAN-OS software running on PA-Series, VM-Series, and Panorama devices is affected.
+  action: Apply mitigations per vendor instructions and federal BOD 26-04 requirements immediately.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-0342'
+seo:
+  seeds:
+  - PAN-OS CVE-2026-0342 exploit
+  - Palo Alto Networks SAML vulnerability
+  - Palo Alto firewall KEV update
+  - PAN-OS reboot maintenance mode fix
+series: Exploited Today
+record_id: kev:CVE-2026-0342
+auto: true
+instagram_hashtags_rotating: []

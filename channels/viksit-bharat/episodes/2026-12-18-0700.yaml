@@ -1,0 +1,93 @@
+skip: false
+skip_reason: ''
+title: While the world adjusts, India grows at 7.1%
+beats:
+- say: The Asian Development Bank has raised India's growth forecast to 7.1 percent.
+  caption: The Asian Development Bank has raised India's growth forecast to 7.1%.
+  highlight:
+  - 7.1%
+  scene:
+    type: stat
+    value: 7.1%
+    label: India FY27 GDP Growth Forecast
+    source: ADB
+- say: This is the third upward revision this fiscal year. The Asian Development Bank data shows momentum in domestic demand and exports.
+  caption: This is the third upward revision this fiscal year. ADB data shows momentum in domestic demand and exports.
+  highlight:
+  - third upward revision
+  - momentum in domestic demand
+  scene:
+    type: card
+    title: ADB Growth Revisions
+    rows:
+    - - April
+      - 6.9%
+    - - September
+      - 7.0%
+    - - December 2026
+      - 7.1%
+- say: Private consumption and infrastructure spending are driving this trajectory. Merchandise exports are also strengthening, led by electronics and engineering goods.
+  caption: Private consumption and infrastructure spending are driving this trajectory. Merchandise exports are also strengthening, led by electronics and engineering goods.
+  highlight:
+  - Private consumption
+  - infrastructure spending
+  - electronics and engineering goods
+  scene:
+    type: list
+    title: Growth Drivers
+    items:
+    - Private consumption
+    - Infrastructure spending
+    - Bank credit growth
+    - Merchandise exports
+    style: check
+- say: The Asian Development Bank maintained its growth projection for India at 7.1 percent for FY28.
+  caption: The Asian Development Bank maintained its growth projection for India at 7.1% for FY28.
+  highlight:
+  - 7.1% for FY28
+  scene:
+    type: headline
+    text: Steady growth projected through FY28
+- say: Will this momentum continue? Follow for tomorrow's figure.
+  caption: Will this momentum continue? Follow for tomorrow's figure.
+  highlight: []
+  scene:
+    type: cta
+    line: Will this momentum continue?
+    subline: Follow for tomorrow's figure.
+description:
+  summary: The Asian Development Bank raised India's FY27 GDP growth forecast to 7.1%.
+  details: In its December 2026 Asian Development Outlook, the ADB revised India's growth projection upward to 7.1 percent. This marks the third upgrade this fiscal year, driven by strong domestic demand and exports. The agency also maintained a 7.1 percent growth forecast for FY28.
+  key_figures:
+  - 'FY27 GDP Forecast: 7.1%'
+  - 'FY28 GDP Forecast: 7.1%'
+  - 'April Forecast: 6.9%'
+  - 'September Forecast: 7.0%'
+  sources:
+  - 'Mint, 9 Dec 2026: https://www.livemint.com/economy/adb-india-gdp-growth-forecast-fy27-11796804588803.html'
+  released: 9 Dec 2026
+  source_link: https://www.livemint.com/economy/adb-india-gdp-growth-forecast-fy27-11796804588803.html
+seo:
+  seeds:
+  - India GDP growth forecast 2027
+  - ADB India growth report
+  - India economic growth drivers
+  - India FY27 GDP projection
+  - Asian Development Bank India forecast
+  hashtags:
+  - '#IndiaEconomy'
+  - '#GDP'
+  - '#ViksitBharat'
+  - '#ADB'
+series: While the World
+record_id: vbnews:https://www.livemint.com/economy/adb-india-gdp-growth-forecast-fy27-11796804588803.html
+auto: true
+instagram_hashtags_rotating: []
+released: 9 Dec 2026
+posted: '2026-12-09'
+sector: Jobs and the Economy
+source_label: Mint, 9 Dec 2026
+look:
+  palette: saffron_on_blue
+  motion: sweep
+  hook: stat_ring

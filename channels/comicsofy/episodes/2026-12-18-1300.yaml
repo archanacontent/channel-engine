@@ -1,0 +1,109 @@
+format: strip
+kind: image
+tone: cozy
+title: Complimentary Warmth
+premise: Dev encounters Mr. Okafor running a free hot cocoa station in the building lobby and braces for the inevitable hidden fee, only to discover genuine neighborly warmth.
+panels:
+- room: city_street
+  shot: wide
+  cast:
+  - who: Dev
+    mood: tired
+    pos: left
+    size: medium
+    flip: false
+    holding: briefcase
+  - who: Mira
+    mood: happy
+    pos: center
+    size: medium
+    flip: false
+  lines:
+  - who: Dev
+    text: My soul is 4 percent battery.
+  - who: Mira
+    text: Friday lobby surprise ahead! Smile!
+  focus: Dev trudging home beside an energetic Mira.
+  props: []
+- room: elevator
+  shot: medium
+  cast:
+  - who: Mr. Okafor
+    mood: proud
+    pos: right
+    size: medium
+    flip: true
+    holding: mug
+  - who: Dev
+    mood: deadpan
+    pos: left
+    size: medium
+    flip: false
+    holding: briefcase
+  lines:
+  - who: Mr. Okafor
+    text: Hot cocoa station! Made it for my favorite floor!
+  - who: Dev
+    text: What is the marshmallow subscription fee?
+  focus: Mr. Okafor beaming with a warm mug as Dev stays guarded.
+  props:
+  - name: cake
+    spot: center
+- room: cafe
+  shot: close
+  cast:
+  - who: Mr. Okafor
+    mood: happy
+    pos: right
+    size: large
+    flip: true
+    holding: mug
+  - who: Mira
+    mood: love
+    pos: left
+    size: medium
+    flip: false
+  lines:
+  - who: Mr. Okafor
+    text: Zero dollars! Extra cinnamon because you survived Friday!
+  - who: Mira
+    text: See? Unconditional hydration!
+  fx:
+  - sparkles
+  sfx: CLINK
+  props: []
+- room: plain_warm
+  shot: extreme_close
+  cast:
+  - who: Dev
+    mood: happy
+    pos: center
+    size: large
+    flip: false
+    holding: mug
+  lines:
+  - who: Dev
+    text: Okay. My heart is at ten percent now.
+  focus: Dev taking a warm sip and melting into contentment.
+  fx:
+  - hearts
+  props: []
+caption: 'When the world is gentle, Dev gets suspicious. Happy Friday.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #cozyvibes #wholesomecomics #fridayfeeling #neighborly'
+description:
+  summary: When the world is gentle, Dev gets suspicious. Happy Friday.
+series: Pim and Soot Comic
+record_id: strip:image:1796952771955417533:0
+auto: true
+instagram_hashtags_rotating: []

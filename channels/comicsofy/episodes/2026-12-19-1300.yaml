@@ -1,0 +1,100 @@
+format: strip
+kind: image
+tone: satire
+title: Biohacking the Inevitable
+premise: A sleek longevity wellness clinic tries to sell Nana June on extending her lifespan to 120, but she treats their premium anti-aging package like a terrifying prison sentence.
+extras:
+- name: Clinician
+  look: doctor
+panels:
+- room: doctor_office
+  shot: wide
+  cast:
+  - who: Nana June
+    mood: deadpan
+    pos: left
+    size: medium
+  - who: Biscuit
+    mood: happy
+    pos: center
+    size: medium
+  - who: Clinician
+    mood: smug
+    pos: right
+    size: medium
+    holding: clipboard
+  lines:
+  - who: Clinician
+    text: Our cellular longevity protocol can extend your lifespan to 120.
+  focus: Clinician pitching aggressively with clipboard
+  props: []
+- room: doctor_office
+  shot: medium
+  cast:
+  - who: Nana June
+    mood: shocked
+    pos: left
+    size: medium
+  - who: Clinician
+    mood: proud
+    pos: right
+    size: medium
+    holding: clipboard
+  lines:
+  - who: Nana June
+    text: Is that a threat?
+  - who: Clinician
+    text: It is optimal wellness, ma'am.
+  focus: Nana June recoiling in sincere horror
+  props: []
+- room: plain_cool
+  shot: close
+  cast:
+  - who: Nana June
+    mood: smug
+    pos: center
+    size: medium
+  lines:
+  - who: Nana June
+    text: Thirty-six more years of software updates and passwords?
+  fx:
+  - gloom
+  narration: Cost-benefit analysis
+  props: []
+- room: doctor_office
+  shot: extreme_close
+  cast:
+  - who: Nana June
+    mood: laughing
+    pos: left
+    size: large
+  - who: Biscuit
+    mood: love
+    pos: right
+    size: large
+  lines:
+  - who: Nana June
+    text: Give the dog twenty years. I have plans.
+  focus: Nana June pointing decisively at Biscuit
+  fx:
+  - sparkles
+  props: []
+caption: 'The wellness tech industry was not prepared for an 84-year-old with zero FOMO.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #longevity #wellnesshumor #biohacking #satire #nanajune'
+description:
+  summary: The wellness tech industry was not prepared for an 84-year-old with zero FOMO.
+series: Pim and Soot Comic
+record_id: strip:image:1796953040925260634:0
+auto: true
+instagram_hashtags_rotating: []

@@ -1,0 +1,103 @@
+format: strip
+kind: reel
+tone: cozy
+title: Synergistic Loafing
+premise: 'Brenda tries to pitch Ravi on an aggressive weekend synergy alignment over coffee, but street hustler Gus shows them how to truly close a deal: sharing a warm croissant in the sunlight.'
+panels:
+- room: cafe
+  shot: wide
+  cast:
+  - who: Brenda
+    mood: proud
+    pos: left
+    size: medium
+    holding: clipboard
+  - who: Ravi
+    mood: tired
+    pos: center
+    size: medium
+    holding: laptop
+  - who: Gus
+    mood: smug
+    pos: right
+    size: small
+  lines:
+  - who: Brenda
+    text: Let us circle back on our weekend sprint bandwidth!
+  - who: Ravi
+    text: My startup needs eight more funding decks today.
+  focus: Brenda presenting her clipboard
+  props: []
+- room: cafe
+  shot: medium
+  cast:
+  - who: Gus
+    mood: scheming
+    pos: center
+    size: medium
+    flip: true
+    holding: bread
+  - who: Brenda
+    mood: shocked
+    pos: left
+    size: medium
+  lines:
+  - who: Gus
+    text: Counter-offer. Fresh buttery croissant crumb, straight from the oven.
+  focus: Gus sliding a pastry forward
+  fx:
+  - sparkles
+  props: []
+- room: plain_warm
+  shot: close
+  cast:
+  - who: Ravi
+    mood: love
+    pos: center
+    size: medium
+    holding: coffee
+  - who: Gus
+    mood: happy
+    pos: right
+    size: small
+  lines:
+  - who: Ravi
+    text: Wait. The return on investment is immediate coziness.
+  - who: Gus
+    text: Hundred percent profit, boss. No deliverables.
+  focus: Ravi discovering warmth
+  fx:
+  - hearts
+  props: []
+- room: plain_warm
+  shot: extreme_close
+  cast:
+  - who: Brenda
+    mood: happy
+    pos: center
+    size: large
+  lines:
+  - who: Brenda
+    text: Per my latest finding, napping is company policy.
+  focus: Brenda smiling warmly at peace
+  narration: Consensus achieved.
+  props: []
+caption: 'Friday Q4 deliverables have been reallocated to crumb appreciation.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #cozyvibes #corporatelife #wholesomecomic #pigeonlife'
+description:
+  summary: Friday Q4 deliverables have been reallocated to crumb appreciation.
+series: Pim and Soot Reel
+record_id: strip:reel:1796953099069623422:0
+auto: true
+instagram_hashtags_rotating: []

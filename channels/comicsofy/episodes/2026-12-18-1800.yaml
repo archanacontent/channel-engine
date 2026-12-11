@@ -1,0 +1,107 @@
+format: strip
+kind: reel
+tone: dark
+title: Corporate Downsizing
+premise: Mort visits the office meeting room to conduct an overdue life audit on Fern the houseplant, only for 7-year-old Lottie to casually offer cold bureaucratic efficiency.
+panels:
+- room: meeting_room
+  shot: wide
+  cast:
+  - who: Mort
+    mood: tired
+    pos: left
+    size: medium
+    flip: false
+    holding: clipboard
+  - who: Fern
+    mood: deadpan
+    pos: center
+    size: medium
+    flip: false
+  - who: Lottie
+    mood: neutral
+    pos: right
+    size: small
+    flip: false
+  lines:
+  - who: Mort
+    text: Fern, your oxygen output dropped twenty percent.
+  - who: Fern
+    text: I run entirely on office gossip and spite.
+  focus: Mort reviewing Fern's productivity
+  props: []
+- room: meeting_room
+  shot: medium
+  cast:
+  - who: Mort
+    mood: deadpan
+    pos: left
+    size: medium
+    flip: false
+    holding: clipboard
+  - who: Lottie
+    mood: scheming
+    pos: right
+    size: small
+    flip: false
+  lines:
+  - who: Mort
+    text: Headquarters says we must downsize dormant assets.
+  - who: Lottie
+    text: Are you taking Uncle Dev too?
+  focus: Lottie inquiring about Mort's quota
+  props: []
+- room: meeting_room
+  shot: close
+  cast:
+  - who: Mort
+    mood: shocked
+    pos: left
+    size: medium
+    flip: false
+  - who: Fern
+    mood: deadpan
+    pos: right
+    size: medium
+    flip: false
+  lines:
+  - who: Mort
+    text: He has twelve meetings scheduled today.
+  - who: Fern
+    text: So he is already dead.
+  focus: Fern dryly commenting on Dev's fate
+  fx:
+  - gloom
+  props: []
+- room: office
+  shot: extreme_close
+  cast:
+  - who: Lottie
+    mood: proud
+    pos: center
+    size: medium
+    flip: false
+  lines:
+  - who: Lottie
+    text: I can unplug the router and save you paperwork.
+  focus: Lottie's cheerful problem solving
+  props: []
+caption: 'Quarterly reviews spare no living organism.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #darkhumor #adulting #workmemes #existentialdread'
+description:
+  summary: Quarterly reviews spare no living organism.
+series: Pim and Soot Reel
+record_id: strip:reel:1796952817691347277:0
+auto: true
+instagram_hashtags_rotating: []

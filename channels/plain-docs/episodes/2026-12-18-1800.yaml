@@ -1,0 +1,66 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Cluttered README text confuses readers before they ever download your project.
+  caption: Cluttered README text confuses readers before they ever download your project.
+  scene:
+    type: headline
+    kicker: README Rewrite
+    text: Cluttered text loses technical readers fast.
+  highlight:
+  - Cluttered README text
+- say: This original sentence from Shardlens combines three repetitive actions and finishes with informal slang.
+  caption: This original sentence from Shardlens combines three repetitive actions and finishes with informal slang.
+  scene:
+    type: compare
+    left_label: Original
+    left_text: Alt-tabbing to the trade site, typing every mod by hand and guessing the ranges kills the flow of a map.
+    right_label: Rewrite
+    right_text: Manually checking trade sites and typing stat ranges slows down gameplay.
+  highlight:
+  - informal slang
+- say: To fix it, group the manual effort into a direct cause. Then state the friction clearly without using gaming idioms.
+  caption: To fix it, group the manual effort into a direct cause. Then state the friction clearly without using gaming idioms.
+  scene:
+    type: flow
+    steps:
+    - title: Group actions
+      note: Manual searching
+    - title: State impact
+      note: Slowed gameplay
+  highlight:
+  - direct cause
+- say: The rewritten version communicates the problem faster so users instantly understand why the tool exists.
+  caption: The rewritten version communicates the problem faster so users instantly understand why the tool exists.
+  scene:
+    type: stat
+    value: Clarity focus
+    label: Key Improvements
+  highlight:
+  - communicates the problem
+- say: Replace informal idioms with direct, precise statements of user friction.
+  caption: Replace informal idioms with direct, precise statements of user friction.
+  scene:
+    type: quote
+    text: Replace informal idioms with direct statements of user friction.
+    value: Rule
+  highlight:
+  - direct, precise statements
+description:
+  what_was_fixed: A wordy and informal problem statement in the Shardlens README was rewritten into a clear explanation of user friction.
+  rule: Replace informal idioms and stacked action lists with direct statements of user friction.
+  sources:
+  - 'rodelsverse1973/path-of-exile-2-shardlens-overlay README (MIT): https://github.com/rodelsverse1973/path-of-exile-2-shardlens-overlay'
+  source_link: https://github.com/rodelsverse1973/path-of-exile-2-shardlens-overlay
+  license: MIT
+seo:
+  seeds:
+  - poe2 trade overlay
+  - path of exile 2 price check
+  - how to write a readme
+  - technical writing tips
+  - shardlens overlay
+series: Rewrite This
+record_id: repo:rodelsverse1973/path-of-exile-2-shardlens-overlay
+auto: true
+instagram_hashtags_rotating: []

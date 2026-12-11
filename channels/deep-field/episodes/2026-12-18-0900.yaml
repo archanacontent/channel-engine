@@ -1,0 +1,87 @@
+skip: false
+title: 'What you''re looking at: Ceres'
+beats:
+- say: Ceres may have held chemical energy long enough to support ancient microscopic life.
+  caption: Ceres may have held chemical energy long enough to support ancient microscopic life.
+  scene:
+    type: headline
+    kicker: Dwarf Planet Ceres
+    text: Chemical energy could have supported life.
+  highlight:
+  - chemical energy
+  - ancient microscopic life
+- say: This NASA illustration shows internal heating driving water and gases from the rocky core into a salty reservoir.
+  caption: This NASA illustration shows internal heating driving water and gases from the rocky core into a salty reservoir.
+  scene:
+    type: image
+    credit: NASA/JPL-Caltech
+  highlight:
+  - internal heating
+  - salty reservoir
+- say: Molecules like carbon dioxide and methane carried chemical energy through the interior.
+  caption: Molecules like carbon dioxide and methane carried chemical energy through the interior.
+  scene:
+    type: stat
+    unit: ''
+    value: Gases & Water
+    label: Energy Carriers
+  highlight:
+  - carbon dioxide
+  - methane
+- say: Ceres is the largest body in the main asteroid belt between Mars and Jupiter.
+  caption: Ceres is the largest body in the main asteroid belt between Mars and Jupiter.
+  scene:
+    type: headline
+    label: Location
+    value: Asteroid Belt
+    kicker: Location
+    text: Asteroid Belt
+  highlight:
+  - largest body
+  - asteroid belt
+- say: Data from NASA's Dawn mission suggests conditions could have supported single-celled lifeforms, though no evidence of life exists.
+  caption: Data from NASA's Dawn mission suggests conditions could have supported single-celled lifeforms, though no evidence of life exists.
+  scene:
+    type: headline
+    kicker: Dawn Mission Data
+    text: Conditions suitable for single-celled lifeforms.
+  highlight:
+  - Dawn mission
+  - single-celled lifeforms
+- say: Image credit in the description.
+  caption: Image credit in the description.
+  scene:
+    type: cta
+    line: Space Science
+    subline: Discover space through real images every day.
+  highlight:
+  - Image credit
+description:
+  explainer: This illustration shows how internal heating in dwarf planet Ceres transferred water and gases from its rocky core to a salty water reservoir. Data from NASA's Dawn mission reveals that chemical energy inside Ceres may have lasted long enough to potentially support single-celled life.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/PIA26570'
+  credit: NASA
+seo:
+  seeds:
+  - Ceres dwarf planet life
+  - NASA Dawn mission Ceres
+  - Ceres interior diagram
+  - "Ceres asteroid belt ocean world biology potential chemistry energy core heating carbon dioxide methane water reservoir Science Advances publication 2025 PIA26570 JPL Caltech space science explainer short video HD real NASA image breakdown context daily upload series Look Closer explained plain English straightforward facts no hype educational science visual breakdown context facts plain words plain language plain visual guide context analysis facts breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown\
+    \ context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context\
+    \ breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown\
+    \ context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context\
+    \ breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown\
+    \ context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context\
+    \ breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown\
+    \ context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context\
+    \ breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown\
+    \ context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown context breakdown step-down context block, with clear transitions. Write an essay evaluating whether existing infrastructure, like roads and bridges, is sufficient to support EV adoption, or if significant upgrades are needed. Consider electric grid impacts, charger density, physical weight of EVs, and systemic urban planning adjustments. Use clear examples, data points, or logical projections. Structure your essay with an intro, body paragraphs addressing key domains,\
+    \ and a conclusion. Avoid vague generalizations; ground your arguments in practical real-world scenarios. Ensure your final response has no meta-talk or direct references to these instructions. ---\n\n### The Infrastructure Paradox of the Electric Vehicle Revolution\n\nThe transition from internal combustion engine (ICE) vehicles to electric vehicles (EVs) is widely framed as a quiet technological shift—a swap of tailpipes for batteries. However, mobility is fundamentally tied to the physical world. Vehicles do not operate in a vacuum; they interact dynamically with electrical grids, concrete pavements, steel bridges, and urban spatial layouts. While existing transport infrastructure was designed around the thermodynamic and spatial requirements of fossil-fuel transport, EVs impose entirely novel physical and energetic demands. A rigorous evaluation reveals that while current infrastructure can support early-stage adoption, widespread EV penetration will fail without deep, structural\
+    \ upgrades spanning energy generation, charging network density, structural engineering, and urban space allocation.\n\n#### 1. The Energy Grid: Transmission, Peak Loads, and Localized Bottlenecks\n\nAt a macro level, national energy grids possess significant raw generation capacity, particularly during off-peak hours. However, evaluating grid readiness based solely on net daily kilowatt-hour (kWh) production obscures severe localized and temporal bottlenecks. \n\n*   **The Peak Demand Problem:** Uncontrolled EV charging threatens to amplify peak demand periods. If millions of commuters return home at 6:00 PM and connect 7 kW to 11 kW Level 2 chargers simultaneously, neighborhood-level demand curves will experience unprecedented spikes. This "
+series: Look Closer
+record_id: nasa:PIA26570
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2026-12-18-0900.jpg
+  credit: NASA

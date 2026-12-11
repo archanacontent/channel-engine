@@ -1,0 +1,67 @@
+skip: false
+title: 'Exploited now: JetBrains TeamCity CVE-2026-136858'
+beats:
+- say: Attackers are actively exploiting an authorization bypass flaw in JetBrains TeamCity build agents.
+  caption: Attackers are actively exploiting an authorization bypass flaw in JetBrains TeamCity build agents.
+  scene:
+    type: headline
+    kicker: CISA Alert
+    text: JetBrains TeamCity Flaw Under Active Attack
+  highlight:
+  - authorization bypass
+  - TeamCity build agents
+- say: Unauthenticated remote attackers can impersonate build agents to steal secrets and tamper with artifacts.
+  caption: Unauthenticated remote attackers can impersonate build agents to steal secrets and tamper with artifacts.
+  scene:
+    type: headline
+    value: 9.1 CVSS Score (Critical)
+    kicker: ''
+    text: 9.1 CVSS Score (Critical)
+  highlight:
+  - steal secrets
+  - tamper with artifacts
+- say: C I S A added C V E 2026, 1 3 6 8 5 8 to the catalog yesterday.
+  caption: CISA added CVE-2026-136858 to the catalog yesterday.
+  scene:
+    type: stat
+    unit: CVE-2026-136858
+    value: JetBrains TeamCity
+    label: Vulnerability Details
+  highlight:
+  - CVE-2026-136858
+- say: Update TeamCity to version 2026 point 3, 2026 point 2 point 3, or 2026 point 1 point 7 immediately.
+  caption: Update TeamCity to version 2026.3, 2026.2.3, or 2026.1.7 immediately.
+  scene:
+    type: list
+    title: Fixed Versions
+    items:
+    - JetBrains Patches Available
+  highlight:
+  - '2026.3'
+  - 2026.2.3
+  - 2026.1.7
+- say: Apply vendor mitigations before the December 13 deadline. Sources are in the description.
+  caption: Apply vendor mitigations before the December 13 deadline. Sources are in the description.
+  scene:
+    type: cta
+    line: Patch TeamCity Installations Today
+    subline: 'Federal Due Date: 2026-12-13'
+  highlight:
+  - December 13 deadline
+  - Sources are in the description
+description:
+  summary: CISA has added CVE-2026-136858 to its Known Exploited Vulnerabilities catalog following active exploitation of JetBrains TeamCity.
+  affected: JetBrains TeamCity versions prior to 2026.3, 2026.2.3, and 2026.1.7 are vulnerable to remote build agent takeover.
+  action: Update to fixed versions 2026.3, 2026.2.3, or 2026.1.7, or apply vendor mitigations in line with BOD 26-04 guidance.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-136858'
+seo:
+  seeds:
+  - TeamCity vulnerability CVE-2026-136858
+  - JetBrains TeamCity exploit patch
+  - CISA TeamCity KEV catalog update
+series: Exploited Today
+record_id: kev:CVE-2026-136858
+auto: true
+instagram_hashtags_rotating: []

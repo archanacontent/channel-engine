@@ -1,0 +1,67 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Unclear documentation turns open source README files into confusing reading material.
+  caption: Unclear documentation turns open source README files into confusing reading material.
+  scene:
+    type: headline
+    kicker: README REWRITE
+    text: Unclear documentation turns READMEs into confusing reading material.
+  highlight:
+  - Unclear documentation
+- say: Here is an exact sentence from the ambicuity New Grad Jobs repository.
+  caption: Here is an exact sentence from the ambicuity New Grad Jobs repository.
+  scene:
+    type: compare
+    left_label: ORIGINAL
+    left_text: Unlike manually curated lists, this repository pulls directly from configured company APIs and refreshes **about every 30 minutes**, 24/7.
+    right_label: REWRITE
+    right_text: This repository pulls directly from company APIs and refreshes every 30 minutes.
+  highlight:
+  - New Grad Jobs
+- say: We trim the comparison to manually curated lists. Developers only need to know how your automation fetches company data.
+  caption: We trim the comparison to manually curated lists. Developers only need to know how your automation fetches company data.
+  scene:
+    type: flow
+    steps:
+    - title: Drop comparison
+      note: Remove manual list mention
+    - title: Focus on API
+      note: Keep source and timing
+  highlight:
+  - trim the comparison
+- say: Removing extra qualifiers like twenty four seven makes the thirty minute refresh rate stand out cleanly.
+  caption: Removing extra qualifiers like 24/7 makes the 30 minute refresh rate stand out cleanly.
+  scene:
+    type: list
+    style: check
+    title: Key Changes
+    items:
+    - Clean wording improves clarity instantly.
+  highlight:
+  - 30 minute refresh rate
+- say: State what your project does directly rather than comparing it to passive methods.
+  caption: State what your project does directly rather than comparing it to passive methods.
+  scene:
+    type: quote
+    text: State what your project does directly rather than comparing it to passive methods.
+    value: Write direct documentation.
+  highlight:
+  - State what your project does directly
+description:
+  what_was_fixed: Rewrote a wordy intro sentence from the New Grad Jobs README to state how data refreshes without unnecessary comparisons.
+  rule: State core features directly instead of contrasting them with passive alternatives.
+  sources:
+  - 'ambicuity/New-Grad-Jobs README (MIT): https://github.com/ambicuity/New-Grad-Jobs'
+  source_link: https://github.com/ambicuity/New-Grad-Jobs
+  license: MIT
+seo:
+  seeds:
+  - how to write open source readme
+  - technical writing for beginners
+  - readme documentation rewrite
+  - developer documentation tips
+series: Rewrite This
+record_id: repo:ambicuity/New-Grad-Jobs
+auto: true
+instagram_hashtags_rotating: []

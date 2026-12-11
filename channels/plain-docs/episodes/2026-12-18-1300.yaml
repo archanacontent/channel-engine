@@ -1,0 +1,66 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: A sentence stacked with repeated clauses forces the reader to restart.
+  caption: A sentence stacked with repeated clauses forces the reader to restart.
+  scene:
+    type: headline
+    kicker: README Rewrite
+    text: Sentences with too many clauses force readers to restart.
+  highlight:
+  - forces the reader
+- say: Look at this original line from the go-linux project.
+  caption: Look at this original line from the go-linux project.
+  scene:
+    type: compare
+    left_label: Original
+    left_text: 'The price of go-linux is speed: the guest''s processor is emulated, so programs compute many times slower than on the host (see Speed). Starting is fast; computing is not.'
+    right_label: Clearer
+    right_text: The tradeoff is execution speed. Because the guest processor is emulated, programs compute much slower than on the host. Starting is fast, but computing is not.
+  highlight:
+  - original line
+- say: The original text bundles a colon, a comma conjunction, parenthetical documentation, and a semicolon into consecutive beats.
+  caption: The original text bundles a colon, a comma conjunction, parenthetical documentation, and a semicolon into consecutive beats.
+  scene:
+    type: list
+    title: Clutter removed
+    unit: ''
+    items:
+    - 3 edits made to separate claims into independent units of thought.
+  highlight:
+  - bundles a colon
+- say: Splitting each thought into its own sentence lets the reader register the limitation instantly.
+  caption: Splitting each thought into its own sentence lets the reader register the limitation instantly.
+  scene:
+    type: stat
+    unit: ''
+    value: Independent thoughts deserve their own sentences.
+    label: Editorial Steps
+  highlight:
+  - Splitting each thought
+- say: One technical idea per sentence prevents reader fatigue.
+  caption: One technical idea per sentence prevents reader fatigue.
+  scene:
+    type: quote
+    text: One technical idea per sentence prevents reader fatigue.
+    unit: ''
+    value: The fundamental clarity guideline.
+  highlight:
+  - One technical idea
+description:
+  what_was_fixed: A dense sentence explaining performance tradeoffs in the go-linux README was split into direct statements.
+  rule: Keep one technical thought per sentence to prevent punctuation clutter and fatigue.
+  sources:
+  - 'goccy/go-linux README (MIT): https://github.com/goccy/go-linux'
+  source_link: https://github.com/goccy/go-linux
+  license: MIT
+seo:
+  seeds:
+  - how to write documentation
+  - technical writing for beginners
+  - goccy go-linux readme
+  - developer documentation editing
+series: Rewrite This
+record_id: repo:goccy/go-linux
+auto: true
+instagram_hashtags_rotating: []

@@ -1,0 +1,74 @@
+skip: false
+skip_reason: ''
+title: 'ISS research: what just happened'
+beats:
+- say: NASA is testing new ways to build habitats on the Moon and Mars using research on the International Space Station.
+  caption: NASA is testing new ways to build habitats on the Moon and Mars using research on the International Space Station.
+  highlight:
+  - build habitats on the Moon and Mars
+  scene:
+    type: headline
+    text: Building Moon and Mars infrastructure
+- say: The TESSERAE Gen 5 project uses an autonomous swarm of tiles with magnetic edges to self assemble a spherical structure in microgravity.
+  caption: The TESSERAE Gen 5 project uses an autonomous swarm of tiles with magnetic edges to self assemble a spherical structure in microgravity.
+  highlight:
+  - autonomous swarm of tiles
+  - magnetic edges
+  scene:
+    type: card
+    title: TESSERAE Gen 5
+    rows:
+    - - Mechanism
+      - Magnetic edges
+    - - Method
+      - Autonomous swarm
+    - - Goal
+      - Spherical structure
+- say: Voyager Rapid Extrusion tests producing lightweight carbon fiber structures using a resin that hardens with less time and energy than traditional epoxy.
+  caption: Voyager Rapid Extrusion tests producing lightweight carbon fiber structures using a resin that hardens with less time and energy than traditional epoxy.
+  highlight:
+  - lightweight carbon fiber structures
+  - less time and energy
+  scene:
+    type: headline
+    value: Low energy
+    label: Resin hardening method
+    kicker: Resin hardening method
+    text: Low energy
+- say: The POSITIVE investigation tests producing foams and porous materials using simulated lunar materials to help astronauts use local resources.
+  caption: The POSITIVE investigation tests producing foams and porous materials using simulated lunar materials to help astronauts use local resources.
+  highlight:
+  - simulated lunar materials
+  - local resources
+  scene:
+    type: list
+    title: POSITIVE Project
+    items:
+    - Simulated lunar materials
+    - Porous material production
+    - Microgravity manufacturing
+    style: bullet
+- say: These technologies reduce the need to launch bulky equipment from Earth and help sustain a long term human presence beyond our planet.
+  caption: These technologies reduce the need to launch bulky equipment from Earth and help sustain a long term human presence beyond our planet.
+  highlight: []
+  scene:
+    type: cta
+    line: Source in the description.
+    subline: Space Science
+description:
+  explainer: NASA is testing infrastructure technologies on the International Space Station to prepare for Moon and Mars missions. This research includes self assembling structures and manufacturing materials from lunar simulations.
+  sources:
+  - 'NASA: https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/'
+seo:
+  seeds:
+  - NASA ISS research
+  - building on Mars
+  - space construction technology
+  - TESSERAE project
+  hashtags:
+  - '#NASA'
+  - '#SpaceScience'
+series: Mission Log
+record_id: nasanews:https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/
+auto: true
+instagram_hashtags_rotating: []

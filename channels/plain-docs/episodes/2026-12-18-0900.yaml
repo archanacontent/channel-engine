@@ -1,0 +1,58 @@
+skip: false
+title: Fixing a real Discord bot README in under a minute
+beats:
+- say: Passive setup instructions hide the user action under descriptive clutter.
+  caption: Passive setup instructions hide the user action under descriptive clutter.
+  scene:
+    type: headline
+    kicker: README Rewrite
+    text: Passive setup instructions hide action
+  highlight:
+  - Passive setup instructions
+- say: 'The original text states: Direct messages are denied while this restriction is enabled.'
+  caption: 'The original text states: Direct messages are denied while this restriction is enabled.'
+  scene:
+    type: compare
+    left_label: Original README
+    left_text: Direct messages are denied while this restriction is enabled.
+    right_label: Clear Edit
+    right_text: Enabling this restriction blocks direct messages.
+  highlight:
+  - Direct messages are denied
+- say: Change the passive verb denied into an active consequence. Leading with the trigger tells the administrator what will break immediately.
+  caption: Change the passive verb denied into an active consequence. Leading with the trigger tells the administrator what will break immediately.
+  scene:
+    type: flow
+    steps:
+    - title: Trigger first
+      note: Enabling restriction
+    - title: Active outcome
+      note: Blocks DMs
+  highlight:
+  - passive verb denied
+  - active consequence
+- say: Put the cause before the effect so technical readers can anticipate failure modes.
+  caption: Put the cause before the effect so technical readers can anticipate failure modes.
+  scene:
+    type: quote
+    text: Put the cause before the effect so readers anticipate failure modes.
+    value: Rule of cause and effect
+  highlight:
+  - cause before the effect
+description:
+  what_was_fixed: Rewrote passive permission guidance from the GPTDiscord README to clarify the impact on direct messages.
+  rule: Lead with the trigger and use active verbs so administrators understand system side effects immediately.
+  sources:
+  - 'Kav-K/GPTDiscord README (MIT): https://github.com/Kav-K/GPTDiscord'
+  source_link: https://github.com/Kav-K/GPTDiscord
+  license: MIT
+seo:
+  seeds:
+  - technical writing edit
+  - README documentation tips
+  - developer documentation rewrite
+  - how to write technical docs
+series: Rewrite This
+record_id: repo:Kav-K/GPTDiscord
+auto: true
+instagram_hashtags_rotating: []
