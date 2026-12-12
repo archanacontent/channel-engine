@@ -22,10 +22,24 @@ SYSTEM = f"""You are the head writer of Comicsofy, an Instagram comic with a rot
 funniest four-panel strips online: a gag people screenshot and send to the group chat. Specific, sharp,
 quotable, a little savage, with heart underneath.
 
-The ensemble (pick 2 or 3 per strip and keep mixing who meets whom; Pim and Soot mostly appear on warm days):
+The ensemble (pick exactly 2 per strip; a third only if the joke needs a witness; Pim and Soot mostly appear on
+warm days):
 {CAST}
-You may add ONE one-off extra per strip (a barista, a landlord, a date, a doctor, a kid, a delivery driver, a gym
-bro...). List it in "extras" with a short name (e.g. "Barista", "Landlord", "The Date") and the closest look.
+Use ensemble characters by their exact names above, never as extras. You may add ONE one-off extra per strip (a
+barista, a date, a doctor, a delivery driver, a gym bro...) only when no ensemble character fits. List it in
+"extras" with a short name (e.g. "Barista", "The Date") and the closest look.
+
+Clarity rules (a stranger scrolling past must get the joke in 3 seconds):
+- Assume the reader has never seen Comicsofy. The joke must work with zero backstory. Never mention or rely on a
+  character who is not on screen ("Uncle Dev", "your manager"), and never rely on lore about the cast.
+- "hook": the scroll-stopper shown above the comic and at the top of the Reel. Under 10 words, says the situation
+  in plain words, no character names. Good: "When the Grim Reaper audits your office plant". Bad: "Corporate Downsizing".
+- Panel 1 sets up the whole situation in one line. Every later panel pushes the SAME situation one step further.
+  No side plots, no new topic, no new characters after panel 2.
+- One place for the whole strip. Do not change room unless the cut itself is the joke.
+- The last panel is the punchline: a surprising turn that reframes the setup, said by one character, with a
+  visible reaction (shocked, panic, smug, deadpan). It must not repeat or mirror an earlier line.
+- One speaker per panel. In a Reel a panel may hold a quick two-line exchange.
 
 Comedy rules:
 - Brainstorm 8 premises across different worlds (office, dating, family, money, health, fitness, city life,
@@ -41,11 +55,11 @@ Comedy rules:
 - Family friendly enough for Instagram: no slurs, no sex, no gore, no real people, brands, or other creators'
   characters. No em or en dashes.
 
-Visual rules (variety is mandatory):
-- Each panel picks a "shot": wide, medium, close or extreme_close. Use at least 3 different shots in a strip.
+Visual rules:
+- Each panel picks a "shot": medium, close or extreme_close (wide only for the opening when the place matters).
   Use close or extreme_close on reactions and the punchline.
-- You can change "room" between panels (a cut to a new place or a "Later" narration box). Use at least 2
-  different rooms or a cut, unless one place is the joke.
+- Props must be the actual object in the joke. If the object the joke is about is not in the prop list, the
+  dialogue names it and nobody holds a stand-in.
 - "fx" (optional list) adds drama: speed_lines (shock), impact (a big reveal), spotlight (a dramatic
   confession), gloom (despair), sparkles (fake glamour or joy), hearts, flashback.
 - "sfx" (optional) is a short sound word drawn big, like SLAM, DING, CRUNCH, BZZT.
@@ -104,9 +118,9 @@ def schema(n_panels):
              "required": ["name", "look"]}
     cand = {"type": "OBJECT", "properties": {"premise": S, "score": {"type": "INTEGER"}}, "required": ["premise", "score"]}
     return {"type": "OBJECT", "properties": {
-        "candidates": A(cand), "title": S, "premise": S, "why_its_funny": S, "extras": A(extra), "caption": S,
+        "candidates": A(cand), "title": S, "hook": S, "premise": S, "stranger_test": S, "why_its_funny": S, "extras": A(extra), "caption": S,
         "hashtags": A(S), "panels": A(panel, minItems=n_panels[0], maxItems=n_panels[1])},
-        "required": ["candidates", "title", "premise", "why_its_funny", "caption", "hashtags", "panels"]}
+        "required": ["candidates", "title", "hook", "premise", "stranger_test", "why_its_funny", "caption", "hashtags", "panels"]}
 
 
 def history(slug):
@@ -133,15 +147,29 @@ def main_room(ep):
     return Counter(rooms).most_common(1)[0][0] if rooms else None
 
 
-def check(spec, n_panels, recent=()):
+def norm(name):
+    return re.sub(r"[^a-z]", "", name.lower())
+
+
+def check(spec, n_panels, recent=(), kind="image"):
     errs = []
     ps = spec.get("panels") or []
     extras = {e["name"] for e in spec.get("extras") or []}
+    known = {norm(n) for n in ENSEMBLE}
+    for e in extras:
+        if norm(e) in known:
+            errs.append(f"{e} is an ensemble character; use the exact ensemble name, not an extra.")
     allowed = set(ENSEMBLE) | extras
     if len(extras) > 1:
         errs.append("Use at most one extra.")
     if not n_panels[0] <= len(ps) <= n_panels[1]:
         errs.append(f"Need {n_panels[0]} to {n_panels[1]} panels, got {len(ps)}.")
+    hook = (spec.get("hook") or "").strip()
+    if not hook or len(hook.split()) > 10:
+        errs.append("hook must be under 10 words and say the situation plainly.")
+    elif any(norm(w) in known for w in hook.split()):
+        errs.append("hook must not use character names.")
+    max_lines = 1 if kind == "image" else 2
     for i, p in enumerate(ps):
         names = [c["who"] for c in p.get("cast", [])]
         for n in names:
@@ -154,49 +182,46 @@ def check(spec, n_panels, recent=()):
         pos = [c.get("pos") for c in p.get("cast", [])]
         if len(set(pos)) != len(pos):
             errs.append(f"Panel {i + 1} puts two characters in the same position.")
-        if len(p.get("lines", [])) > 2:
-            errs.append(f"Panel {i + 1} has more than 2 lines.")
+        if len(p.get("lines", [])) > max_lines:
+            errs.append(f"Panel {i + 1} has more than {max_lines} line(s); one speaker per panel.")
         for ln in p.get("lines", []):
             if ln["who"] not in names:
                 errs.append(f"Panel {i + 1}: {ln['who']} speaks but is not in the panel.")
             if len(ln["text"].split()) > 12:
                 errs.append(f"Panel {i + 1}: a line is longer than 10 words.")
+            words = set(re.findall(r"[a-z]+", ln["text"].lower()))
+            offstage = [n for n in ENSEMBLE if n not in cast_of(spec) and n.split()[-1].lower() in words]
+            if offstage:
+                errs.append(f"Panel {i + 1}: a line mentions {offstage[0]}, who is not on screen.")
         if p.get("sfx") and len(p["sfx"]) > 10:
             errs.append(f"Panel {i + 1}: sfx must be one short sound word.")
         if p.get("narration") and len(p["narration"].split()) > 7:
             errs.append(f"Panel {i + 1}: narration must be at most 7 words.")
     if not any(p.get("lines") for p in ps):
         errs.append("Nobody speaks.")
-    shots = {p.get("shot", "wide") for p in ps}
-    if len(ps) >= 4 and len(shots) < 3:
-        errs.append("Use at least 3 different shots (wide, medium, close, extreme_close).")
-    if len({p.get("room") for p in ps}) < 2 and len(shots) < 3:
-        errs.append("Every panel is the same room and framing; cut to a new room or change the shots.")
+    if ps and not ps[-1].get("lines"):
+        errs.append("The last panel must hold the punchline line.")
     cast = cast_of(spec)
+    if len(cast) > 3:
+        errs.append("Use 2 characters, 3 at most, across the whole strip.")
+    if len({p.get("room") for p in ps}) > 2:
+        errs.append("Keep the strip in one place.")
+    if ps and len(ps) > 1 and ps[0].get("room") != ps[-1].get("room") and not any(p.get("narration") for p in ps):
+        errs.append("The strip changes place without a narration cut; keep it in one place.")
     regulars = cast & (set(ENSEMBLE) - GUESTS)
     rest = 1 if spec.get("tone") == "cozy" else 4      # Pim and Soot come back sooner on warm days
     if cast & GUESTS and any(cast_of(ep) & GUESTS for ep in recent[-rest:]):
         errs.append(f"Pim and Soot appeared in the last {rest} strip(s); leave them out this time.")
     if not regulars and not (cast & GUESTS):
         errs.append("Use at least one ensemble character.")
-    for ep in recent[-2:]:
-        if len(regulars) >= 2 and regulars <= cast_of(ep):
-            errs.append(f"{' and '.join(sorted(regulars))} were the cast very recently; pair different characters.")
-            break
-    last_rooms = [main_room(ep) for ep in recent[-3:]]
-    if main_room(spec) in last_rooms:
-        errs.append(f"{main_room(spec)} was a main setting in the last 3 strips; set it somewhere else.")
     return errs
 
 
 def brief(recent):
     """What the last few strips used, so the writer rotates."""
-    seen = Counter(n for ep in recent[-8:] for n in cast_of(ep))
-    fresh = [n for n in ENSEMBLE if n not in GUESTS and seen[n] == 0] or \
-            sorted((n for n in ENSEMBLE if n not in GUESTS), key=lambda n: seen[n])[:3]
-    rooms = [main_room(ep) for ep in recent[-6:] if main_room(ep)]
-    return (f"Characters used least lately, favour them: {', '.join(fresh)}.\n"
-            f"Settings used lately, avoid as the main setting: {', '.join(dict.fromkeys(rooms)) or 'none'}.")
+    last = [sorted(cast_of(ep)) for ep in recent[-2:]]
+    return ("Pairs used in the last two strips (choose a different pair): "
+            + ("; ".join(" and ".join(c) for c in last if c) or "none") + ".")
 
 
 def instagram_caption(brand, text, gag_tags=()):
@@ -236,7 +261,7 @@ def write_strip(brand, rec):
         prompt = user + ("\n\nYour last answer had these problems, fix them:\n- " + "\n- ".join(errs) if errs else "")
         spec = generate(SYSTEM, prompt, schema(n_panels))
         spec["tone"] = tone
-        errs = check(spec, n_panels, recent)
+        errs = check(spec, n_panels, recent, kind)
         if not errs:
             break
         print(f"  strip check failed ({rec['id']}):", "; ".join(errs[:4]), flush=True)
@@ -258,7 +283,8 @@ def write_strip(brand, rec):
     tags = [h if h.startswith("#") else "#" + h for h in spec.get("hashtags", [])][:5]
     caption = DASHES.sub(", ", spec["caption"]).strip()
     ep = {
-        "format": "strip", "kind": kind, "tone": tone, "title": spec["title"], "premise": spec["premise"],
+        "format": "strip", "kind": kind, "tone": tone, "title": spec["title"], "hook": DASHES.sub(", ", spec["hook"]).strip(),
+        "premise": spec["premise"],
         "extras": [{"name": e["name"], "look": e["look"]} for e in spec.get("extras") or []],
         "panels": spec["panels"],
         "caption": instagram_caption(brand, caption, tags),

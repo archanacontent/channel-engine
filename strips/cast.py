@@ -362,3 +362,12 @@ def drawers():
 
 def extra_drawer(look):
     return partial(person, look=EXTRA_LOOKS.get(look, EXTRA_LOOKS["young_man"]))
+
+
+# Who each character is, in a few words: shown the first time they appear in a post, so a stranger knows.
+ROLES = {
+    "Dev": "tired office worker", "Mira": "self-improvement addict", "Nana June": "84, savage grandma",
+    "Brenda": "the manager", "Biscuit": "golden retriever", "Gus": "pigeon hustler", "Ravi": "startup founder",
+    "Lottie": "7 years old", "Mr. Okafor": "the landlord", "Mort": "the Grim Reaper, temp",
+    "Fern": "the office plant", "Pim": "a timid ghost", "Soot": "the cat",
+}

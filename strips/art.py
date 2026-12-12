@@ -6,7 +6,7 @@ size (small, medium, large); rooms define the floor line and prop spots.
 """
 INK = "#1d1a22"
 PW, PH = 512, 647
-X = {"left": 140, "center": 256, "right": 372, "far_left": 100, "far_right": 412}
+X = {"left": 140, "center": 256, "right": 372, "far_left": 100, "far_right": 412, "near_left": 182, "near_right": 330}
 SIZE = {"small": 0.72, "medium": 0.95, "large": 1.28}
 
 # ---------------------------------------------------------------- characters

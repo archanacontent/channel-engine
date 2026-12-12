@@ -14,6 +14,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 
+from strips.art import X
 from strips.layout import page
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -53,7 +54,7 @@ FPS = 30
 RW, RH = 1080, 1920
 SCALE = 1080 / 512                       # panel units to pixels
 PY = 250                                  # panel top in the Reel frame
-CAP_Y = 1455                              # caption centre: over the floor, above Instagram's own buttons
+CAP_Y = 600                               # caption centre: over the wall, clear of faces and Instagram's buttons
 
 
 ACT = ("quiet", "talk", "half", "blink")   # the four drawn frames of every character
@@ -193,23 +194,45 @@ def chunks(text, t0, t1, max_words=3, max_chars=17):
 _CARDS = {}
 
 
-def caption_card(text, shout):
-    """One caption card as an image: heavy capitals, white (yellow for a shout), thick ink outline."""
+def wrap(f, text, width):
+    from render.lib import tw
+    rows, cur = [], ""
+    for w in text.split():
+        if cur and tw(f, cur + " " + w) > width:
+            rows.append(cur); cur = w
+        else:
+            cur = (cur + " " + w).strip()
+    return rows + ([cur] if cur else [])
+
+
+def caption_card(text, shout, label=""):
+    """The whole spoken line as one card, at most three rows, with who is speaking in a tab above it."""
     from PIL import ImageDraw
     from render.lib import font, tw
-    key = (text, shout)
+    key = (text, shout, label)
     if key not in _CARDS:
-        size = 96 if shout else 82
+        size = 74 if shout else 66
         t = text.upper()
         f = font("Sora[wght].ttf", size, 800)
-        while tw(f, t) > RW - 150 and size > 44:
-            size -= 6; f = font("Sora[wght].ttf", size, 800)
-        w, h = int(tw(f, t)) + 80, size + 80
+        rows = wrap(f, t, RW - 160)
+        while len(rows) > 3 and size > 44:
+            size -= 4; f = font("Sora[wght].ttf", size, 800); rows = wrap(f, t, RW - 160)
+        lh = int(size * 1.12)
+        lf = font("Sora[wght].ttf", 40, 700)
+        lab_h = 72 if label else 0
+        w = int(max([tw(f, r) for r in rows] + [tw(lf, label) + 40 if label else 0])) + 80
+        h = lab_h + lh * len(rows) + 50
         im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
         d = ImageDraw.Draw(im)
-        d.text((w / 2 + 5, h / 2 + 7), t, font=f, anchor="mm", fill=(29, 26, 34, 255), stroke_width=13, stroke_fill=(29, 26, 34, 255))
-        d.text((w / 2, h / 2), t, font=f, anchor="mm", fill=(255, 221, 87) if shout else (255, 253, 247),
-               stroke_width=11, stroke_fill=(29, 26, 34))
+        if label:
+            lw = int(tw(lf, label)) + 36
+            d.rounded_rectangle(((w - lw) / 2, 4, (w + lw) / 2, 62), 12, fill=(29, 26, 34, 235))
+            d.text((w / 2, 33), label, font=lf, anchor="mm", fill=(255, 221, 87))
+        for k, r in enumerate(rows):
+            y = lab_h + 25 + lh * k + lh / 2
+            d.text((w / 2 + 4, y + 6), r, font=f, anchor="mm", fill=(29, 26, 34, 255), stroke_width=12, stroke_fill=(29, 26, 34, 255))
+            d.text((w / 2, y), r, font=f, anchor="mm", fill=(255, 221, 87) if shout else (255, 253, 247),
+                   stroke_width=10, stroke_fill=(29, 26, 34))
         _CARDS[key] = im
     return _CARDS[key]
 
@@ -225,15 +248,27 @@ def render_reel(spec, voices, out, brand):
     from render.audio import SR, mixdown
     from render.music import bed_for
     from render.lib import font, tw
+    from strips.cast import ROLES
+    spec = json.loads(json.dumps(spec))
+    for p in spec["panels"]:
+        if p.get("shot", "wide") == "wide":
+            p["shot"] = "medium"
+        cast = p.get("cast", [])
+        if len(cast) == 2:
+            a, b = sorted(cast, key=lambda c: X.get(c.get("pos", "center"), 256))
+            a["pos"], b["pos"] = "near_left", "near_right"
+            for c in cast:
+                if c.get("size") == "large":
+                    c["size"] = "medium"
     L = layers(spec)
     tmp = tempfile.mkdtemp()
     panels = spec["panels"]
     last = len(panels) - 1
     # timeline: per panel, enter, optional narration, each line, then a beat; a longer beat before the punchline
-    parts, events, t = [np.zeros(int(SR * 0.3), np.float32)], [], 0.3
+    parts, events, t = [np.zeros(int(SR * 0.1), np.float32)], [], 0.1
     starts, nars = [], {}
     for i, p in enumerate(panels):
-        pad = 0.55 if i == last else 0.35
+        pad = 0.55 if i == last else 0.1 if i == 0 else 0.35
         parts.append(np.zeros(int(SR * pad), np.float32)); t += pad
         starts.append(t - (0.0 if i == last else 0.2))
         if i == 0 or (p["room"] == panels[i - 1]["room"] and
@@ -248,9 +283,9 @@ def render_reel(spec, voices, out, brand):
             d = len(s) / SR
             events.append((i, k, ln["who"], t, t + d, s, ln.get("style"), ln["text"]))
             parts += [s, np.zeros(int(SR * 0.26), np.float32)]; t += d + 0.26
-        hold = 1.2 if i == last else 0.45
+        hold = 1.1 if i == last else 0.3
         parts.append(np.zeros(int(SR * hold), np.float32)); t += hold
-    end_card = 1.6
+    end_card = 1.2
     total = t + end_card
     voice = np.concatenate(parts)
     voice = voice / (np.max(np.abs(voice)) + 1e-9) * 0.9
@@ -263,16 +298,26 @@ def render_reel(spec, voices, out, brand):
     hop = SR // FPS
     env = np.array([np.abs(voice[max(0, f * hop - 300):f * hop + hop]).mean() if f * hop < len(voice) else 0.0 for f in range(n)])
     env = np.minimum(1.0, env / 0.16)
-    cards = [(a, b, txt, e[6] == "shout", e[0]) for e in events for a, b, txt in chunks(e[7], e[3], e[4])]
+    cards, met = [], set()
+    for e in events:
+        who = e[2]
+        label = who.upper() if who in met else (who.upper() + (f" · {ROLES[who].upper()}" if who in ROLES else ""))
+        met.add(who)
+        cards.append((e[3], e[4], e[7], e[6] == "shout", e[0], label))
     title_f = font("SourceSerif4[opsz,wght].ttf", 54, 700)
     small_f = font("Inter[opsz,wght].ttf", 36, 600)
     from PIL import ImageDraw
     bgc = tuple(int(brand["palette"]["background"][i:i + 2], 16) for i in (1, 3, 5))
     base = Image.new("RGBA", (RW, RH), bgc + (255,))
     d = ImageDraw.Draw(base)
-    title = spec.get("title") or brand["series_title"]
-    title = title if tw(title_f, title) < RW - 80 else brand["series_title"]
-    d.text(((RW - tw(title_f, title)) / 2, 120), title, font=title_f, fill=(255, 253, 247))
+    hook = (spec.get("hook") or spec.get("title") or brand["series_title"]).upper()
+    hf = font("Sora[wght].ttf", 58, 800)
+    rows = wrap(hf, hook, RW - 110)
+    while len(rows) > 2:
+        hf = font("Sora[wght].ttf", hf.size - 4, 800); rows = wrap(hf, hook, RW - 110)
+    for k, r in enumerate(rows):
+        y = (PY - len(rows) * hf.size * 1.15) / 2 + 20 + k * hf.size * 1.15 + hf.size / 2
+        d.text((RW / 2, y), r, font=hf, anchor="mm", fill=(255, 221, 87) if k == len(rows) - 1 else (255, 253, 247))
     foot = brand["handle"]
     d.text(((RW - tw(small_f, foot)) / 2, 1740), foot, font=small_f, fill=(200, 190, 220))
     # per panel camera: transition style, drift direction, whether it opens with a jolt
@@ -380,8 +425,8 @@ def render_reel(spec, voices, out, brand):
         prog = min(1.0, max(0.0, dt / max(dur, 0.1)))
         tz, tx_, ty_ = 1.0 + 0.05 * prog, 0.5 + cam["dir"] * 0.02 * (prog - 0.5), 0.5
         if focus is not None and len(Lp["chars"]) > 1:
-            tz += 0.13
-            tx_ = 0.5 + (focus["head"][0] / PWp - 0.5) * 0.75
+            tz += 0.05
+            tx_ = 0.5 + (focus["head"][0] / PWp - 0.5) * 0.3
             ty_ = 0.5 + (focus["head"][1] / PHp - 0.5) * 0.45
         elif focus is not None:
             tz += 0.06
@@ -401,9 +446,9 @@ def render_reel(spec, voices, out, brand):
         x, y, alpha = 0, PY, 1.0
         if not (cam["style"] in ("whip", "slide") and dt < 0.24):
             held = panel
-        if cam["style"] == "rise" and dt < 0.35:
-            k = 1 - (1 - dt / 0.35) ** 3
-            y, alpha = PY + int((1 - k) * 60), k
+        if cam["style"] == "rise" and dt < 0.25:
+            k = 1 - (1 - max(dt, 0.0) / 0.25) ** 3
+            y, alpha = PY + int((1 - k) * 30), 0.6 + 0.4 * k
         elif cam["style"] in ("whip", "slide") and dt < 0.24:
             k = 1 - (1 - dt / 0.24) ** 3
             x = int((1 - k) * RW * (1 if cam["style"] == "whip" else -1))
@@ -415,9 +460,9 @@ def render_reel(spec, voices, out, brand):
         if cam["jolt"] and 0 <= dt < 2 / FPS:   # a white flash on impact
             frame.alpha_composite(Image.new("RGBA", (RW, RH), (255, 255, 255, 170)))
         # captions: the line being spoken, a few words at a time, popping in over the floor of the scene
-        for a, b, txt, shout, pi in cards:
-            if pi == i and a <= tt < b + (0.2 if b >= max(e[4] for e in events if e[0] == i) - 0.01 else 0.0):
-                card = caption_card(txt, shout)
+        for a, b, txt, shout, pi, label in cards:
+            if pi == i and a <= tt < b + (0.25 if b >= max(e[4] for e in events if e[0] == i) - 0.01 else 0.0):
+                card = caption_card(txt, shout, label)
                 pop = min(1.0, (tt - a) / 0.09)
                 if pop < 1:
                     sc = 0.72 + 0.34 * pop if pop < 0.8 else 1.06 - 0.06 * (pop - 0.8) / 0.2

@@ -9,7 +9,7 @@ import html
 import json
 
 from strips.art import CHARACTERS, FLOOR, FRONT, INK, PH, PW, ROOMS, SIZE, SURFACE, X, prop_svg
-from strips.cast import extra_drawer
+from strips.cast import ROLES, extra_drawer
 from strips.sets import PROPS as MORE_PROPS, SHOTS, fx_back, fx_front, sfx
 
 PROP_REST = {"turkey": (52, 0.95), "pie": (70, 0.75), "mug": (46, 0.6), "laptop": (34, 0.7), "phone": (64, 0.55),
@@ -90,7 +90,9 @@ def overlap(a, b):
 
 def spread(cast):
     """Characters in one panel stand apart so they never overlap."""
-    if len(cast) == 2:
+    if len(cast) == 2 and {c.get("pos") for c in cast} == {"near_left", "near_right"}:
+        pass   # Reels stand a pair closer so a tighter shot keeps both in frame
+    elif len(cast) == 2:
         order = sorted(range(2), key=lambda j: X.get(cast[j].get("pos", "center"), 256))
         cast[order[0]]["pos"], cast[order[1]]["pos"] = "left", "right"
     elif len(cast) >= 3:
@@ -126,7 +128,7 @@ def camera(p, heads, spec_cast):
     return k, tx, ty
 
 
-def panel_html(i, p, extras=None):
+def panel_html(i, p, extras=None, introduce=()):
     extras = extras or {}
     room = p["room"]
     spread(p.get("cast", []))
@@ -175,9 +177,16 @@ def panel_html(i, p, extras=None):
         shout = " shout" if ln.get("style") == "shout" else " think" if ln.get("style") == "thought" else ""
         bubbles.append(f'<div class="b layer bub{kk}{shout}" data-wx="{wx:.1f}" data-wy="{wy:.1f}" style="font-size:{fs + (6 if shout == " shout" else 0)}px">'
                        f'{html.escape(ln["text"])}</div>')
+    tags = []
+    for w, x, y, sc in spots:
+        if w in introduce:
+            role = ROLES.get(w) or ""
+            label = f"<b>{html.escape(w.upper())}</b>" + (f"<br>{html.escape(role.upper())}" if role else "")
+            tx_, ty_ = k * x + tx, k * (y + 124 * sc) + ty
+            tags.append(f'<div class="tag layer tagl" data-x="{tx_:.0f}" style="top:{min(PH - 66, ty_ - 14):.0f}px">{label}</div>')
     nar = (f'<div class="nar layer narr">{html.escape(p["narration"])}</div>' if p.get("narration") else "")
     return (f'<div class="p" id="p{i}" data-faces="{html.escape(json.dumps(faces))}" data-cam="{html.escape(json.dumps([k, round(tx, 1), round(ty, 1)]))}"><svg class="art" viewBox="0 0 {PW} {PH}" width="{PW}" height="{PH}">{"".join(art)}</svg>'
-            f'<svg class="tails" viewBox="0 0 {PW} {PH}" width="{PW}" height="{PH}"></svg>{nar}{"".join(bubbles)}</div>')
+            f'<svg class="tails" viewBox="0 0 {PW} {PH}" width="{PW}" height="{PH}"></svg>{"".join(tags)}{nar}{"".join(bubbles)}</div>')
 
 
 SCRIPT = """
@@ -280,6 +289,12 @@ function layout() {
     }
   }
 }
+function tagspots() {
+  for (const t of document.querySelectorAll('.tag')) {
+    const w = t.offsetWidth, x = Math.min(Math.max(+t.dataset.x, w / 2 + 8), PW - w / 2 - 8);
+    t.style.left = x + 'px';
+  }
+}
 function only(sel) {  // show just the matching layers (for Reel compositing)
   document.querySelectorAll('.layer').forEach(e => e.style.visibility = e.matches(sel) ? 'visible' : 'hidden');
   document.body.style.background = 'transparent'; document.documentElement.style.background = 'transparent';
@@ -292,7 +307,12 @@ function still() { document.querySelectorAll('.talk, .half, .blink').forEach(e =
 def page(spec, font_url, sig="@comicsofy", single=False):
     M, G = 20, 16
     ex = {e["name"]: e for e in spec.get("extras") or []}
-    panels = [panel_html(i, p, ex) for i, p in enumerate(spec["panels"])]
+    seen, panels = set(), []
+    for i, p in enumerate(spec["panels"]):
+        here = [c["who"] for c in p.get("cast", [])]
+        panels.append(panel_html(i, p, ex, () if single else [w for w in here if w not in seen]))
+        seen.update(here)
+    hook = "" if single else html.escape(spec.get("hook") or "").replace("-", "\u2011")
     cols = 1 if single else 2
     return f'''<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face {{ font-family: Hand; src: url("{font_url}"); }}
@@ -308,7 +328,12 @@ html, body {{ margin: 0; background: #fffdf7; }}
 .b.think {{ border-radius: 60px; border-style: dashed; }}
 .nar {{ position: absolute; left: 14px; top: 14px; max-width: 360px; background: #ffd166; border: 5px solid {INK};
         padding: 8px 16px; font-family: Hand; font-size: 30px; color: {INK}; text-transform: uppercase; box-shadow: 5px 5px 0 {INK}; }}
+.hook {{ font-family: Hand; font-size: 50px; line-height: 1.05; color: {INK}; text-align: center; text-transform: uppercase; text-wrap: balance;
+         padding: 4px 10px 18px; max-width: {2 * PW + G - 20}px; margin: 0 auto; }}
+  .tag b {{ font-size: 23px; }}
+.tag {{ position: absolute; transform: translateX(-50%); background: {INK}; color: #fffdf7; font-family: Hand; font-size: 19px; line-height: 1.05;
+        padding: 4px 10px; border-radius: 8px; max-width: 200px; width: max-content; text-align: center; text-transform: uppercase; letter-spacing: 0.5px; }}
 .sig {{ font-family: Hand; font-size: 30px; color: #8a7f9c; text-align: right; padding: 6px 4px 10px 0; }}
-</style></head><body><div class="sheet"><div class="grid">{"".join(panels)}</div>
+</style></head><body><div class="sheet">{f'<div class="hook">{hook}</div>' if hook else ""}<div class="grid">{"".join(panels)}</div>
 {"" if single else f'<div class="sig">{sig}</div>'}</div>
-<script>const PW={PW}, PH={PH}, INK="{INK}", REZOOM={"false" if single else "true"};{SCRIPT}document.fonts.ready.then(() => {{ layout(); document.body.dataset.ready = 1; }});</script></body></html>'''
+<script>const PW={PW}, PH={PH}, INK="{INK}", REZOOM={"false" if single else "true"};{SCRIPT}document.fonts.ready.then(() => {{ layout(); tagspots(); document.body.dataset.ready = 1; }});</script></body></html>'''
