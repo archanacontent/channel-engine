@@ -160,7 +160,7 @@ def upload():
         time.sleep(30)
 
 
-def ig_reel_with_cover(video, cover, caption):
+def ig_reel_with_cover(video, cover, caption, pending=None):
     from publish.instagram import call, env, multipart, wait_ready, V
     ig, page, token = env()
     cover_url, photo = None, None
@@ -174,6 +174,8 @@ def ig_reel_with_cover(video, cover, caption):
     params = {"media_type": "REELS", "upload_type": "resumable", "caption": caption, "share_to_feed": "true",
               "cover_url": cover_url, "access_token": token}
     c = call("POST", f"{ig}/media", params)["id"]
+    if pending is not None:   # remembered so a later run can publish it if it finishes after this run gives up
+        pending.append(c)
     data = Path(video).read_bytes()
     try:
         call("POST", f"ig-api-upload/{V}/{c}", data=data, base="https://rupload.facebook.com",
@@ -272,7 +274,30 @@ def ig_resumable(video, caption, token):
     return call("POST", f"{ig}/media_publish", {"creation_id": c, "access_token": token})["id"]
 
 
-def ig_post(video, cover, caption, fb_id=None):
+def ig_publish_pending(pending):
+    """Containers from earlier runs often reach FINISHED after that run stopped waiting
+    (Sudama, 12 Dec 2026: four uploads, each still processing at 10 minutes). Publishes the
+    first one that has finished and forgets any that expired or errored."""
+    from publish.instagram import call, env
+    ig, _, token = env()
+    for c in list(pending):
+        try:
+            code = call("GET", c, {"fields": "status_code", "access_token": token}).get("status_code")
+        except RuntimeError as ex:
+            print("instagram earlier container unreadable:", c, str(ex)[:160])
+            pending.remove(c)
+            continue
+        print("instagram earlier container", c, code)
+        if code == "FINISHED":
+            mid = call("POST", f"{ig}/media_publish", {"creation_id": c, "access_token": token})["id"]
+            pending.clear()
+            return mid
+        if code in ("ERROR", "EXPIRED", "PUBLISHED"):
+            pending.remove(c)
+    return None
+
+
+def ig_post(video, cover, caption, fb_id=None, pending=None):
     """Tries each way of posting a reel and stops at the first that works. Every rejection
     is printed, so the run log shows exactly which route Instagram refuses."""
     from publish.instagram import env
@@ -284,6 +309,11 @@ def ig_post(video, cover, caption, fb_id=None):
             print("instagram account check:", call("GET", path, {"fields": fields, "access_token": page_token}))
         except Exception as ex:
             print("instagram account check failed:", str(ex)[:300])
+    if pending:
+        mid = ig_publish_pending(pending)
+        if mid:
+            print("instagram posted from an earlier run's container")
+            return mid
     v = ig_ready(video)
     # Instagram's upload refuses files for hours at a time and then takes the same file
     # (2:02 and 1:51 reels refused all evening on 6 Dec, both accepted at 03:25 IST).
@@ -291,7 +321,7 @@ def ig_post(video, cover, caption, fb_id=None):
     # retry runs every few hours keep trying until Instagram takes it.
     for attempt in range(1, 3):
         try:
-            mid = ig_reel_with_cover(v, cover, caption)
+            mid = ig_reel_with_cover(v, cover, caption, pending)
             print(f"instagram posted with cover on try {attempt}")
             return mid
         except Exception as ex:
@@ -332,7 +362,8 @@ def post():
         ig_key = "ig_video" if e.get("ig_video") else "video"
         if not e.get("instagram_id"):
             try:
-                e["instagram_id"] = ig_post(fetch(e, ig_key), fetch(e, "cover"), e["caption"], e.get("facebook_id"))
+                e["instagram_id"] = ig_post(fetch(e, ig_key), fetch(e, "cover"), e["caption"], e.get("facebook_id"),
+                                            e.setdefault("ig_containers", []))
                 print("instagram", e["id"], e["instagram_id"])
             except Exception as ex:
                 e["instagram_error"] = str(ex)[:300]
