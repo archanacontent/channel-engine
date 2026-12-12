@@ -24129,12 +24129,14 @@
    "kind": "image"
   },
   "srt": "",
-  "status": "ready",
+  "status": "published",
   "file": "2026-12-12-1300.jpg",
   "platform": "instagram",
   "auto_approve": true,
   "posted": null,
-  "release": "shorts-47381913744"
+  "release": "shorts-47381913744",
+  "ig_media_id": "18345087676275099",
+  "published_at": "2026-12-12T18:02:00.689256+00:00"
  },
  {
   "slug": "comicsofy",
