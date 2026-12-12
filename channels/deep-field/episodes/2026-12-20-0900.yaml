@@ -1,0 +1,64 @@
+skip: false
+title: 'What you''re looking at: Saturn V on the Washington Monument'
+beats:
+- say: NASA projected images depicting the Saturn V Rocket onto the Washington Monument in Washington.
+  caption: NASA projected images depicting the Saturn V Rocket onto the Washington Monument in Washington.
+  scene:
+    type: image
+    credit: NASA/Bill Ingalls
+  highlight:
+  - Saturn V Rocket
+  - Washington Monument
+- say: Captured on Wednesday, December 31st, 2025, this projection kicked off a historic milestone.
+  caption: Captured on Wednesday, December 31, 2025, this projection kicked off a historic milestone.
+  scene:
+    type: headline
+    kicker: Date & Location
+    text: Wednesday, Dec. 31, 2025 in Washington
+  highlight:
+  - December 31, 2025
+  - historic milestone
+- say: The special display was organized as part of an event to kick off the nation's 250th birthday year.
+  caption: The special display was organized as part of an event to kick off the nation's 250th birthday year.
+  scene:
+    type: headline
+    value: 250th Birthday Year
+    kicker: ''
+    text: 250th Birthday Year
+  highlight:
+  - 250th birthday year
+- say: Photographer Bill Ingalls documented NASA's Moon rocket display projected against the iconic landmark.
+  caption: Photographer Bill Ingalls documented NASA's Moon rocket display projected against the iconic landmark.
+  scene:
+    type: stat
+    value: Washington Monument Lighting
+    label: Event Summary
+  highlight:
+  - Bill Ingalls
+  - iconic landmark
+- say: Follow to understand real space imagery every day. Image credit in the description.
+  caption: Follow to understand real space imagery every day. Image credit in the description.
+  scene:
+    type: cta
+    line: Space Science
+    subline: Real space images explained daily.
+  highlight:
+  - Image credit in the description
+description:
+  explainer: Images depicting NASA's Saturn V Rocket were projected onto the Washington Monument on December 31, 2025, in Washington. The event officially kicked off the nation's 250th birthday year.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/NHQ202512310005'
+  credit: (NASA/Bill Ingalls)
+seo:
+  seeds:
+  - Saturn V projected on Washington Monument
+  - NASA Washington Monument New Years Eve
+  - NASA 250th birthday Saturn V
+  - Washington Monument light show NASA
+series: Look Closer
+record_id: nasa:NHQ202512310005
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2026-12-20-0900.jpg
+  credit: (NASA/Bill Ingalls)

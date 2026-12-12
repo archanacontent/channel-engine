@@ -1,0 +1,67 @@
+skip: false
+title: 'Exploited now: Vite CVE-2026-140097'
+beats:
+- say: Attackers are actively exploiting a critical flaw in the Vite JavaScript framework.
+  caption: Attackers are actively exploiting a critical flaw in the Vite JavaScript framework.
+  scene:
+    type: headline
+    kicker: Active Threat
+    text: Critical Flaw Actively Exploited in Vite Development Servers
+  highlight:
+  - actively exploiting
+  - critical flaw
+- say: C I S A added C V E 2026, 1 4 0 0 9 7 to the Known Exploited Vulnerabilities catalog on December 11, 2026.
+  caption: CISA added CVE-2026-140097 to the Known Exploited Vulnerabilities catalog on December 11, 2026.
+  scene:
+    type: stat
+    value: CVE-2026-140097 Vite Improper Escaping Flaw Added to KEV on 2026-12-11 Federal Due Date is 2026-12-14
+    label: Vulnerability Details
+  highlight:
+  - CVE-2026-140097
+  - Known Exploited Vulnerabilities catalog
+- say: Network-exposed development servers fail to escape virtual module identifiers, letting unauthenticated remote attackers execute arbitrary code.
+  caption: Network-exposed development servers fail to escape virtual module identifiers, letting unauthenticated remote attackers execute arbitrary code.
+  scene:
+    type: headline
+    value: 9.1 CVSS Score for Unauthenticated Remote Code Execution
+    kicker: ''
+    text: 9.1 CVSS Score for Unauthenticated Remote Code Execution
+  highlight:
+  - unauthenticated remote attackers
+  - arbitrary code
+- say: Apply vendor mitigations according to instructions, or discontinue product use if fixes are unavailable.
+  caption: Apply vendor mitigations according to instructions, or discontinue product use if fixes are unavailable.
+  scene:
+    type: list
+    title: Required Actions
+    items:
+    - Apply mitigations in accordance with vendor instructions Comply with CISA BOD 26-04 guidelines Discontinue use of product if mitigations are unavailable
+  highlight:
+  - vendor mitigations
+  - discontinue product use
+- say: Federal agencies must complete remediation by December 14, 2026. Sources are in the description.
+  caption: Federal agencies must complete remediation by December 14, 2026. Sources are in the description.
+  scene:
+    type: cta
+    line: Patch Before December 14
+    subline: Review vendor instructions immediately
+  highlight:
+  - December 14, 2026
+  - Sources are in the description
+description:
+  summary: CISA has added CVE-2026-140097 to the Known Exploited Vulnerabilities catalog following active exploitation in the wild. The critical vulnerability allows unauthenticated remote attackers to execute arbitrary code on exposed Vite development servers.
+  affected: Vite versions from 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7, as well as vite-plus versions prior to 1.5.1.
+  action: Apply vendor mitigations adhering to CISA BOD 26-04 guidance, or discontinue using the software if mitigations are not available.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-140097'
+seo:
+  seeds:
+  - Vite CVE-2026-140097
+  - Vite remote code execution
+  - Vite KEV catalog exploit
+  - CISA BOD 26-04 Vite patch
+series: Exploited Today
+record_id: kev:CVE-2026-140097
+auto: true
+instagram_hashtags_rotating: []

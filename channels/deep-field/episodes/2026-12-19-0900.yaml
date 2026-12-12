@@ -1,0 +1,65 @@
+skip: false
+title: 'What you''re looking at: Earth and the Moon from Psyche'
+beats:
+- say: NASA's Psyche spacecraft captured Earth and our Moon as tiny dots from one hundred eighty million miles away.
+  caption: NASA's Psyche spacecraft captured Earth and our Moon as tiny dots from 180 million miles away.
+  scene:
+    type: headline
+    kicker: Deep Space View
+    text: Earth and Moon from 180 million miles away
+  highlight:
+  - 180 million miles away
+- say: Primary camera Imager A took these ten-second exposures on July twenty-third, twenty twenty-five.
+  caption: Primary camera Imager A took these 10-second exposures on July 23, 2025.
+  scene:
+    type: image
+    credit: NASA/JPL-Caltech/ASU
+  highlight:
+  - Imager A
+  - July 23, 2025
+- say: The camera tested how it detects reflected sunlight in the constellation Aries before reaching its target asteroid.
+  caption: The camera tested how it detects reflected sunlight in the constellation Aries before reaching its target asteroid.
+  scene:
+    type: stat
+    value: Constellation Aries
+    label: Calibration Test
+  highlight:
+  - reflected sunlight
+  - constellation Aries
+- say: Six months earlier in January, Psyche also imaged Mars, Jupiter, and four of Jupiter's moons.
+  caption: Six months earlier in January, Psyche also imaged Mars, Jupiter, and four of Jupiter's moons.
+  scene:
+    type: list
+    title: Earlier Targets
+    unit: ''
+    items:
+    - 180 million miles
+  highlight:
+  - Mars, Jupiter
+  - Jupiter's moons
+- say: Image credit in the description.
+  caption: Image credit in the description.
+  scene:
+    type: cta
+    line: Space Science
+    subline: Image credit in the description.
+  highlight:
+  - Image credit
+description:
+  explainer: NASA's Psyche spacecraft photographed Earth and the Moon sparkling in reflected sunlight from 180 million miles away. Taken during a calibration test in July 2025, these images help scientists prepare the imager instrument for its mission to the asteroid Psyche.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/PIA26569'
+  credit: NASA
+seo:
+  seeds:
+  - NASA Psyche Earth Moon image
+  - Psyche spacecraft photo Earth
+  - Psyche Imager A picture
+  - Earth from 180 million miles away photo NASA
+series: Look Closer
+record_id: nasa:PIA26569
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2026-12-19-0900.jpg
+  credit: NASA

@@ -1,0 +1,91 @@
+skip: false
+skip_reason: ''
+title: Lentil acreage is declining. The record says otherwise.
+beats:
+- say: Myth. Lentil cultivation is shrinking across India.
+  caption: Myth. Lentil cultivation is shrinking across India.
+  highlight:
+  - Lentil cultivation is shrinking
+  scene:
+    type: headline
+    kicker: Myth
+    text: Lentil cultivation is shrinking across India
+- say: Agriculture Ministry data shows lentil acreage rose twenty seven per cent till December 11 this rabi season.
+  caption: Agriculture Ministry data shows lentil acreage rose 27% till December 11 this rabi season.
+  highlight:
+  - lentil acreage rose 27%
+  scene:
+    type: stat
+    value: 27%
+    label: Lentil acreage increase
+    source: Agriculture Ministry
+- say: The area under lentils reached 19.14 lakh hectares, up from 15.06 lakh hectares last year.
+  caption: The area under lentils reached 19.14 lakh hectares, up from 15.06 lakh hectares last year.
+  highlight:
+  - 19.14 lakh hectares
+  scene:
+    type: compare
+    left_label: Last Year
+    left_text: 15.06 lh
+    right_label: Current Season
+    right_text: 19.14 lh
+- say: Growth is led by Madhya Pradesh with a 48 per cent rise and Bihar with a 72 per cent rise.
+  caption: Growth is led by Madhya Pradesh with a 48% rise and Bihar with a 72% rise.
+  highlight:
+  - 48% rise
+  - 72% rise
+  scene:
+    type: card
+    title: Lentil Acreage Growth
+    rows:
+    - - Bihar
+      - 72%
+    - - Madhya Pradesh
+      - 48%
+    - - Uttar Pradesh
+      - 13%
+- say: Will lentils become the dominant rabi crop? Follow for tomorrow's figure.
+  caption: Will lentils become the dominant rabi crop? Follow for tomorrow's figure.
+  highlight:
+  - dominant rabi crop
+  scene:
+    type: cta
+    line: Will lentils become the dominant rabi crop?
+    subline: Follow for tomorrow's figure.
+description:
+  summary: Lentil acreage has increased by 27% this rabi season.
+  details: Agriculture Ministry data shows lentil cultivation rose to 19.14 lakh hectares as of December 11. This growth comes despite an overall 10% decline in total pulses acreage. Major increases were recorded in Bihar, Madhya Pradesh, and Uttar Pradesh.
+  key_figures: 'Lentil acreage increase: 27%
+
+    Total pulses acreage: 104.50 lh
+
+    Chana acreage: 67.52 lh
+
+    Lentil area: 19.14 lh'
+  sources:
+  - 'BusinessLine, 11 Dec 2026: https://www.thehindubusinessline.com/economy/agri-business/lentils-buck-pulses-sowing-trend-with-27-rise-in-rabi-acreage/article71804031.ece'
+  released: 11 Dec 2026
+  source_link: https://www.thehindubusinessline.com/economy/agri-business/lentils-buck-pulses-sowing-trend-with-27-rise-in-rabi-acreage/article71804031.ece
+seo:
+  seeds:
+  - lentil acreage India
+  - rabi pulses sowing trend
+  - Agriculture Ministry pulses data
+  - lentil cultivation growth
+  hashtags:
+  - '#Lentils'
+  - '#Agriculture'
+  - '#RabiSeason'
+  - '#IndiaProgress'
+series: Myth vs Record
+record_id: vbnews:https://www.thehindubusinessline.com/economy/agri-business/lentils-buck-pulses-sowing-trend-with-27-rise-in-rabi-acreage/article71804031.ece
+auto: true
+instagram_hashtags_rotating: []
+released: 11 Dec 2026
+posted: '2026-12-11'
+sector: Trade and Diplomacy
+source_label: BusinessLine, 11 Dec 2026
+look:
+  palette: green_on_cream
+  motion: grid
+  hook: challenge

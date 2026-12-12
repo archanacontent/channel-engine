@@ -1,0 +1,297 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Cluttered introductory paragraphs bury the real product within compound clauses.
+  caption: Cluttered introductory paragraphs bury the real product within compound clauses.
+  scene:
+    type: headline
+    kicker: README Polish
+    text: Cut the clutter in setup copy
+  highlight:
+  - Cluttered introductory paragraphs
+- say: 'Satchel opens with: Download ready-made courses once, then learners open videos, interactive exercises and books from any laptop or tablet on the same Wi-Fi, while teachers build lessons, run quizzes and see exactly who needs help.'
+  caption: 'Satchel opens with: Download ready-made courses once, then learners open videos, interactive exercises and books from any laptop or tablet on the same Wi-Fi, while teachers build lessons, run quizzes and see exactly who needs help.'
+  scene:
+    type: compare
+    left_label: Original
+    left_text: Download ready-made courses once, then learners open videos, interactive exercises and books from any laptop or tablet on the same Wi-Fi, while teachers build lessons, run quizzes and see exactly who needs help.
+    right_label: Rewrite
+    right_text: Download courses once. Learners access videos, books, and exercises over local Wi-Fi, while teachers assign lessons and track progress.
+  highlight:
+  - Download ready-made courses once
+- say: The original packs three user groups, three media types, and two user journeys into one sentence.
+  caption: The original packs three user groups, three media types, and two user journeys into one sentence.
+  scene:
+    type: stat
+    value: Split and simplify clauses
+    label: Why it drags
+  highlight:
+  - three user groups
+  - two user journeys
+- say: Splitting the download step from the classroom workflow makes the tool immediately clear to new users.
+  caption: Splitting the download step from the classroom workflow makes the tool immediately clear to new users.
+  scene:
+    type: list
+    title: Key Changes
+    items:
+    - Split download from active workflow
+  highlight:
+  - Splitting the download step
+- say: Keep introductory descriptions to one primary action per sentence.
+  caption: Keep introductory descriptions to one primary action per sentence.
+  scene:
+    type: quote
+    text: Keep introductory descriptions to one primary action per sentence.
+    value: Sentence structure
+  highlight:
+  - one primary action per sentence
+description:
+  what_was_fixed: A long, multi-clause overview sentence from the Satchel README was trimmed to distinguish installation from daily user workflows.
+  rule: Limit overview sentences to one primary action to keep product introductions clear.
+  sources:
+  - 'cerlimurlea1974/satchel README (MIT): https://github.com/cerlimurlea1974/satchel'
+  source_link: https://github.com/cerlimurlea1974/satchel
+  license: MIT
+seo:
+  seeds:
+  - technical writing README
+  - how to edit technical documentation
+  - open source README rewrite
+  - developer docs tips
+  - README clarity improvements
+  - simplifying technical sentences
+  - technical editing example
+  - software documentation guide
+  - how to write a good README
+  - documentation editing rules
+  - improve open source docs
+  - developer onboarding README
+  - Satchel docs rewrite
+  - writing technical overviews
+  - clear documentation examples
+  - technical writer portfolio tips
+  - simplifying complex sentences docs
+  - README sentence structure
+  - writing developer READMEs
+  - technical documentation tutorials
+  - open source documentation best practices
+  - concise technical writing
+  - software documentation cleanup
+  - how to write clear docs
+  - better README guidelines
+  - developer doc readability
+  - improving open source project docs
+  - technical writing advice
+  - README proofreading
+  - polishing technical copy
+  - developer writing guide
+  - B2B docs readability
+  - editing GitHub README files
+  - concise software README tips
+  - writing clear technical steps
+  - editing open source documentation
+  - developer documentation edits
+  - tech writing for beginners
+  - technical writing best practices
+  - writing effective documentation
+  - software documentation editing
+  - clearer open source documentation
+  - concise technical communication
+  - simplifying tech README sentences
+  - sentence structure technical writing
+  - technical copyediting examples
+  - tech writing sentence rules
+  - README intro best practices
+  - technical writing advice beginners
+  - clear tech documentation tips
+  - software project docs guide
+  - developer writing advice
+  - README workflow simplification
+  - writing for developer audiences
+  - better GitHub README files
+  - technical writer walkthrough
+  - improving technical descriptions
+  - open source onboarding guides
+  - cleaning up documentation copy
+  - technical communication fundamentals
+  - clarity in technical writing
+  - writing README overviews
+  - polishing dev docs
+  - GitHub documentation improvement
+  - clear writing for developers
+  - editing instructions technical docs
+  - structuring README sentences
+  - effective documentation structure
+  - writing user journey docs
+  - technical writer editing process
+  - improving GitHub project clarity
+  - reducing sentence complexity docs
+  - technical writer sentence length
+  - documentation writing rules
+  - how to rewrite docs
+  - plain language developer docs
+  - documentation rewrite breakdown
+  - editing developer manuals
+  - clean software documentation
+  - technical writing case study
+  - open source README walkthrough
+  - technical writer training
+  - software setup guide clarity
+  - improving open source READMEs
+  - how to fix confusing docs
+  - writing clear software features
+  - technical documentation review
+  - clearer README prose
+  - editing software project overviews
+  - plain English tech writing
+  - developer docs sentence length
+  - developer onboarding documentation
+  - concise open source instructions
+  - technical writing guidelines
+  - software documentation simplification
+  - rewriting GitHub documentation
+  - editing README sentences
+  - better technical writing techniques
+  - improving project documentation
+  - effective technical communication skills
+  - professional technical writing advice
+  - how to edit README files
+  - clear developer onboarding
+  - technical writer tips and tricks
+  - rewriting complex software docs
+  - developer guide readability
+  - improving software documentation
+  - software user workflow docs
+  - technical documentation clarity tips
+  - fixing run on sentences in docs
+  - clean developer instructions
+  - documentation copyediting tips
+  - how to write concise docs
+  - plain language software docs
+  - open source doc edits
+  - README copy cleanup
+  - clarity in developer guides
+  - how to edit technical copy
+  - technical writing sentence flow
+  - developer documentation clarity
+  - concise documentation strategies
+  - rewriting open source README
+  - technical writer editing guide
+  - polishing README intros
+  - better README prose
+  - plain tech writing tips
+  - editing README paragraphs
+  - writing readable developer guides
+  - documentation sentence rhythm
+  - fixing technical documentation
+  - open source doc improvements
+  - clarity in open source docs
+  - software doc copyediting
+  - writing docs people read
+  - clearer software documentation
+  - developer documentation rules
+  - open source setup docs
+  - technical writer editing examples
+  - rewriting run on sentences
+  - software docs rewrite
+  - cleaning up technical guides
+  - writing clear project overviews
+  - improving developer documentation
+  - GitHub README readability
+  - fixing unclear README sentences
+  - concise developer documentation
+  - streamlining technical docs
+  - clear technical documentation
+  - technical writing lessons
+  - README editing tips
+  - editing developer docs
+  - rewrite this series
+  - technical writing for beginners
+  - Satchel README rewrite
+  - open source documentation
+  - developer documentation tutorial
+  - technical writing rules
+  - technical documentation breakdown
+  - how to write a README
+  - clear README writing
+  - technical writing portfolio
+  - concise technical writing examples
+  - technical writer tips
+  - software documentation tips
+  - technical writing tutorial
+  - how to improve README
+  - improving README prose
+  - open source software documentation
+  - writing developer docs
+  - editing technical docs
+  - README sentence rewrite
+  - documentation best practices
+  - editing technical documentation
+  - developer docs best practices
+  - technical copywriting
+  - technical writing
+  - Satchel
+  - README rewrite
+  - documentation clarity
+  - technical documentation
+  - README tips
+  - GitHub README
+  - developer docs
+  - write docs
+  - good README
+  - writing docs
+  - learn technical writing
+  - technical writer
+  - README
+  - docs
+  - writing
+  - learn
+  - tech
+  - tutorial
+  - howto
+  - guide
+  - edit
+  - dev
+  - code
+  - software
+  - copy
+  - clear
+  - open source
+  - education
+  - windows
+  - tips
+  - tricks
+  - help
+  - rule
+  - skills
+  - setup
+  - beginners
+  - lesson
+  - stem
+  - b2b
+  - prose
+  - flow
+  - review
+  - style
+  - fix
+  - craft
+  - polish
+  - sentence
+  - clarity
+  - plain
+  - clean
+  - step
+  - summary
+  - read
+  - fast
+  - hub
+  - quick
+  - hub
+  - class
+  - teach
+  - learners
+  - hub
+series: Rewrite This
+record_id: repo:cerlimurlea1974/satchel
+auto: true
+instagram_hashtags_rotating: []

@@ -1,0 +1,117 @@
+format: strip
+kind: reel
+tone: satire
+title: Terms of Unservice
+premise: Mort pitches an eternity extension subscription to Nana June and Lottie, but Nana June treats an endless lifespan like an unwanted gym membership.
+panels:
+- room: dining_room
+  shot: wide
+  cast:
+  - who: Mort
+    mood: scheming
+    pos: left
+    size: medium
+    flip: false
+    holding: clipboard
+  - who: Nana June
+    mood: smug
+    pos: center
+    size: medium
+    flip: false
+    holding: mug
+  - who: Lottie
+    mood: deadpan
+    pos: right
+    size: small
+    flip: false
+  lines:
+  - who: Mort
+    text: Great news! Head office launched Eternity Plus.
+  - who: Mort
+    text: For nine bucks a month, you never expire.
+  focus: Mort presenting the premium eternity package with slick clipboard metrics.
+  fx:
+  - sparkles
+  props: []
+- room: dining_room
+  shot: medium
+  cast:
+  - who: Mort
+    mood: happy
+    pos: left
+    size: medium
+    flip: false
+    holding: clipboard
+  - who: Lottie
+    mood: shocked
+    pos: right
+    size: small
+    flip: false
+  lines:
+  - who: Lottie
+    text: Does it auto-renew when your organs get tired?
+  - who: Mort
+    text: Cancellation requires three notarized letters and a fax.
+  focus: Lottie probing the insidious terms of service.
+  fx:
+  - gloom
+  props: []
+- room: plain_pink
+  shot: close
+  cast:
+  - who: Nana June
+    mood: laughing
+    pos: center
+    size: large
+    flip: false
+    holding: mug
+  lines:
+  - who: Nana June
+    text: Live forever? In this economy?
+  - who: Nana June
+    text: Darling, dying is my only solid financial plan.
+  focus: Nana June laughing at the sheer absurdity of paying to survive.
+  fx:
+  - impact
+  props: []
+- room: dining_room
+  shot: extreme_close
+  cast:
+  - who: Mort
+    mood: tired
+    pos: left
+    size: large
+    flip: false
+    holding: clipboard
+  - who: Nana June
+    mood: deadpan
+    pos: right
+    size: large
+    flip: true
+  lines:
+  - who: Nana June
+    text: Take me Tuesday. My coupon books expire Monday.
+  - who: Mort
+    text: I will waive the early termination penalty.
+  focus: Mort defeated by Nana June's calculated consumer exit.
+  sfx: CLACK
+  props: []
+caption: 'Check your bank statements. They will auto-renew your soul if you look away.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #subscriptiontrap #satire #darkhumor #corporatelife'
+description:
+  summary: Check your bank statements. They will auto-renew your soul if you look away.
+series: Pim and Soot Reel
+record_id: strip:reel:1797039083962496659:0
+auto: true
+instagram_hashtags_rotating: []

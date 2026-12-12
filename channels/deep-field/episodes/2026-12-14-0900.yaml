@@ -1,0 +1,66 @@
+skip: false
+title: 'What you''re looking at: Moon to Mars Architecture Workshop'
+beats:
+- say: NASA met with scientists and industry leaders to shape human exploration of Mars.
+  caption: NASA met with scientists and industry leaders to shape human exploration of Mars.
+  scene:
+    type: headline
+    kicker: Deep Space Planning
+    text: Shaping the roadmap for human exploration
+  highlight:
+  - human exploration of Mars
+- say: This photograph captures the Moon to Mars Architecture Workshop in Washington.
+  caption: This photograph captures the Moon to Mars Architecture Workshop in Washington.
+  scene:
+    type: image
+    credit: NASA/Joel Kowsky
+  highlight:
+  - Moon to Mars Architecture Workshop
+- say: Abigail Sheffer of the National Academy of Sciences addresses the gathering.
+  caption: Abigail Sheffer of the National Academy of Sciences addresses the gathering.
+  scene:
+    type: stat
+    value: NAS Aeronautics, Space, and Astronomy leader
+    label: Speaker
+  highlight: []
+- say: The session collected direct feedback from United States industry, academia, and international partners.
+  caption: The session collected direct feedback from U.S. industry, academia, and international partners.
+  scene:
+    type: list
+    title: Workshop Contributors
+    items:
+    - Participants providing feedback to the agency
+  highlight: []
+- say: Those insights directly guide the architecture for exploring the Moon and Mars.
+  caption: Those insights directly guide the architecture for exploring the Moon and Mars.
+  scene:
+    type: quote
+    text: Roadmap for human exploration of the Moon and Mars
+    value: NASA Blueprint
+  highlight: []
+- say: Image credit in the description.
+  caption: Image credit in the description.
+  scene:
+    type: cta
+    title: Moon to Mars Architecture
+    value: NASA/Joel Kowsky
+    line: Image credit in the description.
+  highlight: []
+description:
+  explainer: This photograph shows Abigail Sheffer speaking at NASA's Moon to Mars Architecture Workshop at the National Academy of Sciences in Washington. The gathering collected feedback from industry, academia, and international partners to guide the agency roadmap for human exploration of the Moon and Mars.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/NHQ202601210002'
+  credit: (NASA/Joel Kowsky)
+seo:
+  seeds:
+  - Moon to Mars Architecture Workshop
+  - NASA Moon to Mars roadmap
+  - human exploration Moon Mars NASA
+  - Abigail Sheffer National Academy of Sciences NASA photo credit Joel Kowsky
+series: Look Closer
+record_id: nasa:NHQ202601210002
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2026-12-14-0900.jpg
+  credit: (NASA/Joel Kowsky)

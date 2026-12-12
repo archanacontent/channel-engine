@@ -196,5 +196,11 @@
   "palette": "blue_on_saffron",
   "motion": "rings",
   "hook": "myth_stamp"
+ },
+ {
+  "stem": "2026-12-20-0700",
+  "palette": "green_on_cream",
+  "motion": "grid",
+  "hook": "challenge"
  }
 ]

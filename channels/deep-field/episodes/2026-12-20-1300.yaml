@@ -1,0 +1,65 @@
+skip: false
+skip_reason: ''
+title: 'Aeronautics: what just happened'
+beats:
+- say: In a vacuum, a beach ball falls with the same acceleration as an airliner.
+  caption: In a vacuum, a beach ball falls with the same acceleration as an airliner.
+  highlight:
+  - beach ball falls with the same acceleration
+  scene:
+    type: headline
+    kicker: Free Fall
+    text: Gravity acts the same on all objects in a vacuum.
+- say: An object in free fall is subject only to gravitational force. This is called the weight of the object.
+  caption: An object in free fall is subject only to gravitational force. This is called the weight of the object.
+  highlight:
+  - subject only to gravitational force
+  scene:
+    type: card
+    title: Free Fall Physics
+    rows:
+    - - External Force
+      - Gravity
+    - - Acceleration
+      - Constant
+- say: At sea level on Earth, the gravitational acceleration is 9.8 meters per second squared.
+  caption: At sea level on Earth, the gravitational acceleration is 9.8 meters per second squared.
+  highlight:
+  - 9.8 meters per second squared
+  scene:
+    type: stat
+    value: '9.8'
+    label: m/s² acceleration at sea level
+- say: Weight, size, and shape do not change this acceleration in a vacuum. However, an atmosphere adds a drag force that makes the physics more complex.
+  caption: Weight, size, and shape do not change this acceleration in a vacuum. However, an atmosphere adds a drag force that makes the physics more complex.
+  highlight: []
+  scene:
+    type: compare
+    left_label: Vacuum
+    left_text: Constant acceleration
+    right_label: Atmosphere
+    right_text: Added drag force
+- say: If you drop cannon balls from a tower, air resistance prevents them from being true free falling objects. Source in the description.
+  caption: If you drop cannon balls from a tower, air resistance prevents them from being true free falling objects. Source in the description.
+  highlight:
+  - air resistance prevents
+  scene:
+    type: cta
+    line: Learn more about aeronautics
+    subline: Source in the description
+description:
+  explainer: Learn how gravity affects objects in free fall and why air resistance changes the physics. This NASA guide explains the motion of falling objects in a vacuum versus an atmosphere.
+  sources:
+  - 'NASA: https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/'
+seo:
+  seeds:
+  - NASA free fall physics
+  - gravity acceleration sea level
+  - difference between vacuum and atmosphere fall
+  hashtags:
+  - '#SpaceScience'
+  - '#NASA'
+series: Mission Log
+record_id: nasanews:https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/
+auto: true
+instagram_hashtags_rotating: []

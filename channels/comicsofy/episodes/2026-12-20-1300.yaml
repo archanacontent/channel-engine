@@ -1,0 +1,109 @@
+format: strip
+kind: image
+tone: dark
+title: Shelter Graduate
+premise: Mr. Okafor cheerfully presents Dev and Mira with an eviction notice re-branded as an honorary graduation diploma from needing walls.
+panels:
+- room: living_room
+  shot: medium
+  cast:
+  - who: Mr. Okafor
+    mood: proud
+    pos: left
+    size: medium
+    holding: envelope
+  - who: Dev
+    mood: tired
+    pos: center
+    size: medium
+    holding: mug
+  - who: Mira
+    mood: happy
+    pos: right
+    size: medium
+  lines:
+  - who: Mr. Okafor
+    text: Huge milestone today! You two have officially graduated!
+  - who: Mira
+    text: From what? Our lease?
+  focus: Mr. Okafor presenting a crisp envelope with fatherly pride.
+  props: []
+- room: living_room
+  shot: close
+  cast:
+  - who: Mr. Okafor
+    mood: laughing
+    pos: left
+    size: medium
+    holding: envelope
+  - who: Mira
+    mood: proud
+    pos: right
+    size: medium
+  lines:
+  - who: Mr. Okafor
+    text: From the limiting mindset of indoor ceilings!
+  - who: Mira
+    text: I knew my manifesting board was working!
+  fx:
+  - sparkles
+  sfx: DING
+  props: []
+- room: living_room
+  shot: wide
+  cast:
+  - who: Mr. Okafor
+    mood: happy
+    pos: left
+    size: medium
+  - who: Dev
+    mood: deadpan
+    pos: center
+    size: medium
+    holding: mug
+  - who: Mira
+    mood: smug
+    pos: right
+    size: medium
+  lines:
+  - who: Dev
+    text: This is just an eviction notice.
+  - who: Mr. Okafor
+    text: A diploma of complete outdoor freedom, Dev!
+  props:
+  - name: envelope
+    spot: left
+- room: plain_cool
+  shot: extreme_close
+  cast:
+  - who: Dev
+    mood: deadpan
+    pos: center
+    size: large
+    holding: mug
+  lines:
+  - who: Dev
+    text: Do I have to wear a cap while freezing?
+  focus: Dev staring blankly into the camera with zero emotional pulse left.
+  fx:
+  - gloom
+  props: []
+caption: 'Congratulations to the class of this morning.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #rentlife #adulting #corporatehumor #landlord'
+description:
+  summary: Congratulations to the class of this morning.
+series: Pim and Soot Comic
+record_id: strip:image:1797039047572993833:0
+auto: true
+instagram_hashtags_rotating: []

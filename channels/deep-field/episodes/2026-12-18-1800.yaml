@@ -1,0 +1,63 @@
+skip: false
+title: How big is Uranus, really?
+beats:
+- say: Uranus spans fifty-one thousand one hundred eighteen kilometers across.
+  caption: Uranus spans 51,118 km across.
+  scene:
+    type: headline
+    text: Uranus spans 51,118 km across
+  highlight:
+  - 51,118 km across
+- say: Mars measures just six thousand seven hundred ninety-two kilometers wide.
+  caption: Mars measures just 6,792 km wide.
+  scene:
+    type: sizes
+    a_label: Uranus
+    a_value: 51118.0
+    b_label: Mars
+    b_value: 6792.0
+    unit: km
+  highlight:
+  - 6,792 km wide
+- say: That makes Uranus roughly seven point five three times wider than Mars.
+  caption: That makes Uranus roughly 7.53 times wider than Mars.
+  scene:
+    type: headline
+    value: 7.53x wider than Mars
+    kicker: ''
+    text: 7.53x wider than Mars
+  highlight:
+  - 7.53 times wider
+- say: Uranus sits two thousand eight hundred sixty-seven million kilometers from the Sun, while Mars orbits at two hundred twenty-eight million kilometers.
+  caption: Uranus sits 2,867.0 million km from the Sun, while Mars orbits at 228.0 million km.
+  scene:
+    type: compare
+    left_label: Uranus
+    left_text: 2,867.0 million km from Sun
+    right_label: Mars
+    right_text: 228.0 million km from Sun
+  highlight:
+  - 2,867.0 million km
+  - 228.0 million km
+- say: Figures from NASA's Planetary Fact Sheet.
+  caption: Figures from NASA's Planetary Fact Sheet.
+  scene:
+    type: quote
+    text: Figures from NASA's Planetary Fact Sheet.
+    value: NASA Planetary Fact Sheet
+  highlight:
+  - NASA's Planetary Fact Sheet
+description:
+  explainer: Uranus has a diameter of 51,118 kilometers, making it over seven times wider than Mars at 6,792 kilometers. It also orbits much farther out, sitting 2,867.0 million kilometers from the Sun compared to 228.0 million kilometers for Mars.
+  sources:
+  - 'NASA Planetary Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/'
+seo:
+  seeds:
+  - how big is uranus
+  - uranus vs mars size
+  - uranus diameter nasa
+  - distance from sun uranus mars
+series: Scale It
+record_id: scale:URANUS:MARS
+auto: true
+instagram_hashtags_rotating: []

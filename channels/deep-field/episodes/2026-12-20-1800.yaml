@@ -1,0 +1,69 @@
+skip: false
+skip_reason: ''
+title: How big is Neptune, really?
+beats:
+- say: Neptune is over four times wider than Venus.
+  caption: Neptune is over four times wider than Venus.
+  highlight:
+  - four times wider
+  scene:
+    type: headline
+    text: Neptune is 4.09 times wider than Venus
+- say: Venus has a diameter of 1 2 1 0 4 kilometers.
+  caption: Venus has a diameter of 12,104 km.
+  highlight:
+  - 12,104 km
+  scene:
+    type: stat
+    value: 12,104
+    label: Venus diameter in km
+- say: Neptune measures 4 9 5 2 8 kilometers across.
+  caption: Neptune measures 49,528 km across.
+  highlight:
+  - 49,528 km
+  scene:
+    type: stat
+    value: 49,528
+    label: Neptune diameter in km
+- say: Neptune sits 4 5 1 5.0 million kilometers from the Sun.
+  caption: Neptune sits 4,515.0 million km from the Sun.
+  highlight:
+  - 4,515.0 million km
+  scene:
+    type: image
+    credit: NASA
+- say: Venus is much closer at 1 0 8.2 million kilometers.
+  caption: Venus is much closer at 108.2 million km.
+  highlight:
+  - 108.2 million km
+  scene:
+    type: compare
+    left_label: Venus distance
+    left_text: 108.2 million km
+    right_label: Neptune distance
+    right_text: 4,515.0 million km
+- say: Figures from NASA's Planetary Fact Sheet.
+  caption: Figures from NASA's Planetary Fact Sheet.
+  highlight:
+  - NASA's Planetary Fact Sheet
+  scene:
+    type: cta
+    line: Subscribe to Space Science
+    subline: Discover space every day
+description:
+  explainer: Neptune is much larger than Venus and sits much further from the Sun. This video compares the sizes and distances of these two planets.
+  sources:
+  - 'NASA Planetary Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/'
+seo:
+  seeds:
+  - size of neptune vs venus
+  - neptune diameter km
+  - distance of neptune from sun
+  - how big is neptune
+  hashtags:
+  - '#Space'
+  - '#Neptune'
+series: Scale It
+record_id: scale:NEPTUNE:VENUS
+auto: true
+instagram_hashtags_rotating: []
