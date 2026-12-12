@@ -24155,12 +24155,14 @@
    "duration_s": 22.28
   },
   "srt": "",
-  "status": "ready",
+  "status": "published",
   "file": "2026-12-12-1800.mp4",
   "platform": "instagram",
   "auto_approve": true,
   "posted": null,
-  "release": "shorts-47381913744"
+  "release": "shorts-47381913744",
+  "ig_media_id": "17910819072606647",
+  "published_at": "2026-12-12T23:02:14.824155+00:00"
  },
  {
   "slug": "deep-field",
