@@ -1,0 +1,65 @@
+skip: false
+title: How big is Neptune, really?
+beats:
+- say: Neptune is almost four times wider than Earth.
+  caption: Neptune is almost four times wider than Earth.
+  scene:
+    type: headline
+    kicker: Scale Comparison
+    text: Neptune is nearly 4 times wider than Earth
+  highlight:
+  - four times wider
+- say: Earth spans twelve thousand seven hundred fifty-six kilometers across. Neptune stretches to forty-nine thousand five hundred twenty-eight kilometers.
+  caption: Earth spans 12,756 km across. Neptune stretches to 49,528 km.
+  scene:
+    type: sizes
+    a_label: Neptune
+    a_value: 49528.0
+    b_label: Earth
+    b_value: 12756.0
+    unit: km
+  highlight:
+  - 12,756 km
+  - 49,528 km
+- say: Their exact diameter ratio is three point eight eight.
+  caption: Their exact diameter ratio is 3.88.
+  scene:
+    type: headline
+    value: 3.88xRatio of Neptune to Earth diameter
+    kicker: ''
+    text: 3.88xRatio of Neptune to Earth diameter
+  highlight:
+  - ratio is 3.88
+- say: Distance sets them even further apart. Earth sits one hundred forty-nine point six million kilometers from the Sun, while Neptune lies over four thousand five hundred fifteen million kilometers out.
+  caption: Distance sets them even further apart. Earth sits 149.6 million km from the Sun, while Neptune lies over 4,515.0 million km out.
+  scene:
+    type: compare
+    left_label: Earth Distance
+    left_text: 149.6M km from Sun
+    right_label: Neptune Distance
+    right_text: 4,515.0M km from Sun
+  highlight:
+  - 149.6 million km
+  - 4,515.0 million km
+- say: Figures from N A S A's Planetary Fact Sheet.
+  caption: Figures from NASA's Planetary Fact Sheet.
+  scene:
+    type: cta
+    line: Space Science
+    subline: Figures from NASA's Planetary Fact Sheet.
+  highlight:
+  - NASA's Planetary Fact Sheet
+description:
+  explainer: Neptune is nearly four times wider than Earth with a diameter ratio of 3.88. It orbits far beyond Earth at over 4,515 million kilometers from the Sun.
+  sources:
+  - 'NASA Planetary Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/'
+seo:
+  seeds:
+  - how big is neptune
+  - neptune vs earth size
+  - neptune diameter comparison
+  - distance from sun neptune
+series: Scale It
+record_id: scale:NEPTUNE:EARTH
+auto: true
+instagram_hashtags_rotating: []

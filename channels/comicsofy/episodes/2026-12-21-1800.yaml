@@ -1,0 +1,99 @@
+format: strip
+kind: reel
+tone: dark
+title: Thermal Improvements
+hook: When your landlord charges you for body heat
+premise: Mr. Okafor cheerfully bills Dev for naturally warming up his freezing apartment using his own body temperature.
+panels:
+- room: living_room
+  shot: medium
+  cast:
+  - who: Mr. Okafor
+    mood: happy
+    pos: left
+    size: medium
+    flip: false
+    holding: envelope
+  - who: Dev
+    mood: tired
+    pos: right
+    size: medium
+    flip: true
+    holding: mug
+  lines:
+  - who: Mr. Okafor
+    text: Splendid news! I audited your apartment climate today.
+  focus: Mr. Okafor presenting a fresh bill like a joyful holiday gift.
+  props: []
+- room: living_room
+  shot: close
+  cast:
+  - who: Dev
+    mood: deadpan
+    pos: right
+    size: medium
+    flip: true
+    holding: mug
+  - who: Mr. Okafor
+    mood: proud
+    pos: left
+    size: medium
+    flip: false
+  lines:
+  - who: Dev
+    text: My radiator has been a block of ice since October.
+  focus: Dev dryly highlighting the reality of the freezing apartment.
+  props: []
+- room: living_room
+  shot: medium
+  cast:
+  - who: Mr. Okafor
+    mood: happy
+    pos: left
+    size: medium
+    flip: false
+    holding: envelope
+  - who: Dev
+    mood: deadpan
+    pos: right
+    size: medium
+    flip: true
+  lines:
+  - who: Mr. Okafor
+    text: Exactly. Yet the living room is ninety-eight degrees.
+  focus: Mr. Okafor warmly laying out his predatory calculation.
+  props: []
+- room: living_room
+  shot: extreme_close
+  cast:
+  - who: Mr. Okafor
+    mood: smug
+    pos: center
+    size: large
+    flip: false
+  lines:
+  - who: Mr. Okafor
+    text: You are heating my floorboards with your blood.
+  fx:
+  - sparkles
+  sfx: DING
+  props: []
+caption: 'Please regulate your internal core temperature to save money.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #landlordlogic #rentincrease #apartmentlife #darkhumour #corporatebleak'
+description:
+  summary: Please regulate your internal core temperature to save money.
+series: Pim and Soot Reel
+record_id: strip:reel:1797120356312658860:0
+auto: true
+instagram_hashtags_rotating: []

@@ -1,0 +1,59 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: A sentence packed with platform packages confuses readers before they download.
+  caption: A sentence packed with platform packages confuses readers before they download.
+  scene:
+    type: headline
+    kicker: README review
+    text: Too many packaging details bury the basic install message.
+  highlight:
+  - platform packages
+  - confuses readers
+- say: The original Ely Office text drops seven distributions and versions into a single sentence.
+  caption: The original Ely Office text drops seven distributions and versions into a single sentence.
+  scene:
+    type: compare
+    left_label: Original README
+    left_text: One installer per platform includes all seven apps (macOS `.pkg`, Windows setup, Linux AppImage, plus `ely-office` deb, rpm, Arch and Nix packages for Debian 11 / Ubuntu 20.04 or newer).
+    right_label: Clean rewrite
+    right_text: Each installer includes all seven apps. Packages are available for macOS, Windows, and Linux.
+  highlight:
+  - seven distributions and versions
+  - single sentence
+- say: Separate the general guarantee from specific package formats. Move package types to a table or quick list.
+  caption: Separate the general guarantee from specific package formats. Move package types to a table or quick list.
+  scene:
+    type: list
+    title: Packaging breakdown
+    unit: ''
+    items:
+    - 3 formats listed cleanly without narrative clutter.
+  highlight:
+  - general guarantee
+  - specific package formats
+- say: Keep core value statements brief and direct. Put platform variations in dedicated install sections.
+  caption: Keep core value statements brief and direct. Put platform variations in dedicated install sections.
+  scene:
+    type: quote
+    text: State the core message first, then list platform details.
+    unit: ''
+  highlight:
+  - core value statements
+  - dedicated install sections
+description:
+  what_was_fixed: Rewrote ElyOffice install prose to separate universal app access from dense Linux package names.
+  rule: Keep main introductory claims uncluttered by moving package formats and platform variants to dedicated lists.
+  sources:
+  - 'ELY-Open-Source/ElyOffice README (MIT): https://github.com/ELY-Open-Source/ElyOffice'
+  source_link: https://github.com/ELY-Open-Source/ElyOffice
+  license: MIT
+seo:
+  seeds:
+  - how to write good technical documentation
+  - open source readme writing tips
+  - technical writing for developers
+series: Rewrite This
+record_id: repo:ELY-Open-Source/ElyOffice
+auto: true
+instagram_hashtags_rotating: []

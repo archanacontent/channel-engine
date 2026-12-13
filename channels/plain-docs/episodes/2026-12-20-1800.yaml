@@ -1,0 +1,56 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Passive explanations hide the action developers need to take.
+  caption: Passive explanations hide the action developers need to take.
+  scene:
+    type: headline
+    kicker: README review
+    text: Passive explanations hide the action
+  highlight:
+  - hide the action
+- say: Because the editor is a Web Component, dropping it into an existing card, ticket, or comment surface is just mounting one custom element.
+  caption: Because the editor is a Web Component, dropping it into an existing card, ticket, or comment surface is just mounting one custom element.
+  scene:
+    type: compare
+    left_label: Original
+    left_text: Because the editor is a Web Component, dropping it into an existing card, ticket, or comment surface is just mounting one custom element.
+    right_label: Revised
+    right_text: Embed the editor in any card, ticket, or comment by mounting its custom element.
+  highlight:
+  - mounting one custom element
+- say: 'Cut the causal lead in. State the developer action first: embed the editor by mounting its custom element.'
+  caption: 'Cut the causal lead-in. State the developer action first: embed the editor by mounting its custom element.'
+  scene:
+    type: list
+    title: Edits made
+    unit: ''
+    items:
+    - 2 edits applied to the sentence structure
+  highlight:
+  - developer action first
+- say: Put the verb up front so developers see what to build immediately.
+  caption: Put the verb up front so developers see what to build immediately.
+  scene:
+    type: quote
+    text: Lead with the action, not the underlying architecture.
+    unit: ''
+    value: Core documentation rule
+  highlight: []
+description:
+  what_was_fixed: Rewrote an explanatory integration sentence from the notectl README to lead with an imperative action.
+  rule: Lead with the developer action instead of explaining the component architecture first.
+  sources:
+  - 'Samyssmile/notectl README (MIT): https://github.com/Samyssmile/notectl'
+  source_link: https://github.com/Samyssmile/notectl
+  license: MIT
+seo:
+  seeds:
+  - technical writing README rewrite
+  - how to write developer documentation
+  - writing clear technical docs
+  - README copywriting tips open source
+series: Rewrite This
+record_id: repo:Samyssmile/notectl
+auto: true
+instagram_hashtags_rotating: []

@@ -1,0 +1,70 @@
+skip: false
+title: 'NASA Wind Tunnels: what just happened'
+beats:
+- say: NASA released a historical gallery highlighting supersonic wind tunnels still in active service.
+  caption: NASA released a historical gallery highlighting supersonic wind tunnels still in active service.
+  scene:
+    type: headline
+    kicker: Historical Gallery
+    text: Supersonic Wind Tunnels Still Active at NASA
+  highlight:
+  - historical gallery
+  - supersonic wind tunnels
+- say: The featured facilities include the ten by ten Supersonic Wind Tunnel Complex at NASA Glenn Research Center in Cleveland, Ohio.
+  caption: The featured facilities include the 10x10 Supersonic Wind Tunnel Complex at NASA Glenn Research Center in Cleveland, Ohio.
+  scene:
+    type: stat
+    value: Cleveland, Ohio
+    label: Glenn Research Center
+  highlight:
+  - 10x10 Supersonic Wind Tunnel Complex
+  - NASA Glenn Research Center
+- say: Archival aerial views also showcase the eight by six foot supersonic complex at Glenn, formerly known as N A C A Lewis.
+  caption: Archival aerial views also showcase the 8x6-Foot supersonic complex at Glenn, formerly known as NACA Lewis.
+  scene:
+    type: headline
+    value: 8x6-Foot Complex
+    kicker: ''
+    text: 8x6-Foot Complex
+  highlight:
+  - 8x6-Foot supersonic complex
+  - NACA Lewis
+- say: Beyond research facilities, the project documented wind tunnels built by students, including testing by aerospace engineering students at Kirkwood High School in Missouri.
+  caption: Beyond research facilities, the project documented wind tunnels built by students, including testing by aerospace engineering students at Kirkwood High School in Missouri.
+  scene:
+    type: list
+    title: Student Wind Tunnels
+    items:
+    - Kirkwood High School, MO
+  highlight:
+  - wind tunnels built by students
+  - Kirkwood High School
+- say: Source in the description.
+  caption: Source in the description.
+  scene:
+    type: cta
+    title: Space Science
+    value: Explore real imagery daily
+    line: Source in the description.
+  highlight:
+  - Source in the description
+description:
+  explainer: NASA has released a historical photo gallery spotlighting its supersonic wind tunnel facilities at Glenn Research Center alongside student-built wind tunnels. These images document facilities like the 10x10 and 8x6-Foot Supersonic complexes used to study aeronautics.
+  sources:
+  - 'NASA: https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/'
+seo:
+  seeds:
+  - NASA wind tunnel gallery
+  - NASA Glenn Research Center supersonic tunnel
+  - Beginner Guide to Aeronautics wind tunnels
+  - student built wind tunnels NASA STEM
+  - supersonic wind tunnel testing NASA history
+  - 10x10 supersonic wind tunnel Glenn
+  - 8x6 foot wind tunnel NACA Lewis
+  - Project Lead the Way Kirkwood high school wind tunnel
+  - NASA aeronautics historical gallery
+  - aerospace engineering wind tunnel testing
+series: Mission Log
+record_id: nasanews:https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/
+auto: true
+instagram_hashtags_rotating: []

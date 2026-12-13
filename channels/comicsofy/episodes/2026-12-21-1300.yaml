@@ -1,0 +1,92 @@
+format: strip
+kind: image
+tone: cozy
+title: Masterclass in Stillness
+hook: When your dog is your life coach
+premise: Nana June explains to Biscuit that the greatest secret to a peaceful life is simply refusing to stand up for anyone without snacks.
+panels:
+- room: living_room
+  shot: medium
+  cast:
+  - who: Nana June
+    mood: happy
+    pos: left
+    size: medium
+  - who: Biscuit
+    mood: happy
+    pos: right
+    size: medium
+  lines:
+  - who: Nana June
+    text: Look at us, Biscuit. Peak Sunday performance.
+  focus: Nana June and Biscuit relaxing together in the living room.
+  props: []
+- room: living_room
+  shot: medium
+  cast:
+  - who: Nana June
+    mood: smug
+    pos: left
+    size: medium
+  - who: Biscuit
+    mood: sleeping
+    pos: right
+    size: medium
+  lines:
+  - who: Nana June
+    text: The secret to eighty-four years is never rushing.
+  focus: Nana June sharing her life philosophy while Biscuit dozes peacefully.
+  props: []
+- room: living_room
+  shot: close
+  cast:
+  - who: Nana June
+    mood: scheming
+    pos: left
+    size: medium
+  - who: Biscuit
+    mood: sleeping
+    pos: right
+    size: medium
+  lines:
+  - who: Nana June
+    text: Unless we hear the cheese drawer open, obviously.
+  focus: Nana June leaning in with her essential rule.
+  props: []
+- room: living_room
+  shot: close
+  cast:
+  - who: Nana June
+    mood: proud
+    pos: left
+    size: medium
+  - who: Biscuit
+    mood: shocked
+    pos: right
+    size: medium
+  lines:
+  - who: Biscuit
+    text: I am already at the fridge in spirit!
+  fx:
+  - speed_lines
+  sfx: GASP
+  props: []
+caption: 'Sundays are meant for stillness and extremely high standards.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #sundayvibes #doglogic #grandmasbelike #cozycomic #wholesomehumor'
+description:
+  summary: Sundays are meant for stillness and extremely high standards.
+series: Pim and Soot Comic
+record_id: strip:image:1797120335874051331:0
+auto: true
+instagram_hashtags_rotating: []

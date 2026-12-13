@@ -1,0 +1,63 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Passive disclaimers weaken technical documentation.
+  caption: Passive disclaimers weaken technical documentation.
+  scene:
+    type: headline
+    kicker: README Rewrite
+    text: Passive disclaimers weaken technical docs
+  highlight:
+  - Passive disclaimers weaken
+- say: Here is an exact sentence from the pi subagents README describing third-party adapters.
+  caption: Here is an exact sentence from the pi-subagents README describing third-party adapters.
+  scene:
+    type: compare
+    left_label: Original
+    left_text: 'These are maintained independently of this project: not tested here, not covered by our CI, and compatibility may break with any release.'
+    right_label: Draft Fix
+    right_text: Independent maintainers support these adapters. We do not test them or guarantee compatibility.
+  highlight:
+  - exact sentence from the pi-subagents README
+- say: The original stacks three negative clauses after a colon, hiding who actually does what.
+  caption: The original stacks three negative clauses after a colon, hiding who actually does what.
+  scene:
+    type: list
+    title: Problems in original
+    unit: ''
+    items:
+    - '3 issues found in original sentence structure: unclear actor, trailing negatives, weak colon usage across clauses today in docs review work.'
+  highlight:
+  - hiding who actually does what
+- say: Name the independent maintainers first, then state what your team does not test or guarantee.
+  caption: Name the independent maintainers first, then state what your team does not test or guarantee.
+  scene:
+    type: stat
+    unit: steps
+    value: Active actor first, explicit boundary next.
+    label: Rewrite Breakdown
+  highlight:
+  - state what your team does not test
+- say: Put the owner first when defining project boundaries.
+  caption: Put the owner first when defining project boundaries.
+  scene:
+    type: quote
+    text: Put the owner first when defining project boundaries.
+  highlight:
+  - Put the owner first
+description:
+  what_was_fixed: A cluttered three-part disclaimer about third-party adapters in the pi-subagents README was rewritten into active, clear statements.
+  rule: State the active owner before listing what your project does not support.
+  sources:
+  - 'tintinweb/pi-subagents README (MIT): https://github.com/tintinweb/pi-subagents'
+  source_link: https://github.com/tintinweb/pi-subagents
+  license: MIT
+seo:
+  seeds:
+  - how to write good documentation
+  - technical writing for developers
+  - open source readme editing
+series: Rewrite This
+record_id: repo:tintinweb/pi-subagents
+auto: true
+instagram_hashtags_rotating: []

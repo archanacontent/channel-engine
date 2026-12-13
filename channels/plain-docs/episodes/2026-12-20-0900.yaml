@@ -1,0 +1,67 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: A legal disclaimer loses all impact when written in passive, generic sentences.
+  caption: A legal disclaimer loses all impact when written in passive, generic sentences.
+  scene:
+    type: headline
+    kicker: README Rewrite
+    text: Make compliance copy direct and active
+  highlight:
+  - passive, generic sentences
+- say: Look at these two lines from this open source project repository.
+  caption: Look at these two lines from this open-source project repository.
+  scene:
+    type: compare
+    left_label: Original
+    left_text: This proxy list is for educational and research purposes only. Users are responsible for their actions with these proxies.
+    right_label: Revision
+    right_text: Use these proxies only for education and research. You are responsible for how you use them.
+  highlight: []
+- say: Starting with an active verb removes nominalizations like purposes and actions.
+  caption: Starting with an active verb removes nominalizations like purposes and actions.
+  scene:
+    type: list
+    title: Why the edit works
+    unit: ''
+    items:
+    - 2 edits made
+  highlight:
+  - active verb removes nominalizations
+- say: Replacing third person users with direct second person you makes responsibility undeniable.
+  caption: Replacing third-person users with direct second-person you makes responsibility undeniable.
+  scene:
+    type: flow
+    steps:
+    - title: Cut nominalizations
+      note: Turn purposes into use
+    - title: Address the reader
+      note: Swap users for you
+  highlight:
+  - second-person you
+  - responsibility undeniable
+- say: Address readers directly with active verbs rather than vague passive statements.
+  caption: Address readers directly with active verbs rather than vague passive statements.
+  scene:
+    type: quote
+    text: Address readers directly with active verbs rather than passive disclaimers.
+    unit: ''
+  highlight:
+  - active verbs
+description:
+  what_was_fixed: Rewrote the passive educational disclaimer from ErcinDedeoglu proxies into direct, active instructions.
+  rule: Address the reader directly as you and lead instructions with clear verbs.
+  sources:
+  - 'ErcinDedeoglu/proxies README (MIT): https://github.com/ErcinDedeoglu/proxies'
+  source_link: https://github.com/ErcinDedeoglu/proxies
+  license: MIT
+seo:
+  seeds:
+  - technical writing README rewrite
+  - how to write technical disclaimers
+  - clear documentation tips
+  - README writing guide for developers
+series: Rewrite This
+record_id: repo:ErcinDedeoglu/proxies
+auto: true
+instagram_hashtags_rotating: []

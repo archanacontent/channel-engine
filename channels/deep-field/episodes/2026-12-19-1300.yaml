@@ -1,0 +1,102 @@
+skip: false
+title: '3200 Phaethon: what just happened'
+beats:
+- say: Most meteor showers come from comets, but the Geminids come from an asteroid.
+  caption: Most meteor showers come from comets, but the Geminids come from an asteroid.
+  scene:
+    type: headline
+    kicker: Asteroid Origin
+    text: The Geminid meteor shower comes from an asteroid
+  highlight:
+  - Geminids come from an asteroid
+- say: Asteroid 3200 Phaethon is a near-Earth asteroid with a 1.4-year orbit around the Sun.
+  caption: Asteroid 3200 Phaethon is a near-Earth asteroid with a 1.4-year orbit around the Sun.
+  scene:
+    type: stat
+    unit: ''
+    value: 1.4 years
+    label: 3200 Phaethon
+  highlight:
+  - near-Earth asteroid
+  - 1.4-year orbit
+- say: At perihelion, this rocky world swings well inside the orbit of innermost planet Mercury.
+  caption: At perihelion, this rocky world swings well inside the orbit of innermost planet Mercury.
+  scene:
+    type: headline
+    label: Closest Sun Approach
+    value: Inside Mercury
+    kicker: Closest Sun Approach
+    text: Inside Mercury
+  highlight:
+  - orbit of innermost planet Mercury
+- say: While the meteors return every December, Phaethon will not approach Earth this closely again until 2093. Source in the description.
+  caption: While the meteors return every December, Phaethon will not approach Earth this closely again until 2093. Source in the description.
+  scene:
+    type: cta
+    line: 'Next close approach: 2093'
+    subline: Source in the description
+  highlight:
+  - until 2093
+  - Source in the description
+description:
+  explainer: Asteroid 3200 Phaethon is the parent body responsible for the annual Geminid meteor shower. Unlike most meteor showers spawned by comets, this rocky near-Earth asteroid orbits the Sun every 1.4 years.
+  sources:
+  - 'NASA: https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/'
+seo:
+  seeds:
+  - 3200 Phaethon asteroid
+  - Geminid meteor shower parent
+  - Phaethon orbit Mercury
+  - NASA APOD Geminids 2026
+  - asteroid 3200 Phaethon close approach 2093
+  - Geminids meteoroid stream origin asteroid 3200 Phaethon APOD December 2026 update
+  - 3200 Phaethon orbit around the Sun inside Mercury NASA release December 2026 facts
+  - where do the Geminid meteors come from asteroid 3200 Phaethon NASA breakdown
+  - NASA Geminid meteor shower source asteroid 3200 Phaethon explanation 2026 APOD
+  - how 3200 Phaethon produces the annual Geminid meteor shower NASA astronomy guide
+  - 3200 Phaethon close approach to Earth December peak Geminids 2093 return date
+  - why the Geminid meteor shower is unusual asteroid 3200 Phaethon explained simply
+  - NASA astronomy picture of the day 3200 Phaethon Geminid meteoroid stream trail
+  - near Earth asteroid 3200 Phaethon 1.4 year orbital period Mercury perihelion facts
+  - NASA APOD 2026 Phaethon brood Geminid meteors parallel streaks telescopic image review
+  - is the Geminid meteor shower caused by an asteroid 3200 Phaethon explained
+  - 3200 Phaethon next close approach year 2093 NASA space science short explanation
+  - what object causes the December Geminid meteor shower 3200 Phaethon NASA data
+  - Geminid meteors parent body asteroid 3200 Phaethon orbital mechanics quick summary
+  - rocky asteroid 3200 Phaethon sun baked perihelion inside Mercury orbit NASA APOD log
+  - 3200 Phaethon meteoric children streaks Perseus constellation background stars APOD image
+  - why most meteor showers come from comets but Geminids come from asteroid 3200 Phaethon
+  - NASA update on asteroid 3200 Phaethon Geminid shower peak December 13 14 2026
+  - 3200 Phaethon close encounter history and 2093 next flyby date NASA science facts
+  - how asteroid 3200 Phaethon feeds the annual Geminid meteor shower each December
+  - NASA 3200 Phaethon orbit facts perihelion closer than planet Mercury plain English
+  - who discovered or tracked asteroid 3200 Phaethon as source of Geminids NASA mission log
+  - understanding 3200 Phaethon and the December Geminid meteor shower NASA astronomy picture
+  - Geminid shower meteoroid trail and parent asteroid 3200 Phaethon quick space explanation
+  - asteroid 3200 Phaethon 2017 close approach vs 2093 next flyby NASA APOD data
+  - the science of asteroid 3200 Phaethon and the Geminids explained in under one minute
+  - why asteroid 3200 Phaethon is called sun-baked with perihelion inside Mercury orbit facts
+  - NASA APOD Phaethon brood real telescope image of asteroid and Geminid meteors explained
+  - Geminid meteor shower origin 3200 Phaethon orbit facts for space enthusiasts December 2026
+  - what is 3200 Phaethon asteroid that causes the Geminids NASA explanation short video
+  - where does the Geminid meteor shower come from 3200 Phaethon asteroid mission log NASA
+  - full breakdown of asteroid 3200 Phaethon orbit and Geminid meteoroid stream from NASA APOD
+  - how to pronounce 3200 Phaethon and what it leaves behind in Earth atmosphere Geminids
+  - asteroid 3200 Phaethon facts orbital period 1.4 years and Mercury crossing perihelion
+  - NASA APOD December 12 2026 report on asteroid 3200 Phaethon and Geminid meteors stream
+  - what happens during the Geminid meteor shower and why 3200 Phaethon is unique in space
+  - rocky near Earth asteroid 3200 Phaethon rapid motion streak against Perseus constellation
+  - NASA mission log asteroid 3200 Phaethon parent of the Geminid meteor shower quick facts
+  - when will asteroid 3200 Phaethon return near Earth next close approach year 2093 explained
+  - everything you need to know about asteroid 3200 Phaethon and the December Geminids NASA
+  - annual Geminid meteor shower caused by asteroid 3200 Phaethon not comet NASA explanation
+  - scientific facts about asteroid 3200 Phaethon and its orbit inside Mercury NASA APOD 2026
+  - why 3200 Phaethon is unique among meteor shower parents NASA APOD quick breakdown video
+  - official NASA update on asteroid 3200 Phaethon parent body of the Geminid meteor shower
+  - NASA Astronomy Picture of the Day Phaethon brood Geminid meteors explained simply under a minute
+  - how asteroid 3200 Phaethon sheds dust to create the annual December Geminids night sky display
+  - complete explanation of asteroid 3200 Phaethon orbit and future 2093 Earth close approach NASA APOD
+series: Mission Log
+record_id: nasanews:https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/
+auto: true
+instagram_hashtags_rotating: []

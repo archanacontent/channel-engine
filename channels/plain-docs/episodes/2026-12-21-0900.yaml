@@ -1,0 +1,64 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: A complex sentence packed with run on reasons confuses users before they install anything.
+  caption: A complex sentence packed with run-on reasons confuses users before they install anything.
+  scene:
+    type: headline
+    kicker: README Audit
+    text: Too many stacked clauses hide key technical requirements
+  highlight:
+  - run-on reasons
+- say: Here is the exact sentence from the Strata R E A D M E.
+  caption: Here is the exact sentence from the Strata README.
+  scene:
+    type: compare
+    left_label: Original
+    left_text: The COPR package cannot open RAR archives, because COPR accepts only software under licenses Fedora allows, and it has no in-app updater.
+    right_label: Problem
+    right_text: License limitations and missing updater features are crammed together.
+  highlight:
+  - exact sentence
+- say: The draft merges license policy, format limits, and update behavior into one messy thought.
+  caption: The draft merges license policy, format limits, and update behavior into one messy thought.
+  scene:
+    type: list
+    title: What Went Wrong
+    unit: ''
+    items:
+    - 0 visual breaks in logic
+  highlight:
+  - merges license policy
+- say: Separate what the package cannot do from why the restriction exists.
+  caption: Separate what the package cannot do from why the restriction exists.
+  scene:
+    type: compare
+    left_label: Before
+    left_text: The COPR package cannot open RAR archives, because COPR accepts only software under licenses Fedora allows, and it has no in-app updater.
+    right_label: Rewrite
+    right_text: The COPR package lacks an in-app updater and cannot open RAR archives due to Fedora license restrictions.
+  highlight:
+  - Separate what the package cannot do
+- say: State user facing limitations first, then explain the technical cause in a separate phrase.
+  caption: State user-facing limitations first, then explain the technical cause in a separate phrase.
+  scene:
+    type: quote
+    text: State the limitation first, then cite the cause.
+    value: ''
+  highlight: []
+description:
+  what_was_fixed: A compound sentence in the Strata package notes lumped together unsupported RAR archives, Fedora licensing rules, and updater capabilities into one tangled clause.
+  rule: Present software limitations clearly before attaching license or infrastructure explanations.
+  sources:
+  - 'lgse/strata README (MIT): https://github.com/lgse/strata'
+  source_link: https://github.com/lgse/strata
+  license: MIT
+seo:
+  seeds:
+  - how to write open source documentation
+  - technical writing for developers
+  - software readme best practices
+series: Rewrite This
+record_id: repo:lgse/strata
+auto: true
+instagram_hashtags_rotating: []

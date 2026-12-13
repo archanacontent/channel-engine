@@ -1,0 +1,69 @@
+skip: false
+title: 'What you''re looking at: Moon to Mars Architecture Workshop'
+beats:
+- say: NASA met with scientists and industry leaders to shape human exploration of the Moon and Mars.
+  caption: NASA met with scientists and industry leaders to shape human exploration of the Moon and Mars.
+  scene:
+    type: headline
+    kicker: Deep Space Planning
+    text: Shaping the roadmap for Moon and Mars exploration
+  highlight:
+  - shape human exploration
+  - Moon and Mars
+- say: This photograph shows Colleen Hartman speaking at the National Academy of Sciences in Washington.
+  caption: This photograph shows Colleen Hartman speaking at the National Academy of Sciences in Washington.
+  scene:
+    type: image
+    credit: NASA/Joel Kowsky
+  highlight:
+  - Colleen Hartman
+  - National Academy of Sciences
+- say: She serves as director of the Space Studies Board at the National Academy of Sciences.
+  caption: She serves as director of the Space Studies Board at the National Academy of Sciences.
+  scene:
+    type: stat
+    unit: ''
+    value: Colleen Hartman, Space Studies Board Director, National Academy of Sciences
+    label: Opening Remarks
+  highlight:
+  - director of the Space Studies Board
+- say: NASA held the workshop in February 2025 to collect direct feedback from United States industry, academia, and international partners.
+  caption: NASA held the workshop in February 2025 to collect direct feedback from U.S. industry, academia, and international partners.
+  scene:
+    type: list
+    title: Feedback Sources
+    unit: ''
+    items:
+    - U.S. industry, academia, international partners
+  highlight:
+  - collect direct feedback
+  - international partners
+- say: Their input helps guide the agency's official roadmap for landing humans on deep space worlds. Image credit in the description.
+  caption: Their input helps guide the agency's official roadmap for landing humans on deep space worlds. Image credit in the description.
+  scene:
+    type: cta
+    line: Moon to Mars Architecture
+    subline: Image credit in the description
+  highlight:
+  - official roadmap
+  - deep space worlds
+description:
+  explainer: This photograph captures opening remarks at the Moon to Mars Architecture Workshop held at the National Academy of Sciences in Washington. The event gathered feedback from industry, academia, and international partners to guide NASA's roadmap for human exploration of the Moon and Mars.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/NHQ202502120003'
+  credit: (NASA/Joel Kowsky)
+seo:
+  seeds:
+  - Moon to Mars Architecture Workshop
+  - NASA Moon to Mars roadmap
+  - National Academy of Sciences Colleen Hartman
+  - NASA deep space exploration planning
+  - Moon to Mars human exploration roadmap
+  - NASA Joel Kowsky photography
+series: Look Closer
+record_id: nasa:NHQ202502120003
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2026-12-21-0900.jpg
+  credit: (NASA/Joel Kowsky)

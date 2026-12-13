@@ -202,5 +202,11 @@
   "palette": "green_on_cream",
   "motion": "grid",
   "hook": "challenge"
+ },
+ {
+  "stem": "2026-12-21-0700",
+  "palette": "cream_on_navy",
+  "motion": "ribbon",
+  "hook": "challenge"
  }
 ]
