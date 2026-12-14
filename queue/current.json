@@ -25246,12 +25246,14 @@
    "kind": "image"
   },
   "srt": "",
-  "status": "ready",
+  "status": "published",
   "file": "2026-12-14-1300.jpg",
   "platform": "instagram",
   "auto_approve": true,
   "posted": null,
-  "release": "shorts-47676981383"
+  "release": "shorts-47676981383",
+  "ig_media_id": "18149676784607611",
+  "published_at": "2026-12-14T18:02:12.503062+00:00"
  },
  {
   "slug": "comicsofy",
