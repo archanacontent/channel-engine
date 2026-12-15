@@ -1,0 +1,90 @@
+format: strip
+kind: reel
+tone: satire
+title: Automated Efficiency
+hook: When AI optimizes your work schedule too well
+premise: Ravi pitches an AI calendar app to Dev that promises maximum workplace efficiency, only to optimize Dev straight into unemployment for a monthly fee.
+panels:
+- room: office
+  shot: medium
+  cast:
+  - who: Ravi
+    mood: happy
+    pos: left
+    size: medium
+    holding: phone
+  - who: Dev
+    mood: tired
+    pos: right
+    size: medium
+    holding: coffee
+  lines:
+  - who: Ravi
+    text: I built an AI tool that auto-declines non-essential work.
+  - who: Dev
+    text: Does it actually work?
+  props: []
+- room: office
+  shot: medium
+  cast:
+  - who: Ravi
+    mood: smug
+    pos: left
+    size: medium
+    holding: phone
+  - who: Dev
+    mood: shocked
+    pos: right
+    size: medium
+    holding: coffee
+  lines:
+  - who: Ravi
+    text: It analyzed your calendar and deleted your entire department.
+  sfx: BZZT
+  props: []
+- room: office
+  shot: close
+  cast:
+  - who: Dev
+    mood: deadpan
+    pos: center
+    size: medium
+    holding: coffee
+  lines:
+  - who: Dev
+    text: So I am unemployed now?
+  fx:
+  - gloom
+  props: []
+- room: office
+  shot: extreme_close
+  cast:
+  - who: Ravi
+    mood: proud
+    pos: center
+    size: medium
+  lines:
+  - who: Ravi
+    text: We call it Automated Freedom. That is fifty bucks a month.
+  fx:
+  - sparkles
+  props: []
+caption: 'The ultimate workplace hack is just not having a job anymore.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #corporatehumor #techsatire #startuplife #aihype #officejokes'
+description:
+  summary: The ultimate workplace hack is just not having a job anymore.
+series: Pim and Soot Reel
+record_id: strip:reel:1797311079801534556:0
+auto: true
+instagram_hashtags_rotating: []

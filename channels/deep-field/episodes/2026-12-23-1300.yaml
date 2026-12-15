@@ -1,0 +1,70 @@
+skip: false
+skip_reason: ''
+title: 'APOD: what just happened'
+beats:
+- say: The Sun rotates at different speeds depending on where you look.
+  caption: The Sun rotates at different speeds depending on where you look.
+  highlight:
+  - rotates at different speeds
+  scene:
+    type: headline
+    text: Differential Rotation
+- say: This hydrogen light image from May 2026 shows dark plasma filaments in the chromosphere.
+  caption: This hydrogen light image from May 2026 shows dark plasma filaments in the chromosphere.
+  highlight:
+  - dark plasma filaments
+  scene:
+    type: image
+    credit: Alessandro Ravagnin
+- say: Unlike Earth, the Sun is a ball of fluid like plasma. The equator spins every 25 days, while the poles take 35 days.
+  caption: Unlike Earth, the Sun is a ball of fluid like plasma. The equator spins every 25 days, while the poles take 35 days.
+  highlight:
+  - equator spins every 25 days
+  - poles take 35 days
+  scene:
+    type: card
+    title: Rotation Speeds
+    rows:
+    - - Equator
+      - 25 days
+    - - Poles
+      - 35 days
+- say: This uneven spinning shears the plasma and twists magnetic fields to power flares and eruptions.
+  caption: This uneven spinning shears the plasma and twists magnetic fields to power flares and eruptions.
+  highlight:
+  - twists magnetic fields
+  - power flares and eruptions
+  scene:
+    type: flow
+    steps:
+    - title: Uneven Spin
+      note: Shears the plasma
+    - title: Magnetic Twist
+      note: Twists magnetic fields
+    - title: Solar Activity
+      note: Powers flares
+- say: Source in the description.
+  caption: Source in the description.
+  highlight:
+  - Source in the description
+  scene:
+    type: cta
+    line: Learn more
+    subline: Source in the description
+description:
+  explainer: NASA's Astronomy Picture of the Day shows how differential rotation shapes the Sun. These dark plasma filaments reveal how the Sun's magnetic field works.
+  sources:
+  - 'NASA: https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/'
+seo:
+  seeds:
+  - Sun differential rotation
+  - solar plasma filaments
+  - NASA APOD Sun
+  - how the sun rotates
+  hashtags:
+  - '#SpaceScience'
+  - '#SolarPhysics'
+series: Mission Log
+record_id: nasanews:https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/
+auto: true
+instagram_hashtags_rotating: []

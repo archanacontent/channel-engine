@@ -208,5 +208,17 @@
   "palette": "cream_on_navy",
   "motion": "ribbon",
   "hook": "challenge"
+ },
+ {
+  "stem": "2026-12-22-0700",
+  "palette": "blue_on_cream",
+  "motion": "waves",
+  "hook": "stat_ring"
+ },
+ {
+  "stem": "2026-12-23-0700",
+  "palette": "cream_on_green",
+  "motion": "rays",
+  "hook": "myth_stamp"
  }
 ]

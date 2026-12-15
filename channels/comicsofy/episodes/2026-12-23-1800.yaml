@@ -1,0 +1,101 @@
+format: strip
+kind: reel
+tone: cozy
+title: Fort for Two
+hook: When a ghost builds a blanket fort for two
+premise: Pim builds a tiny blanket fort in a sunbeam, and Soot claims the entire space just to curl around Pim.
+panels:
+- room: living_room
+  shot: medium
+  cast:
+  - who: Pim
+    mood: happy
+    pos: left
+    size: small
+    holding: sheet
+  - who: Soot
+    mood: neutral
+    pos: right
+    size: small
+  lines:
+  - who: Pim
+    text: Look! I built us a fort!
+  - who: Pim
+    text: There is room for both of us.
+  props:
+  - name: sheet
+    spot: center
+- room: living_room
+  shot: medium
+  cast:
+  - who: Pim
+    mood: sad
+    pos: left
+    size: small
+  - who: Soot
+    mood: sleeping
+    pos: center
+    size: small
+  lines:
+  - who: Pim
+    text: Wait...
+  - who: Pim
+    text: You took up the whole floor.
+  props:
+  - name: sheet
+    spot: center
+- room: living_room
+  shot: close
+  cast:
+  - who: Pim
+    mood: shocked
+    pos: near_left
+    size: small
+  - who: Soot
+    mood: love
+    pos: center
+    size: small
+  lines:
+  - who: Soot
+    text: Purr.
+  - who: Pim
+    text: Oh!
+  fx:
+  - hearts
+  props: []
+- room: living_room
+  shot: close
+  cast:
+  - who: Pim
+    mood: love
+    pos: center
+    size: small
+  - who: Soot
+    mood: sleeping
+    pos: near_right
+    size: small
+  lines:
+  - who: Pim
+    text: You made a donut around me.
+  fx:
+  - sparkles
+  props: []
+caption: 'The best blanket fort features built-in heating.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #wholesome #cozyvibes #catlife #ghosts #cutecomics'
+description:
+  summary: The best blanket fort features built-in heating.
+series: Pim and Soot Reel
+record_id: strip:reel:1797311625370887683:0
+auto: true
+instagram_hashtags_rotating: []

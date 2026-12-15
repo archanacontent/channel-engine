@@ -1,0 +1,101 @@
+format: strip
+kind: image
+tone: cozy
+title: A Friendly Shade
+hook: When a ghost tries to protect a plant
+premise: Pim notices a tiny draft in the living room and floats in front of Fern the houseplant to block it, leading to a gentle moment between the two.
+panels:
+- room: living_room
+  shot: medium
+  cast:
+  - who: Pim
+    mood: panic
+    pos: left
+    size: small
+  - who: Fern
+    mood: neutral
+    pos: right
+    size: medium
+  lines:
+  - who: Pim
+    text: Fern! There is a cold breeze coming from the window!
+  focus: Pim panicking about a draft near Fern
+  props:
+  - name: plant
+    spot: right
+- room: living_room
+  shot: medium
+  cast:
+  - who: Pim
+    mood: proud
+    pos: center
+    size: small
+  - who: Fern
+    mood: neutral
+    pos: right
+    size: medium
+  lines:
+  - who: Pim
+    text: Do not worry! I will block it with my body!
+  focus: Pim floating heroically in front of Fern
+  props:
+  - name: plant
+    spot: right
+  sfx: WOOSH
+- room: living_room
+  shot: close
+  cast:
+  - who: Fern
+    mood: deadpan
+    pos: right
+    size: medium
+  - who: Pim
+    mood: happy
+    pos: center
+    size: small
+  lines:
+  - who: Fern
+    text: Pim. You are transparent. The air goes right through you.
+  focus: Fern dryly pointing out ghost physics
+  props:
+  - name: plant
+    spot: right
+- room: living_room
+  shot: close
+  cast:
+  - who: Fern
+    mood: happy
+    pos: right
+    size: medium
+  - who: Pim
+    mood: happy
+    pos: center
+    size: small
+  lines:
+  - who: Fern
+    text: But... the shadow you make is nice. Stay there.
+  focus: Fern smiling gently as Pim hovers happily
+  fx:
+  - sparkles
+  props:
+  - name: plant
+    spot: right
+caption: 'Protecting what matters most on a cozy afternoon.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #wholesome #cozyvibes #cuteart #ghostlife'
+description:
+  summary: Protecting what matters most on a cozy afternoon.
+series: Pim and Soot Comic
+record_id: strip:image:1797310994684846036:0
+auto: true
+instagram_hashtags_rotating: []

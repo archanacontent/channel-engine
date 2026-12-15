@@ -1,0 +1,67 @@
+skip: false
+skip_reason: ''
+title: 'Starliner: what just happened'
+beats:
+- say: NASA is preparing for the uncrewed Starliner one mission to the International Space Station.
+  caption: NASA is preparing for the uncrewed Starliner-1 mission to the International Space Station.
+  highlight:
+  - uncrewed Starliner-1 mission
+  scene:
+    type: headline
+    text: Starliner-1 Mission Prep
+- say: The CST one zero zero spacecraft will launch on a United Launch Alliance Atlas V rocket.
+  caption: The CST-100 spacecraft will launch on a United Launch Alliance Atlas V rocket.
+  highlight:
+  - CST-100 spacecraft
+  - Atlas V rocket
+  scene:
+    type: image
+    credit: NASA/Isaac Watson
+- say: This engineering mission is planned for as early as January 2027.
+  caption: This engineering mission is planned for as early as January 2027.
+  highlight:
+  - January 2027
+  scene:
+    type: stat
+    value: January 2027
+    label: Target Window
+- say: The flight will evaluate technical performance to inform spacecraft redesigns for future crew rotations.
+  caption: The flight will evaluate technical performance to inform spacecraft redesigns for future crew rotations.
+  highlight:
+  - evaluate technical performance
+  - inform spacecraft redesigns
+  scene:
+    type: card
+    title: Mission Goals
+    rows:
+    - - Primary Task
+      - Technical evaluation
+    - - Payload
+      - Cargo and supplies
+    - - Future Goal
+      - Crew rotations
+- say: Source in the description.
+  caption: Source in the description.
+  highlight:
+  - Source in the description
+  scene:
+    type: cta
+    line: Follow Space Science
+    subline: Source in the description.
+description:
+  explainer: NASA is preparing for the uncrewed Starliner-1 mission to the International Space Station. The mission will evaluate the spacecraft's performance to support future crew rotations.
+  sources:
+  - 'NASA: https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/'
+seo:
+  seeds:
+  - Boeing Starliner launch
+  - Starliner-1 mission
+  - NASA Starliner update
+  - Atlas V rocket launch
+  hashtags:
+  - '#SpaceScience'
+  - '#Starliner'
+series: Mission Log
+record_id: nasanews:https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/
+auto: true
+instagram_hashtags_rotating: []

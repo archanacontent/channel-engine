@@ -1,0 +1,52 @@
+skip: false
+title: 'What you''re looking at: A Saturn V rocket on the Washington Monument'
+beats:
+- say: A full scale projection of a Saturn V rocket lit up the Washington Monument on December thirty first, twenty twenty five.
+  caption: A full scale projection of a Saturn V rocket lit up the Washington Monument on December 31, 2025.
+  scene:
+    type: headline
+    text: Saturn V rocket projected onto the Washington Monument
+  highlight:
+  - Saturn V rocket
+  - Washington Monument
+- say: This display served as the official kickoff event for the two hundred fiftieth birthday year of the United States.
+  caption: This display served as the official kickoff event for the 250th birthday year of the United States.
+  scene:
+    type: image
+    credit: NASA/Bill Ingalls
+  highlight:
+  - 250th birthday year
+- say: The Saturn V rocket stands as the vehicle that carried humans to the Moon during the Apollo program.
+  caption: The Saturn V rocket stands as the vehicle that carried humans to the Moon during the Apollo program.
+  scene:
+    type: stat
+    value: Moon missions
+    label: Saturn V Legacy
+  highlight:
+  - carried humans to the Moon
+- say: By projecting the rocket onto the monument, NASA celebrated the history of American space exploration.
+  caption: By projecting the rocket onto the monument, NASA celebrated the history of American space exploration.
+  scene:
+    type: cta
+    line: Subscribe for daily space insights.
+    subline: Image credit in the description.
+  highlight:
+  - American space exploration
+description:
+  explainer: 'This image features a projection of the Saturn V rocket on the Washington Monument to celebrate the 250th birthday year of the United States. Photo Credit: (NASA/Bill Ingalls)'
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/NHQ202512310012'
+  credit: (NASA/Bill Ingalls)
+seo:
+  seeds:
+  - Saturn V rocket
+  - Washington Monument NASA
+  - space history
+  - NASA projections
+series: Look Closer
+record_id: nasa:NHQ202512310012
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2026-12-23-0900.jpg
+  credit: (NASA/Bill Ingalls)

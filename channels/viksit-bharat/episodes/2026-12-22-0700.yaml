@@ -1,0 +1,107 @@
+skip: false
+skip_reason: ''
+title: While the world added gold, India repatriated reserves
+beats:
+- say: Poland and China led global central bank gold purchases through October 2 0 2 6.
+  caption: Poland and China led global central bank gold purchases through October 2026.
+  highlight:
+  - Poland and China led
+  - gold purchases
+  scene:
+    type: stat
+    value: 140 tonnes
+    label: Poland net gold purchases
+    source: WGC
+- say: World Gold Council data shows Poland added 140 tonnes and China added 129 tonnes.
+  caption: World Gold Council data shows Poland added 140 tonnes and China added 129 tonnes.
+  highlight:
+  - Poland added 140 tonnes
+  - China added 129 tonnes
+  scene:
+    type: card
+    title: Top Gold Buyers (Jan-Oct 2026)
+    rows:
+    - - Poland
+      - 140 tonnes
+    - - China
+      - 129 tonnes
+    - - Uzbekistan
+      - 63 tonnes
+- say: The R B I bought 0.3 tonnes in the first nine months of the year.
+  caption: The RBI bought 0.3 tonnes in the first nine months of the year.
+  highlight:
+  - RBI bought 0.3 tonnes
+  scene:
+    type: compare
+    left_label: RBI Purchases
+    left_text: 0.3 tonnes
+    right_label: 2025 Purchases
+    right_text: 4 tonnes
+- say: Instead of large purchases, the Reserve Bank of India moved reserves back to domestic vaults.
+  caption: Instead of large purchases, the Reserve Bank of India moved reserves back to domestic vaults.
+  highlight:
+  - moved reserves back
+  - domestic vaults
+  scene:
+    type: flow
+    steps:
+    - title: Repatriation
+      note: Moving gold from overseas to India
+    - title: Domestic Share
+      note: Increased to approximately 84%
+- say: By September 2 0 2 6, domestic holdings reached 740.13 tonnes out of a total 880.52 tonnes.
+  caption: By September 2026, domestic holdings reached 740.13 tonnes out of a total 880.52 tonnes.
+  highlight:
+  - 740.13 tonnes
+  scene:
+    type: list
+    title: RBI Gold Reserves (Sept 2026)
+    items:
+    - 'Total: 880.52 tonnes'
+    - 'Domestic: 740.13 tonnes'
+    - 'Overseas: 140.39 tonnes'
+    - 'Domestic share: ~84%'
+    style: bullet
+- say: How is India securing its precious metal reserves? Follow for tomorrow's figure.
+  caption: How is India securing its precious metal reserves? Follow for tomorrow's figure.
+  highlight: []
+  scene:
+    type: cta
+    line: How is India securing its precious metal reserves?
+    subline: Follow for tomorrow's figure.
+description:
+  summary: India's RBI focused on repatriating gold reserves, with domestic holdings reaching 84% by September 2026.
+  details: The World Gold Council reported that Poland and China led central bank gold purchases through October 2026. While the RBI's purchases were modest at 0.3 tonnes in the first nine months, the bank focused on moving gold from overseas to domestic vaults. Total RBI gold reserves stood at 880.52 tonnes at the end of September 2026.
+  key_figures:
+  - 'Poland gold purchases: 140 tonnes'
+  - 'China gold purchases: 129 tonnes'
+  - 'RBI gold purchases (Jan-Sept): 0.3 tonnes'
+  - 'RBI total gold reserves: 880.52 tonnes'
+  - 'RBI domestic gold holdings: 740.13 tonnes'
+  sources:
+  - 'Mint, 13 Dec 2026: https://www.livemint.com/economy/gold-buying-in-2026-poland-china-lead-how-much-did-indias-rbi-purchase-precious-metal-check-top-buyers-11797098343019.html'
+  released: 13 Dec 2026
+  source_link: https://www.livemint.com/economy/gold-buying-in-2026-poland-china-lead-how-much-did-indias-rbi-purchase-precious-metal-check-top-buyers-11797098343019.html
+seo:
+  seeds:
+  - RBI gold reserves 2026
+  - World Gold Council central bank buying
+  - India gold repatriation
+  - Poland China gold purchases
+  hashtags:
+  - '#Gold'
+  - '#RBI'
+  - '#Economy'
+  - '#WGC'
+series: While the World
+record_id: vbnews:https://www.livemint.com/economy/gold-buying-in-2026-poland-china-lead-how-much-did-indias-rbi-purchase-precious-metal-check-top-buyers-11797098343019.html
+auto: true
+instagram_hashtags_rotating: []
+released: 13 Dec 2026
+posted: '2026-12-13'
+sector: Newest Release
+source_label: Mint, 13 Dec 2026
+look:
+  palette: blue_on_cream
+  motion: waves
+  hook: stat_ring

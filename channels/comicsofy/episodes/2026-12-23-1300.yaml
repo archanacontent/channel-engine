@@ -1,0 +1,100 @@
+format: strip
+kind: image
+tone: dark
+title: Unscheduled Freedom
+hook: When corporate cuts your role as a holiday bonus
+premise: Brenda cheerfully presents Dev with his formal holiday bonus envelope, which turns out to be an immediate layoff rebranded as a gift of infinite personal wellness.
+panels:
+- room: office
+  shot: medium
+  cast:
+  - who: Brenda
+    mood: happy
+    pos: left
+    size: medium
+    flip: false
+    holding: envelope
+  - who: Dev
+    mood: tired
+    pos: right
+    size: medium
+    flip: true
+  lines:
+  - who: Brenda
+    text: Happy holidays, Dev! I brought your annual wellness bonus!
+  focus: Brenda excitedly handing an envelope across the desk
+  fx:
+  - sparkles
+  props: []
+- room: office
+  shot: close
+  cast:
+  - who: Dev
+    mood: neutral
+    pos: right
+    size: medium
+    flip: true
+    holding: envelope
+  - who: Brenda
+    mood: proud
+    pos: left
+    size: medium
+    flip: false
+  lines:
+  - who: Dev
+    text: Brenda, this is an immediate termination notice.
+  focus: Dev reading the slip of paper from the envelope
+  props: []
+- room: office
+  shot: close
+  cast:
+  - who: Brenda
+    mood: happy
+    pos: left
+    size: medium
+    flip: false
+  - who: Dev
+    mood: deadpan
+    pos: right
+    size: medium
+    flip: true
+  lines:
+  - who: Brenda
+    text: We noticed you needed rest, so we eliminated your desk!
+  focus: Brenda beaming proudly at her generous managerial decision
+  props: []
+- room: office
+  shot: extreme_close
+  cast:
+  - who: Dev
+    mood: deadpan
+    pos: center
+    size: large
+    flip: false
+    holding: envelope
+  lines:
+  - who: Dev
+    text: Can I get that in writing for the landlord?
+  focus: Dev flatly staring into the void while holding the slip
+  fx:
+  - gloom
+  props: []
+caption: 'The company gave me the ultimate gift: zero meetings forever.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #corporatelife #workmemes #layoffs #burnout'
+description:
+  summary: 'The company gave me the ultimate gift: zero meetings forever.'
+series: Pim and Soot Comic
+record_id: strip:image:1797311606671882677:0
+auto: true
+instagram_hashtags_rotating: []

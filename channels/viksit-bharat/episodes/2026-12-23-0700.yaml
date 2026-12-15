@@ -1,0 +1,89 @@
+skip: false
+skip_reason: ''
+title: India-Canada trade is stalling. The record says otherwise.
+beats:
+- say: Myth. India and Canada trade is slowing down.
+  caption: Myth. India and Canada trade is slowing down.
+  highlight:
+  - Myth
+  scene:
+    type: headline
+    kicker: Myth
+    text: India and Canada trade is slowing down
+- say: Commerce Ministry data shows bilateral trade will exceed 70 billion Canadian dollars by 2030.
+  caption: Commerce Ministry data shows bilateral trade will exceed 70 billion Canadian dollars by 2030.
+  highlight:
+  - 70 billion Canadian dollars
+  - by 2030
+  scene:
+    type: stat
+    value: 70 billion
+    label: Target bilateral trade by 2030 (CAD)
+    source: Commerce Ministry
+- say: The CEPA agreement expands cooperation in potash, space, aeronautics, aerospace, and defence.
+  caption: The CEPA agreement expands cooperation in potash, space, aeronautics, aerospace, and defence.
+  highlight:
+  - CEPA agreement
+  - expands cooperation
+  scene:
+    type: list
+    title: Key cooperation sectors
+    items:
+    - Potash
+    - Space technology
+    - Aeronautics
+    - Aerospace and defence
+    style: check
+- say: India has already launched 13 Canadian payloads. Private space companies are also expanding alongside ISRO.
+  caption: India has already launched 13 Canadian payloads. Private space companies are also expanding alongside ISRO.
+  highlight:
+  - 13 Canadian payloads
+  - expanding alongside ISRO
+  scene:
+    type: card
+    title: Space Cooperation
+    rows:
+    - - Payloads launched for Canada
+      - '13'
+- say: Will this trade deal redefine India-Canada relations? Follow for tomorrow's figure.
+  caption: Will this trade deal redefine India-Canada relations? Follow for tomorrow's figure.
+  highlight:
+  - redefine India-Canada relations
+  scene:
+    type: cta
+    line: Will this trade deal redefine India-Canada relations?
+    subline: Follow for tomorrow's figure.
+description:
+  summary: India and Canada aim for 70 billion Canadian dollars in bilateral trade by 2030.
+  details: Following the conclusion of CEPA negotiations, Commerce Ministry data suggests bilateral trade will exceed 70 billion Canadian dollars by 2030. The agreement focuses on potash access, space technology, aeronautics, and defence. India has already successfully launched 13 payloads for Canada.
+  key_figures:
+  - 'Trade target by 2030: 70 billion Canadian dollars'
+  - 'Canadian payloads launched from India: 13'
+  sources:
+  - 'Economic Times, 13 Dec 2026: https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-deal-70-billion-canadian-dollars-only-our-first-benchmark-says-piyush-goyal/articleshow/136692525.cms'
+  released: 13 Dec 2026
+  source_link: https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-deal-70-billion-canadian-dollars-only-our-first-benchmark-says-piyush-goyal/articleshow/136692525.cms
+seo:
+  seeds:
+  - India Canada CEPA trade deal
+  - India Canada bilateral trade target
+  - India Canada potash cooperation
+  - India Canada space technology cooperation
+  - Piyush Goyal Canada visit
+  hashtags:
+  - '#IndiaCanada'
+  - '#CEPA'
+  - '#Trade'
+  - '#SpaceTech'
+series: Myth vs Record
+record_id: vbnews:https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-deal-70-billion-canadian-dollars-only-our-first-benchmark-says-piyush-goyal/articleshow/136692525.cms
+auto: true
+instagram_hashtags_rotating: []
+released: 13 Dec 2026
+posted: '2026-12-13'
+sector: Trade and Diplomacy
+source_label: Economic Times, 13 Dec 2026
+look:
+  palette: cream_on_green
+  motion: rays
+  hook: myth_stamp

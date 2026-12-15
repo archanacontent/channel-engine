@@ -1,0 +1,62 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Vague setup instructions in your README force users to guess how to install your project.
+  caption: Vague setup instructions in your README force users to guess how to install your project.
+  scene:
+    type: headline
+    kicker: README EDIT
+    text: Vague setup instructions confuse users.
+  highlight:
+  - Vague setup instructions
+- say: 'The ClipboardX README mixes details together: Pre-built binaries are available on GitHub Releases: This repository doubles as a tap. The Homebrew Cask selects the right architecture automatically.'
+  caption: 'The ClipboardX README mixes details together: Pre-built binaries are available on GitHub Releases: This repository doubles as a tap. The Homebrew Cask selects the right architecture automatically.'
+  scene:
+    type: compare
+    left_label: Original README
+    left_text: 'Pre-built binaries are available on [GitHub Releases](https://github.com/GXSZone/ClipboardX/releases/latest): This repository doubles as a tap. The [Homebrew Cask](Casks/clipboardx.rb) selects the right architecture automatically.'
+    right_label: Clearer Version
+    right_text: Download pre-built binaries from GitHub Releases, or install via Homebrew. The Homebrew Cask selects your system architecture automatically.
+  highlight:
+  - mixes details together
+- say: We group download options cleanly, then list the exact brew tap and brew install commands below.
+  caption: We group download options cleanly, then list the exact brew tap and brew install commands below.
+  scene:
+    type: list
+    title: Installation Steps
+    items:
+    - number
+  highlight:
+  - group download options
+- say: The original text also describes a fourteen-crate architecture, eleven of which forbid unsafe code while platform crates handle F F I separately.
+  caption: The original text also describes a 14-crate architecture, 11 of which forbid unsafe code while platform crates handle FFI separately.
+  scene:
+    type: stat
+    value: 14 crates total
+    label: Architecture Details
+  highlight: []
+- say: Separate installation methods into distinct sections so readers can find their path instantly.
+  caption: Separate installation methods into distinct sections so readers can find their path instantly.
+  scene:
+    type: quote
+    text: Separate installation methods into distinct sections.
+    value: distinct sections
+  highlight:
+  - distinct sections
+description:
+  what_was_fixed: We cleaned up the installation prose in the ClipboardX README to separate pre-built binary downloads from Homebrew tap instructions.
+  rule: Group setup options by method so developers can follow the installation path that fits their environment.
+  sources:
+  - 'GXSZone/ClipboardX README (MIT): https://github.com/GXSZone/ClipboardX'
+  source_link: https://github.com/GXSZone/ClipboardX
+  license: MIT
+seo:
+  seeds:
+  - how to write a readme
+  - clipboardx installation guide
+  - technical writing for developers
+  - homebrew cask readme documentation
+series: Rewrite This
+record_id: repo:GXSZone/ClipboardX
+auto: true
+instagram_hashtags_rotating: []

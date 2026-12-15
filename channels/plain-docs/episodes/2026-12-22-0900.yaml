@@ -1,0 +1,58 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Fragmented lists in documentation make simple contribution steps hard to follow.
+  caption: Fragmented lists in documentation make simple contribution steps hard to follow.
+  scene:
+    type: headline
+    kicker: README Rewrite
+    text: Fragmented lists make simple contribution steps hard to follow.
+  highlight:
+  - Fragmented lists
+- say: This project README uses clipped fragments and lowercase identifiers when telling users to open issues.
+  caption: This project README uses clipped fragments and lowercase identifiers when telling users to open issues.
+  scene:
+    type: compare
+    left_label: Original
+    left_text: 'Missing PoC, wrong link, dead repository: open an issue with the CVE id and the repository URL.'
+    right_label: Clearer
+    right_text: If a PoC is missing, broken, or offline, open an issue with the CVE ID and repository URL.
+  highlight:
+  - clipped fragments
+- say: First, convert noun phrases into a standard condition statement. Second, capitalize C V E I D properly.
+  caption: First, convert noun phrases into a standard condition statement. Second, capitalize CVE ID properly.
+  scene:
+    type: flow
+    steps:
+    - title: State condition
+      note: If a PoC is missing
+    - title: Standardize terms
+      note: Capitalize CVE ID
+  highlight:
+  - standard condition statement
+  - capitalize CVE ID
+- say: Clear instructions use complete conditional sentences so readers know exactly when to take action.
+  caption: Clear instructions use complete conditional sentences so readers know exactly when to take action.
+  scene:
+    type: quote
+    text: Use full conditional statements instead of fragmented shorthand.
+    value: ''
+  highlight:
+  - complete conditional sentences
+description:
+  what_was_fixed: Rewrote the issue reporting sentence from the pocindex README into a clear conditional statement with correct acronym capitalization.
+  rule: Replace shorthand lists with full conditional sentences to give readers immediate clarity.
+  sources:
+  - '0xMarcio/pocindex README (MIT): https://github.com/0xMarcio/pocindex'
+  source_link: https://github.com/0xMarcio/pocindex
+  license: MIT
+seo:
+  seeds:
+  - pocindex readme edit
+  - technical writing open source readme
+  - how to write issue reporting docs
+  - cve documentation tutorial
+series: Rewrite This
+record_id: repo:0xMarcio/pocindex
+auto: true
+instagram_hashtags_rotating: []
