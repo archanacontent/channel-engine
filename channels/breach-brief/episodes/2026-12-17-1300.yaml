@@ -1,0 +1,73 @@
+skip: false
+title: 'Exploited now: VMware vCenter Server CVE-2026-123903'
+beats:
+- say: Attackers are actively exploiting a critical flaw in VMware vCenter Server right now.
+  caption: Attackers are actively exploiting a critical flaw in VMware vCenter Server right now.
+  scene:
+    type: headline
+    kicker: ACTIVE EXPLOITATION
+    text: Critical VMware vCenter flaw exploited
+  highlight:
+  - critical flaw
+  - VMware vCenter Server
+- say: C V E 2026, 1 2 3 9 0 3 allows an unauthenticated remote attacker to bypass authentication entirely.
+  caption: CVE-2026-123903 allows an unauthenticated remote attacker to bypass authentication entirely.
+  scene:
+    type: stat
+    value: CVE-2026-123903 (9.8 Critical)
+    label: Vulnerability Details
+  highlight:
+  - bypass authentication
+- say: Attackers can create administrator accounts and access sensitive Single Sign On information.
+  caption: Attackers can create administrator accounts and access sensitive Single Sign On information.
+  scene:
+    type: compare
+    left_label: ATTACK PATH
+    left_text: Bypass authentication in VMware Directory Service
+    right_label: IMPACT
+    right_text: Create admin accounts and access SSO data
+  highlight:
+  - create administrator accounts
+- say: It carries a critical score of 9 point 8 and was added to C I S A's list on December 15th.
+  caption: It carries a critical score of 9.8 and was added to CISA's list on December 15th.
+  scene:
+    type: headline
+    value: 9.8 CVSS Score (Critical)
+    kicker: ''
+    text: 9.8 CVSS Score (Critical)
+  highlight:
+  - '9.8'
+- say: Apply updates like version 9 point 1 point 2 or 8 point 0 U 3 m immediately.
+  caption: Apply updates like version 9.1.2 or 8.0 U3m immediately.
+  scene:
+    type: list
+    title: Required Actions
+    items:
+    - Check Broadcom patches for your exact vCenter release.
+  highlight:
+  - Apply updates
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  scene:
+    type: cta
+    line: Sources in description
+    subline: Check CISA KEV and NVD links
+  highlight:
+  - description
+description:
+  summary: Broadcom VMware vCenter Server contains a critical authentication bypass vulnerability in VMware Directory Service (CVE-2026-123903). An unauthenticated remote attacker can bypass authentication to create administrator accounts and access sensitive SSO information.
+  affected: VMware vCenter Server 9.1.x.x, 9.0.x.x, 8.0, VMware Cloud Foundation 5.x, Telco Cloud Platform 3.0 to 5.2, and Telco Cloud Infrastructure 3.0.
+  action: Apply vendor mitigations immediately, such as updating vCenter Server 9.1.x.x to 9.1.2 or 8.0 to 8.0 U3m. Follow CISA BOD 26-04 guidelines by December 18, 2026.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-123903'
+seo:
+  seeds:
+  - vcenter server vulnerability cve 2026 123903
+  - vmware vcenter bypass authentication cisa kev
+  - broadcom vcenter server patch update
+  - vmware directory service exploit
+series: Exploited Today
+record_id: kev:CVE-2026-123903
+auto: true
+instagram_hashtags_rotating: []

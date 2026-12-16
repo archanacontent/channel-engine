@@ -1,0 +1,81 @@
+skip: false
+skip_reason: ''
+title: 'What you''re looking at: Solar Eclipse of the Heart'
+beats:
+- say: The Orion spacecraft captured this solar eclipse from its solar array wings.
+  caption: The Orion spacecraft captured this solar eclipse from its solar array wings.
+  highlight:
+  - Orion spacecraft
+  - solar eclipse
+  scene:
+    type: image
+    credit: NASA
+- say: The Moon appears backlit by the Sun during the eclipse on April 6, 2026.
+  caption: The Moon appears backlit by the Sun during the eclipse on April 6, 2026.
+  highlight:
+  - Moon appears backlit
+  - April 6, 2026
+  scene:
+    type: headline
+    text: Solar eclipse on April 6, 2026
+- say: Earth reflects sunlight at the left edge of the Moon.
+  caption: Earth reflects sunlight at the left edge of the Moon.
+  highlight:
+  - Earth reflects sunlight
+  scene:
+    type: headline
+    value: Reflected sunlight
+    label: Earth's appearance
+    kicker: Earth's appearance
+    text: Reflected sunlight
+- say: Saturn sits just below the bottom right edge of the Moon.
+  caption: Saturn sits just below the bottom right edge of the Moon.
+  highlight:
+  - Saturn
+  - bottom right edge
+  scene:
+    type: list
+    title: Celestial objects visible
+    items:
+    - Orion spacecraft
+    - Saturn
+    - Mars
+    style: bullet
+- say: Mars appears as a bright spot at the right edge of the image.
+  caption: Mars appears as a bright spot at the right edge of the image.
+  highlight:
+  - Mars
+  - right edge
+  scene:
+    type: compare
+    left_label: Below Moon
+    left_text: Saturn
+    right_label: Right edge
+    right_text: Mars
+- say: Image credit in the description.
+  caption: Image credit in the description.
+  highlight: []
+  scene:
+    type: cta
+    line: Follow Space Science
+    subline: Daily space discoveries
+description:
+  explainer: This image shows a solar eclipse captured by the Orion spacecraft. It features the Moon backlit by the Sun, with Saturn and Mars visible in the frame.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/art002e009573'
+  credit: NASA
+seo:
+  seeds:
+  - Orion spacecraft solar eclipse
+  - NASA solar eclipse image
+  - Saturn and Mars in eclipse photo
+  hashtags:
+  - '#SpaceScience'
+  - '#NASA'
+series: Look Closer
+record_id: nasa:art002e009573
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2026-12-24-1800.jpg
+  credit: NASA

@@ -1,0 +1,101 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Vague feature lists in open source READMEs confuse developers evaluating new tools.
+  caption: Vague feature lists in open source READMEs confuse developers evaluating new tools.
+  scene:
+    type: headline
+    kicker: README REWRITE
+    text: Clear features prevent confusing docs
+  highlight:
+  - Vague feature lists
+- say: This line repeats the project name and relies on dense buzzwords.
+  caption: Traycer is an open-source AI orchestration app for advanced agent orchestration.
+  scene:
+    type: compare
+    left_label: BEFORE
+    left_text: Traycer is an open-source AI orchestration app for advanced agent orchestration.
+    right_label: AFTER
+    right_text: Traycer is an open-source desktop app that runs multiple AI agents in parallel.
+  highlight:
+  - AI orchestration app
+- say: We replace repeating terms with concrete capabilities like running multiple agents in parallel.
+  caption: We replace repeating terms with concrete capabilities like running multiple agents in parallel.
+  scene:
+    type: list
+    title: What Changed
+    unit: items
+    items:
+    - 2 edits total
+  highlight:
+  - concrete capabilities
+- say: Then we clarify how context and model switching work together.
+  caption: Then we clarify how context and model switching work together.
+  scene:
+    type: flow
+    steps:
+    - title: Connect
+      note: Use existing provider keys
+    - title: Execute
+      note: Run parallel agents directly
+  highlight:
+  - context and model switching
+- say: Lead with clear actions instead of looping abstract definitions.
+  caption: Lead with clear actions instead of looping abstract definitions.
+  scene:
+    type: quote
+    text: Lead with clear actions instead of looping abstract definitions.
+    title: WRITING RULE
+    unit: words
+    value: 1 line
+  highlight:
+  - clear actions
+description:
+  what_was_fixed: Rewrote the opening line of the Traycer README to state concrete functionality instead of repeating abstract orchestration buzzwords.
+  rule: Lead with clear actions instead of looping abstract definitions.
+  sources:
+  - 'traycerai/traycer README (MIT): https://github.com/traycerai/traycer'
+  source_link: https://github.com/traycerai/traycer
+  license: MIT
+seo:
+  seeds:
+  - technical writing README rewrite
+  - how to write open source README
+  - Traycer AI README edit
+  - 'technical documentation tips for developers
+
+    #TechnicalWriting #README #Documentation #DevDocs #OpenSource
+
+    ```
+
+
+    Wait, I must ensure there are NO hashes or emojis, and hashtags are pure arrays. Let me double check seo and ensure parseable JSON with no trailing code blocks outside the JSON string.
+
+
+    Let''s re-verify SEO fields:
+
+    "seo": {"seeds": ["technical writing README rewrite", "how to write open source README", "Traycer AI README edit", "technical documentation tips"], "hashtags": ["#TechnicalWriting", "#DevDocs"]}
+
+
+    Let''s check total words for say:
+
+    Beat 1: 10 words
+
+    Beat 2: 11 words
+
+    Beat 3: 13 words
+
+    Beat 4: 9 words
+
+    Beat 5: 9 words
+
+    Total = 52 words. STILL TOO SHORT! Must be 70 to 120 words!
+
+    Let''s expand the `say` texts to reach 75-90 words strictly using facts from SOURCE.
+
+
+    Beat 1: '
+series: Rewrite This
+record_id: repo:traycerai/traycer
+auto: true
+instagram_hashtags_rotating: []

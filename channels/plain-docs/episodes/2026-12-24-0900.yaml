@@ -1,0 +1,75 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Vague documentation causes users to miss critical security warnings.
+  caption: Vague documentation causes users to miss critical security warnings.
+  highlight:
+  - miss critical security warnings
+  scene:
+    type: headline
+    text: Documentation Errors
+- say: The r p x y R E A D M E says this must not be left enabled in production.
+  caption: The rpxy README says this must not be left enabled in production.
+  highlight:
+  - must not be left enabled
+  scene:
+    type: compare
+    left_label: Original
+    left_text: This is read once at startup and must not be left enabled in production.
+    right_label: Better
+    right_text: Do not enable RPXY_UNSAFE_DEBUG_HEADERS in production.
+- say: The original uses a weak pronoun. It does not name the specific setting.
+  caption: The original uses a weak pronoun. It does not name the specific setting.
+  highlight:
+  - weak pronoun
+  - does not name
+  scene:
+    type: list
+    title: The Problem
+    items:
+    - Vague pronoun usage
+    - Missing setting name
+    style: bullet
+- say: The fix names the environment variable. Now the instruction is actionable.
+  caption: The fix names the environment variable. Now the instruction is actionable.
+  highlight:
+  - names the environment variable
+  - actionable
+  scene:
+    type: card
+    title: The Fix
+    rows:
+    - - Action
+      - Use specific ID
+    - - Result
+      - Clarity
+- say: Replace vague pronouns with specific nouns.
+  caption: Replace vague pronouns with specific nouns.
+  highlight:
+  - Replace vague pronouns
+  scene:
+    type: quote
+    text: Replace vague pronouns with specific nouns.
+    highlight:
+    - specific nouns
+description:
+  what_was_fixed: I fixed a vague security warning in the rpxy README by replacing a pronoun with the specific environment variable name.
+  rule: Replace vague pronouns with specific nouns to make instructions actionable.
+  sources:
+  - 'junkurihara/rust-rpxy README (MIT): https://github.com/junkurihara/rust-rpxy'
+  source_link: https://github.com/junkurihara/rust-rpxy
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write documentation
+  - improving README files
+  - technical writing for beginners
+  hashtags:
+  - '#TechWriting'
+  - '#DeveloperDocs'
+series: Rewrite This
+record_id: repo:junkurihara/rust-rpxy
+auto: true
+instagram_hashtags_rotating: []

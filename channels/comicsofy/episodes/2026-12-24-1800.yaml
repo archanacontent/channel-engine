@@ -1,0 +1,101 @@
+format: strip
+kind: reel
+tone: cozy
+title: Selective Listening Masterclass
+hook: When your grandma teaches you expert life skills
+premise: 'Nana June shares her ultimate secret for a stress-free life with 7-year-old Lottie: selective hearing.'
+panels:
+- room: living_room
+  shot: medium
+  cast:
+  - who: Nana June
+    mood: smug
+    pos: left
+    size: medium
+    holding: mug
+  - who: Lottie
+    mood: neutral
+    pos: right
+    size: small
+  lines:
+  - who: Nana June
+    text: Lottie dear, want the secret to peace at eighty-four?
+  focus: Nana June smiling fondly over her warm mug.
+  props:
+  - name: mug
+    spot: left
+- room: living_room
+  shot: close
+  cast:
+  - who: Lottie
+    mood: happy
+    pos: right
+    size: medium
+  - who: Nana June
+    mood: smug
+    pos: left
+    size: medium
+  lines:
+  - who: Lottie
+    text: Is it eating cookies before lunch?
+  - who: Nana June
+    text: Even better. Selective hearing.
+  focus: Nana June leaning in conspiratorially.
+  props: []
+- room: living_room
+  shot: medium
+  cast:
+  - who: Nana June
+    mood: proud
+    pos: left
+    size: medium
+  - who: Lottie
+    mood: scheming
+    pos: right
+    size: small
+  lines:
+  - who: Nana June
+    text: If a chore is spoken, simply gaze softly into space.
+  fx:
+  - sparkles
+  narration: A master at work
+  props: []
+- room: living_room
+  shot: close
+  cast:
+  - who: Nana June
+    mood: happy
+    pos: left
+    size: medium
+  - who: Lottie
+    mood: deadpan
+    pos: right
+    size: medium
+  lines:
+  - who: Nana June
+    text: Now, would you please hand me my cardigan?
+  - who: Lottie
+    text: I am gazing softly into space, Nana.
+  focus: Lottie staring completely blank-faced into the distance.
+  fx:
+  - spotlight
+  props: []
+caption: 'Generational knowledge at its finest. No notes.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #wholesomehumor #grandparentsbelike #cozyvibes #familyhumor'
+description:
+  summary: Generational knowledge at its finest. No notes.
+series: Pim and Soot Reel
+record_id: strip:reel:1797392808001011225:0
+auto: true
+instagram_hashtags_rotating: []

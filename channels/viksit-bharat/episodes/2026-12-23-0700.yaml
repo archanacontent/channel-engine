@@ -1,88 +1,67 @@
 skip: false
-skip_reason: ''
-title: India-Canada trade is stalling. The record says otherwise.
+title: India-US trade remains static. The record says otherwise.
 beats:
-- say: Myth. India and Canada trade is slowing down.
-  caption: Myth. India and Canada trade is slowing down.
-  highlight:
-  - Myth
+- say: Myth, India and US trade remains static. The record says otherwise. Negotiations for an interim trade agreement between the two nations are now substantially concluded.
+  caption: 'Myth: India and US trade remains static. The record says otherwise. Negotiations for an interim trade agreement between the two nations are now substantially concluded.'
   scene:
     type: headline
     kicker: Myth
-    text: India and Canada trade is slowing down
-- say: Commerce Ministry data shows bilateral trade will exceed 70 billion Canadian dollars by 2030.
-  caption: Commerce Ministry data shows bilateral trade will exceed 70 billion Canadian dollars by 2030.
+    text: India and US trade remains static
   highlight:
-  - 70 billion Canadian dollars
-  - by 2030
+  - substantially concluded
+- say: India exported six point two billion dollars worth of auto components to the United States in F Y twenty twenty-six.
+  caption: India exported $6.2 billion worth of auto components to the United States in FY26.
+  scene:
+    type: headline
+    value: '$6.2 billion (FY26 export value to US, according to ACMA data released Dec 15, 2026). Label: Auto components exported to US in FY26'
+    kicker: ''
+    text: '$6.2 billion (FY26 export value to US, according to ACMA data released Dec 15, 2026). Label: Auto components exported to US in FY26'
+  highlight: []
+- say: This deal supports the national target of five hundred billion dollars in electronics manufacturing by F Y twenty thirty-one.
+  caption: This deal supports the national target of $500 billion in electronics manufacturing by FY2031.
   scene:
     type: stat
-    value: 70 billion
-    label: Target bilateral trade by 2030 (CAD)
-    source: Commerce Ministry
-- say: The CEPA agreement expands cooperation in potash, space, aeronautics, aerospace, and defence.
-  caption: The CEPA agreement expands cooperation in potash, space, aeronautics, aerospace, and defence.
-  highlight:
-  - CEPA agreement
-  - expands cooperation
+    value: $500 billion by FY2031
+    label: Electronics manufacturing target
+  highlight: []
+- say: The agreement provides tariff advantages for sectors like textiles and footwear while opening the massive three trillion dollar United States import market.
+  caption: The agreement provides tariff advantages for sectors like textiles and footwear while opening the massive $3 trillion United States import market.
   scene:
     type: list
-    title: Key cooperation sectors
+    title: Key trade opportunities
     items:
-    - Potash
-    - Space technology
-    - Aeronautics
-    - Aerospace and defence
-    style: check
-- say: India has already launched 13 Canadian payloads. Private space companies are also expanding alongside ISRO.
-  caption: India has already launched 13 Canadian payloads. Private space companies are also expanding alongside ISRO.
-  highlight:
-  - 13 Canadian payloads
-  - expanding alongside ISRO
-  scene:
-    type: card
-    title: Space Cooperation
-    rows:
-    - - Payloads launched for Canada
-      - '13'
-- say: Will this trade deal redefine India-Canada relations? Follow for tomorrow's figure.
-  caption: Will this trade deal redefine India-Canada relations? Follow for tomorrow's figure.
-  highlight:
-  - redefine India-Canada relations
+    - Market access for Indian goods to the US, which imports $3 trillion annually.
+  highlight: []
+- say: How will this agreement reshape India's manufacturing landscape? Follow for tomorrow's figure.
+  caption: How will this agreement reshape India's manufacturing landscape? Follow for tomorrow's figure.
   scene:
     type: cta
-    line: Will this trade deal redefine India-Canada relations?
+    line: How will this agreement reshape India's manufacturing landscape?
     subline: Follow for tomorrow's figure.
+  highlight:
+  - reshape India's manufacturing landscape
 description:
-  summary: India and Canada aim for 70 billion Canadian dollars in bilateral trade by 2030.
-  details: Following the conclusion of CEPA negotiations, Commerce Ministry data suggests bilateral trade will exceed 70 billion Canadian dollars by 2030. The agreement focuses on potash access, space technology, aeronautics, and defence. India has already successfully launched 13 payloads for Canada.
-  key_figures:
-  - 'Trade target by 2030: 70 billion Canadian dollars'
-  - 'Canadian payloads launched from India: 13'
+  summary: India and the US have substantially concluded negotiations on an interim trade agreement, opening new opportunities for exporters.
+  details: The agreement provides preferential access for key sectors including electronics, auto components, and textiles. Industry bodies like ACMA and ICEA confirm the deal will strengthen manufacturing competitiveness. This follows the conclusion of negotiations announced on December 14, 2026.
+  key_figures: 'Auto component exports (FY26): $6.2 billion. Electronics manufacturing target (FY31): $500 billion.'
   sources:
-  - 'Economic Times, 13 Dec 2026: https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-deal-70-billion-canadian-dollars-only-our-first-benchmark-says-piyush-goyal/articleshow/136692525.cms'
-  released: 13 Dec 2026
-  source_link: https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-deal-70-billion-canadian-dollars-only-our-first-benchmark-says-piyush-goyal/articleshow/136692525.cms
+  - 'BusinessLine, 15 Dec 2026: https://www.thehindubusinessline.com/economy/india-us-interim-trade-deal-to-boost-electronics-and-auto-component-exports-industry-bodies/article71817365.ece'
+  released: 15 Dec 2026
+  source_link: https://www.thehindubusinessline.com/economy/india-us-interim-trade-deal-to-boost-electronics-and-auto-component-exports-industry-bodies/article71817365.ece
 seo:
   seeds:
-  - India Canada CEPA trade deal
-  - India Canada bilateral trade target
-  - India Canada potash cooperation
-  - India Canada space technology cooperation
-  - Piyush Goyal Canada visit
-  hashtags:
-  - '#IndiaCanada'
-  - '#CEPA'
-  - '#Trade'
-  - '#SpaceTech'
+  - India US trade agreement
+  - India electronics manufacturing target
+  - auto component exports India
+  - interim bilateral trade agreement
 series: Myth vs Record
-record_id: vbnews:https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-deal-70-billion-canadian-dollars-only-our-first-benchmark-says-piyush-goyal/articleshow/136692525.cms
+record_id: vbnews:https://www.thehindubusinessline.com/economy/india-us-interim-trade-deal-to-boost-electronics-and-auto-component-exports-industry-bodies/article71817365.ece
 auto: true
 instagram_hashtags_rotating: []
-released: 13 Dec 2026
-posted: '2026-12-13'
+released: 15 Dec 2026
+posted: '2026-12-15'
 sector: Trade and Diplomacy
-source_label: Economic Times, 13 Dec 2026
+source_label: BusinessLine, 15 Dec 2026
 look:
   palette: cream_on_green
   motion: rays

@@ -1,0 +1,74 @@
+skip: false
+title: 'Exploited now: ONLYOFFICE Workspace CVE-2026-142119'
+beats:
+- say: Attackers are actively exploiting a critical flaw in ONLYOFFICE Workspace to run remote commands.
+  caption: Attackers are actively exploiting a critical flaw in ONLYOFFICE Workspace to run remote commands.
+  scene:
+    type: headline
+    kicker: Active Threat
+    text: ONLYOFFICE Workspace Under Active Remote Exploit
+  highlight:
+  - critical flaw
+  - run remote commands
+- say: The flaw carries a nine point eight severity rating and lets unauthenticated attackers hijack the service account.
+  caption: The flaw carries a 9.8 severity rating and lets unauthenticated attackers hijack the service account.
+  scene:
+    type: headline
+    value: 9.8 CVSS Score (CRITICAL)
+    kicker: ''
+    text: 9.8 CVSS Score (CRITICAL)
+  highlight:
+  - 9.8 severity rating
+  - hijack the service account
+- say: C I S A added C V E 2026, 1 4 2 1 1 9 to the catalog yesterday.
+  caption: CISA added CVE-2026-142119 to the catalog yesterday.
+  scene:
+    type: stat
+    value: Catalog Entry Details
+    label: Vulnerability Details
+  highlight:
+  - CISA added
+  - CVE-2026-142119
+- say: On Linux setups running Mono, the authentication page fails to verify ViewState data integrity.
+  caption: On Linux setups running Mono, the authentication page fails to verify ViewState data integrity.
+  scene:
+    type: quote
+    text: Linux deployments on Mono fail to validate ViewState integrity on authentication pages.
+  highlight:
+  - Linux setups running Mono
+  - ViewState data integrity
+- say: Apply vendor mitigations, follow C I S A triage rules, or discontinue use if mitigations are unavailable.
+  caption: Apply vendor mitigations, follow CISA triage rules, or discontinue use if mitigations are unavailable.
+  scene:
+    type: list
+    title: Required Actions
+    items:
+    - Remediation Checklist
+  highlight:
+  - vendor mitigations
+  - discontinue use
+- say: Federal agencies must resolve this by December 18. Sources are in the description.
+  caption: Federal agencies must resolve this by December 18. Sources are in the description.
+  scene:
+    type: cta
+    line: Sources are in the description.
+  highlight:
+  - December 18
+  - Sources are in the description.
+description:
+  summary: CISA added an actively exploited critical flaw in ONLYOFFICE Workspace to the Known Exploited Vulnerabilities catalog. It allows unauthenticated remote attackers to execute arbitrary commands.
+  affected: ONLYOFFICE Workspace versions 12.8 and earlier running on Mono on Linux deployments are affected.
+  action: Apply vendor mitigations following CISA triage guidance or discontinue product use by December 18, 2026.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-142119'
+seo:
+  seeds:
+  - ONLYOFFICE Workspace CVE-2026-142119
+  - ONLYOFFICE remote command execution
+  - CISA KEV ONLYOFFICE Workspace
+  - CVE-2026-142119 fix
+series: Exploited Today
+record_id: kev:CVE-2026-142119
+auto: true
+instagram_hashtags_rotating: []

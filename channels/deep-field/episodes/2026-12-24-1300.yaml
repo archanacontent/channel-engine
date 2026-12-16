@@ -1,0 +1,98 @@
+skip: false
+title: 'Artemis interns: what just happened'
+beats:
+- say: NASA recognized fall twenty twenty six interns at Johnson Space Center on November thirtieth. Intern Ty Hatler led shock testing for Orion pilot mortar assemblies. These deploy parachutes for Artemis three splashdowns.
+  caption: NASA recognized fall 2026 interns at Johnson Space Center on November 30. Intern Ty Hatler led shock testing for Orion pilot mortar assemblies. These deploy parachutes for Artemis 3 splashdowns.
+  scene:
+    type: headline
+    text: Fall 2026 Interns Recognized
+  highlight:
+  - fall 2026 interns
+  - Ty Hatler
+  - Orion pilot mortar assemblies
+- say: Intern Britney Phan developed trajectory files for Artemis four mission design. Her analysis assessed abort postures from a new lunar orbit.
+  caption: Intern Britney Phan developed trajectory files for Artemis 4 mission design. Her analysis assessed abort postures from a new lunar orbit.
+  scene:
+    type: stat
+    value: Trajectory Design
+    label: Artemis IV Contributions
+  highlight:
+  - Britney Phan
+  - Artemis 4
+- say: Intern LaDonna Reid supported thermal testing of the Spacesuit Water Membrane Evaporator. She researched cartridge manufacturing materials and risks.
+  caption: Intern LaDonna Reid supported thermal testing of the Spacesuit Water Membrane Evaporator. She researched cartridge manufacturing materials and risks.
+  scene:
+    type: headline
+    value: Thermal Systems
+    kicker: ''
+    text: Thermal Systems
+  highlight:
+  - LaDonna Reid
+  - Spacesuit Water Membrane Evaporator
+- say: Intern Bella Grayson integrated a powered descent guidance algorithm for lunar landers into NASA software. This work supports human landing systems.
+  caption: Intern Bella Grayson integrated a powered descent guidance algorithm for lunar lander into NASA software. This work supports human landing systems.
+  scene:
+    type: cta
+    line: Source in the description.
+    subline: Discover space daily.
+  highlight: []
+description:
+  explainer: NASA recognized fall 2026 interns at Johnson Space Center for their contributions to Artemis mission hardware, trajectory design, and thermal systems.
+  sources:
+  - 'NASA: https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/'
+seo:
+  seeds:
+  - NASA Johnson Space Center interns
+  - Artemis mission design
+  - Orion parachute testing
+  - NASA STEM engagement
+  - Artemis III and IV update
+  - space exploration careers
+  - lunar lander trajectory
+  - Spacesuit Water Membrane Evaporator
+  - JSC Intern Impact Award
+  - fall 2026 NASA interns
+  - space science daily
+  - NASA news release December 2026
+  - human landing systems NASA
+  - NASA intern achievements
+  - Johnson Space Center awards
+  - Artemis program technology
+  - NASA mentoring program
+  - space mission design
+  - NASA Office of STEM Engagement
+  - aerospace engineering interns
+  - NASA Orion pyrotechnics
+  - flight mechanics and trajectory design
+  - thermal systems testing NASA
+  - Copernicus mission design software
+  - Blue Origin lunar lander trajectory
+  - Artemis IV abort posture
+  - Orion pilot mortar assembly shock test
+  - NASA intern impact award winners
+  - inspiring mentor award NASA
+  - space exploration research news
+  - NASA center news update
+  - spaceflight hardware certification
+  - next generation NASA talent
+  - NASA engineering interns 2026
+  - lunar exploration technology
+  - NASA public news release
+  - astronomy and space science news
+  - NASA intern project highlights
+  - space mission updates
+  - NASA science communication
+  - real space news updates
+  - daily space facts
+  - NASA program milestones
+  - space mission insights
+  - NASA recent developments
+  - aerospace industry news
+  - NASA workforce development
+  - stem education and careers
+  - future of space exploration
+  - nasa discoveries explained in plain words
+series: Mission Log
+record_id: nasanews:https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/
+auto: true
+instagram_hashtags_rotating: []

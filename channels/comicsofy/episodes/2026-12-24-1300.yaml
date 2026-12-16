@@ -1,0 +1,95 @@
+format: strip
+kind: image
+tone: satire
+title: Gamified Living
+hook: When your landlord turns paying rent into a video game
+premise: Mr. Okafor introduces a gamified app where tenants earn points toward basic amenities by completing chores, only for Mira to realize the rewards are basic maintenance.
+panels:
+- room: living_room
+  shot: medium
+  cast:
+  - who: Mr. Okafor
+    mood: happy
+    pos: left
+    size: medium
+    holding: clipboard
+  - who: Mira
+    mood: happy
+    pos: right
+    size: medium
+    holding: phone
+  lines:
+  - who: Mr. Okafor
+    text: I gamified the apartment! Earn points for hot water!
+  props:
+  - name: clipboard
+    spot: left
+- room: living_room
+  shot: medium
+  cast:
+  - who: Mira
+    mood: proud
+    pos: right
+    size: medium
+    holding: phone
+  - who: Mr. Okafor
+    mood: happy
+    pos: left
+    size: medium
+  lines:
+  - who: Mira
+    text: I love productivity apps! What is the Platinum Reward?
+  props: []
+- room: living_room
+  shot: medium
+  cast:
+  - who: Mr. Okafor
+    mood: smug
+    pos: left
+    size: medium
+  - who: Mira
+    mood: happy
+    pos: right
+    size: medium
+  lines:
+  - who: Mr. Okafor
+    text: Ten thousand points unlocks a working bathroom lock!
+  fx:
+  - sparkles
+  props: []
+- room: living_room
+  shot: close
+  cast:
+  - who: Mira
+    mood: deadpan
+    pos: right
+    size: medium
+  - who: Mr. Okafor
+    mood: happy
+    pos: left
+    size: medium
+  lines:
+  - who: Mira
+    text: I just spent four hours grinding chores for privacy.
+  fx:
+  - gloom
+  props: []
+caption: 'Your battle pass expires at the end of the month.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #landlord #rent #satire #humor'
+description:
+  summary: Your battle pass expires at the end of the month.
+series: Pim and Soot Comic
+record_id: strip:image:1797392607279585360:0
+auto: true
+instagram_hashtags_rotating: []

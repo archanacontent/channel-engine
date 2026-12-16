@@ -220,5 +220,11 @@
   "palette": "cream_on_green",
   "motion": "rays",
   "hook": "myth_stamp"
+ },
+ {
+  "stem": "2026-12-24-0700",
+  "palette": "saffron_on_charcoal",
+  "motion": "tiles",
+  "hook": "myth_stamp"
  }
 ]

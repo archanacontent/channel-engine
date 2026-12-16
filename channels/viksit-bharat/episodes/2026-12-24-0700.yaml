@@ -1,0 +1,89 @@
+skip: false
+skip_reason: ''
+title: Bengaluru airport capacity is limited. The record says otherwise.
+beats:
+- say: Myth. Bengaluru airport capacity has hit its limit.
+  caption: Myth. Bengaluru airport capacity has hit its limit.
+  highlight:
+  - capacity has hit its limit
+  scene:
+    type: headline
+    kicker: Myth
+    text: Bengaluru airport capacity has hit its limit
+- say: Kempegowda International Airport is expanding Terminal 2 to reach a capacity of 4.5 crore passengers annually. BusinessLine reports the expansion begins Phase 2.
+  caption: Kempegowda International Airport is expanding Terminal 2 to reach a capacity of 4.5 crore passengers annually. BusinessLine reports the expansion begins Phase 2.
+  highlight:
+  - capacity of 4.5 crore
+  scene:
+    type: stat
+    value: 4.5 crore
+    label: Annual passenger capacity
+    source: BusinessLine
+- say: The airport handled 4.447 crore passengers in FY26. This represents a 6.2 per cent year on year growth.
+  caption: The airport handled 4.447 crore passengers in FY26. This represents a 6.2% year-on-year growth.
+  highlight:
+  - 4.447 crore passengers
+  scene:
+    type: card
+    title: FY26 Performance
+    rows:
+    - - Total passengers
+      - 4.447 crore
+    - - Year on year growth
+      - 6.2%
+- say: International traffic grew by 23.9 per cent, crossing 72.3 lakh passengers. Since starting operations, the airport has handled more than 40 crore passengers.
+  caption: International traffic grew by 23.9%, crossing 72.3 lakh passengers. Since starting operations, the airport has handled more than 40 crore passengers.
+  highlight: []
+  scene:
+    type: list
+    title: Growth Metrics
+    items:
+    - 'International traffic: 72.3 lakh'
+    - 'International growth: 23.9%'
+    - 'Total passengers: 40 crore+'
+    style: check
+- say: Will this expansion transform North Bengaluru into a major economic corridor? Follow for tomorrow's figure.
+  caption: Will this expansion transform North Bengaluru into a major economic corridor? Follow for tomorrow's figure.
+  highlight:
+  - economic corridor
+  scene:
+    type: cta
+    line: Will this expansion transform North Bengaluru into a major economic corridor?
+    subline: Follow for tomorrow's figure.
+description:
+  summary: Bengaluru Airport is expanding Terminal 2 to increase annual capacity to 4.5 crore passengers.
+  details: Kempegowda International Airport has commenced Phase 2 of its Terminal 2 expansion. The project will increase annual passenger capacity from 2.5 crore to 4.5 crore. In FY26, the airport handled 4.447 crore passengers, showing a 6.2 percent year on year growth. International traffic saw a sharper increase of 23.9 percent.
+  key_figures: 'Target capacity: 4.5 crore
+
+    FY26 passengers: 4.447 crore
+
+    International growth: 23.9%
+
+    Total passengers to date: 40 crore+'
+  sources:
+  - 'BusinessLine, 15 Dec 2026: https://www.thehindubusinessline.com/economy/logistics/bengaluru-airport-begins-phase-2-of-terminal-2-expansion-to-boost-capacity-to-45-crore/article71817323.ece'
+  released: 15 Dec 2026
+  source_link: https://www.thehindubusinessline.com/economy/logistics/bengaluru-airport-begins-phase-2-of-terminal-2-expansion-to-boost-capacity-to-45-crore/article71817323.ece
+seo:
+  seeds:
+  - Bengaluru airport expansion
+  - Kempegowda International Airport capacity
+  - Terminal 2 Bengaluru expansion
+  - KIA Bengaluru passenger growth
+  hashtags:
+  - '#BengaluruAirport'
+  - '#AviationIndia'
+  - '#Infrastructure'
+  - '#ViksitBharat'
+series: Myth vs Record
+record_id: vbnews:https://www.thehindubusinessline.com/economy/logistics/bengaluru-airport-begins-phase-2-of-terminal-2-expansion-to-boost-capacity-to-45-crore/article71817323.ece
+auto: true
+instagram_hashtags_rotating: []
+released: 15 Dec 2026
+posted: '2026-12-15'
+sector: Trade and Diplomacy
+source_label: BusinessLine, 15 Dec 2026
+look:
+  palette: saffron_on_charcoal
+  motion: tiles
+  hook: myth_stamp
