@@ -26016,12 +26016,14 @@
    "kind": "image"
   },
   "srt": "",
-  "status": "ready",
+  "status": "published",
   "file": "2026-12-16-1300.jpg",
   "platform": "instagram",
   "auto_approve": true,
   "posted": null,
-  "release": "shorts-48153172626"
+  "release": "shorts-48153172626",
+  "ig_media_id": "18141392977645120",
+  "published_at": "2026-12-16T18:02:07.347445+00:00"
  },
  {
   "slug": "comicsofy",
