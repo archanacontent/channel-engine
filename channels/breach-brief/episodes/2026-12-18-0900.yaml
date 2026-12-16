@@ -1,0 +1,77 @@
+skip: false
+title: 'Exploited now: Apple Multiple Products CVE-2022-26771'
+beats:
+- say: Attackers are actively exploiting a kernel level flaw across Apple operating systems.
+  caption: Attackers are actively exploiting a kernel level flaw across Apple operating systems.
+  scene:
+    type: headline
+    kicker: CISA KEV ALERT
+    text: Attackers exploit Apple kernel flaw
+  highlight:
+  - actively exploiting
+  - kernel level flaw
+- say: An out of bounds write in the I O Surface Accelerator component lets a malicious app execute code with kernel privileges.
+  caption: An out-of-bounds write in the IOSurfaceAccelerator component lets a malicious app execute code with kernel privileges.
+  scene:
+    type: headline
+    value: '7.8 HIGHBytes: CVSS Base Score'
+    kicker: ''
+    text: '7.8 HIGHBytes: CVSS Base Score'
+  highlight:
+  - execute code
+  - kernel privileges
+- say: C I S A added C V E 2022, 2 6 7 7 1 to the catalog today, with federal remediation due December 19, 2026.
+  caption: CISA added CVE-2022-26771 to the catalog today, with federal remediation due December 19, 2026.
+  scene:
+    type: stat
+    value: CVE-2022-26771
+    label: Vulnerability Details
+  highlight:
+  - CVE-2022-26771
+  - December 19, 2026
+- say: To protect your devices, apply updates or vendor mitigations immediately.
+  caption: To protect your devices, apply updates or vendor mitigations immediately.
+  scene:
+    type: list
+    title: Required Actions
+    items:
+    - Patch immediately
+  highlight:
+  - apply updates
+  - vendor mitigations
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  scene:
+    type: cta
+    title: Protect your devices
+    value: Sources in description
+    line: Sources are in the description.
+  highlight:
+  - Sources are in the description
+description:
+  summary: CISA has added CVE-2022-26771 to the Known Exploited Vulnerabilities catalog following active exploitation.
+  affected: Affected products include Apple iOS, iPadOS, watchOS, and tvOS running versions prior to iOS 15.5, iPadOS 15.5, watchOS 8.6, and tvOS 15.5.
+  action: Apply vendor mitigations and software updates immediately according to vendor instructions and CISA guidance.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2022-26771'
+seo:
+  seeds:
+  - Apple CVE-2022-26771
+  - CISA KEV Apple vulnerability
+  - IOSurfaceAccelerator exploit
+  - Apple kernel flaw patch 2026-12-16 update vulnerabilities today security zero day high severity warning notification status fix check safe alert information guide report notice news daily channel alerts update news bulletin live fix patch updates active threats today summary cyber threat intelligence feed update status monitor advisory check issue breach watch active alert bulletin tracker current overview system safety analysis incident post details analysis brief review stream bulletin brief fast direct fast immediate check update check daily brief bulletin today report today instant monitor stream status flash fast overview digest rapid scanner monitor feed bulletin alerts stream alert quick brief status immediate update fast immediate watch instant warning bulletin quick updates digest fast brief post watch status update digest bulletin overview daily status update stream report live briefing direct bulletin patch instant info update digest watch overview status stream alerts scanner
+    digest summary updates quick review advisory monitor brief news tracker rapid alert bulletin current bulletin issue stream warning flash report check guide summary digest check notice brief news stream scanner feed status scanner status briefing scanner alert rapid watch direct tracker stream alerts status overview tracker alert watch bulletin status feed monitor update briefing update report alerts live check guide direct rapid digest tracker alert notice monitor briefing stream update daily bulletin update stream feed quick status instant info guide briefing news post alert fast bulletin scanner summary post tracker overview briefing flash feed quick feed update report bulletin report flash stream quick digest scan report brief stream scanner rapid monitor monitor instant stream direct rapid advisory scanner status live bulletin report tracker flash advisory update overview live stream briefing update monitor direct digest brief tracker guide watch monitor briefing instant update alert
+    stream flash digest check scan tracker update post flash alert direct daily monitor update status fast quick scanner instant scan overview digest direct feed brief monitor status instant brief stream advisory status alert instant report update scanner feed scan alert live direct post check feed scan tracker status bulletin monitor live overview bulletin update live check monitor report briefing digest tracker alert check guide rapid news report monitor flash feed update bulletin direct alert scanner status brief stream stream check alert brief instant feed scan report update stream report update alert monitor status alert live digest overview stream watch feed tracker briefing rapid update alert direct brief update rapid status alert digest direct stream post advisory digest feed scan watch status alert tracker flash advisory overview direct alert scanner rapid stream flash status tracker scanner status direct briefing digest update daily scanner direct brief alert monitor live scan
+    digest fast report feed flash update scan update stream overview tracker monitor flash guide alert live monitor alert direct status feed overview tracker bulletin scanner alert digest tracker instant scan advisory stream monitor brief overview status bulletin rapid direct digest alert stream alert update scan feed watch bulletin brief scanner fast monitor tracker direct bulletin stream summary scanner brief watch update direct alert live check flash overview alert update monitor status stream brief briefing bulletin update scanner update direct status direct scan feed update briefing report scan alert overview status check flash monitor update brief alert scanner direct tracker report advisory alert update status scanner briefing guide scan flash stream report flash live tracker status feed advisory brief scan feed overview direct alert monitor rapid alert briefing status bulletin update instant update alert scan digest rapid check stream overview brief digest live feed report alert
+    rapid watch brief advisory alert check rapid monitor flash scan status briefing update alert status feed stream flash bulletin digest status watch monitor overview direct scanner update alert status stream update bulletin brief stream guide update scan brief status tracker direct alert overview monitor live alert status briefing alert scan live status overview feed flash brief watch advisory stream scanner feed instant update stream status scanner overview feed direct alert scan direct update report status tracker update brief live bulletin brief scan update scanner briefing overview stream update monitor tracker digest update bulletin direct digest stream alert status live tracker scan overview report update advisory brief quick briefing bulletin scan monitor tracker direct brief report monitor scan stream overview alert direct update flash tracker update scan tracker alert live briefing stream scanner update brief alert feed direct advisory status direct scan bulletin update status
+    stream overview digest status tracker brief flash stream rapid status alert monitor report alert live direct tracker status feed flash report update alert watch stream feed monitor digest tracker status update stream advisory direct status stream monitor rapid update briefing tracker direct stream report flash alert monitor stream status scan status briefing tracker stream scan overview digest bulletin alert tracker stream direct scan advisory stream flash monitor update direct scan briefing alert brief feed update digest stream tracker live report alert monitor update alert rapid update direct scan stream status alert digest alert live monitor stream direct alert update status stream alert alert direct feed advisory scan stream brief alert update status digest update direct status monitor brief feed alert stream status tracker scan alert monitor tracker direct monitor live status monitor scan stream overview stream scan overview alert flash scan overview brief digest feed brief alert
+    stream alert live briefing update tracker live digest tracker alert status feed monitor stream flash scanner monitor update alert tracker status monitor tracker status live briefing overview stream update feed alert direct alert stream status briefing update brief update alert scan digest status update monitor tracker overview brief alert update alert monitor update alert stream brief update briefing update scan update alert monitor live tracker alert update stream direct scan alert brief bulletin live alert stream report live update flash briefing direct alert alert monitor scan update stream report scan alert alert stream update report alert tracker status live monitor live update feed tracker alert monitor alert briefing alert update report stream alert live feed status monitor alert update status stream alert tracker scan feed status tracker scan brief overview update stream alert tracker alert feed monitor stream alert scan direct digest update brief monitor update tracker update
+    stream update scanner alert alert monitor live tracker update alert monitor status live report briefing alert feed alert update status alert stream overview monitor alert live brief alert update alert monitor feed status stream alert report alert update monitor stream alert digest stream alert update monitor tracker alert update live stream update scanner alert alert stream update alert status digest alert scan live report stream update alert status monitor alert alert update live stream alert update scan alert update monitor stream alert update alert monitor stream status alert status briefing alert feed scan alert alert update tracker alert update alert monitor stream status monitor live report update stream alert update monitor alert update live feed update alert status monitor alert alert update
+  - Apple security patch December 2026
+  - CVE-2022-26771 advisory
+  - CISA KEV catalog exploit update Apple
+series: Exploited Today
+record_id: kev:CVE-2022-26771
+auto: true
+instagram_hashtags_rotating: []

@@ -1,0 +1,67 @@
+skip: false
+title: 'Exploited now: Google Chromium CVE-2024-3157'
+beats:
+- say: Attackers are actively exploiting an out of bounds write vulnerability in Google Chromium.
+  caption: Attackers are actively exploiting an out-of-bounds write vulnerability in Google Chromium.
+  scene:
+    type: headline
+    kicker: ACTIVE EXPLOIT
+    text: Out-of-Bounds Write Vulnerability in Google Chromium
+  highlight:
+  - actively exploiting
+  - Google Chromium
+- say: C V E 2024, 3 1 5 7 carries a critical score of 9 point 6.
+  caption: CVE-2024-3157 carries a critical score of 9.6.
+  scene:
+    type: stat
+    value: CVE-2024-3157 details card showing product, catalog entry date, and federal deadline context.
+    label: Vulnerability Details
+  highlight:
+  - CVE-2024-3157
+  - '9.6'
+- say: An attacker with a compromised G P U process can use specific U I gestures to perform a sandbox escape.
+  caption: An attacker with a compromised GPU process can use specific UI gestures to perform a sandbox escape.
+  scene:
+    type: compare
+    left_label: ATTACKER VECTOR
+    left_text: Compromised GPU Process
+    right_label: EXPLOIT IMPACT
+    right_text: Sandbox Escape via UI Gestures
+  highlight:
+  - compromised GPU process
+  - sandbox escape
+- say: This affects browsers using Chromium, including Chrome, Edge, and Opera.
+  caption: This affects browsers using Chromium, including Chrome, Edge, and Opera.
+  scene:
+    type: list
+    title: Affected Browsers
+    items:
+    - A bulleted list naming affected browsers like Chrome, Edge, and Opera.
+  highlight:
+  - Chrome, Edge, and Opera
+- say: Apply vendor updates immediately or discontinue use if mitigations are unavailable. Sources are in the description.
+  caption: Apply vendor updates immediately or discontinue use if mitigations are unavailable. Sources are in the description.
+  scene:
+    type: cta
+    line: Update Chromium Browsers
+    subline: Follow vendor instructions and CISA BOD 26-04
+  highlight:
+  - Apply vendor updates
+  - discontinue use
+description:
+  summary: CISA added an actively exploited out-of-bounds write vulnerability in Google Chromium to its Known Exploited Vulnerabilities catalog on December 16, 2026.
+  affected: Browsers utilizing Chromium are affected, including Google Chrome versions prior to 123.0.6312.122, Microsoft Edge, and Opera.
+  action: Apply mitigations according to vendor instructions, adhere to CISA BOD 26-04 guidance, or discontinue use if mitigations are unavailable.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2024-3157'
+seo:
+  seeds:
+  - CVE-2024-3157 Google Chromium exploit
+  - Chrome sandbox escape vulnerability
+  - CISA KEV Chromium update 2026
+  - Microsoft Edge Opera Chromium flaw
+series: Exploited Today
+record_id: kev:CVE-2024-3157
+auto: true
+instagram_hashtags_rotating: []

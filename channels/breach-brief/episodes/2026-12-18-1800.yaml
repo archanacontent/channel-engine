@@ -1,0 +1,66 @@
+skip: false
+title: 'Exploited now: SAP NetWeaver AS ABAP CVE-2026-120017'
+beats:
+- say: Attackers are actively exploiting a maximum severity authentication bypass in SAP systems right now.
+  caption: Attackers are actively exploiting a maximum severity authentication bypass in SAP systems right now.
+  scene:
+    type: headline
+    kicker: ACTIVE EXPLOITATION
+    text: SAP Authentication Bypass Under Attack
+  highlight:
+  - maximum severity authentication bypass
+- say: C V E 2026, 1 2 0 0 1 7 carries a C V S S score of 10 point 0.
+  caption: CVE-2026-120017 carries a CVSS score of 10.0.
+  scene:
+    type: stat
+    value: CVE-2026-120017, SAP NetWeaver AS ABAP, 2026-12-16, 2026-12-19
+    label: Vulnerability Details
+  highlight:
+  - CVSS score of 10.0
+- say: Improper cryptographic signature verification allows unauthenticated attackers to submit specially crafted data, bypass authentication, and impersonate privileged users.
+  caption: Improper cryptographic signature verification allows unauthenticated attackers to submit specially crafted data, bypass authentication, and impersonate privileged users.
+  scene:
+    type: flow
+    steps:
+    - title: Crafted Data
+      note: Attacker sends payload
+    - title: Bypass Auth
+      note: Signature check fails
+    - title: Full Access
+      note: Impersonate admin accounts
+  highlight:
+  - impersonate privileged users
+- say: Apply mitigations following vendor instructions and follow C I S A directives immediately.
+  caption: Apply mitigations following vendor instructions and follow CISA directives immediately.
+  scene:
+    type: list
+    title: Required Actions
+    items:
+    - Apply vendor mitigations, Ensure BOD 26-04 compliance, Follow forensics triage steps, Discontinue if unpatched
+  highlight:
+  - vendor instructions
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  scene:
+    type: cta
+    line: Protect Your SAP Systems
+    subline: Sources are in the description.
+  highlight:
+  - in the description
+description:
+  summary: CISA added CVE-2026-120017 to its Known Exploited Vulnerabilities catalog due to active exploitation of a CVSS 10.0 signature verification flaw.
+  affected: SAP NetWeaver AS ABAP and ABAP Platform are affected under certain configurations.
+  action: Apply mitigations according to vendor instructions, follow CISA BOD 26-04 guidance, or discontinue use if mitigations are unavailable.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-120017'
+seo:
+  seeds:
+  - SAP NetWeaver AS ABAP vulnerability
+  - CVE-2026-120017 SAP
+  - SAP authentication bypass flaw
+  - CISA KEV SAP NetWeaver
+series: Exploited Today
+record_id: kev:CVE-2026-120017
+auto: true
+instagram_hashtags_rotating: []

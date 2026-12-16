@@ -1,0 +1,50 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Stop explaining your project's intent and start stating its function.
+  caption: Stop explaining your project's intent and start stating its function.
+  scene:
+    type: headline
+    text: Stop explaining your project's intent and start stating its function.
+  highlight: []
+- say: The original introduction buries the version constraint under marketing fluff. Proxifier-CN is a Chinese localization of the [Proxifier](https://www.proxifier.com/) software, aimed at helping domestic users more conveniently use the powerful features of [Proxifier](https://www.proxifier.com/) and enhance the user experience.
+  caption: The original introduction buries the version constraint under marketing fluff. Proxifier-CN is a Chinese localization of the [Proxifier](https://www.proxifier.com/) software, aimed at helping domestic users more conveniently use the powerful features of [Proxifier](https://www.proxifier.com/) and enhance the user experience.
+  scene:
+    type: compare
+    left_label: Original
+    left_text: Proxifier-CN is a Chinese localization of the [Proxifier](https://www.proxifier.com/) software, aimed at helping domestic users more conveniently use the powerful features of [Proxifier](https://www.proxifier.com/) and enhance the user experience.
+    right_label: Revised
+    right_text: Proxifier-CN provides a Chinese interface for Proxifier version 4.12.
+  highlight: []
+- say: We cut the vague promises to enhance user experience. Instead, we state exactly what the tool does and for which version.
+  caption: We cut the vague promises to enhance user experience. Instead, we state exactly what the tool does and for which version.
+  scene:
+    type: list
+    title: Why this works
+    items:
+    - Clarity over fluff
+  highlight: []
+- say: Write for the user who already knows they need your tool.
+  caption: Write for the user who already knows they need your tool.
+  scene:
+    type: quote
+    text: Write for the user who already knows they need your tool.
+    value: Write for the user
+  highlight: []
+description:
+  what_was_fixed: The introduction was rewritten to remove marketing fluff and highlight the specific version compatibility.
+  rule: State the tool's function and constraints immediately without marketing filler.
+  sources:
+  - '1564307973/Proxifier-CN README (MIT): https://github.com/1564307973/Proxifier-CN'
+  source_link: https://github.com/1564307973/Proxifier-CN
+  license: MIT
+seo:
+  seeds:
+  - technical writing for developers
+  - how to write a readme
+  - documentation best practices
+  - clear technical writing
+series: Rewrite This
+record_id: repo:1564307973/Proxifier-CN
+auto: true
+instagram_hashtags_rotating: []

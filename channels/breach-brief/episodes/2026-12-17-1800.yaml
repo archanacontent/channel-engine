@@ -1,0 +1,67 @@
+skip: false
+title: 'Exploited now: Apple Multiple Products CVE-2022-32793'
+beats:
+- say: Attackers are actively targeting an out of bounds write flaw across Apple operating systems.
+  caption: Attackers are actively targeting an out-of-bounds write flaw across Apple operating systems.
+  scene:
+    type: headline
+    kicker: Active Attack
+    text: Out-of-bounds write flaw hits Apple operating systems
+  highlight:
+  - actively targeting
+  - out-of-bounds write flaw
+- say: The vulnerability lives in G P U Drivers and lets an application disclose kernel memory.
+  caption: The vulnerability lives in GPU Drivers and lets an application disclose kernel memory.
+  scene:
+    type: headline
+    value: 7.5 HIGHBytes CVSS
+    kicker: ''
+    text: 7.5 HIGHBytes CVSS
+  highlight:
+  - GPU Drivers
+  - disclose kernel memory
+- say: C I S A added C V E 2022 32793 to the Known Exploited Vulnerabilities catalog today.
+  caption: CISA added CVE-2022-32793 to the Known Exploited Vulnerabilities catalog today.
+  scene:
+    type: stat
+    value: Card
+    label: Vulnerability Details
+  highlight:
+  - CVE-2022-32793
+  - Known Exploited Vulnerabilities
+- say: Apple resolved the issue by improving bounds checking in updates released for each platform.
+  caption: Apple resolved the issue by improving bounds checking in updates released for each platform.
+  scene:
+    type: list
+    title: Fixed Versions
+    items:
+    - List
+  highlight:
+  - improving bounds checking
+  - updates released
+- say: Apply vendor mitigations by December 19, 2026. Sources are in the description.
+  caption: Apply vendor mitigations by December 19, 2026. Sources are in the description.
+  scene:
+    type: cta
+    line: Patch before December 19, 2026
+    subline: Check description for details
+  highlight:
+  - December 19, 2026
+  - in the description
+description:
+  summary: CISA added an actively exploited out-of-bounds write flaw affecting Apple GPU Drivers to the Known Exploited Vulnerabilities catalog on December 16, 2026. The vulnerability allows an application to disclose kernel memory.
+  affected: Affected products include Apple iOS, iPadOS, macOS, tvOS, and watchOS.
+  action: Apply mitigations per vendor instructions or upgrade to macOS Monterey 12.5, watchOS 8.7, tvOS 15.6, iOS 15.6, or iPadOS 15.6 by December 19, 2026.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2022-32793'
+seo:
+  seeds:
+  - CVE-2022-32793 exploit
+  - Apple GPU drivers vulnerability
+  - CISA KEV Apple patch
+  - disclose kernel memory Apple
+series: Exploited Today
+record_id: kev:CVE-2022-32793
+auto: true
+instagram_hashtags_rotating: []
