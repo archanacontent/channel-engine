@@ -26841,12 +26841,14 @@
    "duration_s": 27.17
   },
   "srt": "",
-  "status": "ready",
+  "status": "published",
   "file": "2026-12-17-1800.mp4",
   "platform": "instagram",
   "auto_approve": true,
   "posted": null,
-  "release": "shorts-48430466398"
+  "release": "shorts-48430466398",
+  "ig_media_id": "18093324350447300",
+  "published_at": "2026-12-17T23:02:02.823462+00:00"
  },
  {
   "slug": "deep-field",
