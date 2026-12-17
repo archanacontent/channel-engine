@@ -1,50 +1,65 @@
 skip: false
+skip_reason: ''
 title: Fixing a real README in under a minute
 beats:
-- say: Stop explaining your project's intent and start stating its function.
-  caption: Stop explaining your project's intent and start stating its function.
+- say: Vague instructions create support tickets and stall user onboarding.
+  caption: Vague instructions create support tickets and stall user onboarding.
+  highlight:
+  - Vague instructions
+  - stall user onboarding
   scene:
     type: headline
-    text: Stop explaining your project's intent and start stating its function.
-  highlight: []
-- say: The original introduction buries the version constraint under marketing fluff. Proxifier-CN is a Chinese localization of the [Proxifier](https://www.proxifier.com/) software, aimed at helping domestic users more conveniently use the powerful features of [Proxifier](https://www.proxifier.com/) and enhance the user experience.
-  caption: The original introduction buries the version constraint under marketing fluff. Proxifier-CN is a Chinese localization of the [Proxifier](https://www.proxifier.com/) software, aimed at helping domestic users more conveniently use the powerful features of [Proxifier](https://www.proxifier.com/) and enhance the user experience.
+    text: Vague instructions stall onboarding
+- say: 'The G T Tools README says: GT Tools is a collection of tools and Python scripts designed to automate workflows, enhance existing features, and fill gaps in Autodesk Maya.'
+  caption: GT Tools is a collection of tools and Python scripts designed to automate workflows, enhance existing features, and fill gaps in Autodesk Maya.
+  highlight:
+  - collection of tools
+  - designed to automate
   scene:
     type: compare
     left_label: Original
-    left_text: Proxifier-CN is a Chinese localization of the [Proxifier](https://www.proxifier.com/) software, aimed at helping domestic users more conveniently use the powerful features of [Proxifier](https://www.proxifier.com/) and enhance the user experience.
-    right_label: Revised
-    right_text: Proxifier-CN provides a Chinese interface for Proxifier version 4.12.
-  highlight: []
-- say: We cut the vague promises to enhance user experience. Instead, we state exactly what the tool does and for which version.
-  caption: We cut the vague promises to enhance user experience. Instead, we state exactly what the tool does and for which version.
+    left_text: GT Tools is a collection of tools and Python scripts designed to automate workflows, enhance existing features, and fill gaps in Autodesk Maya.
+    right_label: Rewritten
+    right_text: GT Tools provides Python scripts to automate Autodesk Maya workflows and add new features.
+- say: Remove the filler phrase collection of tools and Python scripts. State exactly what the package does.
+  caption: Remove the filler phrase collection of tools and Python scripts. State exactly what the package does.
+  highlight:
+  - Remove the filler
+  - State exactly
   scene:
     type: list
-    title: Why this works
+    title: The Edits
     items:
-    - Clarity over fluff
-  highlight: []
-- say: Write for the user who already knows they need your tool.
-  caption: Write for the user who already knows they need your tool.
+    - Cut redundant nouns
+    - Use active verbs
+    - Focus on utility
+    style: check
+- say: Specific documentation prevents confusion before it starts.
+  caption: Specific documentation prevents confusion before it starts.
+  highlight:
+  - Specific documentation
+  - prevents confusion
   scene:
     type: quote
-    text: Write for the user who already knows they need your tool.
-    value: Write for the user
-  highlight: []
+    text: Specific documentation prevents confusion before it starts.
+    highlight:
+    - Specific documentation
 description:
-  what_was_fixed: The introduction was rewritten to remove marketing fluff and highlight the specific version compatibility.
-  rule: State the tool's function and constraints immediately without marketing filler.
+  what_was_fixed: The GT Tools README prose was wordy and used redundant descriptions.
+  rule: State exactly what a tool does instead of describing what it is.
   sources:
-  - '1564307973/Proxifier-CN README (MIT): https://github.com/1564307973/Proxifier-CN'
-  source_link: https://github.com/1564307973/Proxifier-CN
+  - 'TrevisanGMW/gt-tools README (MIT): https://github.com/TrevisanGMW/gt-tools'
+  source_link: https://github.com/TrevisanGMW/gt-tools
   license: MIT
 seo:
   seeds:
-  - technical writing for developers
-  - how to write a readme
-  - documentation best practices
-  - clear technical writing
+  - technical writing tips
+  - how to write documentation
+  - improving README files
+  hashtags:
+  - '#TechnicalWriting'
+  - '#DevDocs'
 series: Rewrite This
-record_id: repo:1564307973/Proxifier-CN
+record_id: repo:TrevisanGMW/gt-tools
 auto: true
 instagram_hashtags_rotating: []

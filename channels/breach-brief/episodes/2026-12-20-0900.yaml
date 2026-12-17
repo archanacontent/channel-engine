@@ -1,0 +1,70 @@
+skip: false
+title: 'Exploited now: Veeam Service Provider Console CVE-2026-58073'
+beats:
+- say: Veeam Service Provider Console has a critical authentication bypass under active attack.
+  caption: Veeam Service Provider Console has a critical authentication bypass under active attack.
+  scene:
+    type: headline
+    text: Veeam Service Provider Console authentication bypass under active attack.
+  highlight:
+  - authentication bypass
+- say: C S E C V E dash two zero two six dash five eight zero seven three was added to C I S A records on December sixteenth, two zero two six.
+  caption: CVE-2026-58073 was added to CISA records on December 16, 2026.
+  scene:
+    type: card
+    rows:
+    - - CVE
+      - CVE-2026-58073
+    - - Product
+      - Veeam Console
+    - - Added
+      - '2026-12-16'
+    - - Due
+      - '2026-12-19'
+    title: KEV Details
+  highlight:
+  - CVE-2026-58073
+- say: The flaw lets unauthenticated attackers impersonate managed agents and steal credentials.
+  caption: The flaw lets unauthenticated attackers impersonate managed agents and steal credentials.
+  scene:
+    type: headline
+    text: Allows agent impersonation and credential theft.
+  highlight:
+  - steal credentials
+- say: Federal agencies must apply vendor mitigations by December nineteenth, two zero two six.
+  caption: Federal agencies must apply vendor mitigations by December 19, 2026.
+  scene:
+    type: list
+    items:
+    - Apply vendor mitigations
+    - Evaluate internet exposure
+    - Follow BOD 26-04 guidance
+    style: check
+    title: Key points
+  highlight:
+  - December 19, 2026
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  scene:
+    type: cta
+    line: Protect your assets
+    subline: Sources are in the description.
+  highlight: []
+description:
+  summary: CISA added CVE-2026-58073 in Veeam Service Provider Console to its Known Exploited Vulnerabilities catalog.
+  affected: Veeam Service Provider Console is affected by an authentication bypass flaw allowing credential theft.
+  action: Apply vendor mitigations and follow CISA BOD 26-04 guidance by December 19, 2026.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-58073'
+seo:
+  seeds:
+  - Veeam CVE-2026-58073
+  - CISA KEV Veeam
+  - Veeam Service Provider Console vulnerability
+  - CVE-2026-58073 patch guide
+skip_reason: ''
+series: Exploited Today
+record_id: kev:CVE-2026-58073
+auto: true
+instagram_hashtags_rotating: []

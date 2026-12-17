@@ -1,0 +1,66 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Long feature lists in documentation slow readers down.
+  caption: Long feature lists in documentation slow readers down.
+  scene:
+    type: headline
+    kicker: README Rewrite
+    text: Long feature lists slow readers down
+  highlight:
+  - slow readers down
+- say: The original README states Docsify-This provides a quick way to transform and style Markdown content into visually appealing web pages without requiring a web server, website setup, build process, or in-depth technical knowledge.
+  caption: 'The original README states: Docsify-This provides a quick way to transform and style [Markdown content](https://www.markdownguide.org/basic-syntax/) into visually appealing web pages without requiring a web server, website setup, build process, or in-depth technical knowledge.'
+  scene:
+    type: compare
+    left_label: Original
+    left_text: Docsify-This provides a quick way to transform and style [Markdown content](https://www.markdownguide.org/basic-syntax/) into visually appealing web pages without requiring a web server, website setup, build process, or in-depth technical knowledge.
+    right_label: Clearer
+    right_text: Docsify-This turns your Markdown files into web pages without servers or build steps.
+  highlight:
+  - Docsify-This provides
+- say: 'Cut five vague setup requirements down to the two actual technical pain points: servers and build steps.'
+  caption: 'Cut five vague setup requirements down to the two actual technical pain points: servers and build steps.'
+  scene:
+    type: flow
+    steps:
+    - title: Remove fluff
+      note: Trim filler words
+    - title: Focus on pain points
+      note: Mention servers and builds
+  highlight:
+  - two actual technical pain points
+- say: State the primary capability upfront in simple terms.
+  caption: State the primary capability upfront in simple terms.
+  scene:
+    type: quote
+    text: State the primary capability upfront in simple terms.
+    title: Rule
+    value: Clarity First
+  highlight:
+  - primary capability
+- say: Clear documentation reduces support tickets and speeds up user onboarding.
+  caption: Clear documentation reduces support tickets and speeds up user onboarding.
+  scene:
+    type: cta
+    line: Write Clear Docs
+    subline: Technical Writing For Beginners
+  highlight:
+  - reduces support tickets
+description:
+  what_was_fixed: Rewrote the wordy introduction sentence from the Docsify-This README to focus directly on core benefits.
+  rule: Cut unnecessary buzzwords and state technical capabilities cleanly.
+  sources:
+  - 'hibbitts-design/docsify-this README (MIT): https://github.com/hibbitts-design/docsify-this'
+  source_link: https://github.com/hibbitts-design/docsify-this
+  license: MIT
+seo:
+  seeds:
+  - how to write a readme
+  - technical writing edit
+  - docsify this readme rewrite
+  - open source documentation tips
+series: Rewrite This
+record_id: repo:hibbitts-design/docsify-this
+auto: true
+instagram_hashtags_rotating: []

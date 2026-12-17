@@ -1,0 +1,94 @@
+format: strip
+kind: image
+tone: satire
+title: Monetized Focus
+hook: When focus apps add unskippable video ads
+premise: Ravi pitches Dev an AI focus headset that silences office noise, only to monetise the quiet with unskippable audio ads.
+panels:
+- room: office
+  shot: medium
+  cast:
+  - who: Ravi
+    mood: proud
+    pos: left
+    size: medium
+  - who: Dev
+    mood: tired
+    pos: right
+    size: medium
+    holding: mug
+  lines:
+  - who: Ravi
+    text: I built an AI headset that blocks office noise!
+  focus: Ravi showing off his new headset startup pitch.
+  props: []
+- room: office
+  shot: medium
+  cast:
+  - who: Ravi
+    mood: smug
+    pos: left
+    size: medium
+  - who: Dev
+    mood: deadpan
+    pos: right
+    size: medium
+    holding: mug
+  lines:
+  - who: Dev
+    text: Wait, it actually gives me total silence?
+  focus: Dev questioning the reality of getting free peace at work.
+  props: []
+- room: office
+  shot: close
+  cast:
+  - who: Ravi
+    mood: scheming
+    pos: left
+    size: medium
+  - who: Dev
+    mood: tired
+    pos: right
+    size: medium
+  lines:
+  - who: Ravi
+    text: Ten pure minutes of un-interrupted focus!
+  focus: Ravi building up the productivity pitch.
+  props: []
+- room: office
+  shot: extreme_close
+  cast:
+  - who: Dev
+    mood: shocked
+    pos: right
+    size: large
+  - who: Ravi
+    mood: happy
+    pos: left
+    size: medium
+  lines:
+  - who: Ravi
+    text: Then a two-minute unskippable ad for crypto loans.
+  focus: Ravi dropping the predatory ad-tech monetization catch.
+  fx:
+  - speed_lines
+  props: []
+caption: 'The deep focus tier is coming to your annual budget.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #corporate #techsatire #startup'
+description:
+  summary: The deep focus tier is coming to your annual budget.
+series: Pim and Soot Comic
+record_id: strip:image:1797519849293673287:0
+auto: true
+instagram_hashtags_rotating: []

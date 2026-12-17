@@ -1,0 +1,78 @@
+skip: false
+skip_reason: ''
+title: 'Exploited now: Claris FileMaker Server CVE-2026-86934'
+beats:
+- say: Attackers are bypassing authorization in Claris FileMaker Server to access XML Web Publishing interfaces.
+  caption: Attackers are bypassing authorization in Claris FileMaker Server to access XML Web Publishing interfaces.
+  highlight:
+  - bypassing authorization
+  - access XML Web Publishing interfaces
+  scene:
+    type: headline
+    text: Authorization Bypass Detected
+- say: The flaw uses an extended privilege header to bypass disabled Custom Web Publishing settings.
+  caption: The flaw uses an extended privilege header to bypass disabled Custom Web Publishing settings.
+  highlight:
+  - extended privilege header
+  - bypass disabled Custom Web Publishing
+  scene:
+    type: compare
+    left_label: Intended
+    left_text: Custom Web Publishing disabled
+    right_label: Actual
+    right_text: XML interface accessible
+- say: C V E 2 0 2 6, 8 6 9 3 4 was added to the known exploited vulnerabilities catalog on December 16, 2026.
+  caption: CVE-2026-86934 was added to the known exploited vulnerabilities catalog on December 16, 2026.
+  highlight:
+  - CVE-2026-86934
+  scene:
+    type: card
+    title: Vulnerability Details
+    rows:
+    - - CVE ID
+      - CVE-2026-86934
+    - - Product
+      - Claris FileMaker Server
+    - - Added Date
+      - '2026-12-16'
+    - - Due Date
+      - '2026-12-19'
+- say: Update to FileMaker Server version 26.0.3 immediately or follow vendor mitigation instructions.
+  caption: Update to FileMaker Server version 26.0.3 immediately or follow vendor mitigation instructions.
+  highlight:
+  - follow vendor mitigation
+  scene:
+    type: list
+    title: Required Action
+    items:
+    - Update to version 26.0.3
+    - Apply vendor mitigations
+    - Evaluate internet exposure
+    style: check
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  highlight: []
+  scene:
+    type: cta
+    line: Stay Protected
+    subline: Sources in description
+description:
+  summary: Attackers are exploiting an authorization bypass in Claris FileMaker Server.
+  affected: Claris FileMaker Server versions prior to 26.0.3.
+  action: Update to version 26.0.3 or apply vendor mitigations immediately.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-86934'
+seo:
+  seeds:
+  - Claris FileMaker Server vulnerability
+  - CVE-2026-86934 exploit
+  - FileMaker Server authorization bypass
+  - CISA KEV updates
+  hashtags:
+  - '#Cybersecurity'
+  - '#FileMaker'
+series: Exploited Today
+record_id: kev:CVE-2026-86934
+auto: true
+instagram_hashtags_rotating: []

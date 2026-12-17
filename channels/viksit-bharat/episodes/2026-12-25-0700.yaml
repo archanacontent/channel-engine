@@ -1,0 +1,97 @@
+skip: false
+skip_reason: ''
+title: While the world grows energy jobs, India leads major markets
+beats:
+- say: Seven point seven per cent energy job growth in 2025.
+  caption: 7.7% energy job growth in 2025.
+  highlight:
+  - 7.7% energy job growth
+  scene:
+    type: stat
+    value: 7.7%
+    label: Energy job growth in 2025
+    source: IEA
+- say: The International Energy Agency data shows India recorded the fastest job growth among all major markets in 2025.
+  caption: The International Energy Agency data shows India recorded the fastest job growth among all major markets in 2025.
+  highlight:
+  - fastest job growth
+  - major markets
+  scene:
+    type: headline
+    text: India leads major markets in energy job growth
+- say: Coal power jobs saw the biggest year on year increase, supported by rising investment and new plants.
+  caption: Coal power jobs saw the biggest year on year increase, supported by rising investment and new plants.
+  highlight:
+  - biggest year on year increase
+  - Coal power jobs
+  scene:
+    type: card
+    title: Coal Sector Growth
+    rows:
+    - - India's share of global coal supply employment
+      - Around one-fifth
+- say: In the energy efficiency sector, India saw the strongest growth at eleven per cent.
+  caption: In the energy efficiency sector, India saw the strongest growth at 11%.
+  highlight:
+  - strongest growth
+  - 11%
+  scene:
+    type: compare
+    left_label: India
+    left_text: 11% growth
+    right_label: Middle East
+    right_text: 4% growth
+- say: India's share of global oil employment rose to eight per cent in 2025.
+  caption: India's share of global oil employment rose to 8% in 2025.
+  highlight:
+  - global oil employment
+  scene:
+    type: list
+    title: Global Oil Employment 2025
+    items:
+    - 'India share: 8%'
+    style: bullet
+- say: How will India's energy workforce evolve next? Follow for tomorrow's figure.
+  caption: How will India's energy workforce evolve next? Follow for tomorrow's figure.
+  highlight:
+  - evolve next
+  scene:
+    type: cta
+    line: How will India's energy workforce evolve next?
+    subline: Follow for tomorrow's figure.
+description:
+  summary: India recorded 7.7% energy job growth in 2025, the fastest among major markets.
+  details: The International Energy Agency reported that India led major markets in energy job growth in 2025. This growth was driven by expanding energy demand and investment. India saw the strongest growth in the energy efficiency sector at 11% and its share of global oil employment rose to 8%.
+  key_figures:
+  - 'India energy job growth: 7.7%'
+  - 'India energy efficiency growth: 11%'
+  - 'India global oil employment share: 8%'
+  - 'Global coal supply employment: 7.3 million'
+  sources:
+  - 'BusinessLine, 17 Dec 2026: https://www.thehindubusinessline.com/companies/india-leads-major-markets-in-energy-job-growth-rising-77-in-2025-iea/article71825989.ece'
+  released: 17 Dec 2026
+  source_link: https://www.thehindubusinessline.com/companies/india-leads-major-markets-in-energy-job-growth-rising-77-in-2025-iea/article71825989.ece
+seo:
+  seeds:
+  - India energy job growth
+  - IEA energy report 2025
+  - India coal power jobs
+  - India energy efficiency sector
+  - global oil employment statistics
+  hashtags:
+  - '#EnergyJobs'
+  - '#IndiaGrowth'
+  - '#IEA'
+  - '#ViksitBharat'
+series: While the World
+record_id: vbnews:https://www.thehindubusinessline.com/companies/india-leads-major-markets-in-energy-job-growth-rising-77-in-2025-iea/article71825989.ece
+auto: true
+instagram_hashtags_rotating: []
+released: 17 Dec 2026
+posted: '2026-12-17'
+sector: Newest Release
+source_label: BusinessLine, 17 Dec 2026
+look:
+  palette: tricolour
+  motion: bars
+  hook: stat_punch

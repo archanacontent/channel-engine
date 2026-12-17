@@ -1,0 +1,64 @@
+skip: false
+title: 'What you''re looking at: Saturn V on the Washington Monument'
+beats:
+- say: The Washington Monument transformed into a giant Saturn V rocket.
+  caption: The Washington Monument transformed into a giant Saturn V rocket.
+  scene:
+    type: headline
+    text: Saturn V projection on the Washington Monument
+  highlight:
+  - giant Saturn V rocket
+- say: This projection occurred on Wednesday, December thirty first, twenty twenty five, in Washington. It marked the start of the two hundred and fiftieth birthday year of the nation.
+  caption: This projection occurred on Wednesday, December 31, 2025, in Washington. It marked the start of the nation's 250th birthday year.
+  scene:
+    type: headline
+    label: Event Date
+    value: December 31, 2025
+    kicker: Event Date
+    text: December 31, 2025
+  highlight:
+  - December 31, 2025
+  - 250th birthday year
+- say: NASA Headquarters organized this display to celebrate the milestone. The iconic Saturn V rocket design covered the monument surface in brilliant light.
+  caption: NASA Headquarters organized this display to celebrate the milestone. The iconic Saturn V rocket design covered the monument surface in brilliant light.
+  scene:
+    type: stat
+    value: Saturn V Rocket Projection
+    label: Display Details
+  highlight:
+  - NASA Headquarters
+  - Saturn V rocket
+- say: This visual tribute connected American history with the agency's historic achievements in space exploration. It showcased the massive scale of the rocket that launched humans to the Moon.
+  caption: This visual tribute connected American history with the agency's historic achievements in space exploration. It showcased the massive scale of the rocket that launched humans to the Moon.
+  scene:
+    type: headline
+    text: Connecting history and space exploration
+  highlight:
+  - historic achievements
+  - launched humans to the Moon
+- say: See the full display captured by NASA photographer Bill Ingalls. Image credit in the description.
+  caption: See the full display captured by NASA photographer Bill Ingalls. Image credit in the description.
+  scene:
+    type: cta
+    line: Image credit in the description
+    subline: NASA/Bill Ingalls
+  highlight:
+  - NASA photographer Bill Ingalls
+description:
+  explainer: This image shows a projection of the Saturn V rocket on the Washington Monument to kick off the nation's 250th birthday year. The display took place on December 31, 2025.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/NHQ202512310006'
+  credit: (NASA/Bill Ingalls)
+seo:
+  seeds:
+  - Saturn V Washington Monument
+  - NASA Washington DC projection
+  - 250th birthday year celebration
+  - NASA rocket history
+series: Look Closer
+record_id: nasa:NHQ202512310006
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2026-12-25-0900.jpg
+  credit: (NASA/Bill Ingalls)

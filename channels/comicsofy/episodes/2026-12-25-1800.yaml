@@ -1,0 +1,96 @@
+format: strip
+kind: reel
+tone: dark
+title: The High Cost of Leaving
+hook: When death costs more than rent
+premise: Mort arrives to collect Mr. Okafor's soul, but Mr. Okafor turns the Grim Reaper's arrival into a sequence of endless, cheerful property maintenance fees that make dying financially unviable.
+panels:
+- room: living_room
+  shot: medium
+  cast:
+  - who: Mort
+    mood: neutral
+    pos: left
+    size: medium
+    holding: clipboard
+  - who: Mr. Okafor
+    mood: happy
+    pos: right
+    size: medium
+  lines:
+  - who: Mort
+    text: Mr. Okafor, your time is up. I am here for your soul.
+  focus: Mort presenting the final paperwork to Mr. Okafor.
+  props: []
+- room: living_room
+  shot: medium
+  cast:
+  - who: Mort
+    mood: neutral
+    pos: left
+    size: medium
+    holding: clipboard
+  - who: Mr. Okafor
+    mood: proud
+    pos: right
+    size: medium
+    holding: envelope
+  lines:
+  - who: Mr. Okafor
+    text: Wonderful! That incurs a five hundred dollar soul-vacating fee.
+  focus: Mr. Okafor warmly handing over a new fee notice.
+  props: []
+- room: living_room
+  shot: close
+  cast:
+  - who: Mort
+    mood: shocked
+    pos: left
+    size: medium
+    holding: clipboard
+  - who: Mr. Okafor
+    mood: happy
+    pos: right
+    size: medium
+  lines:
+  - who: Mort
+    text: Wait, I am the Reaper. Death is free.
+  focus: Mort getting bewildered by corporate fees.
+  props: []
+- room: living_room
+  shot: close
+  cast:
+  - who: Mort
+    mood: deadpan
+    pos: left
+    size: medium
+  - who: Mr. Okafor
+    mood: smug
+    pos: right
+    size: medium
+  lines:
+  - who: Mr. Okafor
+    text: Dying on the premises breaks the lease. See you next century!
+  fx:
+  - sparkles
+  sfx: DING
+  props: []
+caption: 'Even eternity has a non-refundable cleaning deposit. 📋💀
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #darkhumor #adulting #grimreaper'
+description:
+  summary: Even eternity has a non-refundable cleaning deposit. 📋💀
+series: Pim and Soot Reel
+record_id: strip:reel:1797520447067679575:0
+auto: true
+instagram_hashtags_rotating: []

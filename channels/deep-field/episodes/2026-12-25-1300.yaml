@@ -1,0 +1,70 @@
+skip: false
+skip_reason: ''
+title: 'Terra: what just happened'
+beats:
+- say: Terra has taken its last look at Earth.
+  caption: Terra has taken its last look at Earth.
+  highlight:
+  - last look at Earth
+  scene:
+    type: headline
+    text: Terra's Final Mission
+- say: Launched on December 18, 1999, this flagship satellite was the first of NASA's Earth Observing System. It spent almost 27 years studying our planet as a connected system.
+  caption: Launched on December 18, 1999, this flagship satellite was the first of NASA's Earth Observing System. It spent almost 27 years studying our planet as a connected system.
+  highlight:
+  - December 18, 1999
+  - Earth Observing System
+  scene:
+    type: stat
+    value: 27 years
+    label: Terra mission duration
+- say: The MODIS instrument captured this view of the Gulf Coast in February 2000 with heavy cloud cover. On November 30, 2026, it captured the same area with almost no clouds.
+  caption: The MODIS instrument captured this view of the Gulf Coast in February 2000 with heavy cloud cover. On November 30, 2026, it captured the same area with almost no clouds.
+  highlight:
+  - February 2000
+  - November 30, 2026
+  scene:
+    type: compare
+    left_label: February 24, 2000
+    left_text: Heavy cloud cover
+    right_label: November 30, 2026
+    right_text: Mostly cloud free
+- say: MODIS data helped scientists quantify sediment changes in the delta. It also tracked flooding from Hurricane Katrina in 2005 and Hurricane Harvey in 2017.
+  caption: MODIS data helped scientists quantify sediment changes in the delta. It also tracked flooding from Hurricane Katrina in 2005 and Hurricane Harvey in 2017.
+  highlight:
+  - quantify sediment changes
+  - Hurricane Katrina
+  - Hurricane Harvey
+  scene:
+    type: list
+    title: Key MODIS Observations
+    items:
+    - Delta sediment changes
+    - Hurricane Katrina flooding
+    - Hurricane Harvey flooding
+    - 2010 oil slick
+    style: bullet
+- say: Other instruments like ASTER and MOPITT tracked elevation models and carbon monoxide. Terra stopped collecting science data on December 1. Source in the description.
+  caption: Other instruments like ASTER and MOPITT tracked elevation models and carbon monoxide. Terra stopped collecting science data on December 1. Source in the description.
+  highlight:
+  - stopped collecting science data
+  scene:
+    type: cta
+    line: End of an era
+    subline: Source in the description.
+description:
+  explainer: NASA's Terra satellite has completed its mission after nearly 27 years of Earth observations. The satellite provided critical data on global trends, from hurricane flooding to atmospheric pollution.
+  sources:
+  - 'NASA: https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/'
+seo:
+  seeds:
+  - NASA Terra satellite mission
+  - MODIS Earth observations
+  - NASA Earth Observing System
+  hashtags:
+  - '#NASA'
+  - '#SpaceScience'
+series: Mission Log
+record_id: nasanews:https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/
+auto: true
+instagram_hashtags_rotating: []

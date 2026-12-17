@@ -1,0 +1,55 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Documentation fails when it uses vague claims instead of clear facts.
+  caption: Documentation fails when it uses vague claims instead of clear facts.
+  scene:
+    type: headline
+    text: Documentation fails when it uses vague claims instead of clear facts.
+  highlight:
+  - vague claims
+  - clear facts
+- say: The rax README claims, That is strong evidence for the cases, states, tools, and projections that actually run. This is too abstract for a technical audience.
+  caption: The rax README claims, "That is strong evidence for the cases, states, tools, and projections that actually run." This is too abstract for a technical audience.
+  scene:
+    type: compare
+    left_label: Original
+    left_text: That is strong evidence for the cases, states, tools, and projections that actually run.
+    right_label: Revised
+    right_text: Differential testing confirms rax matches reference engine output for selected instruction sequences.
+  highlight:
+  - too abstract
+- say: Vague nouns like projections and evidence do not help the reader. Focus on the action instead. Use active verbs to describe what the test harness actually does.
+  caption: Vague nouns like projections and evidence do not help the reader. Focus on the action instead. Use active verbs to describe what the test harness actually does.
+  scene:
+    type: list
+    title: Why this edit works
+    items:
+    - bullet
+  highlight:
+  - Focus on the action
+  - Use active verbs
+- say: Never tell the reader how to feel about your testing. Show them what it confirms.
+  caption: Never tell the reader how to feel about your testing. Show them what it confirms.
+  scene:
+    type: quote
+    text: Replace abstract claims with concrete outcomes.
+    value: Replace abstract claims with concrete outcomes.
+  highlight: []
+description:
+  what_was_fixed: I replaced an abstract, passive claim about testing evidence with a specific, active sentence describing what the test harness actually confirms.
+  rule: Replace abstract claims with concrete outcomes.
+  sources:
+  - 'HexRaysSA/rax README (MIT): https://github.com/HexRaysSA/rax'
+  source_link: https://github.com/HexRaysSA/rax
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write a readme
+  - documentation best practices
+  - technical documentation examples
+series: Rewrite This
+record_id: repo:HexRaysSA/rax
+auto: true
+instagram_hashtags_rotating: []

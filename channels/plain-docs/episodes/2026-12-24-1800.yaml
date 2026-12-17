@@ -1,0 +1,52 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Vague project descriptions waste time. Let us fix the opening lines of the Roswell repository documentation.
+  caption: Vague project descriptions waste time. Let us fix the opening lines of the Roswell repository documentation.
+  scene:
+    type: headline
+    text: Rewrite vague README prose
+  highlight:
+  - Vague project descriptions
+- say: Here is the original text. Roswell is a Lisp implementation installer and manager, launcher, and much more!
+  caption: Here is the original text. Roswell is a Lisp implementation installer and manager, launcher, and much more!
+  scene:
+    type: compare
+    left_label: Original
+    left_text: Roswell is a Lisp implementation installer/manager, launcher, and much more!
+    right_label: Clear
+    right_text: Roswell is a Lisp implementation installer and manager, launcher, and environment.
+  highlight:
+  - much more
+- say: The phrase much more communicates nothing. Specific documentation tells users exactly what the software provides.
+  caption: The phrase much more communicates nothing. Specific documentation tells users exactly what the software provides.
+  scene:
+    type: stat
+    value: Remove filler terms
+    label: Documentation Fixes
+  highlight:
+  - much more communicates nothing
+- say: Replace empty catchall phrases with exact capabilities. State the facts clearly and keep the focus on what works.
+  caption: Replace empty catchall phrases with exact capabilities. State the facts clearly and keep the focus on what works.
+  scene:
+    type: quote
+    text: Never use catchall filler like and much more in technical documentation.
+    value: Rule
+  highlight: []
+description:
+  what_was_fixed: Removed vague catchall phrasing from the Roswell README introductory sentence.
+  rule: Never use catchall filler like and much more in technical documentation.
+  sources:
+  - 'roswell/roswell README (MIT): https://github.com/roswell/roswell'
+  source_link: https://github.com/roswell/roswell
+  license: MIT
+seo:
+  seeds:
+  - technical writing for beginners
+  - readme documentation tutorial
+  - how to write a readme
+  - developer documentation guide
+series: Rewrite This
+record_id: repo:roswell/roswell
+auto: true
+instagram_hashtags_rotating: []

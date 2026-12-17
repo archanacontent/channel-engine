@@ -1,0 +1,63 @@
+skip: false
+title: 'Exploited now: Vercel Next.js CVE-2025-29927'
+beats:
+- say: Vercel Next.js has a critical authorization flaw that attackers are actively exploiting right now.
+  caption: Vercel Next.js has a critical authorization flaw that attackers are actively exploiting right now.
+  scene:
+    type: headline
+    text: Critical Vercel Next.js Authorization Flaw
+  highlight:
+  - critical authorization flaw
+  - actively exploiting
+- say: C I S A added C V E two zero two five dash two nine nine two seven to its catalog yesterday.
+  caption: CISA added CVE-2025-29927 to its catalog yesterday.
+  scene:
+    type: stat
+    value: CVE-2025-29927
+    label: CISA KEV Entry
+  highlight:
+  - CVE-2025-29927
+- say: This vulnerability allows attackers to bypass security checks if your application relies on middleware to enforce authorization.
+  caption: This vulnerability allows attackers to bypass security checks if your application relies on middleware to enforce authorization.
+  scene:
+    type: quote
+    text: Attackers can bypass authorization if you use Next.js middleware to secure resources.
+    title: The Risk
+  highlight:
+  - bypass security checks
+  - middleware
+- say: You must update to version twelve point three point five, thirteen point five point nine, fourteen point two point twenty five, or fifteen point two point three immediately. If you cannot patch, block external requests containing the x dash middleware dash subrequest header.
+  caption: Update to versions 12.3.5, 13.5.9, 14.2.25, or 15.2.3 immediately. Block external requests containing the x-middleware-subrequest header.
+  scene:
+    type: list
+    title: Immediate Action Required
+    items:
+    - Mitigation steps
+  highlight:
+  - Update to versions
+  - Block external requests
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  scene:
+    type: cta
+    line: Stay secure.
+    subline: Sources are in the description.
+  highlight:
+  - Sources are in the description
+description:
+  summary: CISA has added a critical authorization bypass vulnerability in Vercel Next.js to its Known Exploited Vulnerabilities catalog.
+  affected: All versions of Vercel Next.js prior to 12.3.5, 13.5.9, 14.2.25, and 15.2.3 are affected.
+  action: Update to the latest patched versions immediately or block requests containing the x-middleware-subrequest header.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2025-29927'
+seo:
+  seeds:
+  - Vercel Next.js vulnerability
+  - CVE-2025-29927 exploit
+  - Next.js middleware security
+  - CISA KEV update
+series: Exploited Today
+record_id: kev:CVE-2025-29927
+auto: true
+instagram_hashtags_rotating: []
