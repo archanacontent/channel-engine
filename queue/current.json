@@ -27449,12 +27449,14 @@
    "duration_s": 28.1
   },
   "srt": "",
-  "status": "ready",
+  "status": "published",
   "file": "2026-12-18-1800.mp4",
   "platform": "instagram",
   "auto_approve": true,
   "posted": null,
-  "release": "shorts-48690942805"
+  "release": "shorts-48690942805",
+  "ig_media_id": "18112382219253617",
+  "published_at": "2026-12-18T23:02:28.852596+00:00"
  },
  {
   "slug": "comicsofy",
