@@ -1,0 +1,90 @@
+format: strip
+kind: image
+tone: cozy
+title: Sharing the Warmth
+hook: When a tiny ghost shares a cozy moment
+premise: On a warm afternoon, Pim tries to give Soot the best spot on the rug, only for Soot to share it.
+panels:
+- room: living_room
+  shot: medium
+  cast:
+  - who: Pim
+    mood: happy
+    pos: left
+    size: small
+  - who: Soot
+    mood: neutral
+    pos: right
+    size: small
+  lines:
+  - who: Pim
+    text: Look Soot! The afternoon sunbeam hit the rug!
+  focus: Pim pointing excitedly at the patch of light.
+  props: []
+- room: living_room
+  shot: medium
+  cast:
+  - who: Pim
+    mood: proud
+    pos: left
+    size: small
+  - who: Soot
+    mood: neutral
+    pos: right
+    size: small
+  lines:
+  - who: Pim
+    text: You take it. You worked hard sleeping all morning.
+  focus: Pim gesturing politely to the warm spot.
+  props: []
+- room: living_room
+  shot: close
+  cast:
+  - who: Pim
+    mood: shocked
+    pos: left
+    size: small
+  - who: Soot
+    mood: happy
+    pos: center
+    size: small
+  lines:
+  - who: Soot
+    text: Move over.
+  focus: Soot curling right next to Pim inside the sunlight.
+  props: []
+- room: living_room
+  shot: close
+  cast:
+  - who: Pim
+    mood: happy
+    pos: left
+    size: small
+  - who: Soot
+    mood: sleeping
+    pos: right
+    size: small
+  lines:
+  - who: Pim
+    text: Best afternoon ever.
+  focus: Pim resting peacefully beside Soot in the sun.
+  props: []
+caption: 'The sunny rug spot is for everyone.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #wholesome #cozyvibes #catlife #warmth'
+description:
+  summary: The sunny rug spot is for everyone.
+series: Pim and Soot Comic
+record_id: strip:image:1797606006558225112:0
+auto: true
+instagram_hashtags_rotating: []

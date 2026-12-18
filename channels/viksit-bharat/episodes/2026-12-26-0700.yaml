@@ -1,0 +1,99 @@
+skip: false
+skip_reason: ''
+title: India's aviation relies on fossil fuels. The record says otherwise.
+beats:
+- say: Myth. Aviation must always run on fossil fuels.
+  caption: Myth. Aviation must always run on fossil fuels.
+  highlight:
+  - Aviation must always
+  - run on fossil fuels
+  scene:
+    type: headline
+    kicker: Myth
+    text: Aviation must always run on fossil fuels
+- say: On December 18, 2026, India launched its first international commercial flight powered by indigenously produced Sustainable Aviation Fuel.
+  caption: On December 18, 2026, India launched its first international commercial flight powered by indigenously produced Sustainable Aviation Fuel.
+  highlight:
+  - first international commercial flight
+  scene:
+    type: headline
+    value: First
+    label: international commercial flight powered by SAF
+    source: Ministry of Civil Aviation
+    kicker: international commercial flight powered by SAF
+    text: First
+- say: The Air India flight from Delhi to London used fuel produced by Indian Oil Corporation at the Panipat Refinery using used cooking oil.
+  caption: The Air India flight from Delhi to London used fuel produced by Indian Oil Corporation at the Panipat Refinery using used cooking oil.
+  highlight:
+  - Delhi to London
+  - produced by Indian Oil Corporation
+  scene:
+    type: card
+    title: Flight Details
+    rows:
+    - - Route
+      - Delhi to London
+    - - Operator
+      - Air India
+    - - Producer
+      - IOCL
+    - - Feedstock
+      - Used cooking oil
+- say: India has set blending targets of 1 per cent by 2027, 2 per cent by 2028, and 5 per cent by 2030.
+  caption: India has set blending targets of 1 per cent by 2027, 2 per cent by 2028, and 5 per cent by 2030.
+  highlight:
+  - 1 per cent by 2027
+  - 5 per cent by 2030
+  scene:
+    type: list
+    title: SAF Blending Targets
+    items:
+    - 1 per cent by 2027
+    - 2 per cent by 2028
+    - 5 per cent by 2030
+    style: number
+- say: Will sustainable fuel define the future of Indian flight? Follow for tomorrow's figure.
+  caption: Will sustainable fuel define the future of Indian flight? Follow for tomorrow's figure.
+  highlight:
+  - sustainable fuel
+  - future of Indian flight
+  scene:
+    type: cta
+    line: Will sustainable fuel define the future of Indian flight?
+    subline: Follow for tomorrow's figure.
+description:
+  summary: India launches its first international commercial flight powered by domestically produced Sustainable Aviation Fuel.
+  details: On December 18, 2026, an Air India flight from Delhi to London marked the transition to commercial deployment of indigenously produced SAF. The fuel was produced by Indian Oil Corporation at the Panipat Refinery using used cooking oil. The Ministry of Civil Aviation is now finalising a National Framework to support a competitive SAF ecosystem.
+  key_figures:
+  - '2027 Target: 1 per cent blending'
+  - '2028 Target: 2 per cent blending'
+  - '2030 Target: 5 per cent blending'
+  - 'Potential production capacity: 84.76 crore litres annually'
+  sources:
+  - 'BusinessLine, 18 Dec 2026: https://www.thehindubusinessline.com/economy/logistics/india-launches-first-international-commercial-flight-powered-by-saf/article71831531.ece'
+  released: 18 Dec 2026
+  source_link: https://www.thehindubusinessline.com/economy/logistics/india-launches-first-international-commercial-flight-powered-by-saf/article71831531.ece
+seo:
+  seeds:
+  - Sustainable Aviation Fuel India
+  - Air India SAF flight
+  - Indian Oil Corporation Panipat Refinery
+  - India aviation decarbonization targets
+  - Ministry of Civil Aviation SAF
+  hashtags:
+  - '#SustainableAviation'
+  - '#AviationNews'
+  - '#MakeInIndia'
+  - '#GreenMobility'
+series: Myth vs Record
+record_id: vbnews:https://www.thehindubusinessline.com/economy/logistics/india-launches-first-international-commercial-flight-powered-by-saf/article71831531.ece
+auto: true
+instagram_hashtags_rotating: []
+released: 18 Dec 2026
+posted: '2026-12-18'
+sector: Newest Release
+source_label: BusinessLine, 18 Dec 2026
+look:
+  palette: saffron_on_blue
+  motion: sweep
+  hook: challenge

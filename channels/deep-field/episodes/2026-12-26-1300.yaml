@@ -1,0 +1,83 @@
+skip: false
+skip_reason: ''
+title: 'Venus Sample Return: what just happened'
+beats:
+- say: Venus clouds contain concentrated sulfuric acid that could host organic molecules.
+  caption: Venus clouds contain concentrated sulfuric acid that could host organic molecules.
+  highlight:
+  - concentrated sulfuric acid
+  - host organic molecules
+  scene:
+    type: headline
+    text: Sulfuric acid clouds on Venus
+- say: NASA is studying a mission to return Venusian atmosphere and cloud particles to Earth.
+  caption: NASA is studying a mission to return Venusian atmosphere and cloud particles to Earth.
+  highlight:
+  - return Venusian atmosphere
+  - cloud particles to Earth
+  scene:
+    type: image
+    credit: Christopher Carr
+- say: Returning these samples allows for analysis with instruments far beyond what is possible in situ.
+  caption: Returning these samples allows for analysis with instruments far beyond what is possible in situ.
+  highlight:
+  - analysis with instruments
+  - beyond what is possible in situ
+  scene:
+    type: card
+    title: Mission Advantages
+    rows:
+    - - Analysis Type
+      - State of the art
+    - - Location
+      - Earth based
+- say: The study addresses balloon inflation, ascent vehicles, and Earth reentry.
+  caption: The study addresses balloon inflation, ascent vehicles, and Earth reentry.
+  highlight:
+  - balloon inflation
+  - ascent vehicles
+  - Earth reentry
+  scene:
+    type: list
+    title: Key Challenges
+    items:
+    - Balloon inflation
+    - Venus Ascent Vehicle
+    - Orbit rendezvous
+    - Earth reentry
+    style: check
+- say: Understanding these clouds helps us interpret the chemistry of exoplanets.
+  caption: Understanding these clouds helps us interpret the chemistry of exoplanets.
+  highlight:
+  - interpret the chemistry
+  - of exoplanets
+  scene:
+    type: quote
+    text: Venus is a natural laboratory for chemistry we can study nowhere else.
+    highlight:
+    - natural laboratory for chemistry
+- say: Source in the description.
+  caption: Source in the description.
+  highlight:
+  - Source in the description
+  scene:
+    type: cta
+    line: Explore the Venus mission
+    subline: Source in the description.
+description:
+  explainer: NASA is investigating the feasibility of returning Venusian cloud particles to Earth. This mission aims to study the unique sulfuric acid chemistry of the Venusian atmosphere.
+  sources:
+  - 'NASA: https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/'
+seo:
+  seeds:
+  - NASA Venus sample return
+  - Venus atmosphere chemistry
+  - sulfuric acid clouds Venus
+  - Venus astrobiology mission
+  hashtags:
+  - '#Venus'
+  - '#NASA'
+series: Mission Log
+record_id: nasanews:https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/
+auto: true
+instagram_hashtags_rotating: []

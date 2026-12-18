@@ -1,0 +1,60 @@
+skip: false
+title: 'What you''re looking at: A solar eclipse from Orion'
+beats:
+- say: On April 6, 2026, the Orion spacecraft captured a solar eclipse from deep space.
+  caption: On April 6, 2026, the Orion spacecraft captured a solar eclipse from deep space.
+  scene:
+    type: image
+    credit: NASA
+  highlight: []
+- say: The Moon, backlit by the Sun, shows Earth reflecting sunlight at its left edge. This makes that sliver of the disk appear slightly brighter than the rest.
+  caption: The Moon, backlit by the Sun, shows Earth reflecting sunlight at its left edge. This makes that sliver of the disk appear slightly brighter than the rest.
+  scene:
+    type: stat
+    value: '2026-04-06'
+    label: Eclipse Details
+  highlight:
+  - Earth reflecting sunlight
+  - slightly brighter
+- say: Look closely at the bottom right of the Moon. That bright spot is Saturn, while Mars sits further out at the right edge of the image.
+  caption: Look closely at the bottom right of the Moon. That bright spot is Saturn, while Mars sits further out at the right edge of the image.
+  scene:
+    type: list
+    title: Visible Planets
+    items:
+    - Deep Space Objects
+  highlight:
+  - Saturn
+  - Mars
+- say: This image, taken during the Artemis two mission, shows Orion itself in the foreground on the left.
+  caption: This image, taken during the Artemis two mission, shows Orion itself in the foreground on the left.
+  scene:
+    type: headline
+    text: A view from the Artemis two mission
+  highlight:
+  - Artemis two mission
+- say: The photograph highlights how far humanity has traveled to observe our solar system. Image credit in the description.
+  caption: The photograph highlights how far humanity has traveled to observe our solar system. Image credit in the description.
+  scene:
+    type: cta
+    line: Explore more space science.
+    subline: Subscribe for daily updates.
+  highlight: []
+description:
+  explainer: This image taken on April 6, 2026, shows the Moon backlit by the Sun as viewed from the Orion spacecraft during the Artemis II mission. It captures the Moon, Saturn, and Mars from a unique deep space perspective.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/art002e009571'
+  credit: NASA
+seo:
+  seeds:
+  - Artemis two mission
+  - Orion spacecraft images
+  - solar eclipse from space
+  - NASA deep space photography
+series: Look Closer
+record_id: nasa:art002e009571
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2026-12-26-0900.jpg
+  credit: NASA

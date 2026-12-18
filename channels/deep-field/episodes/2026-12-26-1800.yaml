@@ -1,0 +1,81 @@
+skip: false
+skip_reason: ''
+title: 'What you''re looking at: Fornax A'
+beats:
+- say: This is the galaxy Fornax A.
+  caption: This is the galaxy Fornax A.
+  highlight:
+  - Fornax A
+  scene:
+    type: headline
+    text: Fornax A
+- say: It is the first image released from the Nancy Grace Roman Space Telescope.
+  caption: It is the first image released from the Nancy Grace Roman Space Telescope.
+  highlight:
+  - first image released
+  - Nancy Grace Roman Space Telescope
+  scene:
+    type: image
+    credit: NASA
+- say: NASA revealed these observations during the American Geophysical Union 2026 annual meeting.
+  caption: NASA revealed these observations during the American Geophysical Union 2026 annual meeting.
+  highlight:
+  - American Geophysical Union 2026
+  scene:
+    type: stat
+    value: '2026'
+    label: AGU Annual Meeting
+- say: Josh Schlieder, the Roman Space Telescope Deputy Senior Project Scientist from NASA Goddard Space Flight Center, introduced this view.
+  caption: Josh Schlieder, the Roman Space Telescope Deputy Senior Project Scientist from NASA Goddard Space Flight Center, introduced this view.
+  highlight:
+  - Josh Schlieder
+  - Roman Space Telescope
+  scene:
+    type: card
+    title: Mission Detail
+    rows:
+    - - Scientist
+      - Josh Schlieder
+    - - Center
+      - NASA Goddard
+- say: 'The presentation was part of the opening plenary titled From Earth to Space: NASA Science and Roman Telescope First Look Observations.'
+  caption: 'The presentation was part of the opening plenary titled From Earth to Space: NASA Science and Roman Telescope First Look Observations.'
+  highlight:
+  - First Look Observations
+  scene:
+    type: list
+    title: Plenary Session
+    items:
+    - From Earth to Space
+    - NASA Science
+    - Roman Telescope
+    style: bullet
+- say: Image credit in the description.
+  caption: Image credit in the description.
+  highlight:
+  - Image credit
+  scene:
+    type: cta
+    line: Discover more
+    subline: Image credit in the description
+description:
+  explainer: This is the galaxy Fornax A, captured by the Nancy Grace Roman Space Telescope. NASA revealed these first images at the AGU 2026 annual meeting.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/ACD26-0161-036'
+  credit: NASA
+seo:
+  seeds:
+  - Nancy Grace Roman Space Telescope images
+  - Fornax A galaxy NASA
+  - AGU 2026 NASA reveals
+  - Roman Space Telescope first look
+  hashtags:
+  - '#SpaceScience'
+  - '#NASA'
+series: Look Closer
+record_id: nasa:ACD26-0161-036
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2026-12-26-1800.jpg
+  credit: NASA

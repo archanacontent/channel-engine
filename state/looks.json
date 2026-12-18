@@ -232,5 +232,11 @@
   "palette": "tricolour",
   "motion": "bars",
   "hook": "stat_punch"
+ },
+ {
+  "stem": "2026-12-26-0700",
+  "palette": "saffron_on_blue",
+  "motion": "sweep",
+  "hook": "challenge"
  }
 ]

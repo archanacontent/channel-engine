@@ -1,0 +1,91 @@
+format: strip
+kind: reel
+tone: satire
+title: Smart Lock Surge Pricing
+hook: When your apartment lock demands a 20% tip
+premise: Mr. Okafor installs AI smart locks on tenant doors that ask for a tip and service fee before unlocking.
+panels:
+- room: city_street
+  shot: medium
+  cast:
+  - who: Dev
+    mood: tired
+    pos: left
+    size: medium
+    holding: briefcase
+  - who: Mr. Okafor
+    mood: happy
+    pos: right
+    size: medium
+  lines:
+  - who: Dev
+    text: Why is there an iPad attached to my front door lock?
+  - who: Mr. Okafor
+    text: It is an upgrade! It will ask a few quick questions.
+  focus: Dev questioning Mr. Okafor at the door.
+  props: []
+- room: city_street
+  shot: close
+  cast:
+  - who: Dev
+    mood: shocked
+    pos: center
+    size: medium
+  lines:
+  - who: Dev
+    text: 'It says: Select tip percentage for door opening convenience.'
+  focus: Dev reading the screen in absolute disbelief.
+  fx:
+  - gloom
+  props: []
+- room: city_street
+  shot: medium
+  cast:
+  - who: Dev
+    mood: deadpan
+    pos: left
+    size: medium
+  - who: Mr. Okafor
+    mood: smug
+    pos: right
+    size: medium
+  lines:
+  - who: Dev
+    text: What happens if I press Custom and enter zero?
+  - who: Mr. Okafor
+    text: The bolt engages a 48 hour security cool down period.
+  focus: Mr. Okafor explaining the consequences with a smile.
+  props: []
+- room: city_street
+  shot: close
+  cast:
+  - who: Mr. Okafor
+    mood: happy
+    pos: center
+    size: medium
+  lines:
+  - who: Mr. Okafor
+    text: 18 percent is standard, but 25 shows true gratitude!
+  focus: Mr. Okafor offering helpful advice on tipping your door.
+  fx:
+  - sparkles
+  props: []
+caption: 'Tipping culture has officially breached the perimeter.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #landlord #tippingculture #relatablehumor #satire'
+description:
+  summary: Tipping culture has officially breached the perimeter.
+series: Pim and Soot Reel
+record_id: strip:reel:1797606467692925254:0
+auto: true
+instagram_hashtags_rotating: []

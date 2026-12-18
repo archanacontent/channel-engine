@@ -1,0 +1,75 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Vague instructions create friction during setup.
+  caption: Vague instructions create friction during setup.
+  highlight:
+  - Vague instructions
+  - create friction
+  scene:
+    type: headline
+    text: Stop stalling your onboarding
+- say: 'The repository says: Clone the repository and follow the steps based on the platform of your device.'
+  caption: 'The repository says: Clone the repository and follow the steps based on the platform of your device.'
+  highlight:
+  - Clone the repository
+  - follow the steps
+  scene:
+    type: compare
+    left_label: Original
+    left_text: Clone the repository and follow the steps based on the platform of your device.
+    right_label: Improved
+    right_text: Clone the repository, then follow the iOS or Android setup steps below.
+- say: The original version uses passive phrasing and does not specify which platforms are supported.
+  caption: The original version uses passive phrasing and does not specify which platforms are supported.
+  highlight:
+  - passive phrasing
+  - does not specify
+  scene:
+    type: list
+    title: The issues
+    items:
+    - Passive phrasing
+    - Vague platform options
+    style: bullet
+- say: The rewrite is direct and tells the user exactly what to look for.
+  caption: The rewrite is direct and tells the user exactly what to look for.
+  highlight:
+  - direct
+  - exactly what to look for
+  scene:
+    type: flow
+    steps:
+    - title: Identify platform
+      note: iOS or Android
+    - title: Follow specific steps
+      note: Use the corresponding section
+- say: Be specific about the next steps.
+  caption: Be specific about the next steps.
+  highlight:
+  - Be specific
+  scene:
+    type: quote
+    text: Be specific about the next steps.
+    highlight:
+    - Be specific
+description:
+  what_was_fixed: I replaced a vague instruction about platform steps with a direct direction to the iOS and Android sections.
+  rule: Be specific about which paths a user should take.
+  sources:
+  - 'dsgriffin/ionic-3-file-transfer-example README (MIT): https://github.com/dsgriffin/ionic-3-file-transfer-example'
+  source_link: https://github.com/dsgriffin/ionic-3-file-transfer-example
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write READMEs
+  - improving documentation
+  hashtags:
+  - '#TechnicalWriting'
+  - '#DeveloperExperience'
+series: Rewrite This
+record_id: repo:dsgriffin/ionic-3-file-transfer-example
+auto: true
+instagram_hashtags_rotating: []
