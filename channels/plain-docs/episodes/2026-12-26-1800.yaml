@@ -1,0 +1,74 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Vague software descriptions create mental friction for users.
+  caption: Vague software descriptions create mental friction for users.
+  highlight:
+  - Vague software descriptions
+  - mental friction
+  scene:
+    type: headline
+    text: Software descriptions create friction
+- say: 'The Tone N O T E R E A D M E says: Most software we open every day is too loud.'
+  caption: 'The ToneNote README says: Most software we open every day is too loud.'
+  highlight:
+  - Most software we open every day is too loud.
+  scene:
+    type: compare
+    left_label: Original
+    left_text: Most software we open every day is too loud.
+    right_label: Problem
+    right_text: Metaphorical and vague
+- say: 'Instead, state what the software actually does. Try: Tone U I provides a neutral canvas and eleven design principles to reduce visual noise.'
+  caption: 'Instead, state what the software actually does. Try: Tone UI provides a neutral canvas and eleven design principles to reduce visual noise.'
+  highlight:
+  - Tone UI provides a neutral canvas
+  - reduce visual noise
+  scene:
+    type: compare
+    left_label: Vague
+    left_text: Most software we open every day is too loud.
+    right_label: Specific
+    right_text: Tone UI provides a neutral canvas and eleven design principles to reduce visual noise.
+- say: The first version uses a metaphor. The rewrite uses facts about the product features.
+  caption: The first version uses a metaphor. The rewrite uses facts about the product features.
+  highlight:
+  - uses a metaphor
+  - uses facts
+  scene:
+    type: list
+    title: The Fix
+    items:
+    - Replace metaphors with facts
+    - Identify specific features
+    - Describe actual utility
+    style: check
+- say: Specific details build trust. Metaphors cause confusion.
+  caption: Specific details build trust. Metaphors cause confusion.
+  highlight:
+  - Specific details build trust
+  scene:
+    type: quote
+    text: Specific details build trust. Metaphors cause confusion.
+    highlight:
+    - Specific details build trust
+description:
+  what_was_fixed: I replaced a metaphorical sentence about software being loud with a factual description of Tone UI features.
+  rule: Replace vague metaphors with specific product facts to improve clarity.
+  sources:
+  - 'realchendahuang/tonenote README (MIT): https://github.com/realchendahuang/tonenote'
+  source_link: https://github.com/realchendahuang/tonenote
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write better READMEs
+  - documentation best practices
+  hashtags:
+  - '#TechnicalWriting'
+  - '#DeveloperExperience'
+series: Rewrite This
+record_id: repo:realchendahuang/tonenote
+auto: true
+instagram_hashtags_rotating: []

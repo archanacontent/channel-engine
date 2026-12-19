@@ -1,0 +1,63 @@
+skip: false
+title: Fixing a real CLI README in under a minute
+beats:
+- say: Cluttered documentation sentences bury the actual destination behind weak transitional phrasing.
+  caption: Cluttered documentation sentences bury the actual destination behind weak transitional phrasing.
+  scene:
+    type: headline
+    kicker: README EDIT
+    text: Cut filler phrasing to speed up user action
+  highlight:
+  - weak transitional phrasing
+- say: Here is an unedited line from the Gunshi project README.
+  caption: Here is an unedited line from the Gunshi project README.
+  scene:
+    type: stat
+    value: About more details and usage, see documentations
+    label: Original sentence
+  highlight:
+  - unedited line
+- say: The phrase about more details is awkward and uses a nonstandard plural form.
+  caption: The phrase "About more details" is awkward and uses a nonstandard plural form.
+  scene:
+    type: compare
+    left_label: Original
+    left_text: About more details and usage, see [documentations](https://gunshi.dev)
+    right_label: Rewrite
+    right_text: For more details and usage, see the [documentation](https://gunshi.dev).
+  highlight:
+  - nonstandard plural form
+- say: Replace about with for, add the definite article, and change documentations to documentation.
+  caption: Replace "About" with "For", add the definite article, and change "documentations" to "documentation".
+  scene:
+    type: list
+    title: Specific edits
+    unit: ''
+    items:
+    - 3 edits made to improve flow and grammar
+  highlight:
+  - definite article
+- say: Clean prepositions and standard nouns give readers immediate confidence in your library.
+  caption: Clean prepositions and standard nouns give readers immediate confidence in your library.
+  scene:
+    type: quote
+    text: Fix awkward prepositions and nonstandard plurals to maintain project credibility.
+  highlight:
+  - immediate confidence
+description:
+  what_was_fixed: Rewrote an awkward documentation link sentence from the Gunshi README to use standard English grammar.
+  rule: Use standard prepositions and uncountable nouns so link references remain clear and natural.
+  sources:
+  - 'kazupon/gunshi README (MIT): https://github.com/kazupon/gunshi'
+  source_link: https://github.com/kazupon/gunshi
+  license: MIT
+seo:
+  seeds:
+  - technical writing README
+  - Gunshi CLI documentation
+  - developer documentation review
+  - clean technical prose tips
+series: Rewrite This
+record_id: repo:kazupon/gunshi
+auto: true
+instagram_hashtags_rotating: []

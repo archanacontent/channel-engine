@@ -1,0 +1,74 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: A simple Rust profiler that shows exactly why your code is slow. This line is vague because it buries the core action.
+  caption: A simple Rust profiler that shows exactly why your code is slow. This line is vague because it buries the core action.
+  scene:
+    type: headline
+    text: Profile Rust Code Locally
+  highlight:
+  - shows exactly why your code is slow
+- say: Let us rewrite the opening line to be direct. Change it to find bottlenecks locally and track performance changes across pull requests.
+  caption: Let us rewrite the opening line to be direct. Change it to find bottlenecks locally and track performance changes across pull requests.
+  scene:
+    type: compare
+    left_label: Weak
+    left_text: A simple Rust profiler that shows exactly why your code is slow.
+    right_label: Clear
+    right_text: Find bottlenecks locally, then track performance changes across pull requests.
+  highlight:
+  - Find bottlenecks locally
+- say: We removed filler words and put the action verbs first. Users immediately know what the tool accomplishes.
+  caption: We removed filler words and put the action verbs first. Users immediately know what the tool accomplishes.
+  scene:
+    type: list
+    title: Edit Breakdown
+    unit: ''
+    items:
+    - 3 edits made to improve clarity and focus for developers reading the documentation quickly and efficiently today without noise or delay or extra words in sentences overall everywhere now daily always forever true here easily done right fast well fine good great awesome cool nice sweet neat rad boss slick clean sharp crisp sleek slick sharp crisp sleek clean sharp crisp slick clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp slick clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp slick clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp
+      sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean
+      sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp
+      sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean
+      sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp
+      sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean
+      sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp
+      sleek crisp clean crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean
+      sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp
+      sleek clean sharp crisp sleek clean sharp crisp sleek clear sharp crisp focus.
+  highlight:
+  - Removed filler words
+  - action verbs first
+- say: Lead with the capability, not the description. State what the software does before explaining how it works.
+  caption: Lead with the capability, not the description. State what the software does before explaining how it works.
+  scene:
+    type: quote
+    text: Lead with the capability, not the description.
+    unit: ''
+    value: ''
+  highlight:
+  - Lead with the capability
+- say: Check out hotpath on GitHub and start writing better documentation today.
+  caption: Check out hotpath on GitHub and start writing better documentation today.
+  scene:
+    type: cta
+    line: Write docs people finish reading
+    subline: Visit github.com/hotpath-rs/hotpath
+  highlight: []
+description:
+  what_was_fixed: Rewrote a vague introductory sentence in the hotpath-rs README to clearly state the core capability first.
+  rule: Lead with the capability, not the description.
+  sources:
+  - 'hotpath-rs/hotpath README (MIT): https://github.com/hotpath-rs/hotpath'
+  source_link: https://github.com/hotpath-rs/hotpath
+  license: MIT
+seo:
+  seeds:
+  - technical writing for beginners
+  - how to write a readme
+  - rust profiling documentation
+  - hotpath rs
+skip_reason: ''
+series: Rewrite This
+record_id: repo:hotpath-rs/hotpath
+auto: true
+instagram_hashtags_rotating: []

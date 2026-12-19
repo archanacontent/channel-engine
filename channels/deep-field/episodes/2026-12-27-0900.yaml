@@ -1,0 +1,61 @@
+skip: false
+title: 'What you''re looking at: The Nearside of the Moon'
+beats:
+- say: This is the nearside of the Moon, the side we always see from Earth.
+  caption: This is the nearside of the Moon, the side we always see from Earth.
+  scene:
+    type: image
+    credit: NASA
+  highlight:
+  - nearside of the Moon
+- say: Dark areas across the disk are ancient lava flows unique to this side.
+  caption: Dark areas across the disk are ancient lava flows unique to this side.
+  scene:
+    type: headline
+    text: Ancient lava flows cover the nearside
+  highlight:
+  - ancient lava flows
+- say: On the left edge sits Orientale basin, a nearly six hundred mile wide crater.
+  caption: On the left edge sits Orientale basin, a nearly 600-mile-wide crater.
+  scene:
+    type: headline
+    value: 600 miles wideοbjects
+    kicker: ''
+    text: 600 miles wideοbjects
+  highlight:
+  - Orientale basin
+- say: At the bottom, Tycho crater spans one hundred eight million years of age with bright rays.
+  caption: At the bottom, Tycho crater spans 108 million years of age with bright rays.
+  scene:
+    type: stat
+    value: 108 million years
+    label: Tycho Crater
+  highlight:
+  - Tycho crater
+- say: Discover more space images daily. Image credit in the description.
+  caption: Discover more space images daily. Image credit in the description.
+  scene:
+    type: cta
+    line: Subscribe for daily space images
+    subline: Image credit in the description
+  highlight:
+  - Image credit in the description
+description:
+  explainer: This NASA image shows the nearside of the Moon, featuring ancient lava flows, Orientale basin, and Tycho crater.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/art002e009057'
+  credit: NASA
+seo:
+  seeds:
+  - nearside of the Moon
+  - Tycho crater
+  - Orientale basin
+  - NASA moon image
+skip_reason: ''
+series: Look Closer
+record_id: nasa:art002e009057
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2026-12-27-0900.jpg
+  credit: NASA

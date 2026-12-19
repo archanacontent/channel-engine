@@ -1,0 +1,66 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Passive padding weakens developer documentation.
+  caption: Passive padding weakens developer documentation.
+  scene:
+    type: headline
+    kicker: README Audit
+    text: Passive padding weakens developer documentation.
+  highlight:
+  - Passive padding weakens
+- say: Here is an exact sentence from the u v w library.
+  caption: Here is an exact sentence from the uvw library.
+  scene:
+    type: stat
+    value: skypjack/uvw
+    label: Target Line
+  highlight:
+  - exact sentence
+- say: The draft states that the main reason for which u v w has been written is the fact that there does not exist a valid lib u v wrapper in C plus plus.
+  caption: The main reason for which uvw has been written is the fact that there does not exist a valid libuv wrapper in C++.
+  scene:
+    type: compare
+    left_label: Original
+    left_text: The main reason for which `uvw` has been written is the fact that there does not exist a valid `libuv` wrapper in C++.
+    right_label: Rewrite
+    right_text: uvw was created because C++ lacked a valid libuv wrapper.
+  highlight:
+  - main reason for which
+  - the fact that
+- say: Drop the main reason for which and the fact that.
+  caption: Drop 'the main reason for which' and 'the fact that'.
+  scene:
+    type: list
+    title: Cuts
+    unit: steps
+    items:
+    - 2 cuts
+  highlight:
+  - Drop
+- say: State the subject directly instead of packaging it in filler phrases.
+  caption: State the subject directly instead of packaging it in filler phrases.
+  scene:
+    type: quote
+    text: State the subject directly instead of packaging it in filler phrases.
+    unit: rule
+    value: Rule
+  highlight:
+  - State the subject directly
+description:
+  what_was_fixed: A verbose explanation of why the uvw library was created was rewritten into a direct sentence.
+  rule: Cut conversational throat clearing and name the subject immediately.
+  sources:
+  - 'skypjack/uvw README (MIT): https://github.com/skypjack/uvw'
+  source_link: https://github.com/skypjack/uvw
+  license: MIT
+seo:
+  seeds:
+  - technical writing README
+  - how to write documentation
+  - clean developer docs
+  - uvw libuv wrapper docs rewrite
+series: Rewrite This
+record_id: repo:skypjack/uvw
+auto: true
+instagram_hashtags_rotating: []

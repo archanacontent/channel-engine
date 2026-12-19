@@ -1,0 +1,75 @@
+skip: false
+title: Kashmir rail connectivity has no demand. The record says otherwise.
+beats:
+- say: Kashmir rail travel lacks demand.
+  caption: Kashmir rail travel lacks demand.
+  scene:
+    type: headline
+    kicker: Myth
+    text: Kashmir rail travel lacks demand.
+  highlight:
+  - lacks demand
+- say: Union Minister Jitendra Singh stated that the two existing services have already carried over 17 lakh passengers.
+  caption: Union Minister Jitendra Singh stated that the two existing services have already carried over 17 lakh passengers.
+  scene:
+    type: headline
+    value: 17 lakh plus passengers carried by existing services
+    kicker: ''
+    text: 17 lakh plus passengers carried by existing services
+  highlight:
+  - 17 lakh passengers
+- say: A third Vande Bharat service is set to strengthen connectivity between Jammu and the Kashmir Valley.
+  caption: A third Vande Bharat service is set to strengthen connectivity between Jammu and the Kashmir Valley.
+  scene:
+    type: stat
+    value: Third Vande Bharat for Kashmir
+    label: New Service Details
+  highlight:
+  - third Vande Bharat service
+- say: The train crosses the Chenab Bridge and features snow clearing arrangements and cabin heaters for winter operations.
+  caption: The train crosses the Chenab Bridge and features snow clearing arrangements and cabin heaters for winter operations.
+  scene:
+    type: list
+    style: check
+    title: Winter Readiness
+    items:
+    - Equipped for snow and fog
+  highlight:
+  - Chenab Bridge
+- say: How will enhanced rail access transform the region? Follow for tomorrow's figure.
+  caption: How will enhanced rail access transform the region? Follow for tomorrow's figure.
+  scene:
+    type: cta
+    line: How will enhanced rail access transform the region?
+    subline: Follow for tomorrow's figure.
+  highlight:
+  - Follow for tomorrow's figure
+description:
+  summary: Existing Kashmir Vande Bharat services have carried over 17 lakh passengers.
+  details: Union Minister Jitendra Singh announced that two existing services have carried over 17 lakh passengers. A third Vande Bharat service has crossed the Chenab Bridge ahead of its flag off. The train is equipped with snow clearing arrangements and cabin heaters to maintain operations through winter.
+  key_figures: 'Passengers carried: Over 17 lakh'
+  sources:
+  - 'Economic Times, 18 Dec 2026: https://economictimes.indiatimes.com/news/economy/infrastructure/third-vande-bharat-for-kashmir-train-crosses-chenab-bridge-ahead-of-flag-off/videoshow/136838780.cms'
+  released: 18 Dec 2026
+  source_link: https://economictimes.indiatimes.com/news/economy/infrastructure/third-vande-bharat-for-kashmir-train-crosses-chenab-bridge-ahead-of-flag-off/videoshow/136838780.cms
+seo:
+  seeds:
+  - Kashmir Vande Bharat Express
+  - Chenab Bridge train
+  - Jammu Srinagar Vande Bharat
+  - Indian Railways Kashmir connectivity
+  - third Vande Bharat Kashmir
+  - winter train services Kashmir
+skip_reason: ''
+series: Myth vs Record
+record_id: vbnews:https://economictimes.indiatimes.com/news/economy/infrastructure/third-vande-bharat-for-kashmir-train-crosses-chenab-bridge-ahead-of-flag-off/videoshow/136838780.cms
+auto: true
+instagram_hashtags_rotating: []
+released: 18 Dec 2026
+posted: '2026-12-18'
+sector: Roads, Rail and Metro
+source_label: Economic Times, 18 Dec 2026
+look:
+  palette: blue_on_saffron
+  motion: rings
+  hook: challenge

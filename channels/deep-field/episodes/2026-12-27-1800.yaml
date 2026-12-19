@@ -1,0 +1,59 @@
+skip: false
+title: How big is Uranus, really?
+beats:
+- say: Uranus has a massive diameter of 51,118 kilometers, dwarfing many other bodies in our solar system.
+  caption: Uranus has a massive diameter of 51,118 kilometers, dwarfing many other bodies in our solar system.
+  scene:
+    type: headline
+    text: Uranus diameter
+  highlight:
+  - 51,118 kilometers
+- say: Pluto measures just 2,376 kilometers across by comparison, sitting much further out in the solar system.
+  caption: Pluto measures just 2,376 kilometers across by comparison, sitting much further out in the solar system.
+  scene:
+    type: headline
+    text: Pluto diameter
+  highlight:
+  - 2,376 kilometers
+- say: Uranus orbits at 2,867 million kilometers from the Sun, while Pluto reaches 5,906.4 million kilometers.
+  caption: Uranus orbits at 2,867.0 million kilometers from the Sun, while Pluto reaches 5,906.4 million kilometers.
+  scene:
+    type: stat
+    value: millions of km
+    label: Solar Distances
+  highlight:
+  - 2,867.0 million kilometers
+  - 5,906.4 million kilometers
+- say: Comparing their scales directly reveals a size ratio of 21.51 between the two distinct bodies.
+  caption: Comparing their scales directly reveals a size ratio of 21.51 between the two distinct bodies.
+  scene:
+    type: sizes
+    a_label: Uranus
+    a_value: 51118.0
+    b_label: Pluto
+    b_value: 2376.0
+    unit: km
+  highlight:
+  - ratio of 21.51
+- say: All figures come directly from the official NASA Planetary Fact Sheet.
+  caption: All figures come directly from the official NASA's Planetary Fact Sheet.
+  scene:
+    type: cta
+    line: Scale It
+    subline: Figures from NASA's Planetary Fact Sheet.
+  highlight:
+  - NASA's Planetary Fact Sheet
+description:
+  explainer: Uranus spans 51,118 kilometers while Pluto measures 2,376 kilometers, showing a strict size ratio of 21.51 based on official data.
+  sources:
+  - 'NASA Planetary Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/'
+seo:
+  seeds:
+  - Uranus diameter
+  - Pluto size
+  - NASA planetary fact sheet
+  - Uranus vs Pluto scale
+series: Scale It
+record_id: scale:URANUS:PLUTO
+auto: true
+instagram_hashtags_rotating: []

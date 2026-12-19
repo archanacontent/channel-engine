@@ -1,0 +1,79 @@
+skip: false
+skip_reason: ''
+title: 'Exploited now: Acronis Backup CVE-2026-152070'
+beats:
+- say: Attackers are using an improper authorization flaw in Acronis Backup to gain local privileges.
+  caption: Attackers are using an improper authorization flaw in Acronis Backup to gain local privileges.
+  highlight:
+  - improper authorization flaw
+  - gain local privileges
+  scene:
+    type: headline
+    text: Local Privilege Escalation
+- say: The vulnerability, C V E 2 0 2 6 1 5 2 0 7 0, affects the Acronis Backup plugin for c Panel and W H M on Linux.
+  caption: The vulnerability, CVE-2026-152070, affects the Acronis Backup plugin for cPanel and WHM on Linux.
+  highlight:
+  - CVE-2026-152070
+  - Acronis Backup plugin
+  scene:
+    type: card
+    title: Vulnerability Details
+    rows:
+    - - CVE ID
+      - CVE-2026-152070
+    - - Product
+      - Acronis Backup plugin
+    - - Added
+      - '2026-12-18'
+    - - Due Date
+      - '2027-01-01'
+- say: This flaw exists in the system log collection process.
+  caption: This flaw exists in the system log collection process.
+  highlight:
+  - system log collection
+  scene:
+    type: stat
+    value: '8.8'
+    label: CVSS Base Score
+    source: NVD
+- say: Update the plugin to build 1.9.3.1039 or later immediately.
+  caption: Update the plugin to build 1.9.3.1039 or later immediately.
+  highlight:
+  - Update the plugin
+  - build 1.9.3.1039
+  scene:
+    type: list
+    title: Required Actions
+    items:
+    - Apply vendor mitigations
+    - Update to build 1.9.3.1039+
+    - Follow BOD 26-04 guidance
+    - Evaluate internet exposure
+    style: check
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  highlight: []
+  scene:
+    type: cta
+    line: Stay Secure
+    subline: Sources in description
+description:
+  summary: Attackers are exploiting CVE-2026-152070 in Acronis Backup to escalate privileges locally.
+  affected: Acronis Backup plugin for cPanel and WHM on Linux before build 1.9.3.1039.
+  action: Apply vendor mitigations and update to build 1.9.3.1039 or later.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-152070'
+seo:
+  seeds:
+  - Acronis Backup vulnerability
+  - CVE-2026-152070 exploit
+  - cPanel WHM security update
+  - local privilege escalation fix
+  hashtags:
+  - '#Cybersecurity'
+  - '#Acronis'
+series: Exploited Today
+record_id: kev:CVE-2026-152070
+auto: true
+instagram_hashtags_rotating: []

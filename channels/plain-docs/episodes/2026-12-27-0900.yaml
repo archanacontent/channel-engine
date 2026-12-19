@@ -1,0 +1,72 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Vague descriptions in README files cause developer confusion and support tickets.
+  caption: Vague descriptions in README files cause developer confusion and support tickets.
+  highlight:
+  - Vague descriptions
+  - developer confusion
+  scene:
+    type: headline
+    text: Stop confusing developers
+- say: This sentence from the Aimeos Prisma README is too wordy.
+  caption: This sentence from the Aimeos Prisma README is too wordy.
+  highlight:
+  - too wordy
+  scene:
+    type: card
+    title: Current Prose
+    rows:
+    - - Status
+      - Wordy
+- say: Light-weight PHP package for integrating multi-media and text related Large Language Models (L L Ms) into your applications using a unified interface.
+  caption: Light-weight PHP package for integrating multi-media and text related Large Language Models (LLMs) into your applications using a unified interface.
+  highlight:
+  - Light-weight PHP package
+  scene:
+    type: compare
+    left_label: Original
+    left_text: Light-weight PHP package for integrating multi-media and text related Large Language Models (LLMs) into your applications using a unified interface.
+    right_label: Rewritten
+    right_text: A unified PHP interface for integrating multi-media and text LLMs.
+- say: Remove the filler phrases. Focus on what the package actually is and what it does.
+  caption: Remove the filler phrases. Focus on what the package actually is and what it does.
+  highlight:
+  - Focus on what
+  scene:
+    type: list
+    title: The Fix
+    items:
+    - Cut filler words
+    - Lead with value
+    - Simplify structure
+    style: check
+- say: Write for clarity, not for length.
+  caption: Write for clarity, not for length.
+  highlight:
+  - Write for clarity
+  scene:
+    type: quote
+    text: Write for clarity, not for length.
+    highlight:
+    - Write for clarity
+description:
+  what_was_fixed: The Aimeos Prisma README intro was wordy and used unnecessary filler phrases.
+  rule: Remove filler phrases to focus on the core value of the tool.
+  sources:
+  - 'aimeos/prisma README (MIT): https://github.com/aimeos/prisma'
+  source_link: https://github.com/aimeos/prisma
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write a README
+  - improving documentation
+  hashtags:
+  - '#TechWriting'
+  - '#DeveloperDocs'
+series: Rewrite This
+record_id: repo:aimeos/prisma
+auto: true
+instagram_hashtags_rotating: []

@@ -1,0 +1,102 @@
+format: strip
+kind: image
+tone: cozy
+title: Chief of Security
+hook: When grandma hires the dog to guard holiday cookies
+premise: Nana June hires Biscuit to guard the holiday cookie tin, establishing an honor system that immediately pays out advance bonuses.
+panels:
+- room: living_room
+  shot: medium
+  cast:
+  - who: Nana June
+    mood: smug
+    pos: left
+    size: medium
+    flip: false
+    holding: pie
+  - who: Biscuit
+    mood: happy
+    pos: right
+    size: medium
+    flip: false
+  lines:
+  - who: Nana June
+    text: Biscuit, I am appointing you Head of Cookie Security.
+  focus: Nana June presenting the mission to Biscuit
+  fx:
+  - sparkles
+  props: []
+- room: living_room
+  shot: medium
+  cast:
+  - who: Nana June
+    mood: happy
+    pos: left
+    size: medium
+    flip: false
+  - who: Biscuit
+    mood: proud
+    pos: right
+    size: medium
+    flip: false
+  lines:
+  - who: Nana June
+    text: Nobody touches the holiday tin without written grandmother approval.
+  focus: Nana June setting the strict household security rule
+  props: []
+- room: living_room
+  shot: close
+  cast:
+  - who: Biscuit
+    mood: love
+    pos: center
+    size: medium
+    flip: false
+  lines:
+  - who: Biscuit
+    text: I will protect this tin with my entire soul.
+    style: thought
+  focus: Biscuit taking his security duties with utmost seriousness
+  fx:
+  - hearts
+  props: []
+- room: living_room
+  shot: close
+  cast:
+  - who: Nana June
+    mood: smug
+    pos: left
+    size: medium
+    flip: false
+  - who: Biscuit
+    mood: happy
+    pos: right
+    size: medium
+    flip: false
+    holding: pie
+  lines:
+  - who: Nana June
+    text: Here is your first treat for preventing unauthorized theft.
+  focus: Nana June rewarding Biscuit with a treat from the very tin he protects
+  fx:
+  - sparkles
+  props: []
+caption: 'Job perks include immediate advance severance.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #doglife #wholesome #grandma #goldenretriever'
+description:
+  summary: Job perks include immediate advance severance.
+series: Pim and Soot Comic
+record_id: strip:image:1797689282155168618:0
+auto: true
+instagram_hashtags_rotating: []

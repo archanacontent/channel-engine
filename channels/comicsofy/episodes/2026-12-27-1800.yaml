@@ -1,0 +1,95 @@
+format: strip
+kind: reel
+tone: dark
+title: Bundled Amenities
+hook: When your landlord bundles your lease with a grave
+premise: Mr. Okafor cheerfully presents Dev with a lease renewal that includes a discounted pre-paid cemetery plot, framing it as the ultimate luxury convenience.
+panels:
+- room: living_room
+  shot: medium
+  cast:
+  - who: Mr. Okafor
+    mood: happy
+    pos: left
+    size: medium
+    holding: envelope
+  - who: Dev
+    mood: tired
+    pos: right
+    size: medium
+    holding: mug
+  lines:
+  - who: Mr. Okafor
+    text: Great news, Dev! I bundled your lease renewal!
+  focus: Mr. Okafor handing over the renewal envelope with infectious delight.
+  props: []
+- room: living_room
+  shot: medium
+  cast:
+  - who: Mr. Okafor
+    mood: proud
+    pos: left
+    size: medium
+  - who: Dev
+    mood: deadpan
+    pos: right
+    size: medium
+    holding: envelope
+  lines:
+  - who: Dev
+    text: Why does this add three hundred dollars a month?
+  - who: Mr. Okafor
+    text: It includes a pre-paid cemetery plot downtown!
+  focus: Dev reading the bill while Mr. Okafor beams with pride.
+  props: []
+- room: living_room
+  shot: close
+  cast:
+  - who: Dev
+    mood: shocked
+    pos: right
+    size: medium
+  - who: Mr. Okafor
+    mood: smug
+    pos: left
+    size: medium
+  lines:
+  - who: Dev
+    text: I am thirty-one years old.
+  - who: Mr. Okafor
+    text: Have you seen your posture while coding?
+  focus: Dev's deadpan bewilderment meeting Mr. Okafor's practical assessment.
+  props: []
+- room: living_room
+  shot: extreme_close
+  cast:
+  - who: Mr. Okafor
+    mood: happy
+    pos: center
+    size: large
+  lines:
+  - who: Mr. Okafor
+    text: Think of the savings! Zero moving fees when you expire!
+  fx:
+  - sparkles
+  sfx: DING
+  props: []
+caption: 'Zero relocation fees when you expire in unit 4B.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #landlordproblems #adultinglife #darkhumour #relatablememes #comicstrips'
+description:
+  summary: Zero relocation fees when you expire in unit 4B.
+series: Pim and Soot Reel
+record_id: strip:reel:1797689395391861434:0
+auto: true
+instagram_hashtags_rotating: []

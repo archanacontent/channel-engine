@@ -1,0 +1,56 @@
+skip: false
+title: 'Pinhole Panorama Solargraph: what just happened'
+beats:
+- say: A single fisheye frame compresses three hundred fifty four days of the Sun journey into one picture.
+  caption: A single fisheye frame compresses 354 days of the Sun's journey into one picture.
+  scene:
+    type: headline
+    text: 354 Days of Sunlight in One Frame
+  highlight:
+  - 354 days
+- say: Captured at Saint Petersburg, Russia, this solargraph used a metal can divided into four sections with pinholes projecting onto photographic paper.
+  caption: Captured at Saint Petersburg, Russia, this solargraph used a metal can divided into four sections with pinholes projecting onto photographic paper.
+  scene:
+    type: stat
+    value: Saint Petersburg, Russia
+    label: Solargraph Setup
+  highlight:
+  - Saint Petersburg, Russia
+- say: The continuous exposure ran from February 2, 2025, through January 22, 2026, showing the annual drift of the Sun daily arc.
+  caption: The continuous exposure ran from February 2, 2025, through January 22, 2026, showing the annual drift of the Sun's daily arc.
+  scene:
+    type: headline
+    value: 354 Days Exposure
+    kicker: ''
+    text: 354 Days Exposure
+  highlight:
+  - February 2, 2025
+- say: The track closest to the zenith corresponds to the northern summer solstice.
+  caption: The track closest to the zenith corresponds to the northern summer solstice.
+  scene:
+    type: headline
+    text: Summer Solstice Track
+  highlight:
+  - summer solstice
+- say: Source in the description.
+  caption: Source in the description.
+  scene:
+    type: cta
+    line: Discover More Space Science
+    subline: Source in the description.
+  highlight:
+  - Source in the description
+description:
+  explainer: This NASA Astronomy Picture of the Day features a pinhole panorama solargraph capturing 354 days of the Sun's journey above Saint Petersburg, Russia.
+  sources:
+  - 'NASA: https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/'
+seo:
+  seeds:
+  - Pinhole Panorama Solargraph
+  - NASA APOD December 19 2026
+  - Sun path solargraph Saint Petersburg
+skip_reason: ''
+series: Mission Log
+record_id: nasanews:https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/
+auto: true
+instagram_hashtags_rotating: []
