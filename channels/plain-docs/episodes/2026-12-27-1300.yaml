@@ -1,74 +1,88 @@
 skip: false
+skip_reason: ''
 title: Fixing a real README in under a minute
 beats:
-- say: A simple Rust profiler that shows exactly why your code is slow. This line is vague because it buries the core action.
-  caption: A simple Rust profiler that shows exactly why your code is slow. This line is vague because it buries the core action.
+- say: Each vendor's console is correct about its own slice and blind to the rest.
+  caption: Each vendor's console is correct about its own slice and blind to the rest.
+  highlight:
+  - blind to the rest
   scene:
     type: headline
-    text: Profile Rust Code Locally
+    text: The visibility problem
+- say: 'Your teams may pay for AI in 5 places or more: the Anthropic, OpenAI and Gemini APIs, Claude Code or Codex, Cursor, and Claude or ChatGPT seats.'
+  caption: 'Your teams may pay for AI in 5 places or more: the Anthropic, OpenAI and Gemini APIs, Claude Code or Codex, Cursor, and Claude or ChatGPT seats.'
   highlight:
-  - shows exactly why your code is slow
-- say: Let us rewrite the opening line to be direct. Change it to find bottlenecks locally and track performance changes across pull requests.
-  caption: Let us rewrite the opening line to be direct. Change it to find bottlenecks locally and track performance changes across pull requests.
-  scene:
-    type: compare
-    left_label: Weak
-    left_text: A simple Rust profiler that shows exactly why your code is slow.
-    right_label: Clear
-    right_text: Find bottlenecks locally, then track performance changes across pull requests.
-  highlight:
-  - Find bottlenecks locally
-- say: We removed filler words and put the action verbs first. Users immediately know what the tool accomplishes.
-  caption: We removed filler words and put the action verbs first. Users immediately know what the tool accomplishes.
+  - 5 places or more
   scene:
     type: list
-    title: Edit Breakdown
-    unit: ''
+    title: Fragmented AI spend
     items:
-    - 3 edits made to improve clarity and focus for developers reading the documentation quickly and efficiently today without noise or delay or extra words in sentences overall everywhere now daily always forever true here easily done right fast well fine good great awesome cool nice sweet neat rad boss slick clean sharp crisp sleek slick sharp crisp sleek clean sharp crisp slick clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp slick clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp slick clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp
-      sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean
-      sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp
-      sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean
-      sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp
-      sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean
-      sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp
-      sleek crisp clean crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean
-      sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp sleek clean sharp crisp
-      sleek clean sharp crisp sleek clean sharp crisp sleek clear sharp crisp focus.
+    - Anthropic, OpenAI, Gemini APIs
+    - Claude Code or Codex
+    - Cursor
+    - Claude or ChatGPT seats
+    style: bullet
+- say: Each vendor's console is correct about its own slice and blind to the rest.
+  caption: Each vendor's console is correct about its own slice and blind to the rest.
   highlight:
-  - Removed filler words
-  - action verbs first
-- say: Lead with the capability, not the description. State what the software does before explaining how it works.
-  caption: Lead with the capability, not the description. State what the software does before explaining how it works.
+  - blind to the rest
+  scene:
+    type: compare
+    left_label: Original
+    left_text: Each vendor's console is correct about its own slice and blind to the rest.
+    right_label: Rewrite
+    right_text: Vendor consoles only show their own usage, hiding your total AI spend.
+- say: 'The original uses a metaphor about being blind to the rest. This is vague. The rewrite states the actual consequence: you cannot see your total spend.'
+  caption: 'The original uses a metaphor about being blind to the rest. This is vague. The rewrite states the actual consequence: you cannot see your total spend.'
+  highlight:
+  - actual consequence
+  scene:
+    type: card
+    title: Why it works
+    rows:
+    - - Problem
+      - Vague metaphor
+    - - Fix
+      - Specific consequence
+- say: TraxAgent pulls all these sources into one place every night to show where you are overpaying.
+  caption: TraxAgent pulls all these sources into one place every night to show where you are overpaying.
+  highlight:
+  - pulls all these sources into one place
+  scene:
+    type: flow
+    steps:
+    - title: Collect
+      note: Pull from all vendors
+    - title: Aggregate
+      note: Every night by team
+    - title: Review
+      note: Identify overpayment
+- say: Replace vague metaphors with specific consequences.
+  caption: Replace vague metaphors with specific consequences.
+  highlight:
+  - specific consequences
   scene:
     type: quote
-    text: Lead with the capability, not the description.
-    unit: ''
-    value: ''
-  highlight:
-  - Lead with the capability
-- say: Check out hotpath on GitHub and start writing better documentation today.
-  caption: Check out hotpath on GitHub and start writing better documentation today.
-  scene:
-    type: cta
-    line: Write docs people finish reading
-    subline: Visit github.com/hotpath-rs/hotpath
-  highlight: []
+    text: Replace vague metaphors with specific consequences.
+    highlight:
+    - specific consequences
 description:
-  what_was_fixed: Rewrote a vague introductory sentence in the hotpath-rs README to clearly state the core capability first.
-  rule: Lead with the capability, not the description.
+  what_was_fixed: I fixed a vague metaphor in the TraxAgent README that obscured the actual problem of fragmented AI spend visibility.
+  rule: Replace metaphors with the specific consequence the user faces.
   sources:
-  - 'hotpath-rs/hotpath README (MIT): https://github.com/hotpath-rs/hotpath'
-  source_link: https://github.com/hotpath-rs/hotpath
+  - 'ccarter01011/traxagent-plugin README (MIT): https://github.com/ccarter01011/traxagent-plugin'
+  source_link: https://github.com/ccarter01011/traxagent-plugin
   license: MIT
 seo:
   seeds:
-  - technical writing for beginners
-  - how to write a readme
-  - rust profiling documentation
-  - hotpath rs
-skip_reason: ''
+  - technical writing tips
+  - how to write better documentation
+  - improving README clarity
+  - technical writing for developers
+  hashtags:
+  - '#TechnicalWriting'
+  - '#Documentation'
 series: Rewrite This
-record_id: repo:hotpath-rs/hotpath
+record_id: repo:ccarter01011/traxagent-plugin
 auto: true
 instagram_hashtags_rotating: []

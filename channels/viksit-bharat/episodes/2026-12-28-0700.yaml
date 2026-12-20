@@ -1,0 +1,91 @@
+skip: false
+skip_reason: ''
+title: India business growth slows down. The record says otherwise.
+beats:
+- say: Myth. India business growth is slowing down.
+  caption: Myth. India business growth is slowing down.
+  highlight:
+  - India business growth
+  - is slowing down
+  scene:
+    type: headline
+    kicker: Myth
+    text: India business growth is slowing down
+- say: S and P Global data shows the India Composite PMI rose to 58.2 in December.
+  caption: S&P Global data shows the India Composite PMI rose to 58.2 in December.
+  highlight:
+  - Composite PMI rose to 58.2
+  scene:
+    type: stat
+    value: '58.2'
+    label: India Composite PMI
+    source: S&P Global
+- say: This is a seven month high. Manufacturing activity climbed to 56.5.
+  caption: This is a seven month high. Manufacturing activity climbed to 56.5.
+  highlight:
+  - seven month high
+  - '56.5'
+  scene:
+    type: card
+    title: Sector Growth
+    rows:
+    - - Manufacturing PMI
+      - '56.5'
+    - - Services PMI
+      - '57.6'
+- say: New orders rose at their fastest rate in just over a year. Overseas orders hit their fastest pace since April.
+  caption: New orders rose at their fastest rate in just over a year. Overseas orders hit their fastest pace since April.
+  highlight:
+  - fastest rate in just over a year
+  - fastest pace since April
+  scene:
+    type: list
+    title: Growth Drivers
+    items:
+    - Fastest new orders in 1 year
+    - Fastest overseas orders since April
+    style: bullet
+- say: Will this momentum continue? Follow for tomorrow's figure.
+  caption: Will this momentum continue? Follow for tomorrow's figure.
+  highlight:
+  - momentum continue
+  scene:
+    type: cta
+    line: Will this momentum continue?
+    subline: Follow for tomorrow's figure.
+description:
+  summary: India's business growth hit a seven month high in December with the Composite PMI rising to 58.2.
+  details: S&P Global reported that the HSBC flash India Composite Purchasing Managers' Index rose to 58.2 in December from 56.6 in November. Manufacturing and services both saw accelerated growth, with manufacturing reaching its strongest reading since February. New orders also expanded at their fastest rate in over a year.
+  key_figures: 'Composite PMI: 58.2
+
+    Manufacturing PMI: 56.5
+
+    Services PMI: 57.6'
+  sources:
+  - 'Economic Times, 16 Dec 2026: https://economictimes.indiatimes.com/news/economy/indicators/india-business-growth-hits-7-month-high-but-confidence-dips-pmi-shows/articleshow/136778300.cms'
+  released: 16 Dec 2026
+  source_link: https://economictimes.indiatimes.com/news/economy/indicators/india-business-growth-hits-7-month-high-but-confidence-dips-pmi-shows/articleshow/136778300.cms
+seo:
+  seeds:
+  - India Composite PMI December 2026
+  - India manufacturing growth rate
+  - S&P Global India PMI
+  - India business growth news
+  - India services sector expansion
+  hashtags:
+  - '#IndiaEconomy'
+  - '#PMI'
+  - '#BusinessGrowth'
+  - '#Manufacturing'
+series: Myth vs Record
+record_id: vbnews:https://economictimes.indiatimes.com/news/economy/indicators/india-business-growth-hits-7-month-high-but-confidence-dips-pmi-shows/articleshow/136778300.cms
+auto: true
+instagram_hashtags_rotating: []
+released: 16 Dec 2026
+posted: '2026-12-16'
+sector: Electronics and Manufacturing
+source_label: Economic Times, 16 Dec 2026
+look:
+  palette: green_on_cream
+  motion: ribbon
+  hook: challenge

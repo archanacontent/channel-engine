@@ -1,0 +1,63 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Vague documentation causes users to miss critical setup requirements.
+  caption: Vague documentation causes users to miss critical setup requirements.
+  highlight:
+  - Vague documentation
+  scene:
+    type: headline
+    text: Vague documentation causes errors
+- say: The m c p dash proxy README says, This mode allows clients like Claude Desktop to communicate to a remote server over S S E even though it is not supported natively.
+  caption: The mcp-proxy README says, "This mode allows clients like Claude Desktop to communicate to a remote server over SSE even though it is not supported natively."
+  highlight:
+  - communicate to a remote server
+  scene:
+    type: compare
+    left_label: Original
+    left_text: This mode allows clients like Claude Desktop to communicate to a remote server over SSE even though it is not supported natively.
+    right_label: Improved
+    right_text: This mode enables Claude Desktop to communicate with remote servers via SSE.
+- say: The original sentence is wordy. Replacing "allows... to communicate to" with "enables... to communicate with" is more direct. Removing "even though it is not supported natively" cuts unnecessary explanation.
+  caption: The original sentence is wordy. Replacing "allows... to communicate to" with "enables... to communicate with" is more direct. Removing "even though it is not supported natively" cuts unnecessary explanation.
+  highlight:
+  - more direct
+  - cuts unnecessary explanation
+  scene:
+    type: list
+    title: Why it works
+    items:
+    - Uses stronger verbs
+    - Removes filler phrases
+    - Focuses on functionality
+    style: check
+- say: Write for the user, not for the history of the feature.
+  caption: Write for the user, not for the history of the feature.
+  highlight:
+  - Write for the user
+  scene:
+    type: quote
+    text: Write for the user, not for the history of the feature.
+    highlight:
+    - Write for the user
+description:
+  what_was_fixed: I clarified a sentence in the mcp-proxy README to make the primary benefit immediate and concise.
+  rule: Avoid explaining why a feature exists if the feature itself explains the value.
+  sources:
+  - 'sparfenyuk/mcp-proxy README (MIT): https://github.com/sparfenyuk/mcp-proxy'
+  source_link: https://github.com/sparfenyuk/mcp-proxy
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write better READMEs
+  - improving documentation clarity
+  - technical writer career
+  hashtags:
+  - '#TechnicalWriting'
+  - '#Documentation'
+series: Rewrite This
+record_id: repo:sparfenyuk/mcp-proxy
+auto: true
+instagram_hashtags_rotating: []

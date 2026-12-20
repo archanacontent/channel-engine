@@ -1,0 +1,75 @@
+format: strip
+kind: reel
+tone: dark
+title: Shadow Tax
+hook: When your landlord bills you for apartment sunlight
+premise: Mr. Okafor bills Nana June for sunlight exposure, and Nana June charges him for looking at her.
+panels:
+- room: living_room
+  shot: medium
+  cast:
+  - who: Mr. Okafor
+    mood: happy
+    pos: left
+    size: medium
+    holding: envelope
+  - who: Nana June
+    mood: deadpan
+    pos: right
+    size: medium
+  lines:
+  - who: Mr. Okafor
+    text: That is a ten percent natural lighting surcharge for the bay window.
+  focus: Mr. Okafor holding envelope
+  props:
+  - name: envelope
+    spot: left
+- room: living_room
+  shot: close
+  cast:
+  - who: Nana June
+    mood: smug
+    pos: center
+    size: large
+  lines:
+  - who: Nana June
+    text: Fair enough. My eye contact fee is fifty dollars an hour.
+  focus: Nana June looking smug
+  props: []
+- room: living_room
+  shot: medium
+  cast:
+  - who: Mr. Okafor
+    mood: shocked
+    pos: left
+    size: medium
+  - who: Nana June
+    mood: happy
+    pos: right
+    size: medium
+  lines:
+  - who: Mr. Okafor
+    text: You cannot bill me for looking at you.
+  - who: Nana June
+    text: You are staring right now. That will be twenty bucks, dear.
+  focus: Mr. Okafor looking shocked
+  props: []
+caption: 'Always read the lease fine print.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #rent #landlord #comedy #satire'
+description:
+  summary: Always read the lease fine print.
+series: Pim and Soot Reel
+record_id: strip:reel:1797777140054198094:0
+auto: true
+instagram_hashtags_rotating: []

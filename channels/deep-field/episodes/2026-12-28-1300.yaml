@@ -1,0 +1,62 @@
+skip: false
+skip_reason: ''
+title: 'Solstice: what just happened'
+beats:
+- say: The direction of the setting Sun changes throughout the year.
+  caption: The direction of the setting Sun changes throughout the year.
+  highlight:
+  - direction of the setting Sun changes
+  scene:
+    type: headline
+    text: The shifting sunset
+- say: On the December solstice, the Sun sets furthest to the south of west.
+  caption: On the December solstice, the Sun sets furthest to the south of west.
+  highlight:
+  - furthest to the south of west
+  scene:
+    type: image
+    credit: Aaron Wilhelm
+- say: In June, the Sun sets furthest north of west.
+  caption: In June, the Sun sets furthest north of west.
+  highlight:
+  - furthest north of west
+  scene:
+    type: compare
+    left_label: December Solstice
+    left_text: South of west
+    right_label: June Solstice
+    right_text: North of west
+- say: The December solstice marks the day of least sunlight in the Northern Hemisphere.
+  caption: The December solstice marks the day of least sunlight in the Northern Hemisphere.
+  highlight:
+  - least sunlight in the Northern Hemisphere
+  scene:
+    type: headline
+    value: Least sunlight
+    label: Northern Hemisphere
+    kicker: Northern Hemisphere
+    text: Least sunlight
+- say: Daylight hours will now increase every day until June. Source in the description.
+  caption: Daylight hours will now increase every day until June. Source in the description.
+  highlight:
+  - increase every day
+  scene:
+    type: cta
+    line: Daylight is returning
+    subline: Source in the description.
+description:
+  explainer: The December solstice marks the point where the Sun sets furthest south of west. This day represents the least sunlight for the Northern Hemisphere.
+  sources:
+  - 'NASA: https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/'
+seo:
+  seeds:
+  - December solstice sunset direction
+  - why does the sun set in different places
+  - winter solstice sunlight Northern Hemisphere
+  hashtags:
+  - '#Solstice'
+  - '#Astronomy'
+series: Mission Log
+record_id: nasanews:https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/
+auto: true
+instagram_hashtags_rotating: []

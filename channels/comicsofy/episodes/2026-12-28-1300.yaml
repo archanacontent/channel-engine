@@ -1,0 +1,90 @@
+format: strip
+kind: image
+tone: cozy
+title: Winter Foliage Wardrobe
+hook: When a kid decides the plant needs winter clothes
+premise: Lottie decides Fern the houseplant looks underdressed for winter and bundles the pot in a cozy sock sweater.
+panels:
+- room: living_room
+  shot: medium
+  cast:
+  - who: Lottie
+    mood: proud
+    pos: left
+    size: medium
+    holding: sock
+  - who: Fern
+    mood: deadpan
+    pos: right
+    size: small
+  lines:
+  - who: Lottie
+    text: Winter is here, Fern. You cannot be naked.
+  focus: Lottie showing Fern a fuzzy sock
+  props: []
+- room: living_room
+  shot: close
+  cast:
+  - who: Fern
+    mood: deadpan
+    pos: right
+    size: medium
+  - who: Lottie
+    mood: scheming
+    pos: left
+    size: medium
+  lines:
+  - who: Fern
+    text: I am made of clay and dirt, small child.
+  focus: Fern dryly questioning the concept of plant clothing
+  props: []
+- room: living_room
+  shot: medium
+  cast:
+  - who: Lottie
+    mood: happy
+    pos: left
+    size: medium
+  - who: Fern
+    mood: shocked
+    pos: right
+    size: medium
+  lines:
+  - who: Lottie
+    text: Ta-da! Now you are a turtleneck.
+  sfx: SNUG
+  props: []
+- room: living_room
+  shot: extreme_close
+  cast:
+  - who: Fern
+    mood: smug
+    pos: center
+    size: large
+  lines:
+  - who: Fern
+    text: Do not look at me. I am couture.
+  fx:
+  - sparkles
+  props:
+  - name: sock
+    spot: center
+caption: 'High fashion arrives for terracotta. Nobody tell Fern it was an ankle sock.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #wholesomecomics #cozyvibes #houseplants #webcomics'
+description:
+  summary: High fashion arrives for terracotta. Nobody tell Fern it was an ankle sock.
+series: Pim and Soot Comic
+record_id: strip:image:1797777094273922270:0
+auto: true
+instagram_hashtags_rotating: []

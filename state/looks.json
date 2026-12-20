@@ -244,5 +244,11 @@
   "palette": "blue_on_saffron",
   "motion": "rings",
   "hook": "challenge"
+ },
+ {
+  "stem": "2026-12-28-0700",
+  "palette": "green_on_cream",
+  "motion": "ribbon",
+  "hook": "challenge"
  }
 ]

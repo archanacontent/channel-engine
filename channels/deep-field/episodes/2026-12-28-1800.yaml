@@ -1,0 +1,69 @@
+skip: false
+skip_reason: ''
+title: 'What you''re looking at: Abell 3128 galaxy cluster'
+beats:
+- say: This is the Abell 3128 galaxy cluster.
+  caption: This is the Abell 3128 galaxy cluster.
+  highlight:
+  - Abell 3128 galaxy cluster
+  scene:
+    type: headline
+    text: Abell 3128 galaxy cluster
+- say: It is the first image captured by the Nancy Grace Roman Space Telescope.
+  caption: It is the first image captured by the Nancy Grace Roman Space Telescope.
+  highlight:
+  - first image
+  - Nancy Grace Roman Space Telescope
+  scene:
+    type: image
+    credit: NASA
+- say: NASA revealed these observations during the A G U 2 0 2 6 annual meeting in San Francisco.
+  caption: NASA revealed these observations during the AGU 2026 annual meeting in San Francisco.
+  highlight:
+  - AGU 2026
+  - San Francisco
+  scene:
+    type: stat
+    value: 2 0 2 6
+    label: AGU annual meeting
+- say: The Roman Space Telescope provides a first look at deep space through these observations.
+  caption: The Roman Space Telescope provides a first look at deep space through these observations.
+  highlight:
+  - first look
+  - deep space
+  scene:
+    type: card
+    title: Mission Details
+    rows:
+    - - Telescope
+      - Nancy Grace Roman
+    - - Subject
+      - Abell 3128
+- say: Image credit in the description.
+  caption: Image credit in the description.
+  highlight:
+  - Image credit
+  scene:
+    type: cta
+    line: Follow Space Science
+    subline: Daily space discoveries
+description:
+  explainer: This image shows the Abell 3128 galaxy cluster. It is the first image released from the Nancy Grace Roman Space Telescope.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/ACD26-0161-040'
+  credit: NASA
+seo:
+  seeds:
+  - Nancy Grace Roman Space Telescope first images
+  - Abell 3128 galaxy cluster NASA
+  - Roman Space Telescope observations
+  hashtags:
+  - '#NASA'
+  - '#SpaceScience'
+series: Look Closer
+record_id: nasa:ACD26-0161-040
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2026-12-28-1800.jpg
+  credit: NASA
