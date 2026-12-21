@@ -1,0 +1,54 @@
+skip: false
+title: 'Exploited now: Mitel CVE-2026-146868'
+beats:
+- say: Mitel products are under active attack right through C V E two zero two six one four six eight six eight.
+  caption: Mitel products are under active attack right through CVE-2026-146868.
+  scene:
+    type: headline
+    text: Active Attack on Mitel
+  highlight:
+  - active attack
+- say: This unrestricted file upload flaw allows remote attackers to execute arbitrary code.
+  caption: This unrestricted file upload flaw allows remote attackers to execute arbitrary code.
+  scene:
+    type: stat
+    value: CVE-2026-146868
+    label: Vulnerability Details
+  highlight:
+  - arbitrary code
+- say: CISA added this flaw to the known exploited catalog on December eighteenth, two thousand twenty six.
+  caption: CISA added this flaw to the known exploited catalog on December 18, 2026.
+  scene:
+    type: stat
+    value: '2026-12-18'
+    label: KEV Timeline
+  highlight:
+  - December 18, 2026
+- say: Apply vendor mitigations immediately and follow CISA binding operational directive guidance.
+  caption: Apply vendor mitigations immediately and follow CISA binding operational directive guidance.
+  scene:
+    type: list
+    style: check
+    title: Required Actions
+    items:
+    - Apply mitigations
+  highlight:
+  - vendor mitigations
+description:
+  summary: CISA added Mitel CVE-2026-146868 to its known exploited vulnerabilities catalog due to active attacks.
+  affected: Mitel MiCollab and MiVoice Business Solution Virtual Instance.
+  action: Apply mitigations in accordance with vendor instructions.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-146868'
+seo:
+  seeds:
+  - CVE-2026-146868
+  - Mitel vulnerability
+  - CISA KEV
+  - MiCollab exploit
+skip_reason: ''
+series: Exploited Today
+record_id: kev:CVE-2026-146868
+auto: true
+instagram_hashtags_rotating: []

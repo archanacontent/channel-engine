@@ -1,0 +1,78 @@
+skip: false
+skip_reason: ''
+title: 'Exploited now: Mitel MiCollab CVE-2026-155111'
+beats:
+- say: Attackers are using a flaw in Mitel MiCollab to execute malicious code.
+  caption: Attackers are using a flaw in Mitel MiCollab to execute malicious code.
+  highlight:
+  - execute malicious code
+  scene:
+    type: headline
+    text: Unauthenticated Code Execution
+- say: The vulnerability in the Audio, Web and Video Conferencing component is C V E 2 0 2 6, 1 5 5 1 1 1.
+  caption: The vulnerability in the Audio, Web and Video Conferencing component is CVE-2026-155111.
+  highlight:
+  - CVE-2026-155111
+  scene:
+    type: card
+    title: Vulnerability Details
+    rows:
+    - - CVE ID
+      - CVE-2026-155111
+    - - Product
+      - Mitel MiCollab
+    - - Added
+      - '2026-12-18'
+    - - Due Date
+      - '2026-12-21'
+- say: An insecure web server configuration allows attackers to run pre-staged content and access sensitive information.
+  caption: An insecure web server configuration allows attackers to run pre-staged content and access sensitive information.
+  highlight:
+  - insecure web server configuration
+  - access sensitive information
+  scene:
+    type: stat
+    value: '8.1'
+    label: CVSS Score
+    source: NVD
+- say: Protect your system by following these steps.
+  caption: Protect your system by following these steps.
+  highlight:
+  - Protect your system
+  scene:
+    type: list
+    title: Required Actions
+    items:
+    - Apply vendor mitigations
+    - Follow BOD 26-04
+    - Evaluate internet exposure
+    - Discontinue if unmitigated
+    style: check
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  highlight:
+  - Sources are in the description
+  scene:
+    type: cta
+    line: Stay protected
+    subline: Check the description for sources
+description:
+  summary: Attackers are exploiting CVE-2026-155111 in Mitel MiCollab to execute arbitrary code.
+  affected: Mitel MiCollab through version 10.3.
+  action: Apply vendor mitigations immediately and follow CISA BOD 26-04 guidance.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-155111'
+seo:
+  seeds:
+  - Mitel MiCollab vulnerability
+  - CVE-2026-155111 exploit
+  - CISA KEV Mitel
+  - MiCollab security patch
+  hashtags:
+  - '#Cybersecurity'
+  - '#Mitel'
+series: Exploited Today
+record_id: kev:CVE-2026-155111
+auto: true
+instagram_hashtags_rotating: []

@@ -1,0 +1,55 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Vague README introductions leave users guessing what a tool actually does. Let us rewrite a cluttered opening sentence into a clear statement.
+  caption: Vague README introductions leave users guessing what a tool actually does. Let us rewrite a cluttered opening sentence into a clear statement.
+  scene:
+    type: headline
+    text: Rewrite a cluttered README opening
+  highlight:
+  - Vague README introductions
+  - clear statement
+- say: Here is the original text from the opcua commander project. It packs too many marketing adjectives together.
+  caption: Here is the original text from the opcua commander project. It packs too many marketing adjectives together.
+  scene:
+    type: compare
+    left_label: Original
+    left_text: A premium, interactive, terminal-based visual OPC UA client explorer.
+    right_label: Better
+    right_text: A terminal-based visual OPC UA client explorer.
+  highlight: []
+- say: We remove filler words like premium and interactive. Keep only the factual capabilities so users know what the software is immediately.
+  caption: We remove filler words like premium and interactive. Keep only the factual capabilities so users know what the software is immediately.
+  scene:
+    type: list
+    style: check
+    title: Edit Steps
+    items:
+    - Remove filler words
+  highlight:
+  - Remove filler words
+  - factual capabilities
+- say: State what the software is without fluff.
+  caption: State what the software is without fluff.
+  scene:
+    type: quote
+    text: State what the software is without fluff.
+    value: Rule
+  highlight:
+  - State what the software is
+description:
+  what_was_fixed: Removed filler adjectives from the opcua-commander README opening line to state the client type plainly.
+  rule: State what the software is without fluff.
+  sources:
+  - 'node-opcua/opcua-commander README (MIT): https://github.com/node-opcua/opcua-commander'
+  source_link: https://github.com/node-opcua/opcua-commander
+  license: MIT
+seo:
+  seeds:
+  - technical writing
+  - readme documentation
+  - opcua commander
+series: Rewrite This
+record_id: repo:node-opcua/opcua-commander
+auto: true
+instagram_hashtags_rotating: []

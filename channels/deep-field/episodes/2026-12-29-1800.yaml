@@ -1,0 +1,70 @@
+skip: false
+skip_reason: ''
+title: 'What you''re looking at: Moon and Earth alignment'
+beats:
+- say: The Moon and Earth align in a single frame during the Artemis Two mission.
+  caption: The Moon and Earth align in a single frame during the Artemis II mission.
+  highlight:
+  - Moon and Earth align
+  scene:
+    type: headline
+    text: Moon and Earth Alignment
+- say: The Moon's surface sits in the foreground with sharp detail.
+  caption: The Moon's surface sits in the foreground with sharp detail.
+  highlight:
+  - Moon's surface
+  - sharp detail
+  scene:
+    type: image
+    credit: NASA
+- say: Earth sits much farther away, appearing smaller and softly lit in the background.
+  caption: Earth sits much farther away, appearing smaller and softly lit in the background.
+  highlight:
+  - Earth sits much farther away
+  - softly lit
+  scene:
+    type: sizes
+    a_label: Moon
+    a_value: Foreground
+    b_label: Earth
+    b_value: Background
+    unit: Distance
+- say: Both bodies are shaped by the same sunlight despite having different phases.
+  caption: Both bodies are shaped by the same sunlight despite having different phases.
+  highlight:
+  - shaped by the same sunlight
+  scene:
+    type: flow
+    steps:
+    - title: Sunlight
+      note: One source
+    - title: Geometry
+      note: Sun-Earth-Moon system
+- say: This view reveals the geometry of the Sun, Earth, and Moon system from deep space.
+  caption: This view reveals the geometry of the Sun, Earth, and Moon system from deep space.
+  highlight:
+  - geometry of the Sun, Earth, and Moon system
+  scene:
+    type: cta
+    line: Image credit in the description.
+    subline: Space Science
+description:
+  explainer: This image shows the Moon and Earth aligned during the Artemis II mission. It reveals the geometry of the Sun-Earth-Moon system from deep space.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/art002e015228'
+  credit: NASA
+seo:
+  seeds:
+  - Artemis II Moon Earth view
+  - Moon farside Earth background
+  - Sun Earth Moon geometry
+  hashtags:
+  - '#SpaceScience'
+  - '#ArtemisII'
+series: Look Closer
+record_id: nasa:art002e015228
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2026-12-29-1800.jpg
+  credit: NASA

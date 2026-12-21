@@ -1,0 +1,79 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Vague feature lists create confusion and support tickets.
+  caption: Vague feature lists create confusion and support tickets.
+  highlight:
+  - Vague feature lists
+  - create confusion
+  scene:
+    type: headline
+    text: Stop writing vague feature lists
+- say: Hack G P T two describes its dashboard as a dark-first Next dot J S security operations dashboard.
+  caption: HackGPT2 describes its dashboard as a dark-first Next.js security operations dashboard.
+  highlight:
+  - dark-first Next.js
+  - security operations dashboard
+  scene:
+    type: compare
+    left_label: Original
+    left_text: a dark-first Next.js security operations dashboard
+    right_label: Rewritten
+    right_text: a Next.js security operations dashboard with a dark theme
+- say: Dark-first is a stylistic choice, not a functional feature. Use a dark theme to describe the interface.
+  caption: Dark-first is a stylistic choice, not a functional feature. Use a dark theme to describe the interface.
+  highlight:
+  - stylistic choice
+  - functional feature
+  scene:
+    type: list
+    title: Why change it?
+    items:
+    - Focus on function
+    - Remove fluff
+    - Use standard terms
+    style: check
+- say: Specific descriptions help users understand what a tool actually does.
+  caption: Specific descriptions help users understand what a tool actually does.
+  highlight:
+  - Specific descriptions
+  - actually does
+  scene:
+    type: card
+    title: Writing Goal
+    rows:
+    - - Clarity
+      - High
+    - - Support Load
+      - Low
+- say: Prioritize functionality over aesthetics in technical documentation.
+  caption: Prioritize functionality over aesthetics in technical documentation.
+  highlight:
+  - Prioritize functionality
+  - over aesthetics
+  scene:
+    type: quote
+    text: Prioritize functionality over aesthetics in technical documentation.
+    highlight:
+    - Prioritize functionality
+description:
+  what_was_fixed: I replaced the vague term dark-first with a clearer description of the user interface theme in the HackGPT2 README.
+  rule: Describe functional features rather than stylistic choices.
+  sources:
+  - 'yashab-cyber/HackGpt2 README (MIT): https://github.com/yashab-cyber/HackGpt2'
+  source_link: https://github.com/yashab-cyber/HackGpt2
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write README files
+  - improving documentation clarity
+  - technical writer beginner guide
+  hashtags:
+  - '#TechnicalWriting'
+  - '#Documentation'
+series: Rewrite This
+record_id: repo:yashab-cyber/HackGpt2
+auto: true
+instagram_hashtags_rotating: []

@@ -1,0 +1,79 @@
+skip: false
+skip_reason: ''
+title: 'Exploited now: Mitel MiCollab CVE-2026-155117'
+beats:
+- say: Attackers are using a Mitel MiCollab flaw to run commands with elevated privileges.
+  caption: Attackers are using a Mitel MiCollab flaw to run commands with elevated privileges.
+  highlight:
+  - run commands with elevated privileges
+  scene:
+    type: headline
+    text: Privilege Escalation in Mitel MiCollab
+- say: This vulnerability, C V E 2 0 2 6, 1 5 5 1 1 7, targets the NuPoint Unified Messaging component.
+  caption: This vulnerability, CVE-2026-155117, targets the NuPoint Unified Messaging component.
+  highlight:
+  - CVE-2026-155117
+  - NuPoint Unified Messaging
+  scene:
+    type: card
+    title: Vulnerability Details
+    rows:
+    - - CVE ID
+      - CVE-2026-155117
+    - - Product
+      - Mitel MiCollab
+    - - Added
+      - '2026-12-18'
+    - - Due Date
+      - '2026-12-21'
+- say: An authenticated local attacker exploits improper validation of configuration files to access sensitive data or disrupt services.
+  caption: An authenticated local attacker exploits improper validation of configuration files to access sensitive data or disrupt services.
+  highlight:
+  - improper validation of configuration files
+  - access sensitive data
+  scene:
+    type: stat
+    value: '7.8'
+    label: CVSS Base Score
+    source: NVD
+- say: Apply mitigations following vendor instructions immediately. If mitigations are unavailable, discontinue use of the product.
+  caption: Apply mitigations following vendor instructions immediately. If mitigations are unavailable, discontinue use of the product.
+  highlight:
+  - Apply mitigations
+  - discontinue use
+  scene:
+    type: list
+    title: Required Actions
+    items:
+    - Follow vendor instructions
+    - Apply mitigations
+    - Discontinue use if needed
+    style: check
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  highlight:
+  - Sources are in the description
+  scene:
+    type: cta
+    line: Stay Secure
+    subline: Sources are in the description.
+description:
+  summary: Attackers are exploiting a Mitel MiCollab vulnerability to execute arbitrary commands.
+  affected: Mitel MiCollab NuPoint Unified Messaging component through version 10.3.
+  action: Apply vendor mitigations immediately or discontinue use if mitigations are unavailable.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-155117'
+seo:
+  seeds:
+  - Mitel MiCollab vulnerability
+  - CVE-2026-155117 exploit
+  - CISA KEV Mitel
+  - NuPoint Unified Messaging flaw
+  hashtags:
+  - '#Cybersecurity'
+  - '#Mitel'
+series: Exploited Today
+record_id: kev:CVE-2026-155117
+auto: true
+instagram_hashtags_rotating: []

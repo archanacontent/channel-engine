@@ -1,0 +1,73 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Wordy READMEs slow down users and hide the core mission.
+  caption: Wordy READMEs slow down users and hide the core mission.
+  highlight:
+  - Wordy READMEs
+  - hide the core mission
+  scene:
+    type: headline
+    text: Wordy READMEs hide the mission
+- say: 'The Phishing.Database README says: By openly sharing data about criminal activities, we aim to protect the internet users, help organizations mitigate threats, and contribute to a safer online environment for everyone by contributing to the global effort to identify and shutdown malicious sites.'
+  caption: 'The Phishing.Database README says: By openly sharing data about criminal activities, we aim to protect the internet users, help organizations mitigate threats, and contribute to a safer online environment for everyone by contributing to the global effort to identify and shutdown malicious sites.'
+  highlight:
+  - By openly sharing data
+  - contribute to a safer online environment
+  scene:
+    type: compare
+    left_label: Original
+    left_text: By openly sharing data about criminal activities, we aim to protect the internet users, help organizations mitigate threats, and contribute to a safer online environment for everyone by contributing to the global effort to identify and shutdown malicious sites.
+    right_label: Rewritten
+    right_text: We share criminal activity data to help users and organizations identify and shut down malicious sites.
+- say: The original sentence repeats the word contributing and uses too many vague goals. The rewrite uses active verbs like share and identify to focus on the actual outcome.
+  caption: The original sentence repeats the word contributing and uses too many vague goals. The rewrite uses active verbs like share and identify to focus on the actual outcome.
+  highlight:
+  - repeats the word contributing
+  - focus on the actual outcome
+  scene:
+    type: list
+    title: What changed
+    items:
+    - Removed repetitive phrasing
+    - Used active verbs
+    - Cut vague goals
+    style: check
+- say: Specific actions are more impactful than long lists of intentions.
+  caption: Specific actions are more impactful than long lists of intentions.
+  highlight:
+  - Specific actions
+  - impactful
+  scene:
+    type: stat
+    value: '1'
+    label: Core Mission
+- say: Write for action, not just intention.
+  caption: Write for action, not just intention.
+  highlight:
+  - Write for action
+  scene:
+    type: quote
+    text: Write for action, not just intention.
+    highlight:
+    - Write for action
+description:
+  what_was_fixed: I removed repetitive phrasing and vague goals from the Phishing.Database README to make the mission clear.
+  rule: Replace long lists of intentions with specific, active verbs.
+  sources:
+  - 'Phishing-Database/Phishing.Database README (MIT): https://github.com/Phishing-Database/Phishing.Database'
+  source_link: https://github.com/Phishing-Database/Phishing.Database
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write a README
+  - improving documentation
+  hashtags:
+  - '#TechnicalWriting'
+  - '#OpenSource'
+series: Rewrite This
+record_id: repo:Phishing-Database/Phishing.Database
+auto: true
+instagram_hashtags_rotating: []

@@ -1,0 +1,78 @@
+skip: false
+skip_reason: ''
+title: 'Exploited now: Mitel MiCollab CVE-2026-155112'
+beats:
+- say: Attackers are using command injection to take control of Mitel MiCollab systems.
+  caption: Attackers are using command injection to take control of Mitel MiCollab systems.
+  highlight:
+  - command injection
+  - take control of Mitel MiCollab
+  scene:
+    type: headline
+    text: 'Active Exploitation: Mitel MiCollab'
+- say: The flaw exists in the Audio, Web and Video Conferencing component and allows remote code execution.
+  caption: The flaw exists in the Audio, Web and Video Conferencing component and allows remote code execution.
+  highlight:
+  - remote code execution
+  scene:
+    type: card
+    title: Vulnerability Details
+    rows:
+    - - CVE ID
+      - CVE-2026-155112
+    - - Product
+      - Mitel MiCollab
+    - - Added to KEV
+      - '2026-12-18'
+    - - Due Date
+      - '2026-12-21'
+- say: This vulnerability was exploited in the wild in December 2026.
+  caption: This vulnerability was exploited in the wild in December 2026.
+  highlight:
+  - exploited in the wild
+  scene:
+    type: stat
+    value: '8.8'
+    label: CVSS Base Score
+- say: Apply mitigations according to vendor instructions and follow C I S A guidance for cloud services.
+  caption: Apply mitigations according to vendor instructions and follow CISA guidance for cloud services.
+  highlight:
+  - Apply mitigations
+  - follow CISA guidance
+  scene:
+    type: list
+    title: Required Actions
+    items:
+    - Apply vendor mitigations
+    - Follow CISA BOD 26-04
+    - Evaluate internet exposure
+    - Discontinue if unmitigated
+    style: check
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  highlight:
+  - Sources are in the description
+  scene:
+    type: cta
+    line: Stay protected
+    subline: Sources are in the description.
+description:
+  summary: Attackers are exploiting a command injection vulnerability in Mitel MiCollab to achieve remote code execution.
+  affected: Mitel MiCollab versions through 10.3.0.18.
+  action: Apply vendor mitigations immediately and follow CISA BOD 26-04 patching guidelines.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-155112'
+seo:
+  seeds:
+  - Mitel MiCollab vulnerability
+  - CVE-2026-155112 exploit
+  - CISA KEV Mitel
+  - remote code execution Mitel
+  hashtags:
+  - '#Cybersecurity'
+  - '#Mitel'
+series: Exploited Today
+record_id: kev:CVE-2026-155112
+auto: true
+instagram_hashtags_rotating: []

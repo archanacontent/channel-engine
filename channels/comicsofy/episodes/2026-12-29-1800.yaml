@@ -1,0 +1,97 @@
+format: strip
+kind: reel
+tone: satire
+title: Resting Metric Face
+hook: When your office AI monitors facial expressions
+premise: Brenda introduces an AI camera system that tracks employee enthusiasm in real time, monetising facial downtime.
+panels:
+- room: office
+  shot: medium
+  cast:
+  - who: Brenda
+    mood: happy
+    pos: left
+    size: medium
+    holding: clipboard
+  - who: Dev
+    mood: tired
+    pos: right
+    size: medium
+    holding: coffee
+  lines:
+  - who: Brenda
+    text: Our new AI camera tracks positive energy!
+  focus: Brenda proudly presenting the clipboard policy.
+  props: []
+- room: office
+  shot: medium
+  cast:
+  - who: Brenda
+    mood: smug
+    pos: left
+    size: medium
+  - who: Dev
+    mood: deadpan
+    pos: right
+    size: medium
+    holding: coffee
+  lines:
+  - who: Dev
+    text: I am standing here with coffee.
+  focus: Dev staring blankly at Brenda.
+  props: []
+- room: office
+  shot: close
+  cast:
+  - who: Brenda
+    mood: smug
+    pos: left
+    size: medium
+    holding: clipboard
+  - who: Dev
+    mood: shocked
+    pos: right
+    size: medium
+  lines:
+  - who: Brenda
+    text: Your resting neutral face cost three PTO hours.
+  fx:
+  - impact
+  sfx: PING
+  props: []
+- room: office
+  shot: close
+  cast:
+  - who: Dev
+    mood: deadpan
+    pos: right
+    size: large
+  - who: Brenda
+    mood: happy
+    pos: left
+    size: medium
+  lines:
+  - who: Brenda
+    text: Or upgrade to Brenda-Plus for unlimited blinking.
+  fx:
+  - spotlight
+  props: []
+caption: 'Efficiency has never looked so grim.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #corporatehumor #remotework #relatablememes #techsatire'
+description:
+  summary: Efficiency has never looked so grim.
+series: Pim and Soot Reel
+record_id: strip:reel:1797875948873154552:0
+auto: true
+instagram_hashtags_rotating: []

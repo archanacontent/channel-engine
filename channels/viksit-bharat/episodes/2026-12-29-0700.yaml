@@ -1,0 +1,83 @@
+skip: false
+skip_reason: ''
+title: While the world faces headwinds, India maintains growth momentum
+beats:
+- say: India achieved a three quarter average growth of 8.1 per cent in 2026.
+  caption: India achieved a three quarter average growth of 8.1% in 2026.
+  highlight: []
+  scene:
+    type: stat
+    value: 8.1%
+    label: 2026 three quarter average growth
+    source: EY Chief Policy Advisor
+- say: EY Chief Policy Advisor D K Srivastava says this performance was surprising given global headwinds.
+  caption: EY Chief Policy Advisor D K Srivastava says this performance was surprising given global headwinds.
+  highlight:
+  - global headwinds
+  scene:
+    type: headline
+    text: Strong growth despite global headwinds
+- say: Bilateral trade agreements are expected to provide tailwinds in 2027.
+  caption: Bilateral trade agreements are expected to provide tailwinds in 2027.
+  highlight:
+  - bilateral trade agreements
+  - tailwinds
+  scene:
+    type: list
+    title: 2027 Economic Tailwinds
+    items:
+    - Bilateral trade agreements
+    - Access to high end technology
+    - Improved trade balance
+    style: bullet
+- say: These agreements aim to keep medium to long term growth above 7 per cent.
+  caption: These agreements aim to keep medium to long term growth above 7%.
+  highlight: []
+  scene:
+    type: card
+    title: Growth Outlook
+    rows:
+    - - Long term growth target
+      - More than 7%
+- say: Will trade agreements secure this momentum? Follow for tomorrow's figure.
+  caption: Will trade agreements secure this momentum? Follow for tomorrow's figure.
+  highlight:
+  - secure this momentum
+  scene:
+    type: cta
+    line: Will trade agreements secure this momentum?
+    subline: Follow for tomorrow's figure.
+description:
+  summary: India achieved a three quarter average growth of 8.1 per cent in 2026.
+  details: EY Chief Policy Advisor D K Srivastava noted India's surprising 8.1 per cent growth average across three quarters in 2026. While global conflicts pose headwinds for 2027, bilateral trade agreements are expected to provide tailwinds. These agreements could help maintain long term growth above 7 per cent.
+  key_figures:
+  - '2026 three quarter average growth: 8.1%'
+  - 'Medium to long term growth target: More than 7%'
+  - 'Target current account deficit: Less than 1% of GDP'
+  sources:
+  - 'BusinessLine, 21 Dec 2026: https://www.thehindubusinessline.com/economy/growth-momentum-in-2027-to-face-resistance-from-global-conflicts-but-tailwinds-are-there-dk-srivastava/article71840820.ece'
+  released: 21 Dec 2026
+  source_link: https://www.thehindubusinessline.com/economy/growth-momentum-in-2027-to-face-resistance-from-global-conflicts-but-tailwinds-are-there-dk-srivastava/article71840820.ece
+seo:
+  seeds:
+  - India GDP growth 2026
+  - EY D K Srivastava interview
+  - India bilateral trade agreements
+  - India economic outlook 2027
+  hashtags:
+  - '#ViksitBharat'
+  - '#IndianEconomy'
+  - '#GDPGrowth'
+  - '#TradeAgreements'
+series: While the World
+record_id: vbnews:https://www.thehindubusinessline.com/economy/growth-momentum-in-2027-to-face-resistance-from-global-conflicts-but-tailwinds-are-there-dk-srivastava/article71840820.ece
+auto: true
+instagram_hashtags_rotating: []
+released: 21 Dec 2026
+posted: '2026-12-21'
+sector: Energy
+source_label: BusinessLine, 21 Dec 2026
+look:
+  palette: cream_on_navy
+  motion: grid
+  hook: stat_punch

@@ -1,0 +1,78 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Vague search provider descriptions stall user onboarding.
+  caption: Vague search provider descriptions stall user onboarding.
+  highlight:
+  - Vague search provider descriptions
+  scene:
+    type: headline
+    text: Vague descriptions stall onboarding
+- say: 'Three new search providers run only when you pick them: Cloudflare, Google through SearchApi, and Tabstack, which returns one cited answer instead of a list of links.'
+  caption: 'Three new search providers run only when you pick them: Cloudflare, Google through SearchApi, and Tabstack, which returns one cited answer instead of a list of links.'
+  highlight:
+  - Three new search providers run only when you pick them
+  scene:
+    type: compare
+    left_label: Original
+    left_text: 'Three new search providers run only when you pick them: Cloudflare, Google through SearchApi, and Tabstack, which returns one cited answer instead of a list of links.'
+    right_label: Rewritten
+    right_text: New on-demand search providers include Cloudflare, Google via SearchApi, and Tabstack, which provides a single cited answer.
+- say: The original sentence is wordy and buries the specific new features.
+  caption: The original sentence is wordy and buries the specific new features.
+  highlight:
+  - wordy
+  - buries the specific new features
+  scene:
+    type: list
+    title: Why it failed
+    items:
+    - Wordy phrasing
+    - Buried features
+    - Passive structure
+    style: bullet
+- say: Use active verbs and group related features to improve scanability.
+  caption: Use active verbs and group related features to improve scanability.
+  highlight:
+  - active verbs
+  - improve scanability
+  scene:
+    type: flow
+    steps:
+    - title: Identify
+      note: Find the core subject
+    - title: Simplify
+      note: Remove filler words
+    - title: Verify
+      note: Ensure technical accuracy
+- say: Be specific and concise to help users find what they need.
+  caption: Be specific and concise to help users find what they need.
+  highlight:
+  - specific
+  - concise
+  scene:
+    type: quote
+    text: Be specific and concise to help users find what they need.
+    highlight:
+    - specific and concise
+description:
+  what_was_fixed: I simplified a wordy sentence about new search providers in the pi-web-access README to make the features easier to scan.
+  rule: Use active verbs and group related features to improve scanability.
+  sources:
+  - 'nicobailon/pi-web-access README (MIT): https://github.com/nicobailon/pi-web-access'
+  source_link: https://github.com/nicobailon/pi-web-access
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write READMEs
+  - improving documentation
+  - technical writer onboarding
+  hashtags:
+  - '#TechnicalWriting'
+  - '#Documentation'
+series: Rewrite This
+record_id: repo:nicobailon/pi-web-access
+auto: true
+instagram_hashtags_rotating: []

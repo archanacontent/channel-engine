@@ -1,0 +1,63 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Vague documentation makes users guess how to use your data.
+  caption: Vague documentation makes users guess how to use your data.
+  highlight:
+  - Vague documentation
+  - users guess
+  scene:
+    type: headline
+    text: Vague docs create confusion
+- say: 'The S&P 5 0 0 README says: The three C S V files in this folder are the data. Everything else in the repository is used to build them.'
+  caption: 'The S&P 500 README says: The three CSV files in this folder are the data. Everything else in the repository is used to build them.'
+  highlight:
+  - The three CSV files
+  - Everything else
+  scene:
+    type: compare
+    left_label: Original
+    left_text: The three CSV files in this folder are the data. Everything else in the repository is used to build them.
+    right_label: Rewrite
+    right_text: This repository contains three CSV files providing S&P 500 index membership data from 1996 to the present.
+- say: The original version uses the word everything to describe the entire repository. That is too broad.
+  caption: The original version uses the word everything to describe the entire repository. That is too broad.
+  highlight:
+  - too broad
+  scene:
+    type: list
+    title: What was fixed
+    items:
+    - Removed vague pronouns
+    - Defined the data content
+    - Specified the date range
+    style: check
+- say: Be specific about what your files contain and what they do.
+  caption: Be specific about what your files contain and what they do.
+  highlight:
+  - Be specific
+  scene:
+    type: quote
+    text: Be specific about what your files contain and what they do.
+    highlight:
+    - Be specific
+description:
+  what_was_fixed: This video fixes vague prose in the S&P 500 README by replacing broad pronouns with specific details about the CSV files.
+  rule: Replace vague words like everything with specific descriptions of your files.
+  sources:
+  - 'fja05680/sp500 README (MIT): https://github.com/fja05680/sp500'
+  source_link: https://github.com/fja05680/sp500
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write better READMEs
+  - documentation best practices
+  hashtags:
+  - '#TechnicalWriting'
+  - '#DeveloperExperience'
+series: Rewrite This
+record_id: repo:fja05680/sp500
+auto: true
+instagram_hashtags_rotating: []

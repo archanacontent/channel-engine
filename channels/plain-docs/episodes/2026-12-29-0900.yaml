@@ -1,0 +1,56 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Vague requirements make users guess how your code actually works.
+  caption: Vague requirements make users guess how your code actually works.
+  scene:
+    type: headline
+    text: Vague requirements make users guess how your code actually works.
+  highlight: []
+- say: 'Original: To make the list, a proxy had to fetch a real U R L in full, so proxies that connect and then stall never appear. Rewrite: Only proxies that fully fetch a real U R L make the list. Stalled connections are excluded.'
+  caption: 'Original: To make the list, a proxy had to fetch a real URL in full, so proxies that connect and then stall never appear. Rewrite: Only proxies that fully fetch a real URL make the list. Stalled connections are excluded.'
+  scene:
+    type: compare
+    left_label: Original
+    left_text: To make the list, a proxy had to fetch a real URL in full, so proxies that connect and then stall never appear.
+    right_label: Rewrite
+    right_text: Only proxies that fully fetch a real URL make the list. Stalled connections are excluded.
+  highlight: []
+- say: The original sentence creates a confusing, wordy narrative. By splitting the rule from the result, the reader understands the quality criteria instantly.
+  caption: The original sentence creates a confusing, wordy narrative. By splitting the rule from the result, the reader understands the quality criteria instantly.
+  scene:
+    type: list
+    title: Why this works
+    items:
+    - Clarity over narrative flow
+  highlight: []
+- say: For the monosans proxy list, this change removes ambiguity about why some connections fail.
+  caption: For the monosans/proxy-list, this change removes ambiguity about why some connections fail.
+  scene:
+    type: headline
+    text: Removing ambiguity in the monosans/proxy-list
+  highlight: []
+- say: State the requirement first, then state the result.
+  caption: State the requirement first, then state the result.
+  scene:
+    type: quote
+    text: State the requirement first, then state the result.
+    title: The Rule
+  highlight: []
+description:
+  what_was_fixed: The README explanation for proxy filtering was simplified to be direct and less wordy. This removes confusion about connection quality criteria.
+  rule: State the requirement first, then state the result.
+  sources:
+  - 'monosans/proxy-list README (MIT): https://github.com/monosans/proxy-list'
+  source_link: https://github.com/monosans/proxy-list
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write documentation
+  - improving readme files
+  - clear technical communication
+series: Rewrite This
+record_id: repo:monosans/proxy-list
+auto: true
+instagram_hashtags_rotating: []

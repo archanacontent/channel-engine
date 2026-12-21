@@ -1,0 +1,78 @@
+skip: false
+skip_reason: ''
+title: 'Mars Odyssey: what just happened'
+beats:
+- say: NASA's Mars Odyssey orbiter has sent its final images of the Red Planet.
+  caption: NASA's Mars Odyssey orbiter has sent its final images of the Red Planet.
+  highlight:
+  - final images of the Red Planet
+  scene:
+    type: headline
+    text: Mars Odyssey mission ends
+- say: The spacecraft ran out of fuel and ended its mission on December 7, 2026.
+  caption: The spacecraft ran out of fuel and ended its mission on December 7, 2026.
+  highlight:
+  - ended its mission on December 7, 2026
+  scene:
+    type: stat
+    value: Dec. 7, 2026
+    label: Mission end date
+- say: One final view shows Mount Sharp at the bottom and the rim of Gale Crater at the top.
+  caption: One final view shows Mount Sharp at the bottom and the rim of Gale Crater at the top.
+  highlight:
+  - Mount Sharp
+  - Gale Crater
+  scene:
+    type: image
+    credit: NASA/JPL-Caltech/ASU
+- say: The THEMIS camera used thermal inertia to distinguish between rocks, sand, and dust by how they emit heat.
+  caption: The THEMIS camera used thermal inertia to distinguish between rocks, sand, and dust by how they emit heat.
+  highlight:
+  - distinguish between rocks, sand, and dust
+  scene:
+    type: card
+    title: THEMIS capabilities
+    rows:
+    - - Visible light
+      - 'Yes'
+    - - Infrared light
+      - 'Yes'
+    - - Measures
+      - Thermal inertia
+- say: For 25 years, this mission mapped the ice and chemical makeup of the Martian surface.
+  caption: For 25 years, this mission mapped the ice and chemical makeup of the Martian surface.
+  highlight:
+  - mapped the ice and chemical makeup
+  scene:
+    type: list
+    title: Mission legacy
+    items:
+    - Mapped surface elements
+    - Identified landing sites
+    - Studied Martian clouds
+    style: bullet
+- say: Source in the description.
+  caption: Source in the description.
+  highlight:
+  - Source in the description
+  scene:
+    type: cta
+    line: Explore the mission
+    subline: Source in the description
+description:
+  explainer: NASA's Mars Odyssey orbiter has completed its mission after 25 years of mapping Mars. The spacecraft sent final images of Mount Sharp and Gale Crater before running out of fuel.
+  sources:
+  - 'NASA: https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/'
+seo:
+  seeds:
+  - NASA Mars Odyssey mission end
+  - Mars Odyssey final images
+  - Mars Odyssey mission facts
+  - Mount Sharp Gale Crater Mars
+  hashtags:
+  - '#Mars'
+  - '#NASA'
+series: Mission Log
+record_id: nasanews:https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/
+auto: true
+instagram_hashtags_rotating: []

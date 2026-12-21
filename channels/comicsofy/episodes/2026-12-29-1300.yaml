@@ -1,0 +1,90 @@
+format: strip
+kind: image
+tone: cozy
+title: A Cozy Spot
+hook: When a tiny ghost shares a warm sunbeam.
+premise: Pim finds the best sunbeam on a cold day, and Soot joins him.
+panels:
+- room: living_room
+  shot: medium
+  cast:
+  - who: Pim
+    mood: happy
+    pos: center
+    size: small
+  lines:
+  - who: Pim
+    text: The absolute finest sunbeam of the season.
+  props:
+  - name: plant
+    spot: left
+- room: living_room
+  shot: medium
+  cast:
+  - who: Pim
+    mood: happy
+    pos: left
+    size: small
+  - who: Soot
+    mood: neutral
+    pos: right
+    size: small
+  lines:
+  - who: Soot
+    text: Move over.
+  props:
+  - name: plant
+    spot: left
+- room: living_room
+  shot: close
+  cast:
+  - who: Pim
+    mood: love
+    pos: left
+    size: small
+  - who: Soot
+    mood: sleeping
+    pos: right
+    size: small
+  lines:
+  - who: Pim
+    text: Plenty of room for two.
+  fx:
+  - sparkles
+  props:
+  - name: plant
+    spot: left
+- room: living_room
+  shot: extreme_close
+  cast:
+  - who: Soot
+    mood: sleeping
+    pos: center
+    size: medium
+  lines:
+  - who: Soot
+    text: Hush now.
+  fx:
+  - hearts
+  props:
+  - name: plant
+    spot: right
+caption: 'The only meeting that matters today.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #comix #warmth #ghost #cat'
+description:
+  summary: The only meeting that matters today.
+series: Pim and Soot Comic
+record_id: strip:image:1797875682304937705:0
+auto: true
+instagram_hashtags_rotating: []

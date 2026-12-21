@@ -1,0 +1,83 @@
+skip: false
+skip_reason: ''
+title: 'What you''re looking at: The Moon''s Orientale basin'
+beats:
+- say: The Orion spacecraft flies past a six hundred mile wide impact crater on the Moon.
+  caption: The Orion spacecraft flies past a 600-mile-wide impact crater on the Moon.
+  highlight: []
+  scene:
+    type: headline
+    text: Orion flies past Orientale basin
+- say: This is the Orientale basin, a massive crater ringed by mountains.
+  caption: This is the Orientale basin, a massive crater ringed by mountains.
+  highlight:
+  - Orientale basin
+  - ringed by mountains
+  scene:
+    type: image
+    credit: NASA/JSC
+- say: The basin straddles the line between the lunar near side and the far side.
+  caption: The basin straddles the line between the lunar near side and the far side.
+  highlight:
+  - straddles the line
+  - near side and the far side
+  scene:
+    type: compare
+    left_label: Far side
+    left_text: The hemisphere we cannot see from Earth
+    right_label: Near side
+    right_text: The hemisphere we see every day
+- say: To the left of the crater lies the far side, while the near side sits to the right.
+  caption: To the left of the crater lies the far side, while the near side sits to the right.
+  highlight:
+  - near side sits to the right
+  scene:
+    type: flow
+    steps:
+    - title: Left
+      note: Lunar far side
+    - title: Center
+      note: Orientale basin
+    - title: Right
+      note: Lunar near side
+- say: The near side is covered in giant, dark patches of ancient lava flows.
+  caption: The near side is covered in giant, dark patches of ancient lava flows.
+  highlight:
+  - dark patches
+  - ancient lava flows
+  scene:
+    type: list
+    title: Lunar Surface Features
+    items:
+    - Orientale mountains
+    - Ancient lava patches
+    - Impact crater ring
+    style: bullet
+- say: Image credit in the description.
+  caption: Image credit in the description.
+  highlight: []
+  scene:
+    type: cta
+    line: Discover more space science
+    subline: Every single day
+description:
+  explainer: This image shows the Orion spacecraft near the Moon's Orientale basin. The massive impact crater sits between the lunar near side and the far side.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/art002e009562'
+  credit: NASA
+seo:
+  seeds:
+  - Moon Orientale basin
+  - Orion spacecraft Moon
+  - lunar near side vs far side
+  - NASA Moon images
+  hashtags:
+  - '#SpaceScience'
+  - '#Moon'
+series: Look Closer
+record_id: nasa:art002e009562
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2026-12-29-0900.jpg
+  credit: NASA
