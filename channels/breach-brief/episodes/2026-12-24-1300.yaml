@@ -1,0 +1,64 @@
+skip: false
+title: 'Exploited now: Drupal Core CVE-2026-154269'
+beats:
+- say: Unauthenticated attackers are actively exploiting a missing authorization flaw in Drupal Core.
+  caption: Unauthenticated attackers are actively exploiting a missing authorization flaw in Drupal Core.
+  scene:
+    type: headline
+    kicker: Active Threat
+    text: Unauthenticated Data Disclosure in Drupal Core
+  highlight:
+  - missing authorization flaw
+  - Drupal Core
+- say: C I S A added C V E 2026 1 5 4 2 6 9 to its catalog after attackers bypassed access restrictions in the JSON A P I component to read restricted data.
+  caption: CISA added CVE-2026-154269 to its catalog after attackers bypassed access restrictions in the JSON:API component to read restricted data.
+  scene:
+    type: stat
+    value: Drupal Core missing authorization in JSON:API component allows remote data disclosure.
+    label: CVE-2026-154269
+  highlight:
+  - bypassed access restrictions
+  - JSON:API component
+- say: The vulnerability affects Drupal Core versions up to 10 point 6 point 24, 11 point 4 point 15, 11 point 5 point 1, and 12 point 0 point 1.
+  caption: The vulnerability affects Drupal Core versions up to 10.6.24, 11.4.15, 11.5.1, and 12.0.1.
+  scene:
+    type: stat
+    value: CISA KEV
+    label: Exploited Vulnerability
+  highlight:
+  - Drupal Core versions
+- say: Apply mitigations following vendor instructions and federal B O D 26 04 guidance, or discontinue product use if mitigations are unavailable.
+  caption: Apply mitigations following vendor instructions and federal BOD 26-04 guidance, or discontinue product use if mitigations are unavailable.
+  scene:
+    type: list
+    title: Required Actions
+    items:
+    - Required actions for Drupal Core flaw.
+  highlight:
+  - vendor instructions
+  - BOD 26-04 guidance
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  scene:
+    type: cta
+    line: Sources are in the description.
+    subline: Cybersecurity Daily
+  highlight:
+  - Sources are in the description.
+description:
+  summary: CISA added CVE-2026-154269 to the Known Exploited Vulnerabilities catalog on December 17, 2026, due to active exploitation of a missing authorization flaw in Drupal Core's JSON:API component.
+  affected: This vulnerability affects Drupal Core versions from 0.0.0 to 10.6.24, 11.0.0 to 11.4.15, 11.5.0 to 11.5.1, and 12.0.0 to 12.0.1.
+  action: Apply mitigations per vendor instructions and BOD 26-04 guidance, execute forensics triage, or discontinue use if mitigations are unavailable.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-154269'
+seo:
+  seeds:
+  - Drupal Core vulnerability CVE-2026-154269
+  - Drupal JSON API authorization flaw
+  - CISA KEV Drupal Core exploit
+  - Drupal security update patch
+series: Exploited Today
+record_id: kev:CVE-2026-154269
+auto: true
+instagram_hashtags_rotating: []

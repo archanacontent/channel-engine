@@ -1,0 +1,72 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Windows only honored Specified Processors when exactly one CPU was selected.
+  caption: Windows only honored Specified Processors when exactly one CPU was selected.
+  highlight:
+  - Windows only honored
+  - exactly one CPU
+  scene:
+    type: headline
+    text: Windows CPU Interrupt Limitation
+- say: The original text says, On the systems tested so far, Windows only honored Specified Processors when exactly one CPU was selected.
+  caption: The original text says, On the systems tested so far, Windows only honored Specified Processors when exactly one CPU was selected.
+  highlight:
+  - On the systems tested so far
+  scene:
+    type: compare
+    left_label: Original
+    left_text: On the systems tested so far, Windows only honored "Specified Processors" when exactly one CPU was selected.
+    right_label: Improved
+    right_text: Windows only honors Specified Processors when exactly one CPU is selected.
+- say: Remove the filler phrase about systems tested so far. Use the present tense to state a technical fact.
+  caption: Remove the filler phrase about systems tested so far. Use the present tense to state a technical fact.
+  highlight:
+  - Remove the filler phrase
+  - Use the present tense
+  scene:
+    type: list
+    title: The Edits
+    items:
+    - Remove filler phrases
+    - Use present tense
+    - State facts directly
+    style: check
+- say: With several CPUs, the interrupts fell back to CPU 0.
+  caption: With several CPUs, the interrupts fell back to CPU 0.
+  highlight:
+  - fell back to CPU 0
+  scene:
+    type: stat
+    value: '0'
+    label: Fallback CPU
+- say: Avoid qualifying facts with vague testing history.
+  caption: Avoid qualifying facts with vague testing history.
+  highlight:
+  - Avoid qualifying facts
+  scene:
+    type: quote
+    text: Avoid qualifying facts with vague testing history.
+    highlight:
+    - Avoid qualifying facts
+description:
+  what_was_fixed: This video fixes wordy phrasing in the GoInterruptPolicy README regarding Windows CPU behavior.
+  rule: Remove filler phrases like "on the systems tested so far" to state technical facts directly.
+  sources:
+  - 'spddl/GoInterruptPolicy README (MIT): https://github.com/spddl/GoInterruptPolicy'
+  source_link: https://github.com/spddl/GoInterruptPolicy
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write documentation
+  - README documentation rewrite
+  - improving technical prose
+  hashtags:
+  - '#TechnicalWriting'
+  - '#Documentation'
+series: Rewrite This
+record_id: repo:spddl/GoInterruptPolicy
+auto: true
+instagram_hashtags_rotating: []

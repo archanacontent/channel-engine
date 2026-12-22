@@ -1,0 +1,77 @@
+skip: false
+title: 'Exploited now: Ping Identity PingAM CVE-2026-133146'
+beats:
+- say: Attackers are registering reserved usernames in Ping A M to gain elevated access.
+  caption: Attackers are registering reserved usernames in PingAM to gain elevated access.
+  scene:
+    type: headline
+    kicker: Active Attack
+    text: PingAM Username Collision Exploit
+  highlight:
+  - registering reserved usernames
+  - elevated access
+- say: C V E 2026, 1 3 3 1 4 6 has a critical score of 9 point 5.
+  caption: CVE-2026-133146 has a critical score of 9.5.
+  scene:
+    type: stat
+    value: CVE-2026-133146
+    label: Vulnerability Details
+  highlight:
+  - CVE-2026-133146
+  - critical score of 9.5
+- say: It impacts default self-hosted deployments exposing self-service registration in the top-level realm, including certain deployments using Ping I D M or Forge Ops.
+  caption: It impacts default self-hosted deployments exposing self-service registration in the top-level realm, including certain deployments using PingIDM or ForgeOps.
+  scene:
+    type: compare
+    left_label: Vulnerable Setup
+    left_text: Top-level realm self-service registration enabled
+    right_label: Attack Vector
+    right_text: Reserved identity username collision
+  highlight:
+  - default self-hosted deployments
+  - PingIDM or ForgeOps
+- say: C I S A added it to the Known Exploited Vulnerabilities catalog on December 17, 2026, with federal remediation due December 20, 2026.
+  caption: CISA added it to the Known Exploited Vulnerabilities catalog on December 17, 2026, with federal remediation due December 20, 2026.
+  scene:
+    type: headline
+    value: 9.5 CVSS score capability rating
+    kicker: ''
+    text: 9.5 CVSS score capability rating
+  highlight:
+  - December 17, 2026
+  - December 20, 2026
+- say: Apply mitigations from vendor instructions, ensure compliance with C I S A guidance, or discontinue use if mitigations are unavailable.
+  caption: Apply mitigations from vendor instructions, ensure compliance with CISA guidance, or discontinue use if mitigations are unavailable.
+  scene:
+    type: list
+    title: Required Actions
+    items:
+    - Mitigation steps
+  highlight:
+  - Apply mitigations
+  - discontinue use
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  scene:
+    type: cta
+    line: Sources in description
+    subline: Stay protected today
+  highlight:
+  - Sources are in the description.
+description:
+  summary: Attackers are actively abusing an incomplete list of disallowed inputs in Ping Identity PingAM to gain temporary elevated access by registering reserved usernames.
+  affected: This flaw impacts default unhardened self-hosted PingAM deployments with self-service registration exposed in the top-level realm, including certain setups using PingIDM or ForgeOps.
+  action: Apply mitigations per vendor instructions following CISA BOD 26-04 guidance or discontinue using the product if mitigations are unavailable.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-133146'
+seo:
+  seeds:
+  - PingAM vulnerability CVE-2026-133146
+  - Ping Identity security patch
+  - PingIDM self-service registration flaw
+  - CISA KEV catalog updates
+series: Exploited Today
+record_id: kev:CVE-2026-133146
+auto: true
+instagram_hashtags_rotating: []

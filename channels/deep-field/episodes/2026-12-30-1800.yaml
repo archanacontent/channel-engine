@@ -1,0 +1,74 @@
+skip: false
+skip_reason: ''
+title: 'What you''re looking at: Yucatan peninsula city lights'
+beats:
+- say: City lights glow across Mexico's Yucatan peninsula from two hundred fifty eight miles above Earth.
+  caption: City lights glow across Mexico's Yucatan peninsula from 258 miles above Earth.
+  highlight:
+  - City lights glow
+  - Yucatan peninsula
+  scene:
+    type: headline
+    text: City lights of Yucatan
+- say: The International Space Station captured this long duration photograph while orbiting the planet.
+  caption: The International Space Station captured this long duration photograph while orbiting the planet.
+  highlight:
+  - International Space Station
+  - long duration photograph
+  scene:
+    type: image
+    credit: NASA/JSC
+- say: Look past the lights to see the atmospheric glow and star trails streaking across the sky.
+  caption: Look past the lights to see the atmospheric glow and star trails streaking across the sky.
+  highlight:
+  - atmospheric glow
+  - star trails
+  scene:
+    type: list
+    title: Visible features
+    items:
+    - City lights
+    - Atmospheric glow
+    - Star trails
+    style: bullet
+- say: This view shows the intersection of human activity and the natural cosmos from orbit.
+  caption: This view shows the intersection of human activity and the natural cosmos from orbit.
+  highlight:
+  - human activity
+  - natural cosmos
+  scene:
+    type: card
+    title: Observation Details
+    rows:
+    - - Location
+      - Yucatan peninsula
+    - - Altitude
+      - 258 miles
+- say: Image credit in the description.
+  caption: Image credit in the description.
+  highlight: []
+  scene:
+    type: cta
+    line: Follow Space Science
+    subline: Daily space discoveries
+description:
+  explainer: This NASA photograph shows the city lights of Mexico's Yucatan peninsula. It also captures Earth's atmospheric glow and star trails from the International Space Station.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/iss072e518202'
+  credit: NASA
+seo:
+  seeds:
+  - Yucatan peninsula city lights from space
+  - ISS view of Mexico
+  - NASA star trails photograph
+  - International Space Station Earth lights
+  hashtags:
+  - '#SpaceScience'
+  - '#NASA'
+series: Look Closer
+record_id: nasa:iss072e518202
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2026-12-30-1800.jpg
+  credit: NASA

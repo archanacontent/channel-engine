@@ -1,0 +1,56 @@
+skip: false
+title: 'Exploited now: Liferay Portal CVE-2025-4388'
+beats:
+- say: Liferay Portal and DXP users are under attack from a new cross-site scripting vulnerability.
+  caption: Liferay Portal and DXP users are under attack from a new cross-site scripting vulnerability.
+  scene:
+    type: headline
+    text: Active Liferay Vulnerability
+  highlight: []
+- say: The flaw, tracked as C V E 2 0 2 5 4 3 8 8, lets unauthenticated attackers inject malicious code.
+  caption: The flaw, tracked as CVE-2025-4388, lets unauthenticated attackers inject malicious code.
+  scene:
+    type: stat
+    value: CVE-2025-4388
+    label: Vulnerability Details
+  highlight: []
+- say: It impacts Liferay Portal versions 7.4.0 through 7.4.3.131 and various Liferay DXP releases.
+  caption: It impacts Liferay Portal versions 7.4.0 through 7.4.3.131 and various Liferay DXP releases.
+  scene:
+    type: list
+    title: Affected Versions
+    items:
+    - Portal 7.4.0 to 7.4.3.131
+  highlight: []
+- say: Apply vendor mitigations immediately or discontinue use of the product if no fix is available.
+  caption: Apply vendor mitigations immediately or discontinue use of the product if no fix is available.
+  scene:
+    type: list
+    title: Required Action
+    items:
+    - Apply vendor mitigations
+  highlight: []
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  scene:
+    type: cta
+    line: Stay secure.
+    subline: Sources are in the description.
+  highlight: []
+description:
+  summary: Liferay Portal and DXP contain a reflected cross-site scripting vulnerability that allows unauthenticated remote attackers to inject malicious JavaScript. This vulnerability is being actively exploited and requires immediate mitigation.
+  affected: Affected products include Liferay Portal 7.4.0 through 7.4.3.131 and multiple versions of Liferay DXP.
+  action: Apply vendor mitigations in accordance with CISA guidance or discontinue use of the product.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2025-4388'
+seo:
+  seeds:
+  - CVE-2025-4388
+  - Liferay vulnerability
+  - CISA KEV
+  - active cyber attack
+series: Exploited Today
+record_id: kev:CVE-2025-4388
+auto: true
+instagram_hashtags_rotating: []

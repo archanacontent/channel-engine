@@ -256,5 +256,11 @@
   "palette": "cream_on_navy",
   "motion": "grid",
   "hook": "stat_punch"
+ },
+ {
+  "stem": "2026-12-30-0700",
+  "palette": "blue_on_cream",
+  "motion": "waves",
+  "hook": "contrast_split"
  }
 ]

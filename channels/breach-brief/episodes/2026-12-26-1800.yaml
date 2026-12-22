@@ -1,0 +1,79 @@
+skip: false
+skip_reason: ''
+title: 'Exploited now: ADOdb CVE-2025-46337'
+beats:
+- say: Attackers are exploiting a critical SQL injection vulnerability in ADOdb to execute arbitrary SQL statements.
+  caption: Attackers are exploiting a critical SQL injection vulnerability in ADOdb to execute arbitrary SQL statements.
+  highlight:
+  - critical SQL injection vulnerability
+  - execute arbitrary SQL statements
+  scene:
+    type: headline
+    text: Critical ADOdb SQL Injection
+- say: This flaw affects the p g underscore insert underscore i d method when connecting to a PostgreSQL database using user supplied data.
+  caption: This flaw affects the pg_insert_id() method when connecting to a PostgreSQL database using user-supplied data.
+  highlight:
+  - pg_insert_id() method
+  - PostgreSQL database
+  scene:
+    type: card
+    title: Vulnerability Details
+    rows:
+    - - CVE ID
+      - CVE-2025-46337
+    - - Product
+      - ADOdb
+    - - Added Date
+      - '2026-12-16'
+    - - Due Date
+      - '2026-12-19'
+- say: The vulnerability carries a CVSS base score of 1 0 point 0, making it a critical risk for any application using improper query parameter escaping.
+  caption: The vulnerability carries a CVSS base score of 10.0, making it a critical risk for any application using improper query parameter escaping.
+  highlight:
+  - CVSS base score of 10.0
+  - critical risk
+  scene:
+    type: stat
+    value: '10.0'
+    label: CVSS Base Score
+- say: To protect your systems, update to version 5. 2 2. 9 immediately. If mitigations are unavailable, you must discontinue use of the product.
+  caption: To protect your systems, update to version 5.22.9 immediately. If mitigations are unavailable, you must discontinue use of the product.
+  highlight:
+  - update to version 5.22.9
+  - discontinue use
+  scene:
+    type: list
+    title: Required Actions
+    items:
+    - Update to version 5.22.9
+    - Apply vendor mitigations
+    - Discontinue if unpatched
+    style: check
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  highlight:
+  - Sources are in the description
+  scene:
+    type: cta
+    line: Stay Protected
+    subline: Sources are in the description.
+description:
+  summary: Attackers are using CVE-2025-46337 to execute arbitrary SQL statements via ADOdb.
+  affected: Applications using ADOdb with a PostgreSQL database and user-supplied data in the pg_insert_id() method.
+  action: Update ADOdb to version 5.22.9 or follow vendor mitigation instructions immediately.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2025-46337'
+seo:
+  seeds:
+  - CVE-2025-46337 exploit
+  - ADOdb SQL injection fix
+  - CISA KEV ADOdb
+  - PostgreSQL security vulnerability
+  hashtags:
+  - '#Cybersecurity'
+  - '#Infosec'
+series: Exploited Today
+record_id: kev:CVE-2025-46337
+auto: true
+instagram_hashtags_rotating: []

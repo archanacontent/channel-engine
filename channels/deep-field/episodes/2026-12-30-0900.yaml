@@ -1,0 +1,60 @@
+skip: false
+title: 'What you''re looking at: Full Wolf Moon Rise'
+beats:
+- say: The full Moon rises directly above the Lincoln Memorial and the Memorial Bridge.
+  caption: The full Moon rises directly above the Lincoln Memorial and the Memorial Bridge.
+  scene:
+    type: headline
+    text: Full Moon over the Lincoln Memorial
+  highlight:
+  - full Moon rises
+- say: Captured on January 13, 2025, this view looks toward the nation capital from Arlington, Virginia.
+  caption: Captured on January 13, 2025, this view looks toward the nation capital from Arlington, Virginia.
+  scene:
+    type: headline
+    value: Jan 13 2025optic credit NASA Bill Ingalls
+    kicker: ''
+    text: Jan 13 2025optic credit NASA Bill Ingalls
+  highlight:
+  - January 13, 2025
+- say: In January, the full lunar phase is traditionally known as the Wolf Moon.
+  caption: In January, the full lunar phase is traditionally known as the Wolf Moon.
+  scene:
+    type: stat
+    value: Wolf Moon
+    label: Lunar Details
+  highlight:
+  - Wolf Moon
+- say: This striking alignment highlights our nearest celestial neighbor against historical architecture.
+  caption: This striking alignment highlights our nearest celestial neighbor against historical architecture.
+  scene:
+    type: image
+    credit: NASA Bill Ingalls
+  highlight:
+  - nearest celestial neighbor
+- say: Image credit in the description.
+  caption: Image credit in the description.
+  scene:
+    type: cta
+    line: See more space images daily
+    subline: Subscribe for more context
+  highlight:
+  - Image credit
+description:
+  explainer: The Full Wolf Moon rises above the Lincoln Memorial and the Memorial Bridge on January 13, 2025, photographed from Arlington, Virginia by Bill Ingalls.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/NHQ202501130001'
+  credit: (NASA/Bill Ingalls)
+seo:
+  seeds:
+  - Wolf Moon NASA
+  - Full Moon Lincoln Memorial
+  - January 2025 Moon rise
+skip_reason: ''
+series: Look Closer
+record_id: nasa:NHQ202501130001
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2026-12-30-0900.jpg
+  credit: (NASA/Bill Ingalls)

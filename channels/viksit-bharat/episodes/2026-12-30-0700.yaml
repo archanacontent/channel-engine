@@ -1,0 +1,80 @@
+skip: false
+title: 'Honey Exports: 2014 vs today'
+beats:
+- say: Honey exports rose from twenty nine thousand six hundred tonnes in twenty fourteen fifteen to one lakh fourteen thousand five hundred seventy tonnes in twenty twenty five twenty six.
+  caption: Honey exports rose from 29,600 tonnes in 2014-15 to 1,14,570.19 tonnes in 2025-26.
+  scene:
+    type: compare
+    left_label: 2014-15
+    left_text: 29,600 tonnes
+    right_label: 2025-26
+    right_text: 1,14,570.19 tonnes
+  highlight:
+  - 29,600 tonnes
+  - 1,14,570.19 tonnes
+- say: Government records confirm India is the second largest exporter of natural honey globally.
+  caption: Government records confirm India is the second largest exporter of natural honey globally.
+  scene:
+    type: headline
+    value: 2nd Largest Exporter
+    kicker: ''
+    text: 2nd Largest Exporter
+  highlight:
+  - second largest exporter
+- say: Domestic production increased from one point three three lakh tonnes in twenty twenty twenty one to one point five one lakh tonnes in twenty twenty five twenty six.
+  caption: Domestic production increased from 1.33 lakh tonnes in 2020-21 to 1.51 lakh tonnes in 2025-26.
+  scene:
+    type: stat
+    value: 1.51 lakh tonnes
+    label: Production Growth
+  highlight:
+  - 1.33 lakh tonnes
+  - 1.51 lakh tonnes
+- say: Over twenty five point five one lakh bee colonies are now registered on the Madhukranti portal to ensure traceability.
+  caption: Over 25.51 lakh bee colonies are now registered on the Madhukranti portal to ensure traceability.
+  scene:
+    type: headline
+    value: 25.51 lakh colonies
+    kicker: ''
+    text: 25.51 lakh colonies
+  highlight:
+  - 25.51 lakh bee colonies
+- say: India is scaling up its agricultural output. Follow for tomorrow's figure.
+  caption: India is scaling up its agricultural output. Follow for tomorrow's figure.
+  scene:
+    type: cta
+    line: India is scaling up its agricultural output.
+    subline: Follow for tomorrow's figure.
+  highlight: []
+description:
+  summary: India has become the world's second largest exporter of natural honey, with exports reaching 1,14,570.19 tonnes in 2025-26.
+  details: The Government of India reported a significant increase in honey production and exports over the last decade. Honey production rose to 1.51 lakh tonnes in 2025-26, supported by the Madhukranti portal which tracks over 25.51 lakh bee colonies. Exports have also grown in value, reaching $208 million in 2025-26.
+  key_figures: '2014-15 Exports: 29,600 tonnes
+
+    2025-26 Exports: 1,14,570.19 tonnes
+
+    2025-26 Export Value: $208 million
+
+    Registered Bee Colonies: 25.51 lakh'
+  sources:
+  - 'BusinessLine, 22 Dec 2026: https://www.thehindubusinessline.com/economy/agri-business/indias-honey-production-exports-witness-significant-growth/article71844757.ece'
+  released: 22 Dec 2026
+  source_link: https://www.thehindubusinessline.com/economy/agri-business/indias-honey-production-exports-witness-significant-growth/article71844757.ece
+seo:
+  seeds:
+  - India honey production growth
+  - Madhukranti portal details
+  - India agriculture exports statistics
+  - natural honey exports India
+series: Then vs Now
+record_id: vbnews:https://www.thehindubusinessline.com/economy/agri-business/indias-honey-production-exports-witness-significant-growth/article71844757.ece
+auto: true
+instagram_hashtags_rotating: []
+released: 22 Dec 2026
+posted: '2026-12-22'
+sector: Startups and Markets
+source_label: BusinessLine, 22 Dec 2026
+look:
+  palette: blue_on_cream
+  motion: waves
+  hook: contrast_split

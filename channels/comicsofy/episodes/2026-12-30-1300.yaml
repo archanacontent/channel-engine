@@ -1,0 +1,89 @@
+format: strip
+kind: image
+tone: cozy
+title: The Softest Haunting
+hook: When a ghost tries to haunt a golden retriever
+premise: Pim attempts to practice his gentlest ghostly boo on Biscuit, who immediately treats the floating ghost as a cozy warm pillow.
+panels:
+- room: living_room
+  shot: medium
+  cast:
+  - who: Pim
+    mood: happy
+    pos: left
+    size: small
+  - who: Biscuit
+    mood: happy
+    pos: right
+    size: large
+  lines:
+  - who: Pim
+    text: Brace yourself, Biscuit! I am practicing my haunting!
+  focus: Pim floating excitedly in front of Biscuit.
+  props: []
+- room: living_room
+  shot: close
+  cast:
+  - who: Pim
+    mood: proud
+    pos: center
+    size: small
+  lines:
+  - who: Pim
+    text: Boo! Did a chill just run down your spine?
+  fx:
+  - sparkles
+  sfx: WHISPER
+  props: []
+- room: living_room
+  shot: medium
+  cast:
+  - who: Pim
+    mood: shocked
+    pos: near_left
+    size: small
+  - who: Biscuit
+    mood: sleeping
+    pos: center
+    size: large
+  lines:
+  - who: Biscuit
+    text: Thank you for bringing the cloud bed.
+  focus: Biscuit resting his chin heavily on floating Pim.
+  props: []
+- room: living_room
+  shot: close
+  cast:
+  - who: Pim
+    mood: love
+    pos: near_left
+    size: small
+  - who: Biscuit
+    mood: sleeping
+    pos: center
+    size: large
+  lines:
+  - who: Pim
+    text: I am a terrifyingly comfortable phantom.
+  fx:
+  - hearts
+  props: []
+caption: 'The scariest thing about Pim is how soft he is.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #wholesomecomics #dogsoftheday #ghostlife #cozyvibes'
+description:
+  summary: The scariest thing about Pim is how soft he is.
+series: Pim and Soot Comic
+record_id: strip:image:1797954720521816945:0
+auto: true
+instagram_hashtags_rotating: []

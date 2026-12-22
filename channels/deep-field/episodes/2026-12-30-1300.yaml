@@ -1,0 +1,57 @@
+skip: false
+skip_reason: ''
+title: 'Space Out: what just happened'
+beats:
+- say: The Large Magellanic Cloud spans twice the height and ten times the width of a full moon.
+  caption: The Large Magellanic Cloud spans twice the height and ten times the width of a full moon.
+  highlight:
+  - twice the height
+  - ten times the width
+  scene:
+    type: headline
+    text: A massive view of the Large Magellanic Cloud
+- say: This satellite galaxy of our Milky Way is captured in ultra high definition by the Nancy Grace Roman Space Telescope.
+  caption: This satellite galaxy of our Milky Way is captured in ultra high definition by the Nancy Grace Roman Space Telescope.
+  highlight:
+  - satellite galaxy
+  - Nancy Grace Roman Space Telescope
+  scene:
+    type: image
+    credit: NASA, STScI, Caltech/IPAC
+- say: NASA released these images as part of Space Out, a collection of space and Earth visuals paired with calm music.
+  caption: NASA released these images as part of Space Out, a collection of space and Earth visuals paired with calm music.
+  highlight:
+  - Space Out
+  - calm music
+  scene:
+    type: card
+    title: Space Out on NASA+
+    rows:
+    - - Content
+      - Ultra high-definition images
+    - - Audio
+      - Calm music
+- say: You can watch the full collection for free on NASA plus.
+  caption: You can watch the full collection for free on NASA plus.
+  highlight: []
+  scene:
+    type: cta
+    line: Explore Space Out
+    subline: Free on NASA+
+description:
+  explainer: NASA released new ultra high-definition images of the Large Magellanic Cloud through the Space Out series. These visuals from the Nancy Grace Roman Space Telescope are available on NASA+.
+  sources:
+  - 'NASA: https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/'
+seo:
+  seeds:
+  - Large Magellanic Cloud images
+  - Nancy Grace Roman Space Telescope
+  - NASA Space Out series
+  - satellite galaxy of Milky Way
+  hashtags:
+  - '#Space'
+  - '#NASA'
+series: Mission Log
+record_id: nasanews:https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/
+auto: true
+instagram_hashtags_rotating: []

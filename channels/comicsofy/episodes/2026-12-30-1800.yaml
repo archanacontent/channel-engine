@@ -1,0 +1,97 @@
+format: strip
+kind: reel
+tone: dark
+title: Luxury Upgrades
+hook: When your landlord rebrands a ceiling collapse
+premise: Mr. Okafor cheerfully rebrands a massive hole in Dev's ceiling as a luxury open-concept skylight feature and raises the rent.
+panels:
+- room: bedroom_night
+  shot: medium
+  cast:
+  - who: Dev
+    mood: tired
+    pos: left
+    size: medium
+    holding: phone
+  - who: Mr. Okafor
+    mood: happy
+    pos: right
+    size: medium
+  lines:
+  - who: Dev
+    text: Mr. Okafor, my ceiling fell on my bed.
+  - who: Mr. Okafor
+    text: Congratulations! You've been upgraded!
+  focus: Dev points at the massive damage while Mr. Okafor beams with genuine pride.
+  props: []
+- room: bedroom_night
+  shot: medium
+  cast:
+  - who: Dev
+    mood: deadpan
+    pos: left
+    size: medium
+  - who: Mr. Okafor
+    mood: proud
+    pos: right
+    size: medium
+  lines:
+  - who: Mr. Okafor
+    text: It is an open-concept starry night feature.
+  - who: Dev
+    text: It is raining directly on my face.
+  focus: Mr. Okafor gestures upward with absolute delight.
+  fx:
+  - sparkles
+  props: []
+- room: bedroom_night
+  shot: close
+  cast:
+  - who: Dev
+    mood: shocked
+    pos: left
+    size: medium
+  - who: Mr. Okafor
+    mood: smug
+    pos: right
+    size: medium
+    holding: envelope
+  lines:
+  - who: Mr. Okafor
+    text: That is live indoor hydrotherapy.
+  focus: Mr. Okafor hands over a fresh bill without breaking his warm smile.
+  sfx: CRUNCH
+  props: []
+- room: bedroom_night
+  shot: extreme_close
+  cast:
+  - who: Mr. Okafor
+    mood: happy
+    pos: center
+    size: large
+  lines:
+  - who: Mr. Okafor
+    text: That will be an extra four hundred a month.
+  focus: Mr. Okafor delivers the devastating blow with total serenity.
+  fx:
+  - spotlight
+  props: []
+caption: 'It is not a ceiling collapse, it is a micro-vacation above your bed.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #landlordproblems #darkhumor #adulting #rentfree'
+description:
+  summary: It is not a ceiling collapse, it is a micro-vacation above your bed.
+series: Pim and Soot Reel
+record_id: strip:reel:1797954890310497470:0
+auto: true
+instagram_hashtags_rotating: []

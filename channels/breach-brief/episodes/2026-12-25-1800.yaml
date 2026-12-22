@@ -1,0 +1,61 @@
+skip: false
+title: 'Exploited now: Liferay Portal and DXP CVE-2025-4576'
+beats:
+- say: C V E dash twenty twenty five dash four five seven six is actively exploited right now.
+  caption: CVE-2025-4576 is actively exploited right now.
+  scene:
+    type: headline
+    text: CVE-2025-4576 actively exploited
+  highlight:
+  - CVE-2025-4576
+- say: Liferay Portal and DXP contain a reflected cross site scripting flaw in the blogs component.
+  caption: Liferay Portal and DXP contain a reflected cross site scripting flaw in the blogs component.
+  scene:
+    type: stat
+    value: Liferay Portal
+    label: CVE-2025-4576
+  highlight:
+  - Liferay Portal and DXP
+- say: Attackers can inject malicious JavaScript into a blog entry cover image caption.
+  caption: Attackers can inject malicious JavaScript into a blog entry cover image caption.
+  scene:
+    type: headline
+    text: JavaScript injection risk
+  highlight:
+  - inject malicious JavaScript
+- say: CISA added this flaw to the catalog on December sixteenth, twenty twenty six, with a remediation due date of December nineteenth.
+  caption: CISA added this flaw to the catalog on 2026-12-16, with a remediation due date of 2026-12-19.
+  scene:
+    type: stat
+    value: '2026-12-19'
+    label: Dates
+  highlight:
+  - '2026-12-19'
+- say: Apply vendor mitigations immediately or discontinue use of the product. Sources are in the description.
+  caption: Apply vendor mitigations immediately or discontinue use of the product. Sources are in the description.
+  scene:
+    type: list
+    style: check
+    title: Required Action
+    items:
+    - Apply mitigations
+  highlight:
+  - Apply vendor mitigations
+description:
+  summary: Liferay Portal and DXP contain a reflected cross site scripting vulnerability allowing JavaScript injection.
+  affected: Liferay Portal and Liferay DXP versions.
+  action: Apply mitigations in accordance with vendor instructions or discontinue use of the product.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2025-4576'
+seo:
+  seeds:
+  - CVE-2025-4576
+  - Liferay vulnerability
+  - CISA KEV Liferay
+  - Liferay XSS exploit
+skip_reason: ''
+series: Exploited Today
+record_id: kev:CVE-2025-4576
+auto: true
+instagram_hashtags_rotating: []

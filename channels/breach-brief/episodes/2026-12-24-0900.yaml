@@ -1,58 +1,77 @@
 skip: false
-title: 'Exploited now: Barracuda ESG CVE-2026-151754'
+skip_reason: ''
+title: 'Exploited now: Barracuda Networks CVE-2026-151754'
 beats:
-- say: An active vulnerability in Barracuda Email Security Gateway gives attackers root level access.
-  caption: An active vulnerability in Barracuda Email Security Gateway gives attackers root level access.
+- say: Attackers are using an OS command injection flaw to gain root access to Barracuda Email Security Gateways.
+  caption: Attackers are using an OS command injection flaw to gain root access to Barracuda Email Security Gateways.
+  highlight:
+  - OS command injection flaw
+  - gain root access
   scene:
     type: headline
-    text: Barracuda ESG flaw gives root access
+    text: Root access via command injection
+- say: The vulnerability, C V E 2 0 2 6, 1 5 1 7 5 4, allows unauthenticated remote attackers to execute commands through the web interface.
+  caption: The vulnerability, CVE-2026-151754, allows unauthenticated remote attackers to execute commands through the web interface.
   highlight:
-  - root level access
-- say: CISA added C V E 2026 151754 to the exploited catalog on December seventeenth, two thousand twenty six.
-  caption: CISA added CVE-2026-151754 to the exploited catalog on December 17, 2026.
+  - unauthenticated remote attackers
+  - execute commands
+  scene:
+    type: card
+    title: Vulnerability Details
+    rows:
+    - - CVE ID
+      - CVE-2026-151754
+    - - Product
+      - Barracuda ESG
+    - - Added to KEV
+      - '2026-12-17'
+    - - Due Date
+      - '2026-12-20'
+- say: This flaw exists in Email Security Gateway builds before 9.4.0.033.
+  caption: This flaw exists in Email Security Gateway builds before 9.4.0.033.
+  highlight:
+  - builds before 9.4.0.033
   scene:
     type: stat
-    value: 9.2 CRITICAL
-    label: CVE-2026-151754
+    value: '9.2'
+    label: CVSS Critical Score
+- say: To protect your environment, apply vendor mitigations immediately. If mitigations are unavailable for cloud services, discontinue use of the product.
+  caption: To protect your environment, apply vendor mitigations immediately. If mitigations are unavailable for cloud services, discontinue use of the product.
   highlight:
-  - CVE-2026-151754
-- say: Unauthenticated attackers exploit an O S command injection vulnerability in builds before 9.4.0.033.
-  caption: Unauthenticated attackers exploit an OS command injection vulnerability in builds before 9.4.0.033.
-  scene:
-    type: headline
-    text: OS command injection in builds before 9.4.0.033
-  highlight:
-  - OS command injection
-- say: Apply vendor mitigations immediately and follow CISA binding operational directive guidance.
-  caption: Apply vendor mitigations immediately and follow CISA binding operational directive guidance.
+  - apply vendor mitigations
+  - discontinue use
   scene:
     type: list
-    style: check
     title: Required Actions
     items:
-    - Apply mitigations
-  highlight:
-  - Apply vendor mitigations
+    - Apply vendor mitigations
+    - Follow BOD 26-04
+    - Check internet exposure
+    - Discontinue if unmitigated
+    style: check
 - say: Sources are in the description.
   caption: Sources are in the description.
+  highlight: []
   scene:
     type: cta
-    line: Check description
-    subline: Full sources included
-  highlight:
-  - Sources
+    line: Stay Secure
+    subline: Sources are in the description.
 description:
-  summary: Barracuda Email Security Gateway contains an OS command injection vulnerability under active attack.
-  affected: Barracuda Email Security Gateway builds before 9.4.0.033
-  action: Apply mitigations in accordance with vendor instructions and CISA BOD 26-04 guidance.
+  summary: Attackers are exploiting an OS command injection vulnerability in Barracuda Email Security Gateway to gain root access.
+  affected: Barracuda Email Security Gateway builds before 9.4.0.033.
+  action: Apply vendor mitigations immediately or discontinue use if mitigations are unavailable.
   sources:
   - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
   - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-151754'
 seo:
   seeds:
-  - Barracuda ESG CVE-2026-151754
+  - Barracuda Email Security Gateway vulnerability
+  - CVE-2026-151754 exploit
   - CISA KEV Barracuda
-  - Email Security Gateway vulnerability
+  - OS command injection fix
+  hashtags:
+  - '#Cybersecurity'
+  - '#Barracuda'
 series: Exploited Today
 record_id: kev:CVE-2026-151754
 auto: true

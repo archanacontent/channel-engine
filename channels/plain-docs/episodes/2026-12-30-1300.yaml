@@ -1,0 +1,64 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Vague instructions in a README cause support tickets and stalled onboarding.
+  caption: Vague instructions in a README cause support tickets and stalled onboarding.
+  highlight:
+  - Vague instructions
+  - stalled onboarding
+  scene:
+    type: headline
+    text: Stop stalling onboarding
+- say: Socket M C P lets A I assistants query Socket dependency security scores and metadata through the Model Context Protocol.
+  caption: Socket MCP lets AI assistants query Socket dependency security scores and metadata through the Model Context Protocol.
+  highlight:
+  - Socket MCP
+  - AI assistants
+  scene:
+    type: compare
+    left_label: Original
+    left_text: Socket MCP lets AI assistants query Socket's dependency security scores and metadata through the Model Context Protocol (MCP).
+    right_label: Rewritten
+    right_text: Use Socket MCP to query dependency security scores and metadata via the Model Context Protocol.
+- say: The original uses a possessive noun and redundant parentheses. The rewrite uses an active verb and removes the unnecessary acronym repetition.
+  caption: The original uses a possessive noun and redundant parentheses. The rewrite uses an active verb and removes the unnecessary acronym repetition.
+  highlight:
+  - active verb
+  scene:
+    type: list
+    title: Why it is better
+    items:
+    - Active verb starts sentence
+    - Removed possessive clutter
+    - Cut redundant acronyms
+    style: check
+- say: Write with active verbs to drive user action.
+  caption: Write with active verbs to drive user action.
+  highlight:
+  - active verbs
+  scene:
+    type: quote
+    text: Write with active verbs to drive user action.
+    highlight:
+    - active verbs
+description:
+  what_was_fixed: I removed possessive nouns and redundant acronyms from the Socket MCP README to make the opening sentence more direct.
+  rule: Use active verbs to drive user action.
+  sources:
+  - 'SocketDev/socket-mcp README (MIT): https://github.com/SocketDev/socket-mcp'
+  source_link: https://github.com/SocketDev/socket-mcp
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write documentation
+  - improving README files
+  - technical writing for developers
+  hashtags:
+  - '#TechnicalWriting'
+  - '#DeveloperExperience'
+series: Rewrite This
+record_id: repo:SocketDev/socket-mcp
+auto: true
+instagram_hashtags_rotating: []

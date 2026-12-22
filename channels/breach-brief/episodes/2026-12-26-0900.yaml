@@ -1,0 +1,79 @@
+skip: false
+skip_reason: ''
+title: 'Exploited now: Grafana CVE-2025-4123'
+beats:
+- say: Attackers are using Grafana flaws to execute arbitrary JavaScript in user browsers.
+  caption: Attackers are using Grafana flaws to execute arbitrary JavaScript in user browsers.
+  highlight:
+  - execute arbitrary JavaScript
+  scene:
+    type: headline
+    text: Grafana Vulnerability Exploited
+- say: The vulnerability, C V E 2 0 2 5, 4 1 2 3, combines client side path traversal and an open redirect.
+  caption: The vulnerability, CVE-2025-4123, combines client side path traversal and an open redirect.
+  highlight:
+  - client side path traversal
+  - open redirect
+  scene:
+    type: card
+    title: Vulnerability Details
+    rows:
+    - - CVE ID
+      - CVE-2025-4123
+    - - Product
+      - Grafana
+    - - Added to KEV
+      - '2026-12-16'
+    - - Due Date
+      - '2026-12-30'
+- say: If the Grafana Image Renderer plugin is installed, attackers can achieve server side request forgery and unauthorized resource reading.
+  caption: If the Grafana Image Renderer plugin is installed, attackers can achieve server side request forgery and unauthorized resource reading.
+  highlight:
+  - server side request forgery
+  - unauthorized resource reading
+  scene:
+    type: stat
+    value: '7.6'
+    label: CVSS Base Score
+- say: To protect your environment, apply vendor mitigations and follow C I S A BOD 2 6 dash 0 4 guidance.
+  caption: To protect your environment, apply vendor mitigations and follow CISA BOD 26-04 guidance.
+  highlight:
+  - apply vendor mitigations
+  - follow CISA BOD 26-04
+  scene:
+    type: list
+    title: Required Actions
+    items:
+    - Apply vendor mitigations
+    - Follow BOD 26-04
+    - Evaluate internet exposure
+    - Discontinue if unmitigated
+    style: check
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  highlight:
+  - Sources are in the description
+  scene:
+    type: cta
+    line: Stay Protected
+    subline: Sources are in the description.
+description:
+  summary: Attackers are exploiting a Grafana vulnerability to execute arbitrary JavaScript and perform server side request forgery.
+  affected: Grafana instances, specifically those with the Grafana Image Renderer plugin installed.
+  action: Apply vendor mitigations immediately and ensure compliance with CISA BOD 26-04 guidelines.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2025-4123'
+seo:
+  seeds:
+  - CVE-2025-4123 Grafana exploit
+  - Grafana vulnerability fix
+  - CISA KEV Grafana
+  - Grafana Image Renderer SSRF
+  hashtags:
+  - '#Cybersecurity'
+  - '#Grafana'
+series: Exploited Today
+record_id: kev:CVE-2025-4123
+auto: true
+instagram_hashtags_rotating: []
