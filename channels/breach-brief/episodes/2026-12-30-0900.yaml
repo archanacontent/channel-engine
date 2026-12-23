@@ -1,0 +1,63 @@
+skip: false
+title: 'Exploited now: Microsoft Windows CVE-2026-145705'
+beats:
+- say: Microsoft Windows has a severe memory disclosure flaw under active attack right now.
+  caption: Microsoft Windows has a severe memory disclosure flaw under active attack right now.
+  scene:
+    type: headline
+    text: Active Attack on Windows
+  highlight:
+  - memory disclosure flaw
+- say: C V E dash 2 0 2 6 dash 1 4 5 7 0 5 lets attackers read sensitive memory remotely via crafted HTTP requests.
+  caption: CVE-2026-145705 lets attackers read sensitive memory remotely via crafted HTTP requests.
+  scene:
+    type: stat
+    value: 7.5 High
+    label: CVE-2026-145705
+  highlight:
+  - CVE-2026-145705
+- say: CISA added this flaw to the known exploited vulnerabilities catalog on December sixteenth 2026.
+  caption: CISA added this flaw to the known exploited vulnerabilities catalog on 2026-12-16.
+  scene:
+    type: headline
+    value: 2026-12-16SANILEDATE
+    kicker: ''
+    text: 2026-12-16SANILEDATE
+  highlight: []
+- say: Apply vendor mitigations immediately and follow C I S A binding operational directive guidance.
+  caption: Apply vendor mitigations immediately and follow CISA binding operational directive guidance.
+  scene:
+    type: list
+    items:
+    - Apply vendor mitigations
+    - Follow BOD guidance
+    - Evaluate internet exposure
+    style: check
+    title: Key points
+  highlight:
+  - Apply vendor mitigations
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  scene:
+    type: cta
+    line: Sources are in the description.
+    subline: Stay secure
+  highlight:
+  - Sources
+description:
+  summary: Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory.
+  affected: Microsoft Windows
+  action: Apply mitigations in accordance with vendor instructions and CISA guidance.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-145705'
+seo:
+  seeds:
+  - CVE-2026-145705
+  - Microsoft Windows vulnerability
+  - CISA KEV Windows HTTP.sys
+  - memory disclosure flaw Windows 2026
+series: Exploited Today
+record_id: kev:CVE-2026-145705
+auto: true
+instagram_hashtags_rotating: []

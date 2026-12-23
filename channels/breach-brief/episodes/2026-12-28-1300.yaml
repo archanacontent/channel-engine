@@ -1,0 +1,53 @@
+skip: false
+title: 'Exploited now: Argo CD CVE-2024-37152'
+beats:
+- say: C I S A added C V E dash twenty twenty four dash thirty seven one fifty two to its known exploited vulnerabilities catalog on December sixteenth twenty twenty six.
+  caption: CISA added CVE-2024-37152 to its known exploited vulnerabilities catalog on December 16, 2026.
+  scene:
+    type: headline
+    kicker: KEV Update
+    text: Argo CD flaw actively exploited
+  highlight:
+  - CVE-2024-37152
+- say: Argo Project Argo C D contains an improper authentication vulnerability allowing unauthenticated attackers to access settings through the endpoint.
+  caption: Argo Project Argo CD contains an improper authentication vulnerability allowing unauthenticated attackers to access settings through the endpoint.
+  scene:
+    type: stat
+    value: Argo CD
+    label: CVE-2024-37152
+  highlight:
+  - improper authentication
+- say: Federal agencies faced a remediation due date of December nineteenth twenty twenty six.
+  caption: Federal agencies faced a remediation due date of December 19, 2026.
+  scene:
+    type: stat
+    value: December 19, 2026
+    label: Remediation
+  highlight:
+  - December 19, 2026
+- say: Apply vendor mitigations immediately or discontinue use of the product.
+  caption: Apply vendor mitigations immediately or discontinue use of the product.
+  scene:
+    type: list
+    title: Required Action
+    items:
+    - Vendor mitigations
+  highlight:
+  - Apply vendor mitigations
+description:
+  summary: Argo CD contains an improper authentication vulnerability tracked as CVE-2024-37152.
+  affected: Argo Project Argo CD versions are affected.
+  action: Apply mitigations in accordance with vendor instructions or discontinue use.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2024-37152'
+seo:
+  seeds:
+  - Argo CD CVE-2024-37152
+  - CISA KEV vulnerability
+  - Argo Project authentication flaw
+  - security update required
+series: Exploited Today
+record_id: kev:CVE-2024-37152
+auto: true
+instagram_hashtags_rotating: []

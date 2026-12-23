@@ -1,0 +1,61 @@
+skip: false
+title: 'Exploited now: Zyxel Firewalls CVE-2022-0342'
+beats:
+- say: Zyxel firewalls are under active attack right now through a critical authentication bypass.
+  caption: Zyxel firewalls are under active attack right now through a critical authentication bypass.
+  scene:
+    type: headline
+    text: Zyxel firewalls under active attack
+  highlight:
+  - Zyxel firewalls
+  - active attack
+- say: This is C V E dash 2 0 2 2 dash 0 3 4 2. It was added to the C I S A known exploited list on December 16, 2026.
+  caption: 'CVE-2022-0342. Added to CISA KEV: 2026-12-16. Federal due date: 2026-12-19.'
+  scene:
+    type: stat
+    value: CVE-2022-0342
+    label: Exploit Details
+  highlight:
+  - CVE-2022-0342
+- say: Attackers exploit the C G I program on these devices to gain full administrative access without any credentials.
+  caption: Attackers exploit the CGI program to gain full administrative access.
+  scene:
+    type: headline
+    text: Attackers gain full administrative access
+  highlight:
+  - full administrative access
+- say: Apply all vendor mitigations immediately. If patches are unavailable for your device, you must discontinue use of the product.
+  caption: Apply vendor mitigations. Discontinue use if patches are unavailable.
+  scene:
+    type: list
+    title: Required Actions
+    items:
+    - Apply mitigations
+  highlight:
+  - Apply vendor mitigations
+  - discontinue use
+- say: Review your internet exposure and check the links in the description for the full technical guidance.
+  caption: Review internet exposure. Sources are in the description.
+  scene:
+    type: cta
+    line: Sources are in the description
+    subline: Check your exposure
+  highlight:
+  - Sources are in the description
+description:
+  summary: Zyxel firewalls face active exploitation due to an authentication bypass vulnerability in their CGI program. This flaw allows unauthenticated attackers to gain administrative access.
+  affected: The vulnerability impacts Zyxel USG, ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls.
+  action: Apply all vendor-provided mitigations immediately or discontinue use of the affected hardware if patches are unavailable.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2022-0342'
+seo:
+  seeds:
+  - Zyxel firewall vulnerability
+  - CVE-2022-0342 exploitation
+  - CISA KEV catalog update
+  - authentication bypass vulnerability
+series: Exploited Today
+record_id: kev:CVE-2022-0342
+auto: true
+instagram_hashtags_rotating: []

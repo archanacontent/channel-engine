@@ -1,0 +1,84 @@
+skip: false
+title: 'Exploited now: Apache HTTP Server CVE-2024-38474'
+beats:
+- say: Attackers are actively exploiting a critical flaw in Apache HTTP Server right now.
+  caption: Attackers are actively exploiting a critical flaw in Apache HTTP Server right now.
+  scene:
+    type: headline
+    text: Apache HTTP Server Flaw Exploited
+    title: Critical Vulnerability
+  highlight:
+  - Apache HTTP Server
+  - actively exploiting
+- say: CVE 2024 38474 affects Apache HTTP Server version 2 point 4 point 5 9 and earlier.
+  caption: CVE-2024-38474 affects Apache HTTP Server version 2.4.59 and earlier.
+  scene:
+    type: stat
+    value: 2.4.59 and earlier
+    label: CVE-2024-38474 Details
+  highlight:
+  - CVE-2024-38474
+  - version 2.4.59
+- say: An encoding issue in mod rewrite allows attackers to execute scripts or reveal source code.
+  caption: An encoding issue in mod_rewrite allows attackers to execute scripts or reveal source code.
+  scene:
+    type: compare
+    left_label: Vulnerability
+    left_text: mod_rewrite encoding issue
+    right_label: Impact
+    right_text: Script execution or source disclosure
+  highlight:
+  - mod_rewrite
+  - execute scripts
+- say: CISA added this flaw to the catalog on December 16, 2026.
+  caption: CISA added this flaw to the catalog on December 16, 2026.
+  scene:
+    type: stat
+    label: Added to KEV
+    source: CISA
+    value: '2026-12-16'
+  highlight:
+  - CISA
+  - December 16, 2026
+- say: Upgrade to version 2 point 4 point 6 0 immediately to fix the issue.
+  caption: Upgrade to version 2.4.60 immediately to fix the issue.
+  scene:
+    type: list
+    items:
+    - Upgrade to Apache 2.4.60
+    - Review mod_rewrite rules
+    - Apply vendor mitigations
+    style: check
+    title: Required Actions
+  highlight:
+  - Upgrade to version 2.4.60
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  scene:
+    type: cta
+    line: Sources in description
+    subline: Cybersecurity Daily
+  highlight:
+  - description
+description:
+  summary: A critical encoding flaw in Apache HTTP Server mod_rewrite is under active exploit, allowing unauthorized script execution or source code disclosure.
+  affected: Apache HTTP Server versions 2.4.59 and earlier.
+  action: Upgrade affected systems to Apache HTTP Server 2.4.60 or apply mitigations per vendor instructions and CISA BOD 26-04 guidance.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2024-38474'
+seo:
+  hashtags:
+  - '#Cybersecurity'
+  - '#Apache'
+  - '#CVE202438474'
+  - '#InfoSec'
+  seeds:
+  - Apache HTTP Server vulnerability
+  - CVE-2024-38474 patch
+  - CISA KEV Apache flaw
+  - mod_rewrite exploit fix
+series: Exploited Today
+record_id: kev:CVE-2024-38474
+auto: true
+instagram_hashtags_rotating: []

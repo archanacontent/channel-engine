@@ -1,0 +1,62 @@
+skip: false
+title: 'Exploited now: Apple iOS CVE-2026-145459'
+beats:
+- say: Apple iOS and iPadOS contain an actively exploited S Q L injection vulnerability allowing arbitrary code execution.
+  caption: Apple iOS and iPadOS contain an actively exploited SQL injection vulnerability allowing arbitrary code execution.
+  scene:
+    type: headline
+    kicker: EXPLOITED NOW
+    text: Apple iOS SQL Injection Vulnerability
+  highlight:
+  - actively exploited SQL injection vulnerability
+- say: C V E 2026 1 4 5 4 5 9 allows attackers to trigger code execution using crafted S Q L ite databases during Mobile Backup.
+  caption: CVE-2026-145459 allows attackers to trigger code execution using crafted SQLite databases during MobileBackup.
+  scene:
+    type: stat
+    value: CVE-2026-145459 Details
+    label: Vulnerability Details
+  highlight:
+  - crafted SQLite databases
+- say: C I S A added the flaw to its catalog after sophisticated attacks targeted specific individuals.
+  caption: CISA added the flaw to its catalog after sophisticated attacks targeted specific individuals.
+  scene:
+    type: headline
+    value: 7.0 HIGH Risk Score
+    kicker: ''
+    text: 7.0 HIGH Risk Score
+  highlight:
+  - sophisticated attacks targeted specific individuals
+- say: Update devices immediately to iOS 27 point 3 point 1 and iPadOS 27 point 3 point 1 to restrict database processing folders.
+  caption: Update devices immediately to iOS 27.3.1 and iPadOS 27.3.1 to restrict database processing folders.
+  scene:
+    type: list
+    title: Required Actions
+    items:
+    - Apply Updates Immediately
+  highlight:
+  - iOS 27.3.1 and iPadOS 27.3.1
+- say: Federal agencies must meet the December 25th, 2026 remediation deadline. Sources are in the description.
+  caption: Federal agencies must meet the December 25, 2026 remediation deadline. Sources are in the description.
+  scene:
+    type: cta
+    line: Sources are in the description.
+    subline: Cybersecurity Daily
+  highlight:
+  - December 25, 2026 remediation deadline
+description:
+  summary: Apple iOS and iPadOS contain a SQL injection flaw in MobileBackup that permits arbitrary code execution via crafted SQLite databases. CISA added CVE-2026-145459 to the Known Exploited Vulnerabilities catalog following reports of sophisticated targeted attacks.
+  affected: Devices running Apple iOS and iPadOS versions prior to 27.3.1 are affected.
+  action: Update affected Apple devices to iOS 27.3.1 or iPadOS 27.3.1 immediately and comply with CISA BOD 26-04 guidance.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-145459'
+seo:
+  seeds:
+  - Apple iOS zero day vulnerability
+  - CVE-2026-145459 exploit
+  - iOS 27.3.1 update security
+  - CISA KEV Apple MobileBackup
+series: Exploited Today
+record_id: kev:CVE-2026-145459
+auto: true
+instagram_hashtags_rotating: []

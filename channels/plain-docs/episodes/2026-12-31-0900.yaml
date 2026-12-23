@@ -1,0 +1,50 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Documentation fails when it mixes multiple operating systems in a single instruction block.
+  caption: Documentation fails when it mixes multiple operating systems in a single instruction block.
+  scene:
+    type: headline
+    text: Documentation fails when it mixes multiple operating systems in a single instruction block.
+  highlight: []
+- say: The original text mixes Mac and Linux instructions, creating a cluttered block. We rewrite this to separate the commands by platform, making the path clear.
+  caption: The original text mixes Mac and Linux instructions, creating a cluttered block. We rewrite this to separate the commands by platform, making the path clear.
+  scene:
+    type: compare
+    left_label: Confusing
+    left_text: 'say -o test.wav --data-format=LEI16@16000 "Hello from my home server" # on a Mac espeak-ng -w test.wav "Hello from my home server" # on Linux'
+    right_label: Clearer
+    right_text: 'For Mac: say -o test.wav --data-format=LEI16@16000 "Hello from my home server" For Linux: espeak-ng -w test.wav "Hello from my home server"'
+  highlight: []
+- say: Users should not have to hunt for their specific command. Grouping commands by system reduces cognitive load and prevents accidental copy-paste errors for your readers.
+  caption: Users should not have to hunt for their specific command. Grouping commands by system reduces cognitive load and prevents accidental copy-paste errors for your readers.
+  scene:
+    type: list
+    title: Why this works
+    items:
+    - clearer path for users, reduced cognitive load, fewer errors
+  highlight: []
+- say: Group instructions by user context, not by task.
+  caption: Group instructions by user context, not by task.
+  scene:
+    type: quote
+    text: Group instructions by user context, not by task.
+    title: The Rule
+  highlight: []
+description:
+  what_was_fixed: The testing section for the Diction README, which mixed commands for different operating systems into one block.
+  rule: Group instructions by user context rather than by task.
+  sources:
+  - 'DictionLabs/Diction README (MIT): https://github.com/DictionLabs/Diction'
+  source_link: https://github.com/DictionLabs/Diction
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - README documentation examples
+  - how to write better docs
+  - technical documentation best practices
+series: Rewrite This
+record_id: repo:DictionLabs/Diction
+auto: true
+instagram_hashtags_rotating: []

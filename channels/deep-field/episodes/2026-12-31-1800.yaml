@@ -1,0 +1,71 @@
+skip: false
+skip_reason: ''
+title: 'What you''re looking at: a cloudy Pacific Ocean'
+beats:
+- say: The sun illuminates a cloudy Pacific Ocean from two hundred sixty three miles above Earth.
+  caption: The sun illuminates a cloudy Pacific Ocean from 263 miles above Earth.
+  highlight:
+  - sun illuminates a cloudy Pacific Ocean
+  - 263 miles above Earth
+  scene:
+    type: headline
+    text: Sunlight over the Pacific Ocean
+- say: This specific view was captured through a window on a SpaceX Dragon spacecraft.
+  caption: This specific view was captured through a window on a SpaceX Dragon spacecraft.
+  highlight:
+  - view was captured through a window
+  - SpaceX Dragon spacecraft
+  scene:
+    type: image
+    credit: NASA/Jessica Meir
+- say: The International Space Station was orbiting the planet when this moment occurred.
+  caption: The International Space Station was orbiting the planet when this moment occurred.
+  highlight:
+  - International Space Station
+  - orbiting the planet
+  scene:
+    type: stat
+    value: '263'
+    label: miles above Earth
+- say: Looking down from orbit shows how sunlight interacts with thick cloud layers across the ocean.
+  caption: Looking down from orbit shows how sunlight interacts with thick cloud layers across the ocean.
+  highlight:
+  - sunlight interacts with thick cloud layers
+  - across the ocean
+  scene:
+    type: list
+    title: View details
+    items:
+    - 'Location: Pacific Ocean'
+    - 'Subject: Cloudy ocean surface'
+    - 'Light source: The sun'
+    style: bullet
+- say: Image credit in the description.
+  caption: Image credit in the description.
+  highlight:
+  - Image credit in the description
+  scene:
+    type: cta
+    line: Subscribe to Space Science
+    subline: Daily space imagery explained
+description:
+  explainer: This image shows the sun illuminating a cloudy Pacific Ocean. It was captured from a window on a SpaceX Dragon while the International Space Station orbited 263 miles above Earth.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/iss075e0103110'
+  credit: NASA/Jessica Meir
+seo:
+  seeds:
+  - SpaceX Dragon view of Earth
+  - Pacific Ocean from space
+  - International Space Station orbit
+  - NASA Earth images
+  hashtags:
+  - '#Space'
+  - '#Earth'
+series: Look Closer
+record_id: nasa:iss075e0103110
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2026-12-31-1800.jpg
+  credit: NASA/Jessica Meir

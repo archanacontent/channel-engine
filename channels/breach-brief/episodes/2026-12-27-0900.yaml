@@ -1,0 +1,80 @@
+skip: false
+title: 'Exploited now: ServiceNow AI Platform CVE-2026-138442'
+beats:
+- say: Attackers are actively exploiting a critical vulnerability in ServiceNow AI Platform.
+  caption: Attackers are actively exploiting a critical vulnerability in ServiceNow AI Platform.
+  scene:
+    type: headline
+    kicker: Active Threat
+    text: ServiceNow AI Platform under active attack
+  highlight:
+  - critical vulnerability
+  - ServiceNow AI Platform
+- say: C V E 2026, 1 3 8 4 4 2 carries a C V S S score of 9 point 3.
+  caption: CVE-2026-138442 carries a CVSS score of 9.3.
+  scene:
+    type: stat
+    value: 9.3 CRITICAL
+    label: CVE-2026-138442
+  highlight:
+  - CVE-2026-138442
+  - CVSS score of 9.3
+- say: An unauthenticated remote attacker can bypass script sandbox restrictions and execute arbitrary code.
+  caption: An unauthenticated remote attacker can bypass script sandbox restrictions and execute arbitrary code.
+  scene:
+    type: compare
+    left_label: Vulnerability
+    left_text: Unsafe reflection in AI Platform
+    right_label: Impact
+    right_text: Bypass sandbox and run arbitrary code
+  highlight:
+  - unauthenticated remote attacker
+  - execute arbitrary code
+- say: ServiceNow has deployed updates to hosted instances and provided fixes to partners and self hosted customers.
+  caption: ServiceNow has deployed updates to hosted instances and provided fixes to partners and self-hosted customers.
+  scene:
+    type: flow
+    steps:
+    - title: Hosted Instances
+      note: Updates deployed
+    - title: Partners & Self-Hosted
+      note: Fixes provided
+  highlight:
+  - deployed updates
+  - self-hosted customers
+- say: Apply updates promptly, comply with C I S A guidance, or discontinue use if mitigations are unavailable.
+  caption: Apply updates promptly, comply with CISA guidance, or discontinue use if mitigations are unavailable.
+  scene:
+    type: list
+    title: Required Actions
+    unit: Action items
+    items:
+    - Mitigation steps required by CISA catalog entry for ServiceNow flaw.
+  highlight:
+  - Apply updates promptly
+  - discontinue use
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  scene:
+    type: cta
+    line: Sources in description
+    subline: Stay informed with Cybersecurity Daily
+  highlight:
+  - Sources are in the description.
+description:
+  summary: CISA added CVE-2026-138442 in ServiceNow AI Platform to its Known Exploited Vulnerabilities catalog after ServiceNow detected limited active exploitation.
+  affected: ServiceNow AI Platform instances are affected by an unsafe reflection flaw that allows remote arbitrary code execution.
+  action: Promptly apply updates provided by ServiceNow or follow CISA guidance, including discontinuing product use if mitigations are unavailable.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-138442'
+seo:
+  seeds:
+  - ServiceNow AI vulnerability
+  - CVE-2026-138442
+  - ServiceNow exploit CISA KEV
+  - ServiceNow patch security update
+series: Exploited Today
+record_id: kev:CVE-2026-138442
+auto: true
+instagram_hashtags_rotating: []

@@ -1,0 +1,90 @@
+format: strip
+kind: reel
+tone: satire
+title: Meeting Monetized
+hook: When mandatory meetings get unskippable ad breaks
+premise: Brenda introduces dynamic unskippable video ad breaks into mandatory face-to-face team meetings, and Dev calculates the bleak cost-benefit of watching them.
+panels:
+- room: meeting_room
+  shot: medium
+  cast:
+  - who: Brenda
+    mood: happy
+    pos: left
+    size: medium
+    holding: clipboard
+  - who: Dev
+    mood: tired
+    pos: right
+    size: medium
+  lines:
+  - who: Brenda
+    text: To drive revenue, in-person meetings now feature mandatory commercial breaks!
+  focus: Brenda introduces ad-supported corporate meetings.
+  props:
+  - name: clipboard
+    spot: left
+- room: meeting_room
+  shot: medium
+  cast:
+  - who: Brenda
+    mood: proud
+    pos: left
+    size: medium
+  - who: Dev
+    mood: deadpan
+    pos: right
+    size: medium
+  lines:
+  - who: Brenda
+    text: Please stare directly at my shirt until this 30-second ad concludes.
+  focus: Brenda acts as the physical screen for the commercial break.
+  props: []
+- room: meeting_room
+  shot: close
+  cast:
+  - who: Dev
+    mood: tired
+    pos: center
+    size: medium
+  lines:
+  - who: Dev
+    text: Can I pay five dollars a month to skip your eyes?
+  focus: Dev attempts to buy a premium ad-free experience.
+  props: []
+- room: meeting_room
+  shot: close
+  cast:
+  - who: Brenda
+    mood: smug
+    pos: center
+    size: medium
+    holding: clipboard
+  lines:
+  - who: Brenda
+    text: Ad-free meetings are reserved for executive tier staff only.
+  focus: Brenda hits Dev with the ultimate corporate paywall.
+  fx:
+  - impact
+  props:
+  - name: clipboard
+    spot: center
+caption: 'Quarterly alignment will resume after a brief message from our sponsors.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #corporatelife #workplacegags #monetization'
+description:
+  summary: Quarterly alignment will resume after a brief message from our sponsors.
+series: Pim and Soot Reel
+record_id: strip:reel:1798041551921225232:0
+auto: true
+instagram_hashtags_rotating: []

@@ -1,0 +1,64 @@
+skip: false
+title: 'Exploited now: Cisco Secure Firewall CVE-2026-131524'
+beats:
+- say: Cisco Secure Firewall devices are under active attack right now via a critical heap based buffer overflow vulnerability.
+  caption: Cisco Secure Firewall devices are under active attack right now via a critical heap based buffer overflow vulnerability.
+  scene:
+    type: headline
+    kicker: Active Exploitation
+    text: Cisco Secure Firewall critical vulnerability under attack
+  highlight: []
+- say: The flaw, tracked as C V E two thousand twenty six dash one three one five two four, allows an unauthenticated remote attacker to execute arbitrary code with root privileges.
+  caption: The flaw, tracked as CVE-2026-131524, allows an unauthenticated remote attacker to execute arbitrary code with root privileges.
+  scene:
+    type: stat
+    value: CVE-2026-131524
+    label: Vulnerability Details
+  highlight: []
+- say: Attackers exploit this by sending crafted H T T P requests to the VPN web server, which can lead to a device crash or total compromise.
+  caption: Attackers exploit this by sending crafted HTTP requests to the VPN web server, which can lead to a device crash or total compromise.
+  scene:
+    type: headline
+    value: 10.0 CVSS Score (Critical)
+    kicker: ''
+    text: 10.0 CVSS Score (Critical)
+  highlight: []
+- say: C I S A added this to their known exploited vulnerabilities catalog on December sixteenth, and federal agencies were required to patch by December nineteenth.
+  caption: CISA added this to their known exploited vulnerabilities catalog on December 16, and federal agencies were required to patch by December 19.
+  scene:
+    type: stat
+    value: December 2026
+    label: Timeline
+  highlight: []
+- say: Apply all vendor mitigations immediately. If mitigations are unavailable, discontinue use of the product to prevent unauthorized access.
+  caption: Apply all vendor mitigations immediately. If mitigations are unavailable, discontinue use of the product to prevent unauthorized access.
+  scene:
+    type: list
+    title: Required Actions
+    items:
+    - Patching and Mitigation
+  highlight: []
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  scene:
+    type: cta
+    line: Stay secure.
+    subline: Check the description for source links.
+  highlight: []
+description:
+  summary: Cisco Secure Firewall ASA and FTD software are being exploited by remote attackers who can execute arbitrary code. This critical vulnerability is listed in the CISA KEV catalog.
+  affected: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software.
+  action: Review vendor instructions to apply necessary patches or mitigations. If you cannot mitigate, discontinue use of the affected assets.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-131524'
+seo:
+  seeds:
+  - Cisco Secure Firewall vulnerability
+  - CVE-2026-131524
+  - CISA KEV catalog
+  - Cisco ASA remote code execution
+series: Exploited Today
+record_id: kev:CVE-2026-131524
+auto: true
+instagram_hashtags_rotating: []

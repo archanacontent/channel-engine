@@ -1,0 +1,90 @@
+format: strip
+kind: image
+tone: cozy
+title: Cozy Haunting
+hook: When a tiny ghost tries to haunt grandma
+premise: Pim tries to be a scary ghost by bringing Nana June a blanket, but Nana June happily tucks him into her lap instead.
+panels:
+- room: living_room
+  shot: medium
+  cast:
+  - who: Pim
+    mood: happy
+    pos: left
+    size: small
+  - who: Nana June
+    mood: neutral
+    pos: right
+    size: medium
+  lines:
+  - who: Pim
+    text: I brought you a warm blanket, Nana June!
+  focus: Pim floating over with a blanket for Nana June.
+  props: []
+- room: living_room
+  shot: medium
+  cast:
+  - who: Pim
+    mood: happy
+    pos: center
+    size: small
+  - who: Nana June
+    mood: happy
+    pos: right
+    size: medium
+  lines:
+  - who: Nana June
+    text: Oh bless you dear! Wrap yourself up too.
+  focus: Nana June pulling the blanket over both of them.
+  props: []
+- room: living_room
+  shot: close
+  cast:
+  - who: Pim
+    mood: shocked
+    pos: center
+    size: small
+  - who: Nana June
+    mood: smug
+    pos: right
+    size: medium
+  lines:
+  - who: Pim
+    text: But ghosts are supposed to be chilly!
+  focus: Pim tucked tightly into the cozy blanket beside her.
+  props: []
+- room: living_room
+  shot: close
+  cast:
+  - who: Pim
+    mood: happy
+    pos: center
+    size: small
+  - who: Nana June
+    mood: laughing
+    pos: right
+    size: medium
+  lines:
+  - who: Nana June
+    text: Nonsense, you make a splendid lap warmer.
+  focus: Nana June holding a cup of tea while Pim snuggles in comfortably.
+  props: []
+caption: 'Nobody haunts quite as comfortably as Pim.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #wholesomecomics #cozyvibes #ghoststories'
+description:
+  summary: Nobody haunts quite as comfortably as Pim.
+series: Pim and Soot Comic
+record_id: strip:image:1798040852422610266:0
+auto: true
+instagram_hashtags_rotating: []

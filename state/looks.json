@@ -262,5 +262,11 @@
   "palette": "blue_on_cream",
   "motion": "waves",
   "hook": "contrast_split"
+ },
+ {
+  "stem": "2026-12-31-0700",
+  "palette": "cream_on_green",
+  "motion": "rays",
+  "hook": "challenge"
  }
 ]

@@ -1,0 +1,71 @@
+skip: false
+title: 'Exploited now: Liferay Portal and DXP CVE-2024-25608'
+beats:
+- say: C V E 2024 dash 2 5 6 0 8 in Liferay Portal and D.X.P. is under active attack.
+  caption: CVE-2024-25608 in Liferay Portal and DXP is under active attack.
+  scene:
+    type: headline
+    text: Active Liferay vulnerability
+  highlight:
+  - active attack
+- say: This open redirect flaw allows remote attackers to send users to arbitrary external URLs.
+  caption: This open redirect flaw allows remote attackers to send users to arbitrary external URLs.
+  scene:
+    type: stat
+    value: Open Redirect
+    label: CVE-2024-25608
+  highlight:
+  - arbitrary external URLs
+- say: C.I.S.A. added it to the Known Exploited Vulnerabilities catalog on December 16, 2026.
+  caption: CISA added it to the Known Exploited Vulnerabilities catalog on December 16, 2026.
+  scene:
+    type: stat
+    value: Dec 16, 2026
+    label: KEV Details
+  highlight:
+  - December 16, 2026
+- say: Federal agencies must apply vendor mitigations by December 30, 2026.
+  caption: Federal agencies must apply vendor mitigations by December 30, 2026.
+  scene:
+    type: stat
+    value: Dec 30, 2026
+    label: Due Date
+  highlight:
+  - December 30, 2026
+- say: Apply vendor instructions and follow guidance from C.I.S.A. immediately.
+  caption: Apply vendor instructions and follow guidance from CISA immediately.
+  scene:
+    type: list
+    items:
+    - Apply vendor mitigations
+    - Follow CISA guidance
+    - Evaluate asset exposure
+    style: check
+    title: Key points
+  highlight:
+  - Apply vendor instructions
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  scene:
+    type: cta
+    line: Secure your systems
+    subline: Check sources below
+  highlight:
+  - Sources
+description:
+  summary: Liferay Portal and DXP contain an open redirect vulnerability tracked as CVE-2024-25608 that is actively exploited.
+  affected: Liferay Portal versions 7.2.0 through 7.4.3.18, older unsupported versions, and Liferay DXP versions.
+  action: Apply mitigations per vendor instructions and comply with CISA guidance by December 30, 2026.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2024-25608'
+seo:
+  seeds:
+  - CVE-2024-25608
+  - Liferay vulnerability
+  - CISA KEV
+  - open redirect flaw
+series: Exploited Today
+record_id: kev:CVE-2024-25608
+auto: true
+instagram_hashtags_rotating: []

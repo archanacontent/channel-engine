@@ -1,0 +1,93 @@
+skip: false
+skip_reason: ''
+title: Agricultural inputs are always reliable. The record says otherwise.
+beats:
+- say: Myth. Farm inputs are always reliable and safe.
+  caption: Myth. Farm inputs are always reliable and safe.
+  highlight:
+  - Farm inputs are always reliable
+  scene:
+    type: headline
+    kicker: Myth
+    text: Farm inputs are always reliable and safe
+- say: The Agriculture Ministry is launching a nationwide crackdown against spurious fertilisers, substandard seeds, and fake pesticides.
+  caption: The Agriculture Ministry is launching a nationwide crackdown against spurious fertilisers, substandard seeds, and fake pesticides.
+  highlight:
+  - nationwide crackdown
+  - spurious fertilisers
+  - substandard seeds
+  scene:
+    type: headline
+    value: Nationwide
+    label: Crackdown scope
+    source: Agriculture Ministry
+    kicker: Crackdown scope
+    text: Nationwide
+- say: The drive targets fake pesticides and the forced tagging of agricultural inputs to protect growers.
+  caption: The drive targets fake pesticides and the forced tagging of agricultural inputs to protect growers.
+  highlight:
+  - fake pesticides
+  - forced tagging
+  scene:
+    type: list
+    title: Crackdown targets
+    items:
+    - Spurious fertilisers
+    - Substandard seeds
+    - Fake pesticides
+    - Forced input tagging
+    style: check
+- say: India's total foodgrain production has surged from 252 million tonnes in 2014 to 378 million tonnes.
+  caption: India's total foodgrain production has surged from 252 million tonnes in 2014 to 378 million tonnes.
+  highlight:
+  - surged from 252 million tonnes
+  - to 378 million tonnes
+  scene:
+    type: card
+    title: Foodgrain Production Growth
+    rows:
+    - - '2014'
+      - 252 mt
+    - - Latest
+      - 378 mt
+- say: Will these new rules finally stop the middlemen? Follow for tomorrow's figure.
+  caption: Will these new rules finally stop the middlemen? Follow for tomorrow's figure.
+  highlight:
+  - stop the middlemen
+  scene:
+    type: cta
+    line: Will these new rules finally stop the middlemen?
+    subline: Follow for tomorrow's figure.
+description:
+  summary: India's Agriculture Ministry is launching a nationwide drive against spurious fertilisers and substandard seeds.
+  details: The Centre announced a crackdown on fake pesticides and the forced bundling of crop inputs. Union Agriculture Minister Shivraj Singh Chouhan called for strict compliance from State governments. The move follows a surge in foodgrain production from 252 million tonnes in 2014 to 378 million tonnes.
+  key_figures:
+  - '2014 foodgrain production: 252 mt'
+  - 'Latest foodgrain production: 378 mt'
+  sources:
+  - 'BusinessLine, 23 Dec 2026: https://www.thehindubusinessline.com/economy/agri-business/centre-to-launch-nationwide-drive-against-spurious-farm-inputs-forced-bundling-of-crop-input-sales/article71848569.ece'
+  released: 23 Dec 2026
+  source_link: https://www.thehindubusinessline.com/economy/agri-business/centre-to-launch-nationwide-drive-against-spurious-farm-inputs-forced-bundling-of-crop-input-sales/article71848569.ece
+seo:
+  seeds:
+  - spurious farm inputs crackdown
+  - India foodgrain production statistics
+  - Agriculture Ministry news India
+  - substandard seeds and fertilisers
+  hashtags:
+  - '#AgricultureIndia'
+  - '#FarmerWelfare'
+  - '#ViksitBharat'
+  - '#IndianEconomy'
+series: Myth vs Record
+record_id: vbnews:https://www.thehindubusinessline.com/economy/agri-business/centre-to-launch-nationwide-drive-against-spurious-farm-inputs-forced-bundling-of-crop-input-sales/article71848569.ece
+auto: true
+instagram_hashtags_rotating: []
+released: 23 Dec 2026
+posted: '2026-12-23'
+sector: Farming and Food
+source_label: BusinessLine, 23 Dec 2026
+look:
+  palette: cream_on_green
+  motion: rays
+  hook: challenge

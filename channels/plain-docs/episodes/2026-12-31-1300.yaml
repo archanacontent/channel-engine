@@ -1,0 +1,73 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: One Go binary indexes transcripts into an append-only inverted index under tilde dot cache slash deja.
+  caption: One Go binary indexes transcripts into an append-only inverted index under ~/.cache/deja.
+  highlight:
+  - append-only inverted index
+  scene:
+    type: headline
+    text: Indexing transcripts locally
+- say: 'The README says: Coding agents already persist transcripts to local J S O N L and S Q L i t e stores.'
+  caption: 'The README says: Coding agents already persist transcripts to local JSONL and SQLite stores.'
+  highlight:
+  - Coding agents already persist
+  scene:
+    type: compare
+    left_label: Original
+    left_text: Coding agents already persist transcripts to local JSONL and SQLite stores (`~/.claude`, `~/.codex`, Cursor `state.vscdb`, OpenCode, Gemini CLI, Hermes, and the remaining supported harnesses).
+    right_label: Rewrite
+    right_text: Coding agents save transcripts to local JSONL and SQLite stores.
+- say: The original sentence is a heavy list that buries the main point. Removing the parenthetical list makes the capability clear.
+  caption: The original sentence is a heavy list that buries the main point. Removing the parenthetical list makes the capability clear.
+  highlight:
+  - buries the main point
+  scene:
+    type: list
+    title: Why it failed
+    items:
+    - Too much detail
+    - Buried the action
+    - High cognitive load
+    style: bullet
+- say: Keep the core fact and move specific examples to a separate list or section.
+  caption: Keep the core fact and move specific examples to a separate list or section.
+  highlight:
+  - Keep the core fact
+  scene:
+    type: flow
+    steps:
+    - title: Identify core action
+      note: Agents save transcripts
+    - title: Extract examples
+      note: Move lists to bullets
+- say: Avoid burying the main point in long parenthetical lists.
+  caption: Avoid burying the main point in long parenthetical lists.
+  highlight:
+  - Avoid burying the main point
+  scene:
+    type: quote
+    text: Avoid burying the main point in long parenthetical lists.
+    highlight:
+    - Avoid burying the main point
+description:
+  what_was_fixed: I simplified a dense sentence in the deja-vu README by removing a long list of examples that buried the primary information.
+  rule: Avoid burying the main point in long parenthetical lists.
+  sources:
+  - 'vshulcz/deja-vu README (MIT): https://github.com/vshulcz/deja-vu'
+  source_link: https://github.com/vshulcz/deja-vu
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write documentation
+  - deja-vu README rewrite
+  - improving README clarity
+  hashtags:
+  - '#TechnicalWriting'
+  - '#Documentation'
+series: Rewrite This
+record_id: repo:vshulcz/deja-vu
+auto: true
+instagram_hashtags_rotating: []
