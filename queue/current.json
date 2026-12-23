@@ -16484,32 +16484,6 @@
   "captions_done": true
  },
  {
-  "slug": "comicsofy",
-  "channel": "Comicsofy",
-  "series": "Pim and Soot Reel",
-  "title": "Dynamic Hallway",
-  "stem": "2026-12-01-1800",
-  "record_id": "strip:reel:1795464813089089912:0",
-  "publish_at": "2026-12-01T18:00:00-05:00",
-  "meta": {
-   "channel": "Comicsofy",
-   "series": "Pim and Soot Reel",
-   "title": "Dynamic Hallway",
-   "instagram_caption": "A very reasonable adjustment to current market conditions.\n.\n.\n.\n#comics #cartoon #digitalart #webcomic #comicbooks\ncomic | drawing | art | illustration | artist | sketch\n#cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #rent #landlord #apartment #satire #economy",
-   "kind": "reel",
-   "duration_s": 19.18
-  },
-  "srt": "",
-  "status": "published",
-  "file": "2026-12-01-1800.mp4",
-  "platform": "instagram",
-  "auto_approve": true,
-  "posted": null,
-  "release": "shorts-45256852957",
-  "ig_media_id": "18119259152015049",
-  "published_at": "2026-12-01T23:02:18.710575+00:00"
- },
- {
   "slug": "deep-field",
   "channel": "Space Science",
   "series": "Look Closer",
@@ -33939,13 +33913,17 @@
    "music": "original: 4-minor-0-85-254450 @ 85 bpm"
   },
   "srt": "1\n00:00:00,250 --> 00:00:01,636\nAdobe Experience Manager\n\n2\n00:00:01,636 --> 00:00:02,926\nis under active attack\n\n3\n00:00:02,926 --> 00:00:04,025\nthrough a critical\n\n4\n00:00:04,025 --> 00:00:05,171\nserver-side request\n\n5\n00:00:05,171 --> 00:00:06,032\nforgery flaw.\n\n6\n00:00:06,352 --> 00:00:08,254\nCVE-2025-54249 lets\n\n7\n00:00:08,254 --> 00:00:10,553\nlow-privileged attackers\n\n8\n00:00:10,553 --> 00:00:12,851\nbypass security controls\n\n9\n00:00:12,851 --> 00:00:15,071\nand obtain unauthorized\n\n10\n00:00:15,071 --> 00:00:16,418\nread access.\n\n11\n00:00:16,738 --> 00:00:18,393\nCISA added this flaw\n\n12\n00:00:18,393 --> 00:00:19,850\nto the catalog on\n\n13\n00:00:19,850 --> 00:00:20,975\nDecember 16,\n\n14\n00:00:20,975 --> 00:00:22,895\n2026, with a remediation\n\n15\n00:00:22,895 --> 00:00:24,815\ndeadline of December 30,\n\n16\n00:00:24,815 --> 00:00:25,477\n2026.\n\n17\n00:00:25,797 --> 00:00:27,223\nApply vendor mitigations\n\n18\n00:00:27,223 --> 00:00:28,158\nimmediately or\n\n19\n00:00:28,158 --> 00:00:29,289\ndiscontinue use if\n\n20\n00:00:29,289 --> 00:00:30,715\npatches are unavailable.\n",
-  "status": "rendered",
+  "status": "scheduled",
   "file": "2026-12-25-1300.mp4",
   "platform": "youtube",
   "auto_approve": false,
   "posted": null,
   "release": "shorts-51101208838",
-  "keywords_done": true
+  "keywords_done": true,
+  "video_id": "FSlwJp3mRUQ",
+  "uploaded_at": "2026-12-23T00:12:42.351924-08:00",
+  "playlist_done": true,
+  "captions_done": true
  },
  {
   "slug": "breach-brief",
@@ -33988,12 +33966,17 @@
    "music": "original: 9-minor-1-94-145510 @ 94 bpm"
   },
   "srt": "1\n00:00:00,250 --> 00:00:02,221\nCVE-2025-4576 is\n\n2\n00:00:02,221 --> 00:00:04,942\nactively exploited right\n\n3\n00:00:04,942 --> 00:00:05,786\nnow.\n\n4\n00:00:06,106 --> 00:00:07,506\nLiferay Portal and DXP\n\n5\n00:00:07,506 --> 00:00:08,750\ncontain a reflected\n\n6\n00:00:08,750 --> 00:00:10,045\ncross site scripting\n\n7\n00:00:10,045 --> 00:00:11,186\nflaw in the blogs\n\n8\n00:00:11,186 --> 00:00:11,963\ncomponent.\n\n9\n00:00:12,283 --> 00:00:13,547\nAttackers can inject\n\n10\n00:00:13,547 --> 00:00:14,811\nmalicious JavaScript\n\n11\n00:00:14,811 --> 00:00:15,924\ninto a blog entry\n\n12\n00:00:15,924 --> 00:00:17,188\ncover image caption.\n\n13\n00:00:17,508 --> 00:00:19,090\nCISA added this flaw\n\n14\n00:00:19,090 --> 00:00:20,483\nto the catalog on\n\n15\n00:00:20,483 --> 00:00:21,939\n2026-12-16, with a\n\n16\n00:00:21,939 --> 00:00:23,711\nremediation due date of\n\n17\n00:00:23,711 --> 00:00:24,724\n2026-12-19.\n\n18\n00:00:25,044 --> 00:00:26,366\nApply vendor mitigations\n\n19\n00:00:26,366 --> 00:00:27,232\nimmediately or\n\n20\n00:00:27,232 --> 00:00:28,464\ndiscontinue use of the\n\n21\n00:00:28,464 --> 00:00:29,056\nproduct.\n\n22\n00:00:29,056 --> 00:00:30,105\nSources are in the\n\n23\n00:00:30,105 --> 00:00:30,880\ndescription.\n",
-  "status": "rendered",
+  "status": "scheduled",
   "file": "2026-12-25-1800.mp4",
   "platform": "youtube",
   "auto_approve": false,
   "posted": null,
-  "release": "shorts-51101208838"
+  "release": "shorts-51101208838",
+  "keywords_done": true,
+  "video_id": "zWi7_2bXdLc",
+  "uploaded_at": "2026-12-23T00:12:44.973942-08:00",
+  "playlist_done": true,
+  "captions_done": true
  },
  {
   "slug": "breach-brief",
@@ -34041,12 +34024,17 @@
    "music": "original: 1-minor-4-84-662203 @ 84 bpm"
   },
   "srt": "1\n00:00:00,250 --> 00:00:01,543\nAttackers are using\n\n2\n00:00:01,543 --> 00:00:03,106\nGrafana flaws to execute\n\n3\n00:00:03,106 --> 00:00:04,616\narbitrary JavaScript in\n\n4\n00:00:04,616 --> 00:00:05,640\nuser browsers.\n\n5\n00:00:05,960 --> 00:00:07,508\nThe vulnerability,\n\n6\n00:00:07,508 --> 00:00:09,394\nCVE-2025-4123, combines\n\n7\n00:00:09,394 --> 00:00:10,808\nclient side path\n\n8\n00:00:10,808 --> 00:00:12,559\ntraversal and an open\n\n9\n00:00:12,559 --> 00:00:13,502\nredirect.\n\n10\n00:00:13,822 --> 00:00:15,006\nIf the Grafana Image\n\n11\n00:00:15,006 --> 00:00:16,095\nRenderer plugin is\n\n12\n00:00:16,095 --> 00:00:17,468\ninstalled, attackers can\n\n13\n00:00:17,468 --> 00:00:18,604\nachieve server side\n\n14\n00:00:18,604 --> 00:00:19,741\nrequest forgery and\n\n15\n00:00:19,741 --> 00:00:20,972\nunauthorized resource\n\n16\n00:00:20,972 --> 00:00:21,587\nreading.\n\n17\n00:00:21,907 --> 00:00:23,198\nTo protect your\n\n18\n00:00:23,198 --> 00:00:24,681\nenvironment, apply\n\n19\n00:00:24,681 --> 00:00:26,423\nvendor mitigations and\n\n20\n00:00:26,423 --> 00:00:28,101\nfollow CISA BOD 26-04\n\n21\n00:00:28,101 --> 00:00:29,004\nguidance.\n\n22\n00:00:29,324 --> 00:00:30,671\nSources are in the\n\n23\n00:00:30,671 --> 00:00:31,667\ndescription.\n",
-  "status": "rendered",
+  "status": "scheduled",
   "file": "2026-12-26-0900.mp4",
   "platform": "youtube",
   "auto_approve": false,
   "posted": null,
-  "release": "shorts-51101208838"
+  "release": "shorts-51101208838",
+  "keywords_done": true,
+  "video_id": "R6rCGB2AWpo",
+  "uploaded_at": "2026-12-23T00:12:47.561632-08:00",
+  "playlist_done": true,
+  "captions_done": true
  },
  {
   "slug": "breach-brief",
@@ -34091,12 +34079,17 @@
    "music": "original: 6-dorian-4-84-515136 @ 84 bpm"
   },
   "srt": "1\n00:00:00,250 --> 00:00:01,562\nLiferay Portal and DXP\n\n2\n00:00:01,562 --> 00:00:02,874\nusers are under attack\n\n3\n00:00:02,874 --> 00:00:04,137\nfrom a new cross-site\n\n4\n00:00:04,137 --> 00:00:05,546\nscripting vulnerability.\n\n5\n00:00:05,866 --> 00:00:06,769\nThe flaw,\n\n6\n00:00:06,769 --> 00:00:07,737\ntracked as\n\n7\n00:00:07,737 --> 00:00:09,286\nCVE-2025-4388, lets\n\n8\n00:00:09,286 --> 00:00:10,577\nunauthenticated\n\n9\n00:00:10,577 --> 00:00:11,932\nattackers inject\n\n10\n00:00:11,932 --> 00:00:13,223\nmalicious code.\n\n11\n00:00:13,543 --> 00:00:15,369\nIt impacts Liferay\n\n12\n00:00:15,369 --> 00:00:17,435\nPortal versions 7.4.0\n\n13\n00:00:17,435 --> 00:00:19,500\nthrough 7.4.3.131 and\n\n14\n00:00:19,500 --> 00:00:21,406\nvarious Liferay DXP\n\n15\n00:00:21,406 --> 00:00:22,518\nreleases.\n\n16\n00:00:22,838 --> 00:00:24,240\nApply vendor mitigations\n\n17\n00:00:24,240 --> 00:00:25,158\nimmediately or\n\n18\n00:00:25,158 --> 00:00:26,463\ndiscontinue use of the\n\n19\n00:00:26,463 --> 00:00:27,526\nproduct if no fix\n\n20\n00:00:27,526 --> 00:00:28,396\nis available.\n\n21\n00:00:28,716 --> 00:00:30,063\nSources are in the\n\n22\n00:00:30,063 --> 00:00:31,059\ndescription.\n",
-  "status": "rendered",
+  "status": "scheduled",
   "file": "2026-12-26-1300.mp4",
   "platform": "youtube",
   "auto_approve": false,
   "posted": null,
-  "release": "shorts-51101208838"
+  "release": "shorts-51101208838",
+  "keywords_done": true,
+  "video_id": "-tdb7-XPh9s",
+  "uploaded_at": "2026-12-23T00:12:50.494293-08:00",
+  "playlist_done": true,
+  "captions_done": true
  },
  {
   "slug": "breach-brief",
@@ -34142,12 +34135,17 @@
    "music": "original: 9-dorian-2-93-503136 @ 93 bpm"
   },
   "srt": "1\n00:00:00,250 --> 00:00:01,955\nAttackers are exploiting\n\n2\n00:00:01,955 --> 00:00:03,660\na critical SQL injection\n\n3\n00:00:03,660 --> 00:00:05,247\nvulnerability in ADOdb\n\n4\n00:00:05,247 --> 00:00:06,952\nto execute arbitrary SQL\n\n5\n00:00:06,952 --> 00:00:07,893\nstatements.\n\n6\n00:00:08,213 --> 00:00:09,897\nThis flaw affects the\n\n7\n00:00:09,897 --> 00:00:11,581\npg_insert_id() method\n\n8\n00:00:11,581 --> 00:00:13,200\nwhen connecting to a\n\n9\n00:00:13,200 --> 00:00:14,755\nPostgreSQL database\n\n10\n00:00:14,755 --> 00:00:16,309\nusing user-supplied\n\n11\n00:00:16,309 --> 00:00:16,957\ndata.\n\n12\n00:00:17,277 --> 00:00:18,503\nThe vulnerability\n\n13\n00:00:18,503 --> 00:00:19,841\ncarries a CVSS base\n\n14\n00:00:19,841 --> 00:00:20,900\nscore of 10.0,\n\n15\n00:00:20,900 --> 00:00:22,293\nmaking it a critical\n\n16\n00:00:22,293 --> 00:00:23,909\nrisk for any application\n\n17\n00:00:23,909 --> 00:00:25,303\nusing improper query\n\n18\n00:00:25,303 --> 00:00:26,640\nparameter escaping.\n\n19\n00:00:26,960 --> 00:00:28,472\nTo protect your systems,\n\n20\n00:00:28,472 --> 00:00:29,983\nupdate to version 5.22.9\n\n21\n00:00:29,983 --> 00:00:30,869\nimmediately.\n\n22\n00:00:30,869 --> 00:00:32,068\nIf mitigations are\n\n23\n00:00:32,068 --> 00:00:33,423\nunavailable, you must\n\n24\n00:00:33,423 --> 00:00:34,830\ndiscontinue use of the\n\n25\n00:00:34,830 --> 00:00:35,507\nproduct.\n\n26\n00:00:35,827 --> 00:00:37,174\nSources are in the\n\n27\n00:00:37,174 --> 00:00:38,170\ndescription.\n",
-  "status": "rendered",
+  "status": "scheduled",
   "file": "2026-12-26-1800.mp4",
   "platform": "youtube",
   "auto_approve": false,
   "posted": null,
-  "release": "shorts-51101208838"
+  "release": "shorts-51101208838",
+  "keywords_done": true,
+  "video_id": "v_ACBq_RC0M",
+  "uploaded_at": "2026-12-23T00:12:52.992650-08:00",
+  "playlist_done": true,
+  "captions_done": true
  },
  {
   "slug": "comicsofy",
