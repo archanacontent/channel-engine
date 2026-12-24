@@ -1,0 +1,85 @@
+format: strip
+kind: image
+tone: cozy
+title: The Christmas Eve Tuck-In
+hook: When you try to tuck in the dog
+premise: Pim tries to gently tuck Biscuit in for a cozy holiday nap, but ends up becoming part of the cuddle pile.
+panels:
+- room: living_room
+  shot: medium
+  cast:
+  - who: Pim
+    mood: happy
+    pos: left
+    size: small
+    holding: sheet
+  - who: Biscuit
+    mood: sleeping
+    pos: right
+    size: large
+  lines:
+  - who: Pim
+    text: Operation Christmas Eve tuck-in is officially go.
+  props: []
+- room: living_room
+  shot: close
+  cast:
+  - who: Pim
+    mood: proud
+    pos: center
+    size: small
+    holding: sheet
+  lines:
+  - who: Pim
+    text: One tiny cozy blanket for one very good boy.
+  props: []
+- room: living_room
+  shot: medium
+  cast:
+  - who: Pim
+    mood: shocked
+    pos: center
+    size: small
+  - who: Biscuit
+    mood: love
+    pos: right
+    size: large
+  lines: []
+  sfx: SNUGGLE
+  props: []
+- room: living_room
+  shot: close
+  cast:
+  - who: Pim
+    mood: happy
+    pos: center
+    size: small
+  - who: Biscuit
+    mood: sleeping
+    pos: right
+    size: large
+  lines:
+  - who: Pim
+    text: I have been promoted to official heating pad.
+  fx:
+  - hearts
+  props: []
+caption: 'The cuddle trap claims another victim. Happy Christmas Eve!
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #wholesomecomics #dogsoftheday #cozyvibes #christmaseve #cuteart'
+description:
+  summary: The cuddle trap claims another victim. Happy Christmas Eve!
+series: Pim and Soot Comic
+record_id: strip:image:1798126927777859181:0
+auto: true
+instagram_hashtags_rotating: []

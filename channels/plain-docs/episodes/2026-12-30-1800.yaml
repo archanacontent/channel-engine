@@ -1,0 +1,88 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Vague installation instructions stop users from running your software.
+  caption: Vague installation instructions stop users from running your software.
+  highlight:
+  - Vague installation instructions
+  scene:
+    type: headline
+    text: Vague instructions stall users
+- say: This sentence tells a user to name optional packages if they want backtesting or research.
+  caption: This sentence tells a user to name the optional packages if they want backtesting or research.
+  highlight:
+  - name the optional packages
+  scene:
+    type: compare
+    left_label: Original
+    left_text: Name the optional packages if you want backtesting or research.
+    right_label: Rewrite
+    right_text: Install the backtesting or research packages using square brackets.
+- say: The original version is passive and does not explain how to actually do it.
+  caption: The original version is passive and does not explain how to actually do it.
+  highlight:
+  - passive
+  - does not explain how
+  scene:
+    type: list
+    title: The Problem
+    items:
+    - Passive phrasing
+    - Missing method
+    - Unclear action
+    style: bullet
+- say: The rewrite uses an active verb and points to the specific syntax required.
+  caption: The rewrite uses an active verb and points to the specific syntax required.
+  highlight:
+  - active verb
+  - specific syntax
+  scene:
+    type: flow
+    steps:
+    - title: Identify Goal
+      note: Backtesting or research
+    - title: Apply Syntax
+      note: Use square brackets
+- say: For Maverick M C P, the command is u v x maverick dash stock dash m c p square brackets backtesting, research square brackets.
+  caption: For MaverickMCP, the command is uvx "maverick-stock-mcp[backtesting,research]".
+  highlight:
+  - uvx
+  - maverick-stock-mcp[backtesting,research]
+  scene:
+    type: card
+    title: Correct Command
+    rows:
+    - - Package
+      - maverick-stock-mcp
+    - - Extras
+      - backtesting, research
+- say: Use specific verbs to guide your users through installation.
+  caption: Use specific verbs to guide your users through installation.
+  highlight:
+  - Use specific verbs
+  scene:
+    type: quote
+    text: Use specific verbs to guide your users through installation.
+    highlight:
+    - specific verbs
+description:
+  what_was_fixed: I clarified how to install optional backtesting and research packages in the MaverickMCP README.
+  rule: Replace passive suggestions with active, specific instructions.
+  sources:
+  - 'wshobson/maverick-mcp README (MIT): https://github.com/wshobson/maverick-mcp'
+  source_link: https://github.com/wshobson/maverick-mcp
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write documentation
+  - improving README files
+  - technical writer career
+  hashtags:
+  - '#TechWriting'
+  - '#Documentation'
+series: Rewrite This
+record_id: repo:wshobson/maverick-mcp
+auto: true
+instagram_hashtags_rotating: []

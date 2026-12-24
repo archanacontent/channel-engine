@@ -1,0 +1,89 @@
+skip: false
+skip_reason: ''
+title: While the world signs deals, India signs a landmark FTA with the EU
+beats:
+- say: Ninety seven percent of goods will see tariff reductions.
+  caption: 97% of goods will see tariff reductions.
+  highlight:
+  - 97% of goods
+  - tariff reductions
+  scene:
+    type: stat
+    value: 97%
+    label: Goods with tariff reductions
+    source: Economic Times
+- say: India and the European Union signed a landmark free trade agreement in Brussels on December 17, 2026.
+  caption: India and the European Union signed a landmark free trade agreement in Brussels on December 17, 2026.
+  highlight:
+  - landmark free trade agreement
+  - December 17, 2026
+  scene:
+    type: headline
+    text: India and EU sign landmark FTA
+- say: The agreement covers ninety nine point five percent of E U imports and eases trade in services.
+  caption: The agreement covers 99.5% of EU imports and eases trade in services.
+  highlight:
+  - 99.5% of EU imports
+  - eases trade in services
+  scene:
+    type: card
+    title: Agreement Scope
+    rows:
+    - - EU imports
+      - 99.5%
+    - - Tariff reductions
+      - Over 97%
+- say: The deal awaits approval by the European Parliament and is expected to come into force in three to four months.
+  caption: The deal awaits approval by the European Parliament and is expected to come into force in three to four months.
+  highlight:
+  - approval by the European Parliament
+  - three to four months
+  scene:
+    type: list
+    title: Next Steps
+    items:
+    - European Parliament approval
+    - Effective in 3 to 4 months
+    style: bullet
+- say: Follow for tomorrow's figure.
+  caption: Follow for tomorrow's figure.
+  highlight: []
+  scene:
+    type: cta
+    line: Follow for tomorrow's figure.
+    subline: Follow for tomorrow's figure.
+description:
+  summary: India and the EU signed a landmark free trade agreement covering over 97% of goods.
+  details: On December 17, 2026, India and the European Union signed a landmark free trade agreement in Brussels. The deal will pave the way for tariff reductions on over 97% of goods, including 99.5% of EU imports. It also aims to ease trade in services. The agreement is pending approval by the European Parliament and is expected to come into force within three to four months.
+  key_figures:
+  - 'Tariff reductions on goods: over 97%'
+  - 'EU imports covered: 99.5%'
+  - 'Timeline to implementation: 3 to 4 months'
+  sources:
+  - 'Economic Times, 17 Dec 2026: https://economictimes.indiatimes.com/news/economy/foreign-trade/eu-photo-op-session-becomes-statement-of-future-growth-india-eu-fta/videoshow/136807271.cms'
+  released: 17 Dec 2026
+  source_link: https://economictimes.indiatimes.com/news/economy/foreign-trade/eu-photo-op-session-becomes-statement-of-future-growth-india-eu-fta/videoshow/136807271.cms
+seo:
+  seeds:
+  - India EU FTA
+  - India European Union free trade agreement
+  - India EU trade deal 2026
+  - EU tariff reductions India
+  - India trade services agreement
+  hashtags:
+  - '#IndiaEUFTA'
+  - '#TradeAgreement'
+  - '#ViksitBharat'
+  - '#IndianEconomy'
+series: While the World
+record_id: vbnews:https://economictimes.indiatimes.com/news/economy/foreign-trade/eu-photo-op-session-becomes-statement-of-future-growth-india-eu-fta/videoshow/136807271.cms
+auto: true
+instagram_hashtags_rotating: []
+released: 17 Dec 2026
+posted: '2026-12-17'
+sector: Trade and Diplomacy
+source_label: Economic Times, 17 Dec 2026
+look:
+  palette: saffron_on_charcoal
+  motion: tiles
+  hook: stat_ring

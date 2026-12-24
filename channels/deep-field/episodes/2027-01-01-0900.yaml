@@ -1,0 +1,67 @@
+skip: false
+skip_reason: ''
+title: 'What you''re looking at: The Strait of Gibraltar'
+beats:
+- say: Sunlight reflects off the Strait of Gibraltar from two hundred sixty one miles above Earth.
+  caption: Sunlight reflects off the Strait of Gibraltar from 261 miles above Earth.
+  highlight:
+  - Sunlight reflects off the Strait of Gibraltar
+  scene:
+    type: headline
+    text: Sunlight reflecting off the Strait of Gibraltar
+- say: The International Space Station captured this view while orbiting over a cloudy Mediterranean Sea.
+  caption: The International Space Station captured this view while orbiting over a cloudy Mediterranean Sea.
+  highlight:
+  - International Space Station
+  - cloudy Mediterranean Sea
+  scene:
+    type: image
+    credit: NASA/JSC
+- say: To the left, the Sahara Desert stretches across the North African continent.
+  caption: To the left, the Sahara Desert stretches across the North African continent.
+  highlight:
+  - Sahara Desert
+  - North African continent
+  scene:
+    type: headline
+    text: The Sahara Desert stretches across North Africa
+- say: The right foreground shows the main solar arrays of the orbital outpost.
+  caption: The right foreground shows the main solar arrays of the orbital outpost.
+  highlight:
+  - main solar arrays
+  - orbital outpost
+  scene:
+    type: card
+    title: ISS View Details
+    rows:
+    - - Orbit Altitude
+      - 261 miles
+    - - Feature
+      - Solar arrays
+- say: Image credit in the description.
+  caption: Image credit in the description.
+  highlight: []
+  scene:
+    type: cta
+    line: Follow Space Science
+    subline: Discover space every day
+description:
+  explainer: This NASA image shows sunlight glinting off the Strait of Gibraltar from the International Space Station. The view includes the Sahara Desert and the station's solar arrays.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/iss073e0032281'
+  credit: NASA
+seo:
+  seeds:
+  - Strait of Gibraltar from space
+  - ISS view of Sahara Desert
+  - NASA International Space Station images
+  hashtags:
+  - '#SpaceScience'
+  - '#NASA'
+series: Look Closer
+record_id: nasa:iss073e0032281
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2027-01-01-0900.jpg
+  credit: NASA

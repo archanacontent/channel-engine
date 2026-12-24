@@ -1,0 +1,65 @@
+skip: false
+skip_reason: ''
+title: 'What you''re looking at: Sun glint on the Indian Ocean'
+beats:
+- say: Sunlight reflects off the Indian Ocean in a bright glint.
+  caption: Sunlight reflects off the Indian Ocean in a bright glint.
+  highlight:
+  - Sunlight reflects off the Indian Ocean
+  scene:
+    type: headline
+    text: Sun glint on the Indian Ocean
+- say: The International Space Station captured this view while orbiting two hundred seventy one miles above the Earth.
+  caption: The International Space Station captured this view while orbiting 271 miles above the Earth.
+  highlight:
+  - International Space Station
+  - 271 miles above the Earth
+  scene:
+    type: stat
+    value: '271'
+    label: miles above Earth
+- say: The station was positioned south of the Australian island state of Tasmania.
+  caption: The station was positioned south of the Australian island state of Tasmania.
+  highlight: []
+  scene:
+    type: image
+    credit: NASA/JSC
+- say: Partly cloudy conditions across the ocean surface shape how the light beams back to the camera.
+  caption: Partly cloudy conditions across the ocean surface shape how the light beams back to the camera.
+  highlight:
+  - Partly cloudy conditions
+  scene:
+    type: list
+    title: Visual elements
+    items:
+    - Sun glint
+    - Partly cloudy ocean
+    - Indian Ocean
+    style: bullet
+- say: Image credit in the description.
+  caption: Image credit in the description.
+  highlight: []
+  scene:
+    type: cta
+    line: Subscribe for daily space images
+    subline: Space Science
+description:
+  explainer: This image shows the Sun's glint reflecting off a partly cloudy Indian Ocean. It was taken from the International Space Station orbiting south of Tasmania.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/iss073e0107413'
+  credit: NASA
+seo:
+  seeds:
+  - Sun glint Indian Ocean
+  - ISS photography Indian Ocean
+  - NASA International Space Station images
+  hashtags:
+  - '#SpaceScience'
+  - '#NASA'
+series: Look Closer
+record_id: nasa:iss073e0107413
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2027-01-01-1800.jpg
+  credit: NASA

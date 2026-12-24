@@ -268,5 +268,11 @@
   "palette": "cream_on_green",
   "motion": "rays",
   "hook": "challenge"
+ },
+ {
+  "stem": "2027-01-01-0700",
+  "palette": "saffron_on_charcoal",
+  "motion": "tiles",
+  "hook": "stat_ring"
  }
 ]

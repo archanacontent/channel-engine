@@ -1,0 +1,92 @@
+format: strip
+kind: reel
+tone: satire
+title: Respiratory Optimization
+hook: When your office tracks your breathing for productivity
+premise: Brenda introduces an AI biometric desk that charges employees PTO for taking deep exhales, and Dev uses it to speedrun his resignation.
+panels:
+- room: office
+  shot: medium
+  cast:
+  - who: Brenda
+    mood: happy
+    pos: left
+    size: medium
+    holding: clipboard
+  - who: Dev
+    mood: tired
+    pos: right
+    size: medium
+    holding: coffee
+  lines:
+  - who: Brenda
+    text: We upgraded your desk to track non-essential exhales!
+  focus: Brenda introducing the smart desk to Dev
+  props: []
+- room: office
+  shot: medium
+  cast:
+  - who: Brenda
+    mood: smug
+    pos: left
+    size: medium
+  - who: Dev
+    mood: deadpan
+    pos: right
+    size: medium
+    holding: coffee
+  lines:
+  - who: Brenda
+    text: Heavy sighing burns company air. It now costs ten minutes of PTO.
+  focus: Brenda explaining the PTO deduction
+  props: []
+- room: office
+  shot: close
+  cast:
+  - who: Dev
+    mood: scheming
+    pos: center
+    size: large
+  lines:
+  - who: Dev
+    text: So forty-six loud sighs equals a fully paid afternoon off?
+  focus: Dev doing math on his PTO balance
+  props: []
+- room: office
+  shot: close
+  cast:
+  - who: Brenda
+    mood: panic
+    pos: left
+    size: large
+  - who: Dev
+    mood: happy
+    pos: right
+    size: large
+  lines:
+  - who: Dev
+    text: SIGH. SIGH. SIGH. See you next Tuesday, Brenda.
+  focus: Dev hyperventilating to drain his PTO balance while Brenda panics
+  fx:
+  - speed_lines
+  sfx: HUFF
+  props: []
+caption: 'Per my last exhale. 😮‍💨
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #corporatelife #workplacehumor #burnout'
+description:
+  summary: Per my last exhale. 😮‍💨
+series: Pim and Soot Reel
+record_id: strip:reel:1798127075474484652:0
+auto: true
+instagram_hashtags_rotating: []

@@ -1,0 +1,74 @@
+skip: false
+title: 'Exploited now: Movable Type CVE-2026-144980'
+beats:
+- say: Attackers are actively exploiting a high severity flaw in Six Apart Movable Type.
+  caption: Attackers are actively exploiting a high severity flaw in Six Apart Movable Type.
+  scene:
+    type: headline
+    kicker: KEV Alert
+    text: Active Attackers Target Six Apart Movable Type
+  highlight:
+  - high severity flaw
+  - Six Apart Movable Type
+- say: C V E 2026, 1 4 4 9 8 0 carries a 8 point 7 C V S S score and was added to CISA's catalog on December 23, 2026.
+  caption: CVE-2026-144980 carries an 8.7 CVSS score and was added to CISA's catalog on December 23, 2026.
+  scene:
+    type: stat
+    value: Six Apart Movable Type Data API Flaw
+    label: CVE-2026-144980
+  highlight:
+  - CVE-2026-144980
+  - 8.7 CVSS score
+  - December 23, 2026
+- say: An observable discrepancy vulnerability in the Data A P I lets remote, unauthenticated attackers extract sensitive information through list endpoints.
+  caption: An observable discrepancy vulnerability in the Data API lets remote, unauthenticated attackers extract sensitive information through list endpoints.
+  scene:
+    type: compare
+    left_label: Vulnerability
+    left_text: Observable discrepancy in Data API
+    right_label: Impact
+    right_text: Remote attacker steals sensitive info via list endpoints
+  highlight:
+  - Data API
+  - unauthenticated attackers
+  - sensitive information
+- say: Federal agencies must apply vendor mitigations by December 26, 2026, or discontinue using the product if mitigations are unavailable.
+  caption: Federal agencies must apply vendor mitigations by December 26, 2026, or discontinue using the product if mitigations are unavailable.
+  scene:
+    type: list
+    title: Required Actions
+    items:
+    - Mandated steps to secure Movable Type.
+  highlight:
+  - apply vendor mitigations
+  - December 26, 2026
+  - discontinue using the product
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  scene:
+    type: cta
+    line: Check description for details
+    subline: Cybersecurity Daily
+  highlight:
+  - Sources are in the description.
+description:
+  summary: CISA added CVE-2026-144980 to its Known Exploited Vulnerabilities catalog after active exploitation was confirmed. The flaw allows unauthenticated remote attackers to expose sensitive information through the Movable Type Data API.
+  affected: Six Apart Movable Type content management software.
+  action: Apply mitigations per vendor instructions and follow CISA BOD 26-04 guidance by December 26, 2026, or discontinue product use if mitigations are unavailable.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-144980'
+seo:
+  seeds:
+  - Movable Type vulnerability CVE-2026-144980
+  - Six Apart Movable Type flaw
+  - CISA KEV catalog December 2026
+  - Movable Type Data API vulnerability
+  - '#ExploitedNow'
+  - '#Cybersecurity'
+  - '#CISA'
+  - '#MovableType'
+series: Exploited Today
+record_id: kev:CVE-2026-144980
+auto: true
+instagram_hashtags_rotating: []

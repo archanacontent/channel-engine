@@ -1,0 +1,78 @@
+skip: false
+skip_reason: ''
+title: 'Exploited now: Quantum CatDV CVE-2026-156441'
+beats:
+- say: Attackers are creating administrator accounts on Quantum Cat D V servers without any authentication.
+  caption: Attackers are creating administrator accounts on Quantum CatDV servers without any authentication.
+  highlight:
+  - creating administrator accounts
+  - without any authentication
+  scene:
+    type: headline
+    text: Unauthenticated Admin Access
+- say: This flaw in Cat D V allows remote attackers to gain full application access. It was added to the C I S A catalog on December 23, 2026.
+  caption: This flaw in CatDV allows remote attackers to gain full application access. It was added to the CISA catalog on December 23, 2026.
+  highlight:
+  - gain full application access
+  scene:
+    type: card
+    title: Vulnerability Details
+    rows:
+    - - CVE ID
+      - CVE-2026-156441
+    - - Product
+      - Quantum CatDV
+    - - Added
+      - '2026-12-23'
+    - - Due Date
+      - '2026-12-26'
+- say: The vulnerability exists in versions before 10.8.1. It has a critical score of 9.1.
+  caption: The vulnerability exists in versions before 10.8.1. It has a critical score of 9.1.
+  highlight:
+  - versions before 10.8.1
+  - critical score of 9.1
+  scene:
+    type: stat
+    value: '9.1'
+    label: CVSS Base Score
+- say: Protect your systems by applying vendor mitigations immediately. If mitigations are unavailable, discontinue use of the product.
+  caption: Protect your systems by applying vendor mitigations immediately. If mitigations are unavailable, discontinue use of the product.
+  highlight:
+  - applying vendor mitigations
+  - discontinue use
+  scene:
+    type: list
+    title: Required Actions
+    items:
+    - Apply vendor mitigations
+    - Follow BOD 26-04
+    - Discontinue if unmitigated
+    style: check
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  highlight:
+  - Sources are in the description
+  scene:
+    type: cta
+    line: Stay Secure
+    subline: Sources are in the description.
+description:
+  summary: Attackers are exploiting a critical authentication bypass in Quantum CatDV to create administrator accounts.
+  affected: Quantum CatDV Server versions before 10.8.1.
+  action: Apply vendor mitigations or discontinue product use if mitigations are unavailable.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-156441'
+seo:
+  seeds:
+  - Quantum CatDV vulnerability
+  - CVE-2026-156441 exploit
+  - CISA KEV updates
+  - CatDV authentication bypass
+  hashtags:
+  - '#Cybersecurity'
+  - '#Vulnerability'
+series: Exploited Today
+record_id: kev:CVE-2026-156441
+auto: true
+instagram_hashtags_rotating: []

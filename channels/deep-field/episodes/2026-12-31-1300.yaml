@@ -1,0 +1,61 @@
+skip: false
+title: 'DS Tucanae A b: what just happened'
+beats:
+- say: NASA's Hubble Space Telescope has spotted a star stripping a planet's atmosphere.
+  caption: NASA's Hubble Space Telescope has spotted a star stripping a planet's atmosphere.
+  scene:
+    type: headline
+    kicker: Mission Log
+    text: Hubble spots star stripping planet
+  highlight:
+  - stripping a planet's atmosphere
+- say: The planet, D S Tucanae A b, orbits its young host star every eight days.
+  caption: The planet, DS Tucanae A b, orbits its young host star every eight days.
+  scene:
+    type: stat
+    value: 8 days
+    label: DS Tucanae A b
+  highlight:
+  - orbits its young host star
+- say: Gas removed from the planet falls inward and is funneled toward the star's magnetic poles.
+  caption: Gas removed from the planet falls inward and is funneled toward the star's magnetic poles.
+  scene:
+    type: flow
+    steps:
+    - title: Escape
+      note: Gas removed from planet
+    - title: Funnel
+      note: Flows toward magnetic poles
+  highlight:
+  - funneled toward the star's magnetic poles
+- say: This never before seen magnetic siphoning illustrates the extreme environments of young planetary systems.
+  caption: This never before seen magnetic siphoning illustrates the extreme environments of young planetary systems.
+  scene:
+    type: quote
+    text: Never before seen magnetic siphoning in action
+    value: ''
+  highlight:
+  - magnetic siphoning
+- say: Source in the description.
+  caption: Source in the description.
+  scene:
+    type: cta
+    line: Discover more space science
+    subline: Source in the description.
+  highlight:
+  - Source in the description
+description:
+  explainer: NASA's Hubble Space Telescope captured a young exoplanet, DS Tucanae A b, having its atmosphere stripped and funneled toward its host star by magnetic fields.
+  sources:
+  - 'NASA: https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/'
+seo:
+  seeds:
+  - DS Tucanae A b
+  - Hubble Space Telescope
+  - exoplanet atmosphere stripped
+  - magnetic siphoning
+skip_reason: ''
+series: Mission Log
+record_id: nasanews:https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/
+auto: true
+instagram_hashtags_rotating: []

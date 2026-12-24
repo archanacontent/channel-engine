@@ -1,0 +1,78 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Vague descriptions turn features into support tickets.
+  caption: Vague descriptions turn features into support tickets.
+  highlight:
+  - Vague descriptions
+  - support tickets
+  scene:
+    type: headline
+    text: Vague descriptions create support tickets
+- say: 'The U n y r a R E A D M E says: long-term learning intent grows an outline tree, while reading one material or fixing an error gets a root-node guide without empty filler nodes.'
+  caption: 'The Unyra README says: long-term learning intent grows an outline tree, while reading one material or fixing an error gets a root-node guide without empty filler nodes.'
+  highlight:
+  - long-term learning intent
+  - root-node guide
+  scene:
+    type: compare
+    left_label: Original
+    left_text: long-term learning intent grows an outline tree, while reading one material or fixing an error gets a root-node guide without empty filler nodes.
+    right_label: Rewrite
+    right_text: Long-term goals create outline trees. One-off tasks like reading code or fixing errors create a single root-node guide.
+- say: The original text is wordy. It uses passive phrasing and complex structures to explain a simple choice between two modes.
+  caption: The original text is wordy. It uses passive phrasing and complex structures to explain a simple choice between two modes.
+  highlight:
+  - wordy
+  - passive phrasing
+  scene:
+    type: list
+    title: What changed
+    items:
+    - Split into two sentences
+    - Removed filler words
+    - Used active verbs
+    style: check
+- say: Use direct verbs to explain how a tool behaves. Specificity helps users understand the output immediately.
+  caption: Use direct verbs to explain how a tool behaves. Specificity helps users understand the output immediately.
+  highlight:
+  - direct verbs
+  - Specificity
+  scene:
+    type: card
+    title: Writing Tip
+    rows:
+    - - Method
+      - Direct verbs
+    - - Goal
+      - Immediate clarity
+- say: Write documentation people actually finish reading.
+  caption: Write documentation people actually finish reading.
+  highlight:
+  - actually finish reading
+  scene:
+    type: quote
+    text: Write documentation people actually finish reading.
+    highlight:
+    - actually finish reading
+description:
+  what_was_fixed: I simplified a wordy sentence in the Unyra README that explained how different learning intents generate different document structures.
+  rule: Use direct verbs and split complex sentences to explain tool behavior clearly.
+  sources:
+  - 'maplexrain/unyra README (MIT): https://github.com/maplexrain/unyra'
+  source_link: https://github.com/maplexrain/unyra
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write documentation
+  - README rewrite
+  - improving technical communication
+  hashtags:
+  - '#TechnicalWriting'
+  - '#Documentation'
+series: Rewrite This
+record_id: repo:maplexrain/unyra
+auto: true
+instagram_hashtags_rotating: []

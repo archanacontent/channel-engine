@@ -1,0 +1,85 @@
+skip: false
+title: 'Exploited now: Quantum CatDV CVE-2026-156442'
+beats:
+- say: Attackers are actively targeting Quantum CatDV Server using an SQL injection vulnerability.
+  caption: Attackers are actively targeting Quantum CatDV Server using an SQL injection vulnerability.
+  scene:
+    type: headline
+    text: Quantum CatDV Under Active Attack
+    title: CISA Alert
+  highlight:
+  - Quantum CatDV Server
+  - SQL injection vulnerability
+- say: The flaw, tracked as C V E 2026, 1 5 6 4 4 2, carries a 7 point 7 CVSS severity score.
+  caption: The flaw, tracked as CVE-2026-156442, carries a 7.7 CVSS severity score.
+  scene:
+    type: stat
+    value: CVE-2026-156442
+    label: Vulnerability Details
+  highlight:
+  - CVE-2026-156442
+  - 7.7 CVSS severity score
+- say: It allows a highly privileged authenticated attacker to degrade application confidentiality and integrity over the network.
+  caption: It allows a highly privileged authenticated attacker to degrade application confidentiality and integrity over the network.
+  scene:
+    type: compare
+    left_label: Vulnerability
+    left_text: SQL Command Injection
+    right_label: Impact
+    right_text: Confidentiality & Integrity Loss
+  highlight:
+  - highly privileged authenticated attacker
+  - confidentiality and integrity
+- say: CISA added the flaw to its Known Exploited Vulnerabilities catalog on December 23, 2026.
+  caption: CISA added the flaw to its Known Exploited Vulnerabilities catalog on December 23, 2026.
+  scene:
+    type: stat
+    label: Added to KEV
+    source: CISA KEV
+    value: Dec 23, 2026
+  highlight:
+  - Known Exploited Vulnerabilities catalog
+  - December 23, 2026
+- say: To protect your systems, apply mitigations per vendor instructions or update to version 10 point 8 point 1.
+  caption: To protect your systems, apply mitigations per vendor instructions or update to version 10.8.1.
+  scene:
+    type: list
+    items:
+    - Apply vendor mitigations
+    - Update to CatDV 10.8.1
+    - Follow BOD 26-04 guidance
+    style: check
+    title: Required Actions
+  highlight:
+  - vendor instructions
+  - 10.8.1
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  scene:
+    type: cta
+    line: Sources are in the description.
+    subline: Cybersecurity Daily
+  highlight:
+  - Sources are in the description.
+description:
+  summary: CISA has added CVE-2026-156442 to its Known Exploited Vulnerabilities catalog following active exploitation in the wild in December 2026. The SQL injection flaw allows authenticated network users to impact application confidentiality and integrity.
+  affected: Quantum CatDV Server (formerly Square Box / Squarebox CatDV) before version 10.8.1.
+  action: Apply vendor mitigations immediately, upgrade to CatDV Server version 10.8.1 or later, and follow CISA BOD 26-04 guidance.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-156442'
+seo:
+  hashtags:
+  - '#Cybersecurity'
+  - '#CISA'
+  - '#VulnerabilityAlert'
+  - '#QuantumCatDV'
+  seeds:
+  - Quantum CatDV vulnerability
+  - CVE-2026-156442
+  - CISA KEV Quantum CatDV
+  - Squarebox CatDV patch
+series: Exploited Today
+record_id: kev:CVE-2026-156442
+auto: true
+instagram_hashtags_rotating: []

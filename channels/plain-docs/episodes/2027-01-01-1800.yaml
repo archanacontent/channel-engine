@@ -1,0 +1,75 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Vague descriptions make users doubt your software.
+  caption: Vague descriptions make users doubt your software.
+  highlight:
+  - Vague descriptions
+  scene:
+    type: headline
+    text: Vague descriptions kill trust
+- say: 'The sccode README says: What it becomes comes from what you said, what you corrected and what you do.'
+  caption: 'The sccode README says: What it becomes comes from what you said, what you corrected and what you do.'
+  highlight:
+  - What it becomes comes from what you said
+  scene:
+    type: compare
+    left_label: Original
+    left_text: 'What it becomes comes from what you said, what you corrected and what you do:'
+    right_label: Revised
+    right_text: The tool adapts based on your inputs, corrections, and usage patterns.
+- say: The original sentence uses repetitive, informal phrasing. Replacing it with specific nouns like inputs and usage patterns provides clarity.
+  caption: The original sentence uses repetitive, informal phrasing. Replacing it with specific nouns like inputs and usage patterns provides clarity.
+  highlight:
+  - specific nouns
+  - provides clarity
+  scene:
+    type: list
+    title: Why it works
+    items:
+    - Removes repetitive pronouns
+    - Uses precise nouns
+    - Increases professional tone
+    style: check
+- say: Specific language helps users understand how the product actually functions.
+  caption: Specific language helps users understand how the product actually functions.
+  highlight:
+  - Specific language
+  scene:
+    type: card
+    title: Goal
+    rows:
+    - - Objective
+      - Clarity
+    - - Outcome
+      - User trust
+- say: Replace vague pronouns with specific nouns.
+  caption: Replace vague pronouns with specific nouns.
+  highlight:
+  - Replace vague pronouns
+  scene:
+    type: quote
+    text: Replace vague pronouns with specific nouns.
+    highlight:
+    - specific nouns
+description:
+  what_was_fixed: This video fixes vague pronoun usage in the sccode README to improve professional clarity.
+  rule: Replace vague pronouns with specific nouns to ensure users understand functionality.
+  sources:
+  - 'LIUTod/sccode README (MIT): https://github.com/LIUTod/sccode'
+  source_link: https://github.com/LIUTod/sccode
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write README files
+  - improving documentation clarity
+  - technical writing for beginners
+  hashtags:
+  - '#TechnicalWriting'
+  - '#Documentation'
+series: Rewrite This
+record_id: repo:LIUTod/sccode
+auto: true
+instagram_hashtags_rotating: []

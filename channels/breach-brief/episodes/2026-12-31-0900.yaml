@@ -1,0 +1,64 @@
+skip: false
+title: 'Exploited now: Movable Type CVE-2026-125615'
+beats:
+- say: Six Apart Movable Type has an active vulnerability allowing unauthenticated command injection.
+  caption: Six Apart Movable Type has an active vulnerability allowing unauthenticated command injection.
+  scene:
+    type: headline
+    text: Movable Type command injection under attack
+  highlight:
+  - active vulnerability
+- say: Attackers exploit C V E two thousand twenty six, one two five six one five via m t dash wizard dot c g i.
+  caption: Attackers exploit CVE-2026-125615 via mt-wizard.cgi.
+  scene:
+    type: stat
+    value: CVE-2026-125615
+    label: Vulnerability Details
+  highlight:
+  - CVE-2026-125615
+- say: C I S A added this flaw on December twenty third, two thousand twenty six.
+  caption: CISA added this flaw on December 23, 2026.
+  scene:
+    type: stat
+    value: Added Dec 23
+    label: KEV Timeline
+  highlight:
+  - December 23
+- say: Federal agencies must apply vendor mitigations by December twenty sixth, two thousand twenty six.
+  caption: Federal agencies must apply vendor mitigations by December 26, 2026.
+  scene:
+    type: stat
+    value: Due Dec 26
+    label: Deadline
+  highlight:
+  - December 26
+- say: Apply vendor mitigations immediately or discontinue use if fixes are unavailable. Sources are in the description.
+  caption: Apply vendor mitigations immediately or discontinue use if fixes are unavailable. Sources are in the description.
+  scene:
+    type: list
+    items:
+    - Apply mitigations
+    - Check exposure
+    - Discontinue if needed
+    style: check
+    title: Key points
+  highlight:
+  - Apply vendor mitigations
+description:
+  summary: Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi.
+  affected: Six Apart Movable Type and PowerCMS.
+  action: Apply mitigations in accordance with vendor instructions or discontinue use.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-125615'
+seo:
+  seeds:
+  - Movable Type CVE-2026-125615
+  - CISA KEV December 2026
+  - Movable Type command injection
+  - Six Apart vulnerability fix
+skip_reason: ''
+series: Exploited Today
+record_id: kev:CVE-2026-125615
+auto: true
+instagram_hashtags_rotating: []

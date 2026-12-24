@@ -1,0 +1,60 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: DeployEx runs BEAM applications from their release package, providing full OTP distribution, hot upgrades, and live monitoring. It also supervises Python, Go, or Rust releases as plain operating system processes.
+  caption: DeployEx runs BEAM applications from their release package, providing full OTP distribution, hot upgrades, and live monitoring. It also supervises Python, Go, or Rust releases as plain operating system processes.
+  scene:
+    type: headline
+    kicker: Rewrite This
+    text: Fixing a vague deployment README
+  highlight:
+  - DeployEx runs BEAM applications
+  - plain operating system processes
+- say: Here is the original phrasing from the deployex repository. DeployEx acts as a central deployment runner, gathering crucial deployment data such as the current version and release package contents.
+  caption: Here is the original phrasing from the deployex repository. DeployEx acts as a central deployment runner, gathering crucial deployment data such as the current version and release package contents.
+  scene:
+    type: compare
+    left_label: Original
+    left_text: DeployEx acts as a central deployment runner, gathering crucial deployment data such as the current version and release package contents.
+    right_label: Better
+    right_text: DeployEx gathers the current version and release package contents.
+  highlight:
+  - central deployment runner
+  - crucial deployment data
+- say: The original line relies on empty filler words like central deployment runner and crucial deployment data. Readers need direct facts instead of corporate phrasing.
+  caption: The original line relies on empty filler words like central deployment runner and crucial deployment data. Readers need direct facts instead of corporate phrasing.
+  scene:
+    type: list
+    title: Fixes applied
+    unit: ''
+    items:
+    - Removed filler words and stated specific actions directly without padding the sentence with vague terms that hide the actual feature value from developers reading the documentation guide.
+  highlight:
+  - empty filler words
+  - direct facts
+- say: State what the tool does directly without padding the sentence with vague marketing terms.
+  caption: State what the tool does directly without padding the sentence with vague marketing terms.
+  scene:
+    type: quote
+    text: State actions directly without padding sentences with vague terms.
+    unit: ''
+    value: ''
+  highlight: []
+description:
+  what_was_fixed: We rewrote a vague README sentence from deployex to remove empty filler words and state exact functionality.
+  rule: State actions directly without padding sentences with vague marketing terms.
+  sources:
+  - 'deployex/deployex README (MIT): https://github.com/deployex/deployex'
+  source_link: https://github.com/deployex/deployex
+  license: MIT
+seo:
+  seeds:
+  - technical writing
+  - README documentation
+  - deployex README
+  - write better docs
+skip_reason: ''
+series: Rewrite This
+record_id: repo:deployex/deployex
+auto: true
+instagram_hashtags_rotating: []

@@ -1,0 +1,77 @@
+skip: false
+skip_reason: ''
+title: 'Curiosity: what just happened'
+beats:
+- say: Curiosity is now the longest running spacecraft on the surface of another world.
+  caption: Curiosity is now the longest running spacecraft on the surface of another world.
+  highlight:
+  - longest running spacecraft
+  - surface of another world
+  scene:
+    type: headline
+    text: A new Mars record
+- say: On Sol 5,112, it officially took the title from Opportunity, which sent its final communication on Sol 5,111.
+  caption: On Sol 5,112, it officially took the title from Opportunity, which sent its final communication on Sol 5,111.
+  highlight:
+  - officially took the title
+  - final communication
+  scene:
+    type: compare
+    left_label: Opportunity
+    left_text: Final communication Sol 5,111
+    right_label: Curiosity
+    right_text: Record holder Sol 5,112
+- say: The rover has spent 14 years roving in Gale crater and has climbed more than 0.6 miles in elevation.
+  caption: The rover has spent 14 years roving in Gale crater and has climbed more than 0.6 miles in elevation.
+  highlight:
+  - 14 years roving
+  - 0.6 miles in elevation
+  scene:
+    type: stat
+    value: '14'
+    label: Years roving in Gale crater
+- say: Since its launch, the mission has planned more than 5,000 sols and drilled 49 rock samples on Mars.
+  caption: Since its launch, the mission has planned more than 5,000 sols and drilled 49 rock samples on Mars.
+  highlight:
+  - 49 rock samples
+  scene:
+    type: card
+    title: Mission Accomplishments
+    rows:
+    - - Sols planned
+      - 5,000+
+    - - Rock samples drilled
+      - '49'
+- say: The team is currently investigating dark, resistant bedrock to determine its relationship to the layers driven over previously.
+  caption: The team is currently investigating dark, resistant bedrock to determine its relationship to the layers driven over previously.
+  highlight:
+  - investigating dark, resistant bedrock
+  - relationship to the layers
+  scene:
+    type: image
+    credit: NASA/JPL-Caltech/MSSS
+- say: Source in the description.
+  caption: Source in the description.
+  highlight:
+  - Source in the description
+  scene:
+    type: cta
+    line: Follow for more space updates
+    subline: Source in the description
+description:
+  explainer: Curiosity has become the longest running spacecraft on the surface of another world. The Mars rover surpassed Opportunity on Sol 5,112.
+  sources:
+  - 'NASA: https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/'
+seo:
+  seeds:
+  - NASA Curiosity rover news
+  - longest running spacecraft on Mars
+  - Curiosity mission achievements
+  - Mars exploration updates
+  hashtags:
+  - '#Mars'
+  - '#NASA'
+series: Mission Log
+record_id: nasanews:https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/
+auto: true
+instagram_hashtags_rotating: []
