@@ -29646,12 +29646,14 @@
    "kind": "image"
   },
   "srt": "",
-  "status": "ready",
+  "status": "published",
   "file": "2026-12-24-1300.jpg",
   "platform": "instagram",
   "auto_approve": true,
   "posted": null,
-  "release": "shorts-49712272652"
+  "release": "shorts-49712272652",
+  "ig_media_id": "18115381321934435",
+  "published_at": "2026-12-24T18:02:00.895948+00:00"
  },
  {
   "slug": "comicsofy",
