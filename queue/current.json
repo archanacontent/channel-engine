@@ -30641,12 +30641,14 @@
    "kind": "image"
   },
   "srt": "",
-  "status": "ready",
+  "status": "published",
   "file": "2026-12-25-1300.jpg",
   "platform": "instagram",
   "auto_approve": true,
   "posted": null,
-  "release": "shorts-50083281104"
+  "release": "shorts-50083281104",
+  "ig_media_id": "18202603615401635",
+  "published_at": "2026-12-25T18:01:56.011617+00:00"
  },
  {
   "slug": "comicsofy",
