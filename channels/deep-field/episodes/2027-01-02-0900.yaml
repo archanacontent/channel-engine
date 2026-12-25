@@ -1,0 +1,77 @@
+skip: false
+skip_reason: ''
+title: 'What you''re looking at: 2026 Partial Solar Eclipse'
+beats:
+- say: The Moon passes in front of the Sun during a partial solar eclipse.
+  caption: The Moon passes in front of the Sun during a partial solar eclipse.
+  highlight:
+  - Moon passes in front of the Sun
+  scene:
+    type: image
+    credit: NASA/Joel Kowsky
+- say: This specific event was captured from Hodgdon, Maine, on August 12, 2026.
+  caption: This specific event was captured from Hodgdon, Maine, on August 12, 2026.
+  highlight:
+  - Hodgdon, Maine
+  - August 12, 2026
+  scene:
+    type: headline
+    text: Observed from Hodgdon, Maine
+- say: While a total solar eclipse swept across Greenland, Iceland, northern Russia, Spain, and Portugal, many others saw a partial eclipse.
+  caption: While a total solar eclipse swept across Greenland, Iceland, northern Russia, Spain, and Portugal, many others saw a partial eclipse.
+  highlight:
+  - total solar eclipse
+  - partial eclipse
+  scene:
+    type: list
+    title: Eclipse visibility
+    items:
+    - 'Total: Greenland and Iceland'
+    - 'Total: Northern Russia'
+    - 'Total: Spain and Portugal'
+    - 'Partial: Much of Europe'
+    style: bullet
+- say: Partial views were visible across parts of the United States, most of Canada, and northwest Africa.
+  caption: Partial views were visible across parts of the United States, most of Canada, and northwest Africa.
+  highlight:
+  - United States
+  - Canada
+  - northwest Africa
+  scene:
+    type: card
+    title: Partial Eclipse Regions
+    rows:
+    - - USA
+      - Parts
+    - - Canada
+      - Most
+    - - Africa
+      - Northwest
+- say: Image credit in the description.
+  caption: Image credit in the description.
+  highlight: []
+  scene:
+    type: cta
+    line: Follow for daily space images
+    subline: Space Science
+description:
+  explainer: This image shows a partial solar eclipse as seen from Hodgdon, Maine. On August 12, 2026, the Moon passed in front of the Sun, creating a partial eclipse visible across much of North America, Europe, and Africa.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/NHQ202608120102'
+  credit: (NASA/Joel Kowsky)
+seo:
+  seeds:
+  - 2026 partial solar eclipse
+  - solar eclipse Maine
+  - NASA solar eclipse image
+  - how a solar eclipse works
+  hashtags:
+  - '#SolarEclipse'
+  - '#SpaceScience'
+series: Look Closer
+record_id: nasa:NHQ202608120102
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2027-01-02-0900.jpg
+  credit: (NASA/Joel Kowsky)

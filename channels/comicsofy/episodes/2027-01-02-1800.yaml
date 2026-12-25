@@ -1,0 +1,95 @@
+format: strip
+kind: reel
+tone: satire
+title: Tipping the Radiator
+hook: When your landlord puts heat behind a tipping screen
+premise: Mr. Okafor upgrades Dev's apartment radiator to a smart subscription model that defaults to sub-zero temperatures unless Dev leaves a generous digital tip for the boiler.
+panels:
+- room: living_room
+  shot: medium
+  cast:
+  - who: Dev
+    mood: tired
+    pos: left
+    size: medium
+    flip: false
+    holding: coffee
+  - who: Mr. Okafor
+    mood: happy
+    pos: right
+    size: medium
+    flip: false
+  lines:
+  - who: Mr. Okafor
+    text: Great news! I upgraded your apartment radiator to a smart heating experience!
+  focus: Mr. Okafor explaining the upgrade.
+  props: []
+- room: living_room
+  shot: medium
+  cast:
+  - who: Dev
+    mood: deadpan
+    pos: left
+    size: medium
+    flip: false
+    holding: phone
+  - who: Mr. Okafor
+    mood: smug
+    pos: right
+    size: medium
+    flip: false
+  lines:
+  - who: Dev
+    text: It says prompt tip required for room temperatures above freezing.
+  focus: Dev looking at the payment screen.
+  props: []
+- room: living_room
+  shot: close
+  cast:
+  - who: Mr. Okafor
+    mood: happy
+    pos: center
+    size: medium
+    flip: false
+  lines:
+  - who: Mr. Okafor
+    text: The screen is just gonna ask you a quick question!
+  fx:
+  - sparkles
+  sfx: BEEP
+  props: []
+- room: living_room
+  shot: extreme_close
+  cast:
+  - who: Dev
+    mood: panic
+    pos: center
+    size: medium
+    flip: false
+    holding: phone
+  lines:
+  - who: Dev
+    text: It default selected 30 percent tip or the pipe freezes!
+    style: shout
+  fx:
+  - speed_lines
+  props: []
+caption: 'The boiler expects 25% minimum. #landlord #tippingculture #rent #officehumor #relatable
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #tippingculture #landlords #rentproblems #satire #adulting'
+description:
+  summary: 'The boiler expects 25% minimum. #landlord #tippingculture #rent #officehumor #relatable'
+series: Pim and Soot Reel
+record_id: strip:reel:1798213764645185147:0
+auto: true
+instagram_hashtags_rotating: []

@@ -1,0 +1,83 @@
+skip: false
+skip_reason: ''
+title: 'What you''re looking at: 2026 Partial Solar Eclipse'
+beats:
+- say: The Moon passes in front of the Sun during a partial solar eclipse.
+  caption: The Moon passes in front of the Sun during a partial solar eclipse.
+  highlight:
+  - Moon passes in front of the Sun
+  scene:
+    type: headline
+    text: Partial Solar Eclipse
+- say: This specific view was captured from Hodgdon, Maine, on August 12, 2026.
+  caption: This specific view was captured from Hodgdon, Maine, on August 12, 2026.
+  highlight:
+  - Hodgdon, Maine
+  - August 12, 2026
+  scene:
+    type: image
+    credit: NASA/Joel Kowsky
+- say: While parts of the United States saw a partial eclipse, a total solar eclipse swept across Greenland, Iceland, and northern Russia.
+  caption: While parts of the United States saw a partial eclipse, a total solar eclipse swept across Greenland, Iceland, and northern Russia.
+  highlight:
+  - total solar eclipse
+  - Greenland, Iceland, and northern Russia
+  scene:
+    type: list
+    title: Total Eclipse Path
+    items:
+    - Greenland
+    - Iceland
+    - Northern Russia
+    - Atlantic Ocean
+    style: bullet
+- say: The path of totality also included Spain and a small corner of Portugal.
+  caption: The path of totality also included Spain and a small corner of Portugal.
+  highlight:
+  - Spain
+  - Portugal
+  scene:
+    type: card
+    title: Total Eclipse Regions
+    rows:
+    - - Europe
+      - Spain and Portugal
+- say: A partial eclipse was also visible from much of Europe and northwest Africa.
+  caption: A partial eclipse was also visible from much of Europe and northwest Africa.
+  highlight:
+  - much of Europe
+  - northwest Africa
+  scene:
+    type: compare
+    left_label: Total Eclipse
+    left_text: Greenland, Iceland, Russia
+    right_label: Partial Eclipse
+    right_text: U.S., Europe, Africa
+- say: Image credit in the description.
+  caption: Image credit in the description.
+  highlight: []
+  scene:
+    type: cta
+    line: Discover more space science.
+    subline: Subscribe for daily images.
+description:
+  explainer: This image shows a partial solar eclipse as seen from Hodgdon, Maine. It captures the Moon passing in front of the Sun on August 12, 2026.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/NHQ202608120105'
+  credit: (NASA/Joel Kowsky)
+seo:
+  seeds:
+  - 2026 solar eclipse
+  - partial solar eclipse Maine
+  - NASA solar eclipse image
+  - total solar eclipse path 2026
+  hashtags:
+  - '#SolarEclipse'
+  - '#SpaceScience'
+series: Look Closer
+record_id: nasa:NHQ202608120105
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2027-01-02-1800.jpg
+  credit: (NASA/Joel Kowsky)

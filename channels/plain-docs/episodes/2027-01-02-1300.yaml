@@ -1,0 +1,73 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Vague descriptions in a README cause confusion and slow down user adoption.
+  caption: Vague descriptions in a README cause confusion and slow down user adoption.
+  highlight:
+  - Vague descriptions
+  - slow down user adoption
+  scene:
+    type: headline
+    text: README Clarity Matters
+- say: 'The pi-dispatch README says: Working with a coding agent usually means sitting next to it.'
+  caption: 'The pi-dispatch README says: Working with a coding agent usually means sitting next to it.'
+  highlight:
+  - sitting next to it
+  scene:
+    type: compare
+    left_label: Original
+    left_text: Working with a coding agent usually means sitting next to it.
+    right_label: Problem
+    right_text: Too conversational and lacks technical context.
+- say: 'Rewrite it to: pi-dispatch enables autonomous agent workflows by moving work from in the loop to out of the loop.'
+  caption: 'Rewrite it to: pi-dispatch enables autonomous agent workflows by moving work from in the loop to out of the loop.'
+  highlight:
+  - autonomous agent workflows
+  - in the loop to out of the loop
+  scene:
+    type: compare
+    left_label: Vague
+    left_text: Working with a coding agent usually means sitting next to it.
+    right_label: Clear
+    right_text: pi-dispatch enables autonomous agent workflows by moving work from in the loop to out of the loop.
+- say: Instead of describing the feeling of sitting by an agent, we define the functional shift in the workflow.
+  caption: Instead of describing the feeling of sitting by an agent, we define the functional shift in the workflow.
+  highlight:
+  - functional shift
+  scene:
+    type: list
+    title: Why this works
+    items:
+    - Defines the core function
+    - Uses technical terminology
+    - Explains the value
+    style: check
+- say: Replace analogies with specific operational capabilities to help developers understand the tool immediately.
+  caption: Replace analogies with specific operational capabilities to help developers understand the tool immediately.
+  highlight:
+  - operational capabilities
+  scene:
+    type: quote
+    text: Replace analogies with specific operational capabilities.
+    highlight:
+    - specific operational capabilities
+description:
+  what_was_fixed: We replaced a conversational analogy about sitting next to an agent with a clear description of autonomous workflows in the pi-dispatch README.
+  rule: Replace vague analogies with specific operational capabilities.
+  sources:
+  - 'edgehero/pi-dispatch README (MIT): https://github.com/edgehero/pi-dispatch'
+  source_link: https://github.com/edgehero/pi-dispatch
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write a README
+  - improving documentation
+  hashtags:
+  - '#TechnicalWriting'
+  - '#DeveloperDocs'
+series: Rewrite This
+record_id: repo:edgehero/pi-dispatch
+auto: true
+instagram_hashtags_rotating: []

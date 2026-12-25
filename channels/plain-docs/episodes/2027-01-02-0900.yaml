@@ -1,0 +1,58 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Vague documentation forces users to guess what your configuration options actually do.
+  caption: Vague documentation forces users to guess what your configuration options actually do.
+  scene:
+    type: headline
+    kicker: Documentation fix
+    text: Vague docs force users to guess configuration values.
+  highlight: []
+- say: The original line says, point two keeps twenty percent of each layer's experts on the G P U.
+  caption: 'The original line says: "`0.2` keeps 20% of each layer''s experts on the GPU; `auto` selects the cache size automatically."'
+  scene:
+    type: compare
+    left_label: Original README
+    left_text: '`0.2` keeps 20% of each layer''s experts on the GPU; `auto` selects the cache size automatically.'
+    right_label: Clearer Rewrite
+    right_text: Set a fraction (for example, 0.2 keeps 20% of experts on the GPU) or set auto to let the system size the cache automatically.
+  highlight: []
+- say: It states a raw value without telling the reader what kind of input the option expects overall.
+  caption: It states a raw value without telling the reader what kind of input the option expects overall.
+  scene:
+    type: stat
+    value: Parameter definition
+    label: What was missing
+  highlight: []
+- say: Specify the input type first, then give an example value and its effect.
+  caption: Specify the input type first, then give an example value and its effect.
+  scene:
+    type: quote
+    text: Define the input format before giving specific example values.
+    value: Rule
+  highlight: []
+- say: Write clear options to keep readers building instead of guessing.
+  caption: Write clear options to keep readers building instead of guessing.
+  scene:
+    type: cta
+    line: Technical Writing For Beginners
+    subline: Write docs people actually finish reading.
+  highlight: []
+description:
+  what_was_fixed: Rewrote a sentence explaining MoE expert offload values to clarify that it accepts a fraction or auto.
+  rule: Define the expected parameter format before explaining specific example values.
+  sources:
+  - 'guoqingbao/xinfer README (MIT): https://github.com/guoqingbao/xinfer'
+  source_link: https://github.com/guoqingbao/xinfer
+  license: MIT
+seo:
+  seeds:
+  - xinfer README rewrite
+  - technical writing parameter documentation
+  - how to write config options docs
+  - developer documentation tutorial
+  - technical writing for beginners README edit
+series: Rewrite This
+record_id: repo:guoqingbao/xinfer
+auto: true
+instagram_hashtags_rotating: []

@@ -274,5 +274,11 @@
   "palette": "saffron_on_charcoal",
   "motion": "tiles",
   "hook": "stat_ring"
+ },
+ {
+  "stem": "2027-01-02-0700",
+  "palette": "tricolour",
+  "motion": "bars",
+  "hook": "myth_stamp"
  }
 ]

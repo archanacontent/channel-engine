@@ -1,0 +1,70 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: A comma splice in technical docs hides why a function actually failed.
+  caption: A comma splice in technical docs hides why a function actually failed.
+  scene:
+    type: headline
+    kicker: README EDIT
+    text: A comma splice hides why a function failed.
+  highlight:
+  - comma splice
+  - function actually failed
+- say: The phone library README uses this confusing run-on sentence.
+  caption: The phone library README uses this confusing run-on sentence.
+  scene:
+    type: compare
+    left_label: Original
+    left_text: However, there is no plus sign provided, the module will assume the phone number is a USA or Canada phone number, hence no result will be found.
+    right_label: Rewrite
+    right_text: Without a leading plus sign, the module assumes the number belongs to the USA or Canada and returns no result.
+  highlight:
+  - confusing run-on sentence
+- say: The original stacks two independent clauses and an adverb with loose commas.
+  caption: The original stacks two independent clauses and an adverb with loose commas.
+  scene:
+    type: list
+    title: Problems in original
+    unit: ''
+    items:
+    - 3 issues found
+  highlight:
+  - two independent clauses
+  - loose commas
+- say: We replace however with a clean prepositional phrase and turn three rambling clauses into cause and effect.
+  caption: We replace however with a clean prepositional phrase and turn three rambling clauses into cause and effect.
+  scene:
+    type: flow
+    steps:
+    - title: Drop 'However'
+      note: Use 'Without a leading plus sign'
+    - title: Connect actions
+      note: Module assumes country and returns no result
+  highlight:
+  - clean prepositional phrase
+  - cause and effect
+- say: State the condition first, then state what the code does.
+  caption: State the condition first, then state what the code does.
+  scene:
+    type: quote
+    text: State the condition first, then state what the code does.
+    unit: RULE
+  highlight:
+  - condition first
+  - what the code does
+description:
+  what_was_fixed: We fixed a comma splice in the AfterShip phone README that explained how unformatted phone numbers default to the USA or Canada.
+  rule: State the condition first, then state what the code does.
+  sources:
+  - 'AfterShip/phone README (MIT): https://github.com/AfterShip/phone'
+  source_link: https://github.com/AfterShip/phone
+  license: MIT
+seo:
+  seeds:
+  - technical writing README rewrite
+  - how to write API documentation
+  - technical writing tips developers
+series: Rewrite This
+record_id: repo:AfterShip/phone
+auto: true
+instagram_hashtags_rotating: []

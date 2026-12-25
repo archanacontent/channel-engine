@@ -1,0 +1,110 @@
+format: strip
+kind: image
+tone: dark
+title: Peak Efficiency
+hook: When your burnout schedule accelerates your life audit
+premise: Mort informs Mira that her hyper-optimized 5am routine has dramatically reduced her life expectancy, but Mira cheerfully celebrates it as clearing her long-term schedule.
+panels:
+- room: office
+  shot: medium
+  cast:
+  - who: Mort
+    mood: deadpan
+    pos: left
+    size: medium
+    holding: clipboard
+  - who: Mira
+    mood: happy
+    pos: right
+    size: medium
+    holding: phone
+  lines:
+  - who: Mort
+    text: Your stress routine cut thirty years off your life.
+  focus: Mort delivers bleak news to Mira.
+  props:
+  - name: clipboard
+    spot: left
+  - name: phone
+    spot: right
+- room: office
+  shot: medium
+  cast:
+  - who: Mort
+    mood: deadpan
+    pos: left
+    size: medium
+    holding: clipboard
+  - who: Mira
+    mood: proud
+    pos: right
+    size: medium
+    holding: phone
+  lines:
+  - who: Mira
+    text: So my inbox will be cleared by Tuesday?
+  focus: Mira looks for the positive outcome.
+  props:
+  - name: clipboard
+    spot: left
+  - name: phone
+    spot: right
+- room: office
+  shot: close
+  cast:
+  - who: Mort
+    mood: tired
+    pos: left
+    size: medium
+    holding: clipboard
+  - who: Mira
+    mood: happy
+    pos: right
+    size: medium
+  lines:
+  - who: Mort
+    text: You will be completely gone by midnight.
+  focus: Mort clarifies the deadline.
+  props:
+  - name: clipboard
+    spot: left
+- room: office
+  shot: close
+  cast:
+  - who: Mort
+    mood: shocked
+    pos: left
+    size: medium
+  - who: Mira
+    mood: smug
+    pos: right
+    size: medium
+    holding: phone
+  lines:
+  - who: Mira
+    text: Finally, a schedule with zero useless meetings.
+  focus: Mira celebrates her ultimate time savings.
+  fx:
+  - sparkles
+  props:
+  - name: phone
+    spot: right
+caption: 'inbox zero has never felt so permanent.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #darkhumor #workplacehumor #burnout #productivity'
+description:
+  summary: inbox zero has never felt so permanent.
+series: Pim and Soot Comic
+record_id: strip:image:1798213374868936660:0
+auto: true
+instagram_hashtags_rotating: []

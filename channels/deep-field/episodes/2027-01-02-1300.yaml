@@ -1,0 +1,72 @@
+skip: false
+skip_reason: ''
+title: 'S106: what just happened'
+beats:
+- say: A massive star called I R S 4 is shaping the Celestial Snow Angel.
+  caption: A massive star called IRS4 is shaping the Celestial Snow Angel.
+  highlight:
+  - IRS4
+  - Celestial Snow Angel
+  scene:
+    type: headline
+    text: Star Forming Region S106
+- say: This star has about 20 times the mass of our sun.
+  caption: This star has about 20 times the mass of our sun.
+  highlight:
+  - 20 times the mass
+  scene:
+    type: stat
+    value: '20'
+    label: Solar masses of IRS4
+- say: Located 2000 light-years away, it is only 100,000 years old.
+  caption: Located 2000 light-years away, it is only 100,000 years old.
+  highlight:
+  - 2000 light-years
+  - 100,000 years old
+  scene:
+    type: card
+    title: IRS4 Profile
+    rows:
+    - - Distance
+      - 2000 light-years
+    - - Age
+      - 100,000 years
+- say: Ultraviolet light ionizes the surrounding gas to create these glowing wings.
+  caption: Ultraviolet light ionizes the surrounding gas to create these glowing wings.
+  highlight:
+  - glowing wings
+  scene:
+    type: flow
+    steps:
+    - title: UV Light
+      note: Emitted by IRS4
+    - title: Ionization
+      note: Gases are energized
+    - title: Emission Nebula
+      note: Wings appear
+- say: IRS4 will eventually become a neutron star or a black hole. Source in the description.
+  caption: IRS4 will eventually become a neutron star or a black hole. Source in the description.
+  highlight:
+  - neutron star
+  - black hole
+  scene:
+    type: cta
+    line: The future of IRS4
+    subline: Source in the description.
+description:
+  explainer: NASA's Hubble and Subaru telescopes captured the S106 star forming region. This massive star is creating an emission nebula known as the Celestial Snow Angel.
+  sources:
+  - 'NASA: https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/'
+seo:
+  seeds:
+  - S106 star forming region
+  - IRS4 massive star
+  - Celestial Snow Angel nebula
+  - NASA Hubble telescope space images
+  hashtags:
+  - '#SpaceScience'
+  - '#NASA'
+series: Mission Log
+record_id: nasanews:https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/
+auto: true
+instagram_hashtags_rotating: []
