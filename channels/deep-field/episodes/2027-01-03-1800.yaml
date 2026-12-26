@@ -1,0 +1,63 @@
+skip: false
+title: 'What you''re looking at: 2026 Partial Solar Eclipse'
+beats:
+- say: The Moon crosses in front of the Sun during a partial solar eclipse.
+  caption: The Moon crosses in front of the Sun during a partial solar eclipse.
+  scene:
+    type: headline
+    text: Partial Solar Eclipse
+  highlight:
+  - partial solar eclipse
+- say: This view was captured from Hodgdon, Maine, on August twelfth, 2026.
+  caption: This view was captured from Hodgdon, Maine, on August 12, 2026.
+  scene:
+    type: image
+    credit: NASA / Joel Kowsky
+  highlight:
+  - Hodgdon, Maine
+- say: A total solar eclipse swept across parts of Greenland, Iceland, and Spain at the same time.
+  caption: A total solar eclipse swept across parts of Greenland, Iceland, and Spain at the same time.
+  scene:
+    type: list
+    title: Total Path Regions
+    unit: ''
+    items:
+    - regions
+  highlight:
+  - total solar eclipse
+- say: Meanwhile, a partial eclipse was visible across much of Canada, Europe, and northwest Africa.
+  caption: Meanwhile, a partial eclipse was visible across much of Canada, Europe, and northwest Africa.
+  scene:
+    type: headline
+    label: Visibility
+    value: Partial
+    kicker: Visibility
+    text: Partial
+  highlight:
+  - partial eclipse
+- say: Image credit in the description.
+  caption: Image credit in the description.
+  scene:
+    type: cta
+    line: Discover more space images
+    subline: Subscribe for daily explanations.
+  highlight:
+  - Image credit
+description:
+  explainer: 'The Moon passes in front of the Sun during a partial solar eclipse captured from Hodgdon, Maine, on August 12, 2026. Photo Credit: NASA/Joel Kowsky'
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/NHQ202608120104'
+  credit: (NASA/Joel Kowsky)
+seo:
+  seeds:
+  - 2026 partial solar eclipse
+  - NASA solar eclipse image
+  - Hodgdon Maine eclipse
+  - space science NASA photos
+series: Look Closer
+record_id: nasa:NHQ202608120104
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2027-01-03-1800.jpg
+  credit: (NASA/Joel Kowsky)

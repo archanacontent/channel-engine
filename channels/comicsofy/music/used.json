@@ -1169,6 +1169,32 @@
   "seed": 33437117832346,
   "sig": "9-mixolydian-4-112-433376"
  },
+ "2027-01-03-1800": {
+  "bpm": 110,
+  "mode": "mixolydian",
+  "motif": [
+   0,
+   5,
+   7,
+   6,
+   0,
+   7
+  ],
+  "prog": 7,
+  "rhythm": [
+   1,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1
+  ],
+  "root": 10,
+  "seed": 145493825898643,
+  "sig": "10-mixolydian-7-110-057607"
+ },
  "pim-soot-laundry-day": {
   "bpm": 110,
   "mode": "major",

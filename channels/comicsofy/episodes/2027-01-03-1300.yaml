@@ -1,0 +1,111 @@
+format: strip
+kind: image
+tone: cozy
+title: A Cozy Afternoon
+hook: When a ghost worries the houseplant is cold
+premise: Pim notices Fern the houseplant sitting in the cool shade and tries to tuck a small hand towel around the pot, leading to a gentle moment where Soot joins in.
+panels:
+- room: living_room
+  shot: medium
+  cast:
+  - who: Pim
+    mood: sad
+    pos: left
+    size: small
+  - who: Fern
+    mood: neutral
+    pos: right
+    size: medium
+  lines:
+  - who: Pim
+    text: Fern looks so chilly out of the sun...
+  focus: Pim looking with gentle concern at Fern in the shade.
+  props:
+  - name: plant
+    spot: right
+- room: living_room
+  shot: medium
+  cast:
+  - who: Pim
+    mood: happy
+    pos: near_left
+    size: small
+    holding: sock
+  - who: Fern
+    mood: shocked
+    pos: right
+    size: medium
+  lines:
+  - who: Pim
+    text: I brought you a tiny blanket!
+  focus: Pim carefully wrapping a soft cozy sock around Fern's pot.
+  fx:
+  - sparkles
+  props:
+  - name: plant
+    spot: right
+- room: living_room
+  shot: medium
+  cast:
+  - who: Pim
+    mood: proud
+    pos: near_left
+    size: small
+  - who: Soot
+    mood: neutral
+    pos: center
+    size: small
+  - who: Fern
+    mood: happy
+    pos: right
+    size: medium
+  lines:
+  - who: Soot
+    text: Acceptable.
+  focus: Soot walking over to inspect the cozy pot.
+  props:
+  - name: plant
+    spot: right
+- room: living_room
+  shot: close
+  cast:
+  - who: Pim
+    mood: love
+    pos: left
+    size: small
+  - who: Soot
+    mood: sleeping
+    pos: center
+    size: small
+  - who: Fern
+    mood: love
+    pos: right
+    size: medium
+  lines:
+  - who: Fern
+    text: Best nap spot ever.
+  focus: Soot curling up right against the wrapped pot, with Pim smiling sweetly beside them.
+  fx:
+  - hearts
+  props:
+  - name: plant
+    spot: right
+caption: 'The softest afternoon patrol with Pim and Soot.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #wholesome #cozyvibes #catlife #webcomics'
+description:
+  summary: The softest afternoon patrol with Pim and Soot.
+series: Pim and Soot Comic
+record_id: strip:image:1798296839772383491:0
+auto: true
+instagram_hashtags_rotating: []

@@ -1,0 +1,73 @@
+format: strip
+kind: reel
+tone: dark
+title: The Ultimate Inclusive Package
+hook: When your landlord includes your funeral in the rent.
+premise: Mr. Okafor visits Dev to introduce a mandatory pre-paid cemetery plot fee bundled directly into the monthly apartment lease as a convenience.
+panels:
+- room: office
+  shot: medium
+  cast:
+  - who: Mr. Okafor
+    mood: happy
+    pos: left
+    size: medium
+    holding: envelope
+  - who: Dev
+    mood: tired
+    pos: right
+    size: medium
+    holding: mug
+  lines:
+  - who: Mr. Okafor
+    text: I've added the plot fee directly to your rent.
+  focus: Mr. Okafor handing the envelope
+  props: []
+- room: office
+  shot: close
+  cast:
+  - who: Dev
+    mood: shocked
+    pos: center
+    size: large
+    holding: mug
+  lines:
+  - who: Dev
+    text: I am thirty-one years old.
+  focus: Dev reacting to the fee
+  props: []
+- room: office
+  shot: medium
+  cast:
+  - who: Mr. Okafor
+    mood: happy
+    pos: left
+    size: medium
+  - who: Dev
+    mood: deadpan
+    pos: right
+    size: medium
+  lines:
+  - who: Mr. Okafor
+    text: Early bird locking in current market rates.
+  focus: Mr. Okafor smiling warmly
+  props: []
+caption: 'A very reasonable upgrade for modern urban living.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #rent #apartment #darkhumor #landlord'
+description:
+  summary: A very reasonable upgrade for modern urban living.
+series: Pim and Soot Reel
+record_id: strip:reel:1798296945745660032:0
+auto: true
+instagram_hashtags_rotating: []

@@ -1,0 +1,77 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Vague descriptions in a README lead to support tickets and stalled onboarding.
+  caption: Vague descriptions in a README lead to support tickets and stalled onboarding.
+  highlight:
+  - Vague descriptions
+  - stalled onboarding
+  scene:
+    type: headline
+    text: Vague READMEs stall onboarding
+- say: 'The RadioFoundry README says: "It brings the features low-cost stock firmware leaves out, with a UI designed from first principles."'
+  caption: 'The RadioFoundry README says: "It brings the features low-cost stock firmware leaves out, with a UI designed from first principles."'
+  highlight:
+  - It brings the features
+  - low-cost stock firmware
+  scene:
+    type: compare
+    left_label: Original
+    left_text: It brings the features low-cost stock firmware leaves out, with a UI designed from first principles.
+    right_label: Rewrite
+    right_text: It adds features missing from stock firmware and uses a custom UI.
+- say: The original uses "it" without a clear subject and uses wordy phrases like "leaves out."
+  caption: The original uses "it" without a clear subject and uses wordy phrases like "leaves out."
+  highlight:
+  - without a clear subject
+  - wordy phrases
+  scene:
+    type: list
+    title: Why it fails
+    items:
+    - Unclear subject
+    - Wordy phrasing
+    - Vague value
+    style: bullet
+- say: The fix uses specific verbs and names the software directly.
+  caption: The fix uses specific verbs and names the software directly.
+  highlight:
+  - specific verbs
+  - names the software
+  scene:
+    type: flow
+    steps:
+    - title: Identify subject
+      note: Replace vague pronouns
+    - title: Use active verbs
+      note: Replace wordy phrases
+- say: Be specific to reduce user confusion.
+  caption: Be specific to reduce user confusion.
+  highlight:
+  - Be specific
+  - reduce user confusion
+  scene:
+    type: quote
+    text: Be specific to reduce user confusion.
+    highlight:
+    - Be specific
+description:
+  what_was_fixed: The vague pronoun and wordy phrasing in the RadioFoundry README were replaced with specific, active language.
+  rule: Replace vague pronouns with specific subjects and wordy phrases with active verbs.
+  sources:
+  - 'RadioFoundry/RadioFoundry README (MIT): https://github.com/RadioFoundry/RadioFoundry'
+  source_link: https://github.com/RadioFoundry/RadioFoundry
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write a README
+  - improving documentation
+  hashtags:
+  - '#TechnicalWriting'
+  - '#Documentation'
+series: Rewrite This
+record_id: repo:RadioFoundry/RadioFoundry
+auto: true
+instagram_hashtags_rotating: []

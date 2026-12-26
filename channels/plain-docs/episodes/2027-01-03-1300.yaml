@@ -1,0 +1,67 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Vague project descriptions leave readers confused about what software actually does. Let us rewrite this opener for agent wechat to make the features completely clear.
+  caption: Vague project descriptions leave readers confused about what software actually does. Let us rewrite this opener for agent wechat to make the features completely clear.
+  scene:
+    type: headline
+    kicker: Rewrite This
+    text: Fixing an open source README
+  highlight:
+  - Vague project descriptions
+  - agent wechat
+- say: Here is the exact weak line from the README. Based on the official WeChat for Linux implementation, Agent WeChat aims to bring full WeChat client features to desktop, CLI, API, and your AI agent.
+  caption: Here is the exact weak line from the README. Based on the official WeChat for Linux implementation, Agent WeChat aims to bring full WeChat client features to desktop, CLI, API, and your AI agent.
+  scene:
+    type: compare
+    left_label: Weak
+    left_text: Agent WeChat aims to bring full WeChat client features to desktop, CLI, API, and your AI agent.
+    right_label: Clear
+    right_text: Agent WeChat runs WeChat clients on desktop, CLI, API, and AI agents without the official app.
+  highlight:
+  - Agent WeChat aims to bring
+- say: The first edit removes weak hedging words like aims to bring. Readers need to know what the software does right now, not what it hopes to achieve later.
+  caption: The first edit removes weak hedging words like aims to bring. Readers need to know what the software does right now, not what it hopes to achieve later.
+  scene:
+    type: list
+    style: check
+    title: Edit Breakdown
+    items:
+    - Remove hedging words
+  highlight:
+  - weak hedging words
+  - right now
+- say: The second edit states the core benefit upfront. It runs without the official WeChat app using a Rust daemon and local profiles.
+  caption: The second edit states the core benefit upfront. It runs without the official WeChat app using a Rust daemon and local profiles.
+  scene:
+    type: stat
+    value: State core benefit
+    label: Key Fixes
+  highlight:
+  - core benefit upfront
+  - without the official WeChat app
+- say: Write documentation people finish reading by cutting vague aspirations and stating concrete capabilities immediately.
+  caption: Write documentation people finish reading by cutting vague aspirations and stating concrete capabilities immediately.
+  scene:
+    type: quote
+    text: Cut vague aspirations and state concrete capabilities immediately.
+    value: Rule
+  highlight:
+  - concrete capabilities
+description:
+  what_was_fixed: Rewrote a vague project description for agent wechat to clearly state its actual capabilities without hedging language.
+  rule: Write documentation people finish reading by stating concrete product capabilities instead of vague goals.
+  sources:
+  - 'thisnick/agent-wechat README (MIT): https://github.com/thisnick/agent-wechat'
+  source_link: https://github.com/thisnick/agent-wechat
+  license: MIT
+seo:
+  seeds:
+  - technical writing
+  - readme documentation
+  - open source docs
+  - writing technical README
+series: Rewrite This
+record_id: repo:thisnick/agent-wechat
+auto: true
+instagram_hashtags_rotating: []

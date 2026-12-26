@@ -1,0 +1,62 @@
+skip: false
+title: 'What you''re looking at: 2026 Solar Eclipse'
+beats:
+- say: The Moon passes directly in front of the Sun during a total solar eclipse.
+  caption: The Moon passes directly in front of the Sun during a total solar eclipse.
+  scene:
+    type: headline
+    text: Total Solar Eclipse
+  highlight:
+  - solar eclipse
+- say: Captured on August twelfth, two thousand twenty six, the shadow swept across Greenland, Iceland, and northern Russia.
+  caption: Captured on August 12, 2026, the shadow swept across Greenland, Iceland, and northern Russia.
+  scene:
+    type: image
+    credit: NASA/Keegan Barber
+  highlight:
+  - August 12, 2026
+- say: The path also crossed the Atlantic Ocean, Spain, and a small corner of Portugal.
+  caption: The path also crossed the Atlantic Ocean, Spain, and a small corner of Portugal.
+  scene:
+    type: list
+    title: Path of Totality
+    unit: ''
+    items:
+    - regions
+  highlight:
+  - Atlantic Ocean
+- say: A partial eclipse was visible in parts of the United States, most of Canada, much of Europe, and northwest Africa.
+  caption: A partial eclipse was visible in parts of the U.S., most of Canada, much of Europe, and northwest Africa.
+  scene:
+    type: headline
+    value: Partial
+    kicker: ''
+    text: Partial
+  highlight:
+  - partial eclipse
+- say: Image credit in the description.
+  caption: Image credit in the description.
+  scene:
+    type: cta
+    line: Discover more
+    subline: Check description
+  highlight:
+  - description
+description:
+  explainer: This NASA image shows the 2026 solar eclipse passing over Washington on August 12, 2026, captured by Keegan Barber.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/NHQ202608120001'
+  credit: (NASA/Keegan Barber)
+seo:
+  seeds:
+  - 2026 solar eclipse
+  - NASA solar eclipse image
+  - eclipse path Greenland Spain
+  - total solar eclipse 2026
+series: Look Closer
+record_id: nasa:NHQ202608120001
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2027-01-03-0900.jpg
+  credit: (NASA/Keegan Barber)

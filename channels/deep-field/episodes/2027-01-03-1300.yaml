@@ -1,0 +1,78 @@
+skip: false
+title: 'APOD: what just happened'
+beats:
+- say: French artist Jean-Francois Millet painted Starry Night around eighteen fifty, featuring a dark night sky filled with shooting stars.
+  caption: French artist Jean-Francois Millet painted Starry Night around 1850, featuring a dark night sky filled with shooting stars.
+  scene:
+    type: headline
+    text: Starry Night by Jean-Francois Millet
+  highlight:
+  - Starry Night
+- say: The oil painting shows the bright star Sirius on the left and the stars of Orion shining on the right.
+  caption: The oil painting shows the bright star Sirius on the left and the stars of Orion shining on the right.
+  scene:
+    type: card
+    rows:
+    - - Left side
+      - Sirius
+    - - Right side
+      - Orion
+    title: Visible Constellations
+  highlight:
+  - Sirius
+  - Orion
+- say: Millet painted this work after moving to Barbizon, about thirty kilometers away from nineteenth century light pollution in Paris.
+  caption: Millet painted this work after moving to Barbizon, about 30 kilometers away from 19th century light pollution in Paris.
+  scene:
+    type: stat
+    label: Distance from Paris
+    source: NASA
+    value: 30 km
+  highlight:
+  - 30 kilometers
+- say: Later, Dutch artist Vincent van Gogh, an admirer of Millet, created his own moving starry nights.
+  caption: Later, Dutch artist Vincent van Gogh, an admirer of Millet, created his own moving starry nights.
+  scene:
+    type: quote
+    highlight:
+    - Vincent van Gogh
+    text: Dutch artist Vincent van Gogh painted two moving starry nights inspired by Millet.
+  highlight: []
+- say: Source in the description.
+  caption: Source in the description.
+  scene:
+    type: cta
+    line: Discover more space images daily
+    subline: Source in the description
+  highlight: []
+description:
+  explainer: NASA Astronomy Picture of the Day features Starry Night by Jean-Francois Millet, an 1850 oil painting capturing shooting stars, Sirius, and Orion above a rural landscape.
+  sources:
+  - 'NASA: https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/'
+seo:
+  seeds:
+  - Starry Night Jean-François Millet
+  - NASA APOD December 26 2026
+  - Sirius and Orion painting
+  - Millet Starry Night astronomy
+  - NASA space science image explanation
+  - Astronomy picture of the day today
+  - Real space and art photography
+  - Daily NASA image explained
+  - Famous night sky paintings astronomy
+  - Space science daily updates image info
+  - Stargazing and art history facts
+  - Understand NASA APOD images easily
+  - Space pictures with clear context
+  - Daily space exploration facts summary
+  - NASA science picture explained today
+  - Space and astronomy daily guide
+  - Real cosmos images and details
+  - Space science facts every single day
+  - Discover space through real images
+  - Space pictures with plain explanations
+skip_reason: ''
+series: Mission Log
+record_id: nasanews:https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/
+auto: true
+instagram_hashtags_rotating: []
