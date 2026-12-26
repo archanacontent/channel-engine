@@ -31116,12 +31116,14 @@
    "duration_s": 27.95
   },
   "srt": "",
-  "status": "ready",
+  "status": "published",
   "file": "2026-12-26-1800.mp4",
   "platform": "instagram",
   "auto_approve": true,
   "posted": null,
-  "release": "shorts-50321228818"
+  "release": "shorts-50321228818",
+  "ig_media_id": "18444008428198899",
+  "published_at": "2026-12-26T23:02:19.335322+00:00"
  },
  {
   "slug": "deep-field",
