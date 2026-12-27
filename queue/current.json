@@ -31484,12 +31484,14 @@
    "kind": "image"
   },
   "srt": "",
-  "status": "ready",
+  "status": "published",
   "file": "2026-12-27-1300.jpg",
   "platform": "instagram",
   "auto_approve": true,
   "posted": null,
-  "release": "shorts-50496868666"
+  "release": "shorts-50496868666",
+  "ig_media_id": "18138224500761343",
+  "published_at": "2026-12-27T18:02:01.033754+00:00"
  },
  {
   "slug": "comicsofy",
