@@ -1,0 +1,93 @@
+format: strip
+kind: image
+tone: cozy
+title: Cozy Upgrades
+hook: When a tiny ghost gets wrapped in a blanket fort
+premise: Pim tries to bring Lottie a cozy blanket, but Lottie swaddles Pim into a warm burrito instead.
+panels:
+- room: living_room
+  shot: medium
+  cast:
+  - who: Lottie
+    mood: neutral
+    pos: left
+    size: small
+    holding: book
+  - who: Pim
+    mood: happy
+    pos: right
+    size: small
+    holding: sheet
+  lines:
+  - who: Pim
+    text: I brought you a blanket for the sunbeam!
+  props:
+  - name: book
+    spot: left
+- room: living_room
+  shot: medium
+  cast:
+  - who: Lottie
+    mood: proud
+    pos: center
+    size: small
+  - who: Pim
+    mood: shocked
+    pos: right
+    size: small
+    holding: sheet
+  lines:
+  - who: Lottie
+    text: Unacceptable. Ghosts need swaddling too.
+  fx:
+  - sparkles
+  props: []
+- room: living_room
+  shot: close
+  cast:
+  - who: Pim
+    mood: love
+    pos: center
+    size: medium
+    holding: sheet
+  lines:
+  - who: Pim
+    text: I am... a very warm cloud now.
+  fx:
+  - hearts
+  props: []
+- room: living_room
+  shot: medium
+  cast:
+  - who: Lottie
+    mood: happy
+    pos: near_left
+    size: small
+  - who: Pim
+    mood: happy
+    pos: center
+    size: small
+    holding: sheet
+  lines:
+  - who: Lottie
+    text: Congratulations. You are now our official draft stopper.
+  props: []
+caption: 'No draft stands a chance today.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #wholesomecomics #cozyvibes #wholesome #webcomics'
+description:
+  summary: No draft stands a chance today.
+series: Pim and Soot Comic
+record_id: strip:image:1798384775785787498:0
+auto: true
+instagram_hashtags_rotating: []

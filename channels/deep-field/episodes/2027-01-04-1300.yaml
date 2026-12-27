@@ -1,0 +1,80 @@
+skip: false
+skip_reason: ''
+title: 'Geminids: what just happened'
+beats:
+- say: Sand sized bits from asteroid 3 2 0 0 Phaethon create the Geminid meteor shower.
+  caption: Sand sized bits from asteroid 3200 Phaethon create the Geminid meteor shower.
+  highlight:
+  - Sand sized bits
+  - asteroid 3200 Phaethon
+  scene:
+    text: Geminid Meteor Shower
+    type: headline
+- say: These meteors flow out from the constellation Gemini during mid December.
+  caption: These meteors flow out from the constellation Gemini during mid December.
+  highlight:
+  - constellation Gemini
+  scene:
+    credit: Luo Hongyang
+    type: image
+- say: The streaks trace back to a radiant near the stars Pollux and Castor.
+  caption: The streaks trace back to a radiant near the stars Pollux and Castor.
+  highlight:
+  - radiant
+  - Pollux and Castor
+  scene:
+    value: Pollux and Castor
+    label: Radiant stars
+    type: headline
+    kicker: Radiant stars
+    text: Pollux and Castor
+- say: Successively added exposures captured these meteors over the Mangyu Waterfall in China.
+  caption: Successively added exposures captured these meteors over the Mangyu Waterfall in China.
+  highlight:
+  - Mangyu Waterfall
+  - China
+  scene:
+    title: Observation Details
+    rows:
+    - - Location
+      - Mangyu Waterfall, China
+    - - Dates
+      - December 14 and 15
+    type: card
+- say: The Milky Way galaxy runs across the vista from left to right.
+  caption: The Milky Way galaxy runs across the vista from left to right.
+  highlight:
+  - Milky Way galaxy
+  scene:
+    title: Visible Features
+    items:
+    - Geminid meteors
+    - Constellation Orion
+    - Milky Way
+    style: bullet
+    type: list
+- say: Source in the description.
+  caption: Source in the description.
+  highlight: []
+  scene:
+    line: Discover more space science.
+    subline: Source in the description.
+    type: cta
+description:
+  explainer:
+  - The Geminid meteor shower originates from sand sized bits expelled by asteroid 3200 Phaethon.
+  - This image shows meteors over the Mangyu Waterfall in China.
+  sources:
+  - 'NASA: https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/'
+seo:
+  seeds:
+  - Geminid meteor shower explanation
+  - asteroid 3200 Phaethon meteors
+  - Geminids over Mangyu Waterfall
+  hashtags:
+  - '#SpaceScience'
+  - '#Geminids'
+series: Mission Log
+record_id: nasanews:https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/
+auto: true
+instagram_hashtags_rotating: []

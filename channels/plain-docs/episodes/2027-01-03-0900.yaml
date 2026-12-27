@@ -1,0 +1,75 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Most agents start from zero every session.
+  caption: Most agents start from zero every session.
+  highlight:
+  - start from zero
+  scene:
+    type: headline
+    text: The Agent Memory Problem
+- say: 'The TeamEvolver README says: Most Agents start from zero every session: the same follow-up question, the same rework, again and again.'
+  caption: 'The TeamEvolver README says: Most Agents start from zero every session: the same follow-up question, the same rework, again and again.'
+  highlight:
+  - the same follow-up question
+  - the same rework
+  scene:
+    type: compare
+    left_label: Original README
+    left_text: 'Most Agents start from zero every session: the same follow-up question, the same rework, again and again.'
+    right_label: Clearer version
+    right_text: Agents often repeat the same follow-up questions and rework every session because they lack persistence.
+- say: The original uses a colon to list repetitive symptoms. This creates a rhythm that drags.
+  caption: The original uses a colon to list repetitive symptoms. This creates a rhythm that drags.
+  highlight:
+  - rhythm that drags
+  scene:
+    type: list
+    title: Why it fails
+    items:
+    - Repetitive sentence structure
+    - Vague cause
+    - Weak punctuation
+    style: bullet
+- say: 'The rewrite identifies the specific problem: a lack of persistence. It replaces the list with a direct cause and effect.'
+  caption: 'The rewrite identifies the specific problem: a lack of persistence. It replaces the list with a direct cause and effect.'
+  highlight:
+  - lack of persistence
+  - direct cause and effect
+  scene:
+    type: flow
+    steps:
+    - title: Identify
+      note: Find the root cause
+    - title: Replace
+      note: Swap lists for statements
+- say: Replace repetitive lists with specific causes.
+  caption: Replace repetitive lists with specific causes.
+  highlight:
+  - Replace repetitive lists
+  scene:
+    type: quote
+    text: Replace repetitive lists with specific causes.
+    highlight:
+    - specific causes
+description:
+  what_was_fixed: I fixed a repetitive list in the TeamEvolver README that described agent session issues.
+  rule: Replace repetitive lists with specific causes to improve clarity.
+  sources:
+  - 'leoriczhang/TeamEvolver README (MIT): https://github.com/leoriczhang/TeamEvolver'
+  source_link: https://github.com/leoriczhang/TeamEvolver
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write better documentation
+  - README documentation rewrite
+  - improving technical communication
+  hashtags:
+  - '#TechnicalWriting'
+  - '#Documentation'
+series: Rewrite This
+record_id: repo:leoriczhang/TeamEvolver
+auto: true
+instagram_hashtags_rotating: []

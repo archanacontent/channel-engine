@@ -1,0 +1,94 @@
+format: strip
+kind: reel
+tone: dark
+title: Eternal Occupancy
+hook: When your landlord monetizes your actual mortality.
+premise: Mr. Okafor cheerfully introduces a lease clause that penalizes tenants for dying, framing post-life ghost presence as unmetered square footage.
+panels:
+- room: living_room
+  shot: medium
+  cast:
+  - who: Dev
+    mood: tired
+    pos: left
+    size: medium
+    holding: coffee
+  - who: Mr. Okafor
+    mood: happy
+    pos: right
+    size: medium
+    holding: clipboard
+  lines:
+  - who: Mr. Okafor
+    text: Great news! I added a post-mortem clause to your lease.
+  props:
+  - name: clipboard
+    spot: right
+  - name: coffee
+    spot: left
+- room: living_room
+  shot: close
+  cast:
+  - who: Dev
+    mood: deadpan
+    pos: left
+    size: medium
+  - who: Mr. Okafor
+    mood: happy
+    pos: right
+    size: medium
+  lines:
+  - who: Dev
+    text: A clause for when I'm dead?
+  - who: Mr. Okafor
+    text: If your spirit haunts the hallway, that's unmetered square footage.
+  props: []
+- room: living_room
+  shot: close
+  cast:
+  - who: Dev
+    mood: shocked
+    pos: left
+    size: medium
+  - who: Mr. Okafor
+    mood: smug
+    pos: right
+    size: medium
+  lines:
+  - who: Dev
+    text: What if my ghost leaves the building?
+  - who: Mr. Okafor
+    text: That's an unauthorized early move-out penalty billed to your estate.
+  props: []
+- room: living_room
+  shot: extreme_close
+  cast:
+  - who: Dev
+    mood: tired
+    pos: center
+    size: large
+  lines:
+  - who: Dev
+    text: I literally cannot afford to perish.
+  fx:
+  - gloom
+  props: []
+caption: 'Not even the afterlife gets a security deposit refund. 🔑👻
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #darkhumor #rentproblems #webcomics'
+description:
+  summary: Not even the afterlife gets a security deposit refund. 🔑👻
+series: Pim and Soot Reel
+record_id: strip:reel:1798385021411053546:0
+auto: true
+instagram_hashtags_rotating: []

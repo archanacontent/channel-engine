@@ -1,0 +1,62 @@
+skip: false
+title: 'What you''re looking at: 2026 Partial Solar Eclipse'
+beats:
+- say: The Moon partially blocks the Sun in this view from Maine.
+  caption: The Moon partially blocks the Sun in this view from Maine.
+  scene:
+    type: headline
+    kicker: Solar Eclipse
+    text: The Moon partially blocks the Sun
+  highlight:
+  - partially blocks the Sun
+- say: Photographer Joel Kowsky captured this scene from Hodgdon, Maine, on August 12th, 2026.
+  caption: Photographer Joel Kowsky captured this scene from Hodgdon, Maine, on August 12, 2026.
+  scene:
+    type: image
+    credit: NASA/Joel Kowsky
+  highlight:
+  - Hodgdon, Maine
+- say: While Maine saw a partial solar eclipse, totality swept across Greenland, Iceland, Spain, and northern Russia.
+  caption: While Maine saw a partial solar eclipse, totality swept across Greenland, Iceland, Spain, and northern Russia.
+  scene:
+    type: stat
+    value: Path of Totality
+    label: Total Path
+  highlight:
+  - partial solar eclipse
+  - totality swept across
+- say: The partial view reached parts of the U S, Canada, Europe, and northwest Africa.
+  caption: The partial view reached parts of the U.S., Canada, Europe, and northwest Africa.
+  scene:
+    type: list
+    title: Partial Eclipse Regions
+    items:
+    - Regions
+  highlight:
+  - partial view
+- say: Image credit in the description.
+  caption: Image credit in the description.
+  scene:
+    type: cta
+    line: Space Science
+    subline: Image credit in the description.
+  highlight:
+  - Image credit in the description.
+description:
+  explainer: This NASA photograph shows the Moon passing in front of the Sun during the August 12, 2026 partial solar eclipse viewed from Hodgdon, Maine. The event was also visible as a total eclipse across regions including Iceland and Spain.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/NHQ202608120106'
+  credit: (NASA/Joel Kowsky)
+seo:
+  seeds:
+  - 2026 solar eclipse
+  - partial solar eclipse Maine
+  - August 12 2026 eclipse
+  - NASA solar eclipse photo
+series: Look Closer
+record_id: nasa:NHQ202608120106
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2027-01-04-0900.jpg
+  credit: (NASA/Joel Kowsky)

@@ -1,0 +1,91 @@
+skip: false
+skip_reason: ''
+title: India's export growth is slowing. The record says otherwise.
+beats:
+- say: Myth. India's export growth is slowing down.
+  caption: Myth. India's export growth is slowing down.
+  highlight:
+  - India's export growth is slowing
+  scene:
+    type: headline
+    kicker: Myth
+    text: India's export growth is slowing down
+- say: Government data shows total exports reached 645 point 0 7 billion dollars from April to November FY 2 7. This is a 15 point 2 6 per cent growth over the previous year.
+  caption: Government data shows total exports reached $645.07 billion from April to November FY27. This is a 15.26% growth over the previous year.
+  highlight:
+  - $645.07 billion
+  - 15.26% growth
+  scene:
+    type: headline
+    value: $645.07 billion
+    label: Total exports (April-November FY27)
+    source: Government data
+    kicker: Total exports (April-November FY27)
+    text: $645.07 billion
+- say: Merchandise exports rose 20 point 4 7 per cent to 350 point 8 5 billion dollars. Meanwhile, services exports increased 9 point 6 0 per cent to 294 point 2 1 billion dollars.
+  caption: Merchandise exports rose 20.47% to $350.85 billion. Services exports increased 9.60% to $294.21 billion.
+  highlight:
+  - Merchandise exports rose 20.47%
+  - Services exports increased 9.60%
+  scene:
+    type: compare
+    left_label: Merchandise
+    left_text: $350.85 billion
+    right_label: Services
+    right_text: $294.21 billion
+- say: Electronics exports saw massive momentum, growing 46 point 6 5 per cent to 45 point 5 9 billion dollars. Engineering goods also climbed 18 point 3 7 per cent to 94 point 1 2 billion dollars.
+  caption: Electronics exports grew 46.65% to $45.59 billion. Engineering goods increased 18.37% to $94.12 billion.
+  highlight: []
+  scene:
+    type: card
+    title: Sectoral Growth (April-November FY27)
+    rows:
+    - - Electronics
+      - $45.59 billion
+    - - Engineering goods
+      - $94.12 billion
+- say: Will these trade agreements keep the momentum going? Follow for tomorrow's figure.
+  caption: Will these trade agreements keep the momentum going? Follow for tomorrow's figure.
+  highlight:
+  - trade agreements
+  - momentum
+  scene:
+    type: cta
+    line: Will these trade agreements keep the momentum going?
+    subline: Follow for tomorrow's figure.
+description:
+  summary: India's total exports hit $645.07 billion from April to November FY27, a 15.26% increase.
+  details: Government data released on December 27, 2026, shows India's exports are sustaining growth momentum. Total exports for the eight month period reached $645.07 billion. This includes a 20.47% rise in merchandise exports and a 9.60% increase in services. Growth is supported by expanding market access through new trade agreements.
+  key_figures:
+  - 'Total exports: $645.07 billion'
+  - 'Merchandise exports: $350.85 billion'
+  - 'Services exports: $294.21 billion'
+  - 'Electronics exports: $45.59 billion'
+  sources:
+  - 'BusinessLine, 27 Dec 2026: https://www.thehindubusinessline.com/economy/indias-exports-may-sustain-growth-momentum-in-fy27-as-trade-agreements-widen-market-access-govt/article71861750.ece'
+  released: 27 Dec 2026
+  source_link: https://www.thehindubusinessline.com/economy/indias-exports-may-sustain-growth-momentum-in-fy27-as-trade-agreements-widen-market-access-govt/article71861750.ece
+seo:
+  seeds:
+  - India export growth FY27
+  - India merchandise exports data
+  - India services exports growth
+  - India electronics export statistics
+  - India trade agreements 2026
+  hashtags:
+  - '#IndiaExports'
+  - '#ViksitBharat'
+  - '#IndianEconomy'
+  - '#TradeGrowth'
+series: Myth vs Record
+record_id: vbnews:https://www.thehindubusinessline.com/economy/indias-exports-may-sustain-growth-momentum-in-fy27-as-trade-agreements-widen-market-access-govt/article71861750.ece
+auto: true
+instagram_hashtags_rotating: []
+released: 27 Dec 2026
+posted: '2026-12-27'
+sector: Jobs and the Economy
+source_label: BusinessLine, 27 Dec 2026
+look:
+  palette: saffron_on_blue
+  motion: sweep
+  hook: myth_stamp

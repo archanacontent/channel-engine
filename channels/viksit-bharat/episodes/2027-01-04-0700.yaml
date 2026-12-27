@@ -1,0 +1,96 @@
+skip: false
+skip_reason: ''
+title: India's export growth is slowing. The record says otherwise.
+beats:
+- say: Myth. India's export growth is slowing down.
+  caption: Myth. India's export growth is slowing down.
+  highlight:
+  - India's export growth is slowing down
+  scene:
+    type: headline
+    kicker: Myth
+    text: India's export growth is slowing down
+- say: A P I B press release shows combined merchandise and services exports reached 6 4 5 point 0 7 billion dollars from April to November F Y 2 7. This is a 15 point 2 6 per cent increase from the previous year.
+  caption: A PIB press release shows combined merchandise and services exports reached USD 645.07 billion from April to November FY27. This is a 15.26 per cent increase from the previous year.
+  highlight:
+  - USD 645.07 billion
+  - 15.26 per cent increase
+  scene:
+    type: headline
+    value: USD 645.07 billion
+    label: Combined merchandise and services exports (April-November FY27)
+    source: PIB
+    kicker: Combined merchandise and services exports (April-November FY27)
+    text: USD 645.07 billion
+- say: Merchandise exports rose 20 point 4 7 per cent to 3 5 0 point 8 5 billion dollars. Electronics exports surged 46 point 6 5 per cent to 4 5 point 5 9 billion dollars during the same period.
+  caption: Merchandise exports rose 20.47 per cent to USD 350.85 billion. Electronics exports surged 46.65 per cent to USD 45.59 billion during the same period.
+  highlight:
+  - Merchandise exports rose 20.47 per cent
+  - Electronics exports surged 46.65 per cent
+  scene:
+    type: card
+    title: Export Growth (April-November FY27)
+    rows:
+    - - Merchandise Exports
+      - USD 350.85 billion
+    - - Services Exports
+      - USD 294.21 billion
+    - - Electronics Surge
+      - 46.65 per cent
+- say: In November alone, total exports reached 7 9 point 4 8 billion dollars. That is a 10 point 2 2 per cent increase year on year.
+  caption: In November alone, total exports reached USD 79.48 billion. That is a 10.22 per cent increase year on year.
+  highlight:
+  - USD 79.48 billion
+  - 10.22 per cent increase
+  scene:
+    type: list
+    title: November Performance
+    items:
+    - 'Total Exports: USD 79.48 billion'
+    - 'Merchandise: USD 42.08 billion'
+    - 'Services: USD 37.40 billion'
+    style: check
+- say: Will trade agreements drive even more growth? Follow for tomorrow's figure.
+  caption: Will trade agreements drive even more growth? Follow for tomorrow's figure.
+  highlight:
+  - Will trade agreements drive even more growth?
+  scene:
+    type: cta
+    line: Will trade agreements drive even more growth?
+    subline: Follow for tomorrow's figure.
+description:
+  summary: India's combined exports reached USD 645.07 billion between April and November FY27, a 15.26 per cent increase.
+  details: A PIB press release reports that India's merchandise and services exports grew significantly during the first eight months of FY27. Merchandise exports rose by 20.47 per cent, while electronics saw a surge of 46.65 per cent. This growth is supported by expanding market access through trade agreements and improved logistics.
+  key_figures:
+  - 'Combined Exports: USD 645.07 billion'
+  - 'Merchandise Exports: USD 350.85 billion'
+  - 'Services Exports: USD 294.21 billion'
+  - 'Electronics Export Growth: 46.65 per cent'
+  sources:
+  - 'Economic Times, 27 Dec 2026: https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-exports-likely-to-sustain-growth-momentum-in-fy27-on-wider-market-access-through-trade-pacts-govt/articleshow/137080238.cms'
+  released: 27 Dec 2026
+  source_link: https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-exports-likely-to-sustain-growth-momentum-in-fy27-on-wider-market-access-through-trade-pacts-govt/articleshow/137080238.cms
+seo:
+  seeds:
+  - India export growth FY27
+  - India merchandise and services exports
+  - India electronics exports growth
+  - India trade agreements impact
+  - PIB India export data
+  hashtags:
+  - '#IndiaExports'
+  - '#FY27'
+  - '#TradeGrowth'
+  - '#ViksitBharat'
+series: Myth vs Record
+record_id: vbnews:https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-exports-likely-to-sustain-growth-momentum-in-fy27-on-wider-market-access-through-trade-pacts-govt/articleshow/137080238.cms
+auto: true
+instagram_hashtags_rotating: []
+released: 27 Dec 2026
+posted: '2026-12-27'
+sector: Jobs and the Economy
+source_label: Economic Times, 27 Dec 2026
+look:
+  palette: blue_on_saffron
+  motion: ribbon
+  hook: myth_stamp

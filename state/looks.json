@@ -280,5 +280,17 @@
   "palette": "tricolour",
   "motion": "bars",
   "hook": "myth_stamp"
+ },
+ {
+  "stem": "2027-01-03-0700",
+  "palette": "saffron_on_blue",
+  "motion": "sweep",
+  "hook": "myth_stamp"
+ },
+ {
+  "stem": "2027-01-04-0700",
+  "palette": "blue_on_saffron",
+  "motion": "ribbon",
+  "hook": "myth_stamp"
  }
 ]
