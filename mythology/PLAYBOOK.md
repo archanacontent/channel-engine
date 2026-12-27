@@ -15,6 +15,7 @@ Read `channels/hindu-mythology/brand.yaml`, the month's file in `channels/hindu-
 
 - Take the two rows dated tomorrow (India date). The **AM** row goes to the 08:30 slot and the **PM** row to 19:30.
 - Skip any topic already listed in `used.json > made`.
+- If the topic file has no rows for tomorrow, build nothing and send Archana 2 suggested topics per day for the dates still missing, for her approval.
 - For a festival row, confirm the date on Drik Panchang before writing. If it moved, swap that row with the nearest story row and note it in the commit message.
 
 ## 3. Fact-Check Before Writing
@@ -30,7 +31,7 @@ Read `channels/hindu-mythology/brand.yaml`, the month's file in `channels/hindu-
 - One video goes to all three platforms. Instagram's upload sometimes refuses reels for hours; the post code keeps retrying until it takes them, so no separate Instagram cut is needed.
 - **Hook first**: the opening line is the curiosity question, never the event name. Example: "गणेश भगवान ने चंद्रमा को श्राप क्यों दिया? और क्या है गणाधिप संकष्टी चतुर्थी का महत्व?"
 - Use "Lord" and "Goddess" in English captions. In Hindi use भगवान and देवी.
-- **Two-part topics** (marked "Part 1/2" in the topic file): part 1 must be a complete story on its own. The last line can say "भाग 2: आज शाम" or "भाग 2: कल". Never "follow for part 2".
+- **Multi-part topics and series** (marked "Part 1/2", "Part 3/14" and so on in the topic file): each part must be a complete story on its own. Every part except the last ends by saying what the next part covers and when it comes, then asking viewers to come back for it, for example "अगले भाग में: महिषी को मिला वरदान। भाग 7, कल सुबह। ज़रूर लौटिए।" or "भाग 2, आज शाम। ज़रूर लौटिए।" The last part ends by saying the series is complete. The cover banner names the series and the part, for example "अय्यप्पा कथा, भाग 3".
 - **Banned**: watch till end, send to someone, follow for more, like and share, comment below, or any other engagement bait.
 
 ## 5. Draw And Render
