@@ -32119,12 +32119,14 @@
    "kind": "image"
   },
   "srt": "",
-  "status": "ready",
+  "status": "published",
   "file": "2026-12-28-1300.jpg",
   "platform": "instagram",
   "auto_approve": true,
   "posted": null,
-  "release": "shorts-50637764752"
+  "release": "shorts-50637764752",
+  "ig_media_id": "18513554953103606",
+  "published_at": "2026-12-28T18:02:19.068261+00:00"
  },
  {
   "slug": "comicsofy",
