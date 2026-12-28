@@ -1,0 +1,59 @@
+skip: false
+title: 'CSDA Program: what just happened'
+beats:
+- say: NASA uses commercial satellite data to monitor Earth through the Commercial Satellite Data Acquisition Program.
+  caption: NASA uses commercial satellite data to monitor Earth through the Commercial Satellite Data Acquisition Program.
+  scene:
+    type: headline
+    text: NASA evaluates commercial satellite data
+  highlight:
+  - commercial satellite data
+- say: To date, the program has awarded contracts to twenty three commercial satellite data providers.
+  caption: To date, the program has awarded contracts to 23 commercial satellite data providers.
+  scene:
+    type: headline
+    value: '23 providers'', ''label'': ''Contracts awarded'
+    kicker: ''
+    text: '23 providers'', ''label'': ''Contracts awarded'
+  highlight:
+  - 23 commercial satellite data providers
+- say: Commercial vendors provide multispectral, hyperspectral, digital elevation models, and greenhouse gas emissions data.
+  caption: Commercial vendors provide multispectral, hyperspectral, digital elevation models, and greenhouse gas emissions data.
+  scene:
+    type: list
+    title: Data Types
+    unit: ''
+    items:
+    - '23 providers'', ''label'': ''Contracts awarded'
+  highlight:
+  - greenhouse gas emissions
+- say: The evaluation team reviews documentation, metrology, and generation processes to ensure scientific standards are met.
+  caption: The evaluation team reviews documentation, metrology, and generation processes to ensure scientific standards are met.
+  scene:
+    type: stat
+    value: '23 providers'', ''label'': ''Contracts awarded'
+    label: Evaluation Steps
+  highlight:
+  - scientific standards
+- say: Source in the description.
+  caption: Source in the description.
+  scene:
+    type: cta
+    line: Discover more space science
+    subline: Source in the description
+  highlight:
+  - Source in the description
+description:
+  explainer: NASA evaluates commercial satellite data to augment its Earth observing capacity through the Commercial Satellite Data Acquisition Program.
+  sources:
+  - 'NASA: https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/'
+seo:
+  seeds:
+  - NASA CSDA Program
+  - commercial satellite data
+  - Earth observing satellites
+skip_reason: ''
+series: Mission Log
+record_id: nasanews:https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/
+auto: true
+instagram_hashtags_rotating: []

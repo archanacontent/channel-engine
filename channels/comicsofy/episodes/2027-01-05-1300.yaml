@@ -1,0 +1,89 @@
+format: strip
+kind: image
+tone: cozy
+title: The Master Schedule
+hook: When your grandma plans your holiday schedule
+premise: Nana June reviews her post-holiday master task schedule with Biscuit, which turns out to be an aggressive schedule of doing absolutely nothing.
+panels:
+- room: living_room
+  shot: medium
+  cast:
+  - who: Nana June
+    mood: proud
+    pos: left
+    size: medium
+    holding: clipboard
+  - who: Biscuit
+    mood: happy
+    pos: right
+    size: medium
+  lines:
+  - who: Nana June
+    text: Biscuit, let us review our Monday agenda.
+  focus: Nana June checking her clipboard seriously
+  narration: Post-holiday master plan
+  props: []
+- room: living_room
+  shot: close
+  cast:
+  - who: Nana June
+    mood: smug
+    pos: center
+    size: medium
+    holding: clipboard
+  lines:
+  - who: Nana June
+    text: 'Step one: inspect the rug for optimal sunbeam density.'
+  focus: Nana June looking focused on the task
+  props: []
+- room: living_room
+  shot: close
+  cast:
+  - who: Biscuit
+    mood: proud
+    pos: center
+    size: medium
+  lines:
+  - who: Biscuit
+    text: Mission complete. Floor is extremely warm.
+  fx:
+  - sparkles
+  sfx: THUMP
+  props: []
+- room: living_room
+  shot: medium
+  cast:
+  - who: Nana June
+    mood: laughing
+    pos: left
+    size: medium
+  - who: Biscuit
+    mood: sleeping
+    pos: right
+    size: medium
+  lines:
+  - who: Nana June
+    text: 'Step two through seven: do not move until Thursday.'
+  focus: Nana June tossing the plan aside to join the nap
+  fx:
+  - hearts
+  props: []
+caption: 'The post-holiday schedule is non-negotiable.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #cozyvibes #wholesome #doglife #grandma'
+description:
+  summary: The post-holiday schedule is non-negotiable.
+series: Pim and Soot Comic
+record_id: strip:image:1798484391779959956:0
+auto: true
+instagram_hashtags_rotating: []

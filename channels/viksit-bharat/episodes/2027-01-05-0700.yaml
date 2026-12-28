@@ -1,0 +1,100 @@
+skip: false
+skip_reason: ''
+title: Lower pulse sowing will spike prices. The record says otherwise.
+beats:
+- say: Myth. Lower pulse sowing means prices will spike.
+  caption: Myth. Lower pulse sowing means prices will spike.
+  highlight:
+  - Lower pulse sowing
+  - prices will spike
+  scene:
+    type: headline
+    kicker: Myth
+    text: Lower pulse sowing means prices will spike
+- say: The India Pulses and Grains Association reported that prices for tur remained weak during the week ending December 26.
+  caption: The India Pulses and Grains Association reported that prices for tur remained weak during the week ending December 26.
+  highlight:
+  - tur remained weak
+  - week ending December 26
+  scene:
+    type: headline
+    value: weak
+    label: tur prices
+    source: IPGA
+    kicker: tur prices
+    text: weak
+- say: Chana sowing declined by 18 per cent to 75.58 lakh hectares as of December 25.
+  caption: Chana sowing declined by 18 per cent to 75.58 lakh hectares as of December 25.
+  highlight:
+  - declined by 18 per cent
+  - 75.58 lakh hectares
+  scene:
+    type: card
+    title: Chana Sowing Status
+    rows:
+    - - Current sowing
+      - 75.58 lakh hectares
+    - - Previous year
+      - 92.32 lakh hectares
+    - - Percentage change
+      - -18 per cent
+- say: Urad sowing was down by 10 per cent to 3.28 lakh hectares by December 25. However, heavy arrivals from Myanmar and Brazil keep supplies comfortable.
+  caption: Urad sowing was down by 10 per cent to 3.28 lakh hectares by December 25. However, heavy arrivals from Myanmar and Brazil keep supplies comfortable.
+  highlight:
+  - down by 10 per cent
+  - supplies comfortable
+  scene:
+    type: list
+    title: Sowing Trends
+    items:
+    - label: Urad sowing
+      value: 3.28 lakh hectares
+    - label: Urad decline
+      value: 10 per cent
+    - label: Supply source
+      value: Myanmar and Brazil
+    style: bullet
+- say: Will rising imports and weak demand keep pulse prices stable? Follow for tomorrow's figure.
+  caption: Will rising imports and weak demand keep pulse prices stable? Follow for tomorrow's figure.
+  highlight:
+  - keep pulse prices stable
+  scene:
+    type: cta
+    line: Will rising imports and weak demand keep pulse prices stable?
+    subline: Follow for tomorrow's figure.
+description:
+  summary: Weak demand and rising imports are keeping pulse prices under check despite lower rabi sowing.
+  details: The India Pulses and Grains Association reported that prices for tur remained weak during the week ending December 26. Chana sowing has declined by 18 per cent compared to last year. However, competition from cheaper substitutes and imports of yellow peas are limiting mill buying.
+  key_figures:
+  - 'Chana sowing: 75.58 lakh hectares'
+  - 'Chana sowing decline: 18 per cent'
+  - 'Urad sowing: 3.28 lakh hectares'
+  - 'Urad sowing decline: 10 per cent'
+  sources:
+  - 'BusinessLine, 28 Dec 2026: https://www.thehindubusinessline.com/economy/agri-business/weak-demand-rise-in-imports-to-keep-pulses-price-under-check-despite-dip-in-rabi-sowing/article71864108.ece'
+  released: 28 Dec 2026
+  source_link: https://www.thehindubusinessline.com/economy/agri-business/weak-demand-rise-in-imports-to-keep-pulses-price-under-check-despite-dip-in-rabi-sowing/article71864108.ece
+seo:
+  seeds:
+  - India pulse prices
+  - Chana sowing data
+  - IPGA weekly update
+  - Rabi pulses sowing
+  - Tur dal market trends
+  hashtags:
+  - '#Agriculture'
+  - '#Pulses'
+  - '#IndianEconomy'
+  - '#CommodityMarket'
+series: Myth vs Record
+record_id: vbnews:https://www.thehindubusinessline.com/economy/agri-business/weak-demand-rise-in-imports-to-keep-pulses-price-under-check-despite-dip-in-rabi-sowing/article71864108.ece
+auto: true
+instagram_hashtags_rotating: []
+released: 28 Dec 2026
+posted: '2026-12-28'
+sector: Trade and Diplomacy
+source_label: BusinessLine, 28 Dec 2026
+look:
+  palette: green_on_cream
+  motion: rings
+  hook: challenge

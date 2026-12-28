@@ -1,0 +1,58 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Vague installation instructions create friction for developers trying to use your project. Let us rewrite a confusing section from the Risotto theme README.
+  caption: Vague installation instructions create friction for developers trying to use your project. Let us rewrite a confusing section from the Risotto theme README.
+  scene:
+    type: headline
+    kicker: Rewrite This
+    text: Fixing Risotto README
+  highlight:
+  - Vague installation instructions
+  - Risotto theme README
+- say: Here is the original text from the README. Note that this will not work if your site is itself a git repository.
+  caption: Here is the original text from the README. Note that this will not work if your site is itself a git repository.
+  scene:
+    type: compare
+    left_label: Original
+    left_text: Note that this will not work if your site is itself a git repository.
+    right_label: Rewritten
+    right_text: Avoid this method if your site uses git.
+  highlight:
+  - Note that this will not work if your site is itself a git repository.
+- say: The original line buries the warning inside a long paragraph and relies on conversational phrasing.
+  caption: The original line buries the warning inside a long paragraph and relies on conversational phrasing.
+  scene:
+    type: list
+    title: Issues Found
+    unit: ''
+    items:
+    - 3 items to fix
+  highlight:
+  - buries the warning
+  - conversational phrasing
+- say: State the constraint first so users do not waste time running commands that will fail.
+  caption: State the constraint first so users do not waste time running commands that will fail.
+  scene:
+    type: quote
+    text: State constraints before actions.
+    unit: ''
+  highlight: []
+description:
+  what_was_fixed: Rewrote a vague warning about git repositories in the Risotto theme README to be direct and actionable.
+  rule: State constraints before actions to prevent user errors.
+  sources:
+  - 'joeroe/risotto README (MIT): https://github.com/joeroe/risotto'
+  source_link: https://github.com/joeroe/risotto
+  license: MIT
+seo:
+  seeds:
+  - technical writing
+  - readme documentation
+  - open source docs
+  - writing guides for developers
+  - risotto theme repo doc fix
+series: Rewrite This
+record_id: repo:joeroe/risotto
+auto: true
+instagram_hashtags_rotating: []

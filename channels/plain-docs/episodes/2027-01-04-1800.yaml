@@ -1,0 +1,63 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Vague documentation leads to users trying to use features that do not exist.
+  caption: Vague documentation leads to users trying to use features that do not exist.
+  highlight:
+  - Vague documentation
+  - features that do not exist
+  scene:
+    type: headline
+    text: Vague documentation causes support tickets
+- say: The MyMedia README says, It is supposed to be an alternative to Apples TV app, as it lacks a lot of functionality for local media.
+  caption: The MyMedia README says, "It is supposed to be an alternative to Apples TV app, as it lacks a lot of functionality for local media."
+  highlight:
+  - supposed to be
+  - lacks a lot of functionality
+  scene:
+    type: compare
+    left_label: Original
+    left_text: It is supposed to be an alternative to Apples TV app, as it lacks a lot of functionality for local media.
+    right_label: Rewrite
+    right_text: MyMedia provides more local media functionality than Apple TV.
+- say: Remove "supposed to be" to sound confident. Replace the negative description with a direct benefit.
+  caption: Remove "supposed to be" to sound confident. Replace the negative description with a direct benefit.
+  highlight:
+  - sound confident
+  - direct benefit
+  scene:
+    type: list
+    title: The Fix
+    items:
+    - Remove hedging
+    - State direct benefits
+    style: check
+- say: Write with confidence and avoid hedging.
+  caption: Write with confidence and avoid hedging.
+  highlight:
+  - Write with confidence
+  scene:
+    type: quote
+    text: Write with confidence and avoid hedging.
+    highlight:
+    - confidence
+description:
+  what_was_fixed: The MyMedia README was rewritten to remove hedging and vague phrasing.
+  rule: Use confident language instead of saying what a product is supposed to do.
+  sources:
+  - 'photangralenphie/MyMedia README (MIT): https://github.com/photangralenphie/MyMedia'
+  source_link: https://github.com/photangralenphie/MyMedia
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write documentation
+  - improving README files
+  hashtags:
+  - '#TechnicalWriting'
+  - '#Documentation'
+series: Rewrite This
+record_id: repo:photangralenphie/MyMedia
+auto: true
+instagram_hashtags_rotating: []

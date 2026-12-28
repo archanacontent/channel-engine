@@ -1,0 +1,100 @@
+format: strip
+kind: reel
+tone: satire
+title: Surge Week
+hook: When your boss invents a fifth quarter
+premise: Brenda introduces Q5 Surge Week between Christmas and New Year to eliminate the concept of downtime.
+panels:
+- room: office
+  shot: medium
+  cast:
+  - who: Brenda
+    mood: smug
+    pos: left
+    size: medium
+    flip: false
+    holding: clipboard
+  - who: Dev
+    mood: tired
+    pos: right
+    size: medium
+    flip: true
+    holding: mug
+  lines:
+  - who: Brenda
+    text: Happy Q5 launch, Dev! We unlocked three bonus workdays!
+  focus: Brenda showing Dev her clipboard schedule.
+  props: []
+- room: office
+  shot: close
+  cast:
+  - who: Dev
+    mood: deadpan
+    pos: right
+    size: medium
+    flip: true
+    holding: mug
+  - who: Brenda
+    mood: happy
+    pos: left
+    size: medium
+    flip: false
+  lines:
+  - who: Dev
+    text: Brenda, it is December twenty-eighth. The building heat is off.
+  focus: Dev staring into his mug.
+  props: []
+- room: office
+  shot: close
+  cast:
+  - who: Brenda
+    mood: proud
+    pos: left
+    size: medium
+    flip: false
+    holding: clipboard
+  - who: Dev
+    mood: tired
+    pos: right
+    size: medium
+    flip: true
+  lines:
+  - who: Brenda
+    text: Shivering burns calories! Call it passive corporate wellness synergy!
+  fx:
+  - sparkles
+  sfx: PING
+  props: []
+- room: office
+  shot: extreme_close
+  cast:
+  - who: Dev
+    mood: shocked
+    pos: center
+    size: large
+    flip: false
+  lines:
+  - who: Dev
+    text: My liver is filing a grievance with HR.
+  fx:
+  - gloom
+  props: []
+caption: 'Happy Q5 to all who celebrate.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #corporatelife #workhumor #burnout #officecomedy'
+description:
+  summary: Happy Q5 to all who celebrate.
+series: Pim and Soot Reel
+record_id: strip:reel:1798484449025984664:0
+auto: true
+instagram_hashtags_rotating: []

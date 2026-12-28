@@ -292,5 +292,11 @@
   "palette": "blue_on_saffron",
   "motion": "ribbon",
   "hook": "myth_stamp"
+ },
+ {
+  "stem": "2027-01-05-0700",
+  "palette": "green_on_cream",
+  "motion": "rings",
+  "hook": "challenge"
  }
 ]

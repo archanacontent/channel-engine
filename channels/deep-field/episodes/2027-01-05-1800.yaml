@@ -1,0 +1,59 @@
+skip: false
+title: 'What you''re looking at: Dark Matter Revealed'
+beats:
+- say: Dark matter shapes the universe, and now Webb and Hubble reveal it clearly.
+  caption: Dark matter shapes the universe, and now Webb and Hubble reveal it clearly.
+  scene:
+    type: headline
+    text: Dark Matter Revealed
+  highlight:
+  - Dark matter shapes
+- say: These images show the exact same region of sky using data from 2007 and 2026.
+  caption: These images show the exact same region of sky using data from 2007 and 2026.
+  scene:
+    type: image
+    credit: NASA Image and Video Library
+  highlight:
+  - exact same region
+- say: Hubble captured the left side in 2007, while Webb captured the right side in 2026.
+  caption: Hubble captured the left side in 2007, while Webb captured the right side in 2026.
+  scene:
+    type: stat
+    value: 2 telescopes
+    label: Telescope Data
+  highlight:
+  - Hubble captured
+  - Webb captured
+- say: Webb provides higher resolution insights into how this invisible component influences ordinary matter.
+  caption: Webb provides higher resolution insights into how this invisible component influences ordinary matter.
+  scene:
+    type: headline
+    text: Higher Resolution Insights
+  highlight:
+  - higher resolution insights
+- say: Image credit in the description.
+  caption: Image credit in the description.
+  scene:
+    type: cta
+    line: Learn more
+    subline: Check description for details
+  highlight:
+  - Image credit
+description:
+  explainer: These images show the presence of dark matter in the same region of sky, created using data from NASA's Webb telescope in 2026 and from the Hubble Space Telescope in 2007. Webb's higher resolution is providing new insights into how this invisible component influences the distribution of ordinary matter in the universe.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/PIA26703'
+  credit: NASA
+seo:
+  seeds:
+  - Dark Matter Webb Hubble
+  - NASA Webb telescope images
+  - Hubble space telescope dark matter
+skip_reason: ''
+series: Look Closer
+record_id: nasa:PIA26703
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2027-01-05-1800.jpg
+  credit: NASA

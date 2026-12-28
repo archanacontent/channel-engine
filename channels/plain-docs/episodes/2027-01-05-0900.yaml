@@ -1,0 +1,71 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Vague instructions lead to users ignoring your installation steps.
+  caption: Vague instructions lead to users ignoring your installation steps.
+  highlight:
+  - Vague instructions
+  scene:
+    type: headline
+    text: Vague instructions cause friction
+- say: 'The Pixelbolt README says: Keep the original simulation source if you want to change how the effect was generated.'
+  caption: 'The Pixelbolt README says: Keep the original simulation source if you want to change how the effect was generated.'
+  highlight:
+  - Keep the original simulation source
+  scene:
+    type: compare
+    left_label: Original
+    left_text: Keep the original simulation source if you want to change how the effect was generated.
+    right_label: Rewritten
+    right_text: Keep the simulation source to modify the effect generation.
+- say: The original uses a wordy if clause. The rewrite uses a direct infinitive to state the purpose immediately.
+  caption: The original uses a wordy if clause. The rewrite uses a direct infinitive to state the purpose immediately.
+  highlight:
+  - direct infinitive
+  scene:
+    type: list
+    title: The Edits
+    items:
+    - Removed wordy if clause
+    - Used direct purpose
+    style: check
+- say: Specific verbs make technical documentation faster to scan.
+  caption: Specific verbs make technical documentation faster to scan.
+  highlight:
+  - faster to scan
+  scene:
+    type: headline
+    value: Direct
+    label: Writing Style
+    kicker: Writing Style
+    text: Direct
+- say: Use specific verbs to make documentation faster to scan.
+  caption: Use specific verbs to make documentation faster to scan.
+  highlight:
+  - specific verbs
+  scene:
+    type: quote
+    text: Use specific verbs to make documentation faster to scan.
+    highlight:
+    - specific verbs
+description:
+  what_was_fixed: I shortened a wordy conditional sentence in the Pixelbolt README to make the purpose clearer.
+  rule: Use specific verbs and avoid wordy if clauses to improve scannability.
+  sources:
+  - 'skulitom/Pixelbolt README (MIT): https://github.com/skulitom/Pixelbolt'
+  source_link: https://github.com/skulitom/Pixelbolt
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write documentation
+  - improving README files
+  - technical communication
+  hashtags:
+  - '#TechnicalWriting'
+  - '#DeveloperExperience'
+series: Rewrite This
+record_id: repo:skulitom/Pixelbolt
+auto: true
+instagram_hashtags_rotating: []

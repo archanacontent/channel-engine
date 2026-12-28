@@ -1,0 +1,54 @@
+skip: false
+title: 'What you''re looking at: International Space Station comet view'
+beats:
+- say: The International Space Station captures a rare view of a comet from two hundred fifty miles above Earth.
+  caption: The International Space Station captures a rare view of a comet from 250 miles above Earth.
+  scene:
+    type: headline
+    text: Rare comet view from space
+  highlight:
+  - rare view of a comet
+  - 250 miles above Earth
+- say: Orbiting above the atmosphere gives researchers a vantage point crucial for studying cosmic phenomena.
+  caption: Orbiting above the atmosphere gives researchers a vantage point crucial for studying cosmic phenomena.
+  scene:
+    type: image
+    credit: NASA Image and Video Library
+  highlight:
+  - vantage point
+  - crucial for studying
+- say: Instruments mounted on the exterior of the station also study black holes and dark matter.
+  caption: Instruments mounted on the exterior of the station also study black holes and dark matter.
+  scene:
+    type: stat
+    value: Exterior mounted
+    label: Station Instruments
+  highlight:
+  - black holes and dark matter
+- say: This unique location provides new insights into the fundamental nature of the universe.
+  caption: This unique location provides new insights into the fundamental nature of the universe.
+  scene:
+    type: cta
+    line: Subscribe for daily space images
+    subline: Image credit in the description.
+  highlight:
+  - fundamental nature of the universe
+description:
+  explainer: This NASA image from the International Space Station captures a rare view of a comet from an orbit two hundred fifty miles above Earth.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/iss073e0982217'
+  credit: NASA
+seo:
+  seeds:
+  - International Space Station comet
+  - NASA space station observations
+  - comet view from space
+  - 'ISS cosmic phenomena studyur '
+skip_reason: ''
+series: Look Closer
+record_id: nasa:iss073e0982217
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2027-01-05-0900.jpg
+  credit: NASA
