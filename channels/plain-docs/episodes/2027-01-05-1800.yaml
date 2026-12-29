@@ -1,0 +1,74 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Vague instructions cause support tickets and stalled onboarding.
+  caption: Vague instructions cause support tickets and stalled onboarding.
+  highlight:
+  - Vague instructions
+  - stalled onboarding
+  scene:
+    type: headline
+    text: Vague instructions kill onboarding
+- say: 'The open voice cursor README says: Say what you want, and it clicks, types, drags and scrolls in any app.'
+  caption: 'The open voice cursor README says: Say what you want, and it clicks, types, drags and scrolls in any app.'
+  highlight:
+  - Say what you want
+  - clicks, types, drags and scrolls
+  scene:
+    type: compare
+    left_label: Original
+    left_text: Say what you want, and it clicks, types, drags and scrolls in any app.
+    right_label: Rewrite
+    right_text: Control mouse and keyboard actions in any app using voice commands.
+- say: The original sentence uses a list of actions instead of defining the capability. The rewrite uses specific terms like mouse and keyboard.
+  caption: The original sentence uses a list of actions instead of defining the capability. The rewrite uses specific terms like mouse and keyboard.
+  highlight:
+  - list of actions
+  - specific terms
+  scene:
+    type: list
+    title: Why it failed
+    items:
+    - Vague verbs
+    - No clear subject
+    - Lacks technical context
+    style: bullet
+- say: Clearer documentation reduces friction for developers and users.
+  caption: Clearer documentation reduces friction for developers and users.
+  highlight:
+  - Reduces friction
+  scene:
+    type: headline
+    value: High
+    label: Onboarding Success with Clear Docs
+    kicker: Onboarding Success with Clear Docs
+    text: High
+- say: Define the capability, not just the actions.
+  caption: Define the capability, not just the actions.
+  highlight:
+  - Define the capability
+  scene:
+    type: quote
+    text: Define the capability, not just the actions.
+    highlight:
+    - Define the capability
+description:
+  what_was_fixed: I replaced a list of vague actions with a specific description of mouse and keyboard control in the open voice cursor README.
+  rule: Define the capability instead of just listing verbs.
+  sources:
+  - 'voice-cursor/open-voice-cursor README (MIT): https://github.com/voice-cursor/open-voice-cursor'
+  source_link: https://github.com/voice-cursor/open-voice-cursor
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write READMEs
+  - improving documentation
+  hashtags:
+  - '#TechnicalWriting'
+  - '#Documentation'
+series: Rewrite This
+record_id: repo:voice-cursor/open-voice-cursor
+auto: true
+instagram_hashtags_rotating: []

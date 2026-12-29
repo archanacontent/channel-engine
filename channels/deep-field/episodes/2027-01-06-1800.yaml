@@ -1,0 +1,56 @@
+skip: false
+title: 'What you''re looking at: Cosmic Dawn Screening'
+beats:
+- say: Jacob Pinter leads a discussion following the screening of the documentary Cosmic Dawn at the Greenbelt Cinema on June eleventh, two thousand twenty five.
+  caption: Jacob Pinter leads a discussion following the screening of the documentary Cosmic Dawn at the Greenbelt Cinema on June 11, 2025.
+  scene:
+    type: headline
+    text: Cosmic Dawn Screening at Greenbelt Cinema
+  highlight:
+  - Cosmic Dawn
+  - Greenbelt Cinema
+- say: Sophia Roberts and Paul Geithner joined the event to share insights on the James Webb Space Telescope project.
+  caption: Sophia Roberts and Paul Geithner joined the event to share insights on the James Webb Space Telescope project.
+  scene:
+    type: image
+    credit: NASA / Joel Kowsky
+  highlight:
+  - James Webb Space Telescope
+- say: The documentary features never before seen footage detailing the assembly, testing, and launch of the telescope.
+  caption: The documentary features never-before-seen footage detailing the assembly, testing, and launch of the telescope.
+  scene:
+    type: list
+    items:
+    - Assembly of Webb
+    - Testing procedures
+    - Launch documentation
+    style: bullet
+    title: Key points
+  highlight:
+  - never-before-seen footage
+- say: Image credit in the description.
+  caption: Image credit in the description.
+  scene:
+    type: cta
+    line: Discover more space images
+    subline: Subscribe for daily space stories.
+  highlight:
+  - Image credit
+description:
+  explainer: 'This image captures a discussion with NASA team members following the screening of the Cosmic Dawn documentary at the Greenbelt Cinema in Greenbelt, Maryland, on June 11, 2025. Image credit: NASA/Joel Kowsky.'
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/NHQ202506110021'
+  credit: (NASA/Joel Kowsky)
+seo:
+  seeds:
+  - Cosmic Dawn documentary
+  - James Webb Space Telescope
+  - NASA Greenbelt Cinema
+skip_reason: ''
+series: Look Closer
+record_id: nasa:NHQ202506110021
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2027-01-06-1800.jpg
+  credit: (NASA/Joel Kowsky)

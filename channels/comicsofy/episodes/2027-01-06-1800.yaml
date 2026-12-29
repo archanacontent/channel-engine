@@ -1,0 +1,96 @@
+format: strip
+kind: reel
+tone: dark
+title: Paid Time Off
+hook: When the Reaper offers to cash out your soul
+premise: Mort offers Dev an immediate early departure to help the office cut quarter-one healthcare costs, and Dev accepts with flat enthusiasm.
+panels:
+- room: office
+  shot: medium
+  cast:
+  - who: Mort
+    mood: neutral
+    pos: left
+    size: medium
+    holding: clipboard
+  - who: Dev
+    mood: tired
+    pos: right
+    size: medium
+    holding: coffee
+  lines:
+  - who: Mort
+    text: HR needs to trim Q1 health expenses.
+  - who: Mort
+    text: I can offload your file today.
+  focus: Mort presents a grim corporate package.
+  props: []
+- room: office
+  shot: medium
+  cast:
+  - who: Mort
+    mood: smug
+    pos: left
+    size: medium
+    holding: clipboard
+  - who: Dev
+    mood: deadpan
+    pos: right
+    size: medium
+    holding: coffee
+  lines:
+  - who: Dev
+    text: Does departure bypass the 2pm sync?
+  focus: Dev checks the practical details.
+  props: []
+- room: office
+  shot: close
+  cast:
+  - who: Mort
+    mood: happy
+    pos: left
+    size: medium
+    holding: clipboard
+  - who: Dev
+    mood: neutral
+    pos: right
+    size: medium
+    holding: coffee
+  lines:
+  - who: Mort
+    text: Completely. Plus zero exit interviews.
+  focus: Mort highlights the ultimate corporate perk.
+  props: []
+- room: office
+  shot: extreme_close
+  cast:
+  - who: Dev
+    mood: happy
+    pos: center
+    size: large
+  lines:
+  - who: Dev
+    text: Take me. I am ready.
+  fx:
+  - sparkles
+  sfx: CLICKERIVE
+  props: []
+caption: 'Honestly the dental coverage wasn''t that good anyway.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #workplacememes #burnout #darkcomedy'
+description:
+  summary: Honestly the dental coverage wasn't that good anyway.
+series: Pim and Soot Reel
+record_id: strip:reel:1798562260805620827:0
+auto: true
+instagram_hashtags_rotating: []

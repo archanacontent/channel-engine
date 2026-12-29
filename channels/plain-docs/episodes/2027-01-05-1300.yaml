@@ -1,0 +1,63 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Your library description is not your user's first step.
+  caption: Your library description is not your user's first step.
+  scene:
+    type: headline
+    text: Your library description is not your user's first step.
+  highlight: []
+- say: Look at this sentence from the Memio README. It wastes words defining what a library is.
+  caption: Look at this sentence from the Memio README. It wastes words defining what a library is.
+  scene:
+    type: compare
+    left_label: Original
+    left_text: Memio is a library, it allows you to describe PHP code by building "Model" classes (e.g. `new Method('__construct')`) and then to generate it using a `PrettyPrinter`!
+    right_label: Revision
+    right_text: Describe PHP code by building Model classes and generate it using a PrettyPrinter.
+  highlight: []
+- say: The original text starts with a definition. Users already know it is a library because they are installing it.
+  caption: The original text starts with a definition. Users already know it is a library because they are installing it.
+  scene:
+    type: list
+    title: Why cut the definition?
+    items:
+    - 'Why cut the definition the definition is redundant and slows the user down from taking action, items: ["Users know it is a library", "Focus on the outcome", "Save reader time"], style: "bullet"'
+  highlight: []
+- say: Cut the fluff to get to the action. Start with the verb to show exactly how it works.
+  caption: Cut the fluff to get to the action. Start with the verb to show exactly how it works.
+  scene:
+    type: headline
+    text: Start with the verb to show the action.
+  highlight: []
+- say: Never define your own product type. Focus on what the user builds.
+  caption: Never define your own product type. Focus on what the user builds.
+  scene:
+    type: quote
+    text: Start your documentation with the user action, not the product definition.
+    value: Start your documentation with the user action
+  highlight: []
+- say: Subscribe for more documentation rewrites.
+  caption: Subscribe for more documentation rewrites.
+  scene:
+    type: cta
+    line: Technical Writing For Beginners
+    subline: Write documentation people actually finish reading.
+  highlight: []
+description:
+  what_was_fixed: I removed the redundant definition of the library type in the README to focus on the user action.
+  rule: Start documentation with the user action, not the product definition.
+  sources:
+  - 'memio/memio README (MIT): https://github.com/memio/memio'
+  source_link: https://github.com/memio/memio
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write documentation
+  - README best practices
+  - PHP library documentation
+series: Rewrite This
+record_id: repo:memio/memio
+auto: true
+instagram_hashtags_rotating: []

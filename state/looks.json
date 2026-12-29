@@ -298,5 +298,11 @@
   "palette": "green_on_cream",
   "motion": "rings",
   "hook": "challenge"
+ },
+ {
+  "stem": "2027-01-06-0700",
+  "palette": "cream_on_navy",
+  "motion": "grid",
+  "hook": "myth_stamp"
  }
 ]

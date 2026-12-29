@@ -1,0 +1,50 @@
+skip: false
+title: 'Orion A: what just happened'
+beats:
+- say: N A S A released a dramatic, colorful image of the Orion A star forming region.
+  caption: NASA released a dramatic, colorful image of the Orion A star forming region.
+  scene:
+    type: headline
+    text: Dramatic, Colorful Scene in Orion A
+  highlight:
+  - Orion A star forming region
+- say: Orion A is a giant cloud of interstellar gas and dust that resembles icicles.
+  caption: Orion A is a giant cloud of interstellar gas and dust that resembles icicles.
+  scene:
+    type: stat
+    value: Giant cloud
+    label: Cloud Details
+  highlight:
+  - giant cloud
+- say: The Chandra X-ray Observatory and X M M Newton reveal young stars sending bursts of X-rays into the complex.
+  caption: The Chandra X-ray Observatory and XMM-Newton reveal young stars sending bursts of X-rays into the complex.
+  scene:
+    type: headline
+    label: Telescopes
+    value: Chandra and XMM-Newton
+    kicker: Telescopes
+    text: Chandra and XMM-Newton
+  highlight:
+  - young stars
+- say: The James Webb Space Telescope shows the spectacular structure of gas that serves as raw material for future stars.
+  caption: The James Webb Space Telescope shows the spectacular structure of gas that serves as raw material for future stars.
+  scene:
+    type: cta
+    line: Source in the description.
+    subline: Discover more space science everyday
+  highlight:
+  - James Webb Space Telescope
+description:
+  explainer: NASA reveals a dramatic, colorful image of the Orion A star-forming region captured by Chandra, XMM-Newton, and the James Webb Space Telescope.
+  sources:
+  - 'NASA: https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/'
+seo:
+  seeds:
+  - Orion A NASA image
+  - Chandra X-ray Orion A
+  - Webb telescope Orion region
+skip_reason: ''
+series: Mission Log
+record_id: nasanews:https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/
+auto: true
+instagram_hashtags_rotating: []

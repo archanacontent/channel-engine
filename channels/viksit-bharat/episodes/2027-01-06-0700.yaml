@@ -1,0 +1,78 @@
+skip: false
+title: India's services sector grows 9.9% in October. The record says otherwise.
+beats:
+- say: India still lacks reliable data on services.
+  caption: India still lacks reliable data on services.
+  scene:
+    type: headline
+    kicker: Myth
+    text: India still lacks reliable data on services.
+  highlight:
+  - lacks reliable data
+- say: Ministry of statistics and programme implementation data shows India's formal services sector expanded 9.9% in October 2026.
+  caption: Ministry of statistics and programme implementation data shows India's formal services sector expanded 9.9% in October 2026.
+  scene:
+    type: headline
+    value: 9.9 percent growth in October 2026
+    kicker: ''
+    text: 9.9 percent growth in October 2026
+  highlight:
+  - 9.9%
+- say: Growth remained broad-based, with 14 of 22 sub-sectors posting double-digit expansion.
+  caption: Growth remained broad-based, with 14 of 22 sub-sectors posting double-digit expansion.
+  scene:
+    type: stat
+    value: 14 of 22 sub-sectors
+    label: Sub-sector Growth
+  highlight:
+  - 14 of 22 sub-sectors
+- say: The Index of Services Production covers 22 sub-sectors, making India one of the few countries to publish a monthly services index.
+  caption: The Index of Services Production covers 22 sub-sectors, making India one of the few countries to publish a monthly services index.
+  scene:
+    type: list
+    style: check
+    title: Index Coverage
+    items:
+    - 22 sub-sectors covered
+  highlight:
+  - 22 sub-sectors
+- say: Can monthly economic tracking transform policy decisions? Follow for tomorrow's figure.
+  caption: Can monthly economic tracking transform policy decisions? Follow for tomorrow's figure.
+  scene:
+    type: cta
+    line: Can monthly economic tracking transform policy decisions?
+    subline: Follow for tomorrow's figure.
+  highlight:
+  - Follow for tomorrow's figure
+description:
+  summary: India's formal services sector expanded 9.9% in October 2026 according to the ministry of statistics and programme implementation.
+  details: The ministry of statistics and programme implementation released the second overall Index of Services Production showing a 9.9% year-on-year expansion for October 2026. Growth was broad-based with 14 of 22 sub-sectors recording double-digit growth. The index now covers 22 sub-sectors following the addition of three new areas, expanding coverage to about 78.4% of services gross value added.
+  key_figures: 'Services Sector Growth: 9.9% in October 2026
+
+    Sub-sectors with Double-Digit Growth: 14 of 22
+
+    Coverage of Services Gross Value Added: 78.4%'
+  sources:
+  - 'Mint, 29 Dec 2026: https://www.livemint.com/economy/services-sector-grows-broad-based-9-9-october-third-slowest-since-april-air-transport-west-asia-conflict-energy-prices-11798535365344.html'
+  released: 29 Dec 2026
+  source_link: https://www.livemint.com/economy/services-sector-grows-broad-based-9-9-october-third-slowest-since-april-air-transport-west-asia-conflict-energy-prices-11798535365344.html
+seo:
+  seeds:
+  - Index of Services Production
+  - India services sector growth October 2026
+  - ministry of statistics and programme implementation
+  - ISP India services index
+  - India economic statistics
+skip_reason: ''
+series: Myth vs Record
+record_id: vbnews:https://www.livemint.com/economy/services-sector-grows-broad-based-9-9-october-third-slowest-since-april-air-transport-west-asia-conflict-energy-prices-11798535365344.html
+auto: true
+instagram_hashtags_rotating: []
+released: 29 Dec 2026
+posted: '2026-12-29'
+sector: Education and Skills
+source_label: Mint, 29 Dec 2026
+look:
+  palette: cream_on_navy
+  motion: grid
+  hook: myth_stamp

@@ -1,0 +1,50 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Stop burying critical data migration warnings in the middle of your instructions.
+  caption: Stop burying critical data migration warnings in the middle of your instructions.
+  scene:
+    type: headline
+    text: Stop burying critical data migration warnings in the middle of your instructions.
+  highlight: []
+- say: 'To enable portable mode, place a file named portable dot t x t next to the executable. This stores settings in a data folder. Warning: removing this file reverts to percent A P P D A T A percent and percent L O C A L A P P D A T A percent folders without migrating existing data.'
+  caption: 'To enable portable mode, place a file named portable.txt next to the executable. This stores settings in a data folder. Warning: removing this file reverts to %APPDATA% and %LOCALAPPDATA% folders without migrating existing data.'
+  scene:
+    type: compare
+    left_label: Confusing
+    left_text: Keep `portable.txt` beside the executable to store settings, state and cache in `data/`; removing it returns to `%APPDATA%` and `%LOCALAPPDATA%` without migrating data.
+    right_label: Clearer
+    right_text: 'To enable portable mode, place a file named portable.txt next to the executable. This stores settings in a data folder. Warning: removing this file reverts to %APPDATA% and %LOCALAPPDATA% folders without migrating existing data.'
+  highlight: []
+- say: The original sentence combines setup instructions with a dangerous warning. Users often skip the second half of a long sentence. By splitting the setup from the consequence, you ensure the user understands the risk of data loss before they start.
+  caption: The original sentence combines setup instructions with a dangerous warning. Users often skip the second half of a long sentence. By splitting the setup from the consequence, you ensure the user understands the risk of data loss before they start.
+  scene:
+    type: list
+    title: Why this edit works
+    items:
+    - check
+  highlight: []
+- say: Clear documentation isolates setup steps from destructive warnings.
+  caption: Clear documentation isolates setup steps from destructive warnings.
+  scene:
+    type: quote
+    text: Clear documentation isolates setup steps from destructive warnings.
+    value: isolates setup steps
+  highlight: []
+description:
+  what_was_fixed: I separated the portable mode setup instructions from the critical data migration warning to prevent accidental data loss.
+  rule: Separate setup steps from warnings to ensure users do not skip critical information.
+  sources:
+  - 'javicordero/cajonera README (MIT): https://github.com/javicordero/cajonera'
+  source_link: https://github.com/javicordero/cajonera
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write documentation
+  - improve readme files
+  - technical documentation best practices
+series: Rewrite This
+record_id: repo:javicordero/cajonera
+auto: true
+instagram_hashtags_rotating: []

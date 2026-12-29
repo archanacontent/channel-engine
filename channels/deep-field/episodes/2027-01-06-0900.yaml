@@ -1,0 +1,57 @@
+skip: false
+title: 'What you''re looking at: The Cosmic Dawn documentary screening'
+beats:
+- say: This image captures a discussion following the premiere of the Cosmic Dawn documentary.
+  caption: This image captures a discussion following the premiere of the Cosmic Dawn documentary.
+  scene:
+    type: image
+    credit: NASA/Joel Kowsky
+  highlight: []
+- say: On June 11, 2025, NASA hosted a screening of the film at the Greenbelt Cinema in Maryland.
+  caption: On June 11, 2025, NASA hosted a screening of the film at the Greenbelt Cinema in Maryland.
+  scene:
+    type: stat
+    value: June 11, 2025, Greenbelt, Maryland
+    label: Event Details
+  highlight: []
+- say: The film provides an unprecedented look at the assembly, testing, and launch of the James Webb Space Telescope.
+  caption: The film provides an unprecedented look at the assembly, testing, and launch of the James Webb Space Telescope.
+  scene:
+    type: list
+    title: Documentary Focus
+    items:
+    - 'Webb Telescope History Coverage items: Assembly, Testing, Launch'
+  highlight:
+  - assembly, testing, and launch
+- say: Featured here are Paul Geithner, former Webb deputy project manager, alongside producer Sophia Roberts and podcast host Jacob Pinter.
+  caption: Featured here are Paul Geithner, former Webb deputy project manager, alongside producer Sophia Roberts and podcast host Jacob Pinter.
+  scene:
+    type: stat
+    value: Paul Geithner, Sophia Roberts, Jacob Pinter
+    label: Panelists
+  highlight: []
+- say: This footage documented the history of the most complex space telescope ever built. Image credit in the description.
+  caption: This footage documented the history of the most complex space telescope ever built. Image credit in the description.
+  scene:
+    type: cta
+    line: Explore space history
+    subline: Subscribe for daily space insights
+  highlight: []
+description:
+  explainer: This image shows panelists discussing the James Webb Space Telescope documentary Cosmic Dawn at a 2025 screening. The film documents the assembly, testing, and launch of the telescope.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/NHQ202506110019'
+  credit: (NASA/Joel Kowsky)
+seo:
+  seeds:
+  - James Webb Space Telescope
+  - Cosmic Dawn documentary
+  - NASA history
+  - Webb telescope launch history
+series: Look Closer
+record_id: nasa:NHQ202506110019
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2027-01-06-0900.jpg
+  credit: (NASA/Joel Kowsky)

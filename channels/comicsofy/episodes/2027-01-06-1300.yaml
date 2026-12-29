@@ -1,0 +1,92 @@
+format: strip
+kind: image
+tone: cozy
+title: The Art of the Nap
+hook: When grandma teaches a masterclass in cozy.
+premise: Nana June shows Lottie the ultimate way to enjoy a warm afternoon.
+panels:
+- room: living_room
+  shot: wide
+  cast:
+  - who: Nana June
+    mood: happy
+    pos: left
+    size: medium
+    holding: book
+  - who: Lottie
+    mood: happy
+    pos: right
+    size: medium
+  lines:
+  - who: Lottie
+    text: What is our official agenda for this warm afternoon?
+  focus: Lottie and Nana June
+  props:
+  - name: book
+    spot: left
+- room: living_room
+  shot: medium
+  cast:
+  - who: Nana June
+    mood: smug
+    pos: near_left
+    size: medium
+    holding: book
+  - who: Lottie
+    mood: shocked
+    pos: near_right
+    size: medium
+  lines:
+  - who: Nana June
+    text: We are going to lie completely still until someone brings us biscuits.
+  focus: Nana June
+  props:
+  - name: book
+    spot: left
+- room: living_room
+  shot: medium
+  cast:
+  - who: Lottie
+    mood: happy
+    pos: left
+    size: medium
+  - who: Biscuit
+    mood: happy
+    pos: right
+    size: medium
+  lines:
+  - who: Lottie
+    text: Look, the biscuit delivery system has arrived.
+  focus: Biscuit
+  props: []
+- room: living_room
+  shot: close
+  cast:
+  - who: Nana June
+    mood: laughing
+    pos: center
+    size: large
+  lines:
+  - who: Nana June
+    text: That is what I call peak productivity.
+  focus: Nana June
+  props: []
+caption: 'The only schedule worth keeping today.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #cozy #nana #biscuit #warmth #naptime'
+description:
+  summary: The only schedule worth keeping today.
+series: Pim and Soot Comic
+record_id: strip:image:1798561874966581617:0
+auto: true
+instagram_hashtags_rotating: []
