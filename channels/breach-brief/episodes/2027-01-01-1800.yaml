@@ -1,0 +1,71 @@
+skip: false
+title: 'Exploited now: Nu.Validator CVE-2026-161211'
+beats:
+- say: C V E 2026, one six one two one one is actively exploited right now.
+  caption: CVE-2026-161211 is actively exploited right now.
+  scene:
+    type: headline
+    text: Active exploitation under way
+  highlight:
+  - actively exploited
+- say: Validator Nu.Validator allows unauthenticated attackers to run arbitrary commands remotely.
+  caption: Validator Nu.Validator allows unauthenticated attackers to run arbitrary commands remotely.
+  scene:
+    type: stat
+    value: Critical
+    label: CVE-2026-161211
+  highlight:
+  - arbitrary commands
+- say: CISA added this flaw to the known exploited vulnerabilities catalog on December twenty ninth, 2026.
+  caption: CISA added this flaw to the known exploited vulnerabilities catalog on December 29, 2026.
+  scene:
+    type: stat
+    value: Dec 29, 2026
+    label: KEV Details
+  highlight:
+  - December 29, 2026
+- say: Federal agencies must apply mitigations by January first, 2027.
+  caption: Federal agencies must apply mitigations by January 1, 2027.
+  scene:
+    type: stat
+    value: Jan 1, 2027
+    label: Due Date
+  highlight:
+  - January 1, 2027
+- say: Update to version twenty six point twelve point twenty two immediately.
+  caption: Update to version 26.12.22 immediately.
+  scene:
+    type: list
+    items:
+    - Update to version 26.12.22
+    - Apply vendor instructions
+    - Discontinue use if unpatched
+    style: check
+    title: Key points
+  highlight:
+  - version 26.12.22
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  scene:
+    type: cta
+    line: Check the sources
+    subline: CISA KEV and NVD
+  highlight:
+  - description
+description:
+  summary: Validator Nu.Validator contains an improper control of generation of code vulnerability tracked as CVE-2026-161211.
+  affected: Web-service deployments using nu.validator.servlet.Main, vnu.war, or the Docker image prior to version 26.12.22.
+  action: Apply mitigations in accordance with vendor instructions or update to version 26.12.22.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-161211'
+seo:
+  seeds:
+  - CVE-2026-161211
+  - Nu.Validator vulnerability
+  - CISA KEV update
+  - arbitrary command execution flaw
+series: Exploited Today
+record_id: kev:CVE-2026-161211
+auto: true
+instagram_hashtags_rotating: []

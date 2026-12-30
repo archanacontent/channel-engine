@@ -1,0 +1,78 @@
+skip: false
+skip_reason: ''
+title: 'Geminids: what just happened'
+beats:
+- say: The Geminid meteor shower streaked across the southern China sky on December 15th, 2026.
+  caption: The Geminid meteor shower streaked across the southern China sky on December 15th, 2026.
+  highlight:
+  - Geminid meteor shower
+  - southern China sky
+  scene:
+    type: headline
+    text: Geminids Above the Road to a New Year
+- say: Earth passes through dust and rock left behind by comets and asteroids during its orbit.
+  caption: Earth passes through dust and rock left behind by comets and asteroids during its orbit.
+  highlight:
+  - dust and rock
+  - comets and asteroids
+  scene:
+    type: image
+    credit: Likai Lin
+- say: For these meteors, the parent body is asteroid 3 2 0 0 Phaethon.
+  caption: For these meteors, the parent body is asteroid 3200 Phaethon.
+  highlight:
+  - parent body
+  - 3200 Phaethon
+  scene:
+    type: stat
+    value: '3200'
+    label: Parent asteroid ID
+- say: Each grain slams into the atmosphere at tens of kilometers per second, heating the air and glowing.
+  caption: Each grain slams into the atmosphere at tens of kilometers per second, heating the air and glowing.
+  highlight:
+  - slams into the atmosphere
+  - heating the air
+  scene:
+    type: sizes
+    a_label: Speed
+    a_value: tens of
+    b_label: Unit
+    b_value: km/s
+    unit: kilometers per second
+- say: The Carina Nebula and the Milky Way add a quieter shower of light along the horizon.
+  caption: The Carina Nebula and the Milky Way add a quieter shower of light along the horizon.
+  highlight:
+  - Carina Nebula
+  - Milky Way
+  scene:
+    type: list
+    title: Background Light
+    items:
+    - Carina Nebula
+    - Milky Way
+    style: bullet
+- say: The Quadrantids will peak around January 3rd. Source in the description.
+  caption: The Quadrantids will peak around January 3rd. Source in the description.
+  highlight:
+  - Quadrantids
+  - January 3rd
+  scene:
+    type: cta
+    line: Watch for the Quadrantids
+    subline: Source in the description.
+description:
+  explainer: The Geminid meteor shower was captured streaking across the sky in China. This shower is caused by debris from the asteroid 3200 Phaethon.
+  sources:
+  - 'NASA: https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/'
+seo:
+  seeds:
+  - Geminid meteor shower 2026
+  - asteroid 3200 Phaethon
+  - NASA APOD Geminids
+  hashtags:
+  - '#SpaceScience'
+  - '#MeteorShower'
+series: Mission Log
+record_id: nasanews:https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/
+auto: true
+instagram_hashtags_rotating: []

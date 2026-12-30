@@ -1,0 +1,52 @@
+skip: false
+title: 'What you''re looking at: Abell 3128 galaxy cluster'
+beats:
+- say: NASA reveals the first images from the Nancy Grace Roman Space Telescope at the American Geophysical Union twenty twenty-six annual meeting.
+  caption: NASA reveals the first images from the Nancy Grace Roman Space Telescope at the American Geophysical Union 2026 annual meeting.
+  scene:
+    type: headline
+    text: Roman Space Telescope First Images
+  highlight:
+  - Roman Space Telescope
+- say: Dominic Benford introduces an image of the Abell 3128 galaxy cluster during the Opening Plenary.
+  caption: Dominic Benford introduces an image of the Abell 3128 galaxy cluster during the Opening Plenary.
+  scene:
+    type: image
+    credit: NASA Image and Video Library
+  highlight:
+  - Abell 3128 galaxy cluster
+- say: The premier Earth and space science conference took place at the Moscone Center in San Francisco, California.
+  caption: The premier Earth and space science conference took place at the Moscone Center in San Francisco, CA.
+  scene:
+    type: stat
+    value: San Francisco
+    label: Conference Location
+  highlight:
+  - Moscone Center
+- say: Image credit in the description.
+  caption: Image credit in the description.
+  scene:
+    type: cta
+    line: Discover more space images daily
+    subline: Subscribe to Space Science
+  highlight:
+  - Image credit
+description:
+  explainer: This NASA image shows the Abell 3128 galaxy cluster, revealed as part of the first images from the Nancy Grace Roman Space Telescope.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/ACD26-0161-039'
+  credit: NASA
+seo:
+  seeds:
+  - Nancy Grace Roman Space Telescope
+  - Abell 3128 galaxy cluster
+  - NASA images AGU 2026
+  - Dominic Benford NASA
+skip_reason: ''
+series: Look Closer
+record_id: nasa:ACD26-0161-039
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2027-01-07-1800.jpg
+  credit: NASA

@@ -1,0 +1,90 @@
+format: strip
+kind: image
+tone: cozy
+title: Sunbeam Chaser
+hook: When a ghost tracks the warm sunbeam for a cat
+premise: Pim moves a cozy pillow across the living room to keep it in the moving sunbeam, only for Soot to reveal he was following Pim the whole time.
+panels:
+- room: living_room
+  shot: medium
+  cast:
+  - who: Pim
+    mood: happy
+    pos: left
+    size: small
+  - who: Soot
+    mood: sleeping
+    pos: right
+    size: small
+  lines:
+  - who: Pim
+    text: The sunbeam moved two inches! Hold on, Soot!
+  focus: Pim carefully nudging a cozy rug into a warm patch of light.
+  props: []
+- room: living_room
+  shot: medium
+  cast:
+  - who: Pim
+    mood: proud
+    pos: center
+    size: small
+  - who: Soot
+    mood: neutral
+    pos: right
+    size: small
+  lines:
+  - who: Pim
+    text: I will calculate the solar drift all afternoon for you.
+  focus: Pim proudly floating right above the freshly adjusted warm spot.
+  props: []
+- room: living_room
+  shot: close
+  cast:
+  - who: Pim
+    mood: shocked
+    pos: left
+    size: small
+  - who: Soot
+    mood: happy
+    pos: center
+    size: small
+  lines:
+  - who: Soot
+    text: Sun fine.
+  focus: Soot stepping out of the sunbeam to sit directly under floating Pim.
+  props: []
+- room: living_room
+  shot: close
+  cast:
+  - who: Pim
+    mood: love
+    pos: left
+    size: small
+  - who: Soot
+    mood: deadpan
+    pos: center
+    size: small
+  lines:
+  - who: Soot
+    text: Like ghost.
+  focus: Soot curling up happily right under Pim's shadow.
+  props: []
+caption: 'The sunbeam moves fast, but friendship moves faster.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #wholesomecomics #cozyvibes #catcomic #warmdays'
+description:
+  summary: The sunbeam moves fast, but friendship moves faster.
+series: Pim and Soot Comic
+record_id: strip:image:1798646680401838251:0
+auto: true
+instagram_hashtags_rotating: []

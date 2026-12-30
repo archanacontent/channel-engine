@@ -1,0 +1,80 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Vague documentation creates friction for developers trying to integrate new libraries.
+  caption: Vague documentation creates friction for developers trying to integrate new libraries.
+  highlight:
+  - Vague documentation
+  - creates friction
+  scene:
+    type: headline
+    text: Documentation Friction
+- say: The leif README says, Write immediate-mode UI even in a blocking application just as you would in a polling one, and have fun with all that extra battery life.
+  caption: The leif README says, "Write immediate-mode UI even in a blocking application just as you would in a polling one, and have fun with all that extra battery life."
+  highlight:
+  - Write immediate-mode UI
+  - extra battery life
+  scene:
+    type: compare
+    left_label: Original
+    left_text: Write immediate-mode UI even in a blocking application just as you would in a polling one, and have fun with all that extra battery life.
+    right_label: Rewrite
+    right_text: Write immediate-mode UI in both blocking and polling loops to save battery life.
+- say: The original sentence uses conversational filler like "just as you would" and "have fun with all that." This obscures the technical capability.
+  caption: The original sentence uses conversational filler like "just as you would" and "have fun with all that." This obscures the technical capability.
+  highlight:
+  - conversational filler
+  - obscures the technical capability
+  scene:
+    type: list
+    title: Why it failed
+    items:
+    - Conversational filler
+    - Unnecessary adjectives
+    - Vague phrasing
+    style: bullet
+- say: 'The rewrite focuses on the core feature: supporting both blocking and polling loops for better efficiency.'
+  caption: 'The rewrite focuses on the core feature: supporting both blocking and polling loops for better efficiency.'
+  highlight:
+  - core feature
+  - blocking and polling loops
+  scene:
+    type: card
+    title: The Fix
+    rows:
+    - - Focus
+      - Technical capability
+    - - Removed
+      - Conversational fluff
+- say: State the technical fact clearly to keep developers moving.
+  caption: State the technical fact clearly to keep developers moving.
+  highlight:
+  - State the technical fact
+  - keep developers moving
+  scene:
+    type: quote
+    text: State the technical fact clearly to keep developers moving.
+    highlight:
+    - State the technical fact
+    - clearly
+description:
+  what_was_fixed: I removed conversational filler from the leif README to clarify its support for blocking and polling loops.
+  rule: Avoid conversational filler to keep technical instructions direct.
+  sources:
+  - 'cococry/leif README (MIT): https://github.com/cococry/leif'
+  source_link: https://github.com/cococry/leif
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write documentation
+  - improving README files
+  - developer documentation
+  hashtags:
+  - '#TechnicalWriting'
+  - '#DeveloperExperience'
+series: Rewrite This
+record_id: repo:cococry/leif
+auto: true
+instagram_hashtags_rotating: []

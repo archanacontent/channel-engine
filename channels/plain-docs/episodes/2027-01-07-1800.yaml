@@ -1,0 +1,77 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Ordinary emulators approximate timing and hide hardware nondeterminism behind defaults.
+  caption: Ordinary emulators approximate timing and hide hardware nondeterminism behind defaults.
+  highlight:
+  - emulators approximate timing
+  - hide hardware nondeterminism
+  scene:
+    type: headline
+    text: Why emulators fail formal proofs
+- say: 'Ordinary emulators aren''t built for that: they approximate timing, hide hardware nondeterminism behind defaults, and tangle machine state with host I O.'
+  caption: 'Ordinary emulators aren''t built for that: they approximate timing, hide hardware nondeterminism behind defaults, and tangle machine state with host I/O.'
+  highlight:
+  - tangle machine state with host I/O
+  scene:
+    type: compare
+    left_label: Original README
+    left_text: 'Ordinary emulators aren''t built for that: they approximate timing, hide hardware nondeterminism behind defaults, and tangle machine state with host IO.'
+    right_label: Rewritten
+    right_text: Ordinary emulators approximate timing, hide hardware nondeterminism, and tangle machine state with host I/O.
+- say: Removing the filler phrase simplifies the sentence. Using a slash for I/O follows standard technical notation.
+  caption: Removing the filler phrase simplifies the sentence. Using a slash for I/O follows standard technical notation.
+  highlight:
+  - Removing the filler phrase
+  - standard technical notation
+  scene:
+    type: list
+    title: The Edits
+    items:
+    - Removed filler phrase
+    - Used standard I/O notation
+    style: check
+- say: Specific technical details help readers understand exactly why a tool is necessary.
+  caption: Specific technical details help readers understand exactly why a tool is necessary.
+  highlight:
+  - Specific technical details
+  scene:
+    type: card
+    title: Writing Goal
+    rows:
+    - - Focus
+      - Technical precision
+    - - Outcome
+      - Less ambiguity
+- say: Be specific and remove filler to build trust.
+  caption: Be specific and remove filler to build trust.
+  highlight:
+  - Be specific
+  - remove filler
+  scene:
+    type: quote
+    text: Be specific and remove filler to build trust.
+    highlight:
+    - Be specific
+    - remove filler
+description:
+  what_was_fixed: This video fixes a wordy sentence in the ratnes README by removing filler phrases and correcting technical notation.
+  rule: Remove filler phrases and use standard technical notation to improve clarity.
+  sources:
+  - 'mikolalysenko/ratnes README (MIT): https://github.com/mikolalysenko/ratnes'
+  source_link: https://github.com/mikolalysenko/ratnes
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write documentation
+  - README optimization
+  - improving technical clarity
+  hashtags:
+  - '#TechnicalWriting'
+  - '#Documentation'
+series: Rewrite This
+record_id: repo:mikolalysenko/ratnes
+auto: true
+instagram_hashtags_rotating: []

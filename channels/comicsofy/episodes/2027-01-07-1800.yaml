@@ -1,0 +1,82 @@
+format: strip
+kind: reel
+tone: satire
+title: Gym Subscription
+hook: When your workout gear starts charging convenience fees.
+premise: Ravi launches a subscription-based gym mirror that charges tenants for heavy breathing.
+panels:
+- room: gym
+  shot: wide
+  cast:
+  - who: Ravi
+    mood: proud
+    pos: left
+    size: medium
+    holding: clipboard
+  - who: Dev
+    mood: tired
+    pos: right
+    size: medium
+    holding: dumbbell
+  lines:
+  - who: Ravi
+    text: The mirror bills your card per exhale.
+  props:
+  - name: dumbbell
+    spot: right
+  - name: clipboard
+    spot: left
+- room: gym
+  shot: medium
+  cast:
+  - who: Dev
+    mood: shocked
+    pos: right
+    size: medium
+    holding: dumbbell
+  - who: Ravi
+    mood: happy
+    pos: left
+    size: medium
+    holding: clipboard
+  lines:
+  - who: Dev
+    text: I just lost five dollars gasping.
+  props:
+  - name: dumbbell
+    spot: right
+  - name: clipboard
+    spot: left
+- room: gym
+  shot: close
+  cast:
+  - who: Ravi
+    mood: smug
+    pos: center
+    size: large
+    holding: clipboard
+  lines:
+  - who: Ravi
+    text: Inhaling costs extra during peak hours.
+  props:
+  - name: clipboard
+    spot: center
+caption: 'Cardio is expensive enough.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #startup #gymlife #satire #tech'
+description:
+  summary: Cardio is expensive enough.
+series: Pim and Soot Reel
+record_id: strip:reel:1798647599674214066:0
+auto: true
+instagram_hashtags_rotating: []

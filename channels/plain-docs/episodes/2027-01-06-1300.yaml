@@ -1,0 +1,77 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Vague descriptions in a README cause users to stop reading.
+  caption: Vague descriptions in a README cause users to stop reading.
+  highlight:
+  - Vague descriptions
+  - stop reading
+  scene:
+    type: headline
+    text: Stop losing readers
+- say: The Lounge README says, "It reads what the apps on the TV already publish, what your media server knows and what you tell it, and keeps all of that on the TV."
+  caption: The Lounge README says, "It reads what the apps on the TV already publish, what your media server knows and what you tell it, and keeps all of that on the TV."
+  highlight:
+  - It reads what the apps
+  - keeps all of that on the TV
+  scene:
+    type: compare
+    left_label: Original
+    left_text: It reads what the apps on the TV already publish, what your media server knows and what you tell it, and keeps all of that on the TV.
+    right_label: Rewrite
+    right_text: Lounge aggregates data from TV apps, media servers, and user input, then stores it locally on the TV.
+- say: The original uses a long list of "what" clauses. Replacing them with specific nouns makes the sentence move faster.
+  caption: The original uses a long list of "what" clauses. Replacing them with specific nouns makes the sentence move faster.
+  highlight:
+  - specific nouns
+  - sentence move faster
+  scene:
+    type: list
+    title: The Fix
+    items:
+    - Replace clauses with nouns
+    - Use active verbs
+    - Clarify data storage
+    style: check
+- say: Now the sentence clearly defines the sources and the storage location.
+  caption: Now the sentence clearly defines the sources and the storage location.
+  highlight:
+  - clearly defines
+  scene:
+    type: card
+    title: Result
+    rows:
+    - - Clarity
+      - High
+    - - Word Count
+      - Reduced
+- say: Use specific nouns instead of long relative clauses.
+  caption: Use specific nouns instead of long relative clauses.
+  highlight:
+  - specific nouns
+  - relative clauses
+  scene:
+    type: quote
+    text: Use specific nouns instead of long relative clauses.
+    highlight:
+    - specific nouns
+description:
+  what_was_fixed: I turned a wordy sentence about data sources into a concise statement using specific nouns.
+  rule: Replace vague relative clauses with direct nouns to improve reading speed.
+  sources:
+  - 'Gingerbreadfork/lounge README (MIT): https://github.com/Gingerbreadfork/lounge'
+  source_link: https://github.com/Gingerbreadfork/lounge
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write documentation
+  - README best practices
+  hashtags:
+  - '#TechnicalWriting'
+  - '#Documentation'
+series: Rewrite This
+record_id: repo:Gingerbreadfork/lounge
+auto: true
+instagram_hashtags_rotating: []

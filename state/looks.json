@@ -304,5 +304,11 @@
   "palette": "cream_on_navy",
   "motion": "grid",
   "hook": "myth_stamp"
+ },
+ {
+  "stem": "2027-01-07-0700",
+  "palette": "blue_on_cream",
+  "motion": "waves",
+  "hook": "challenge"
  }
 ]

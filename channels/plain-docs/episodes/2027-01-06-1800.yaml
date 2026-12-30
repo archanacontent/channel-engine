@@ -1,0 +1,65 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Vague instructions cause users to stall during installation.
+  caption: Vague instructions cause users to stall during installation.
+  highlight:
+  - Vague instructions
+  - stall during installation
+  scene:
+    type: headline
+    text: Vague instructions stall onboarding
+- say: The flight finder README says, An unattended or desktop installation keeps sign-in disabled until you run flight finder access setup locally, then reload the browser.
+  caption: The flight finder README says, An unattended or desktop installation keeps sign-in disabled until you run flight-finder access setup locally, then reload the browser.
+  highlight:
+  - An unattended or desktop installation
+  - keeps sign-in disabled
+  scene:
+    type: compare
+    left_label: Original README
+    left_text: An unattended or desktop installation keeps sign-in disabled until you run `flight-finder access setup` locally, then reload the browser.
+    right_label: Rewritten
+    right_text: If you use an unattended or desktop installation, sign-in is disabled until you run `flight-finder access setup` locally and reload your browser.
+- say: Starting with If makes the condition clear. Using is disabled instead of keeps sign-in disabled removes unnecessary words.
+  caption: Starting with If makes the condition clear. Using is disabled instead of keeps sign-in disabled removes unnecessary words.
+  highlight:
+  - Starting with If
+  - removes unnecessary words
+  scene:
+    type: list
+    title: The Edits
+    items:
+    - Lead with the condition
+    - Use active voice
+    - Remove wordy phrases
+    style: check
+- say: Clearer instructions prevent support tickets.
+  caption: Clearer instructions prevent support tickets.
+  highlight:
+  - Clearer instructions
+  - prevent support tickets
+  scene:
+    type: cta
+    line: Write documentation people actually finish reading.
+    subline: Follow for more technical writing tips.
+description:
+  what_was_fixed: This video fixes a vague installation instruction in the flight finder README to clarify when sign-in becomes available.
+  rule: Lead with the condition to help users understand when a specific state applies.
+  sources:
+  - 'affromero/flight-finder README (MIT): https://github.com/affromero/flight-finder'
+  source_link: https://github.com/affromero/flight-finder
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write documentation
+  - README optimization
+  - improving user onboarding
+  hashtags:
+  - '#TechnicalWriting'
+  - '#Documentation'
+series: Rewrite This
+record_id: repo:affromero/flight-finder
+auto: true
+instagram_hashtags_rotating: []

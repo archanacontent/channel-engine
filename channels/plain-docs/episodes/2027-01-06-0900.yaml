@@ -1,0 +1,73 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Vague instructions cause users to miss critical cost estimates in documentation.
+  caption: Vague instructions cause users to miss critical cost estimates in documentation.
+  highlight:
+  - Vague instructions
+  scene:
+    type: headline
+    text: Vague instructions cause missed estimates
+- say: The Cache Tax README says, Pings cost tokens; choose a window you expect to return within.
+  caption: The Cache Tax README says, "Pings cost tokens; choose a window you expect to return within."
+  highlight:
+  - Pings cost tokens
+  scene:
+    type: compare
+    left_label: Original
+    left_text: Pings cost tokens; choose a window you expect to return within.
+    right_label: Rewrite
+    right_text: Pings cost tokens. Choose a window that fits your break length.
+- say: The first sentence is a run-on that lacks direction. The rewrite uses two sentences to separate the fact from the action.
+  caption: The first sentence is a run-on that lacks direction. The rewrite uses two sentences to separate the fact from the action.
+  highlight:
+  - separate the fact from the action
+  scene:
+    type: list
+    title: Why it works
+    items:
+    - Removes semicolon
+    - Adds direct instruction
+    - Connects window to time
+    style: check
+- say: Specific instructions prevent users from accidentally triggering expensive cold sends.
+  caption: Specific instructions prevent users from accidentally triggering expensive cold sends.
+  highlight:
+  - prevent users
+  scene:
+    type: card
+    title: Goal
+    rows:
+    - - Outcome
+      - Lower costs
+    - - User Action
+      - Correct timing
+- say: Replace vague logic with direct instructions.
+  caption: Replace vague logic with direct instructions.
+  highlight:
+  - direct instructions
+  scene:
+    type: quote
+    text: Replace vague logic with direct instructions.
+    highlight:
+    - direct instructions
+description:
+  what_was_fixed: The Cache Tax README was rewritten to turn a vague semicolon-separated sentence into two direct, actionable instructions.
+  rule: Use short, separate sentences to distinguish between facts and user actions.
+  sources:
+  - 'karanb192/cache-tax README (MIT): https://github.com/karanb192/cache-tax'
+  source_link: https://github.com/karanb192/cache-tax
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write documentation
+  - README best practices
+  hashtags:
+  - '#TechWriting'
+  - '#Documentation'
+series: Rewrite This
+record_id: repo:karanb192/cache-tax
+auto: true
+instagram_hashtags_rotating: []

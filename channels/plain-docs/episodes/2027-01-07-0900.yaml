@@ -1,0 +1,80 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Vague instructions about Wasm hot loops cause performance issues for developers.
+  caption: Vague instructions about Wasm hot loops cause performance issues for developers.
+  highlight:
+  - Vague instructions
+  - performance issues
+  scene:
+    type: headline
+    text: Vague Wasm Instructions
+- say: The README says, Assigning the record to a local makes a value copy.
+  caption: The README says, Assigning the record to a local makes a value copy.
+  highlight:
+  - Assigning the record
+  - value copy
+  scene:
+    type: compare
+    left_label: Original
+    left_text: Assigning the record to a local makes a value copy.
+    right_label: Problem
+    right_text: Vague subject and consequence.
+- say: For Wasm hot loops, read large records through a borrow such as const body equals ampersand w dot bodies i when you need a few fields.
+  caption: For Wasm hot loops, read large records through a borrow such as `const body = &w.bodies[i]` when you need a few fields.
+  highlight:
+  - Wasm hot loops
+  - read large records
+  scene:
+    type: card
+    title: Context Needed
+    rows:
+    - - Target
+      - Wasm hot loops
+    - - Action
+      - Use borrows
+- say: Instead, use a borrow to avoid copying data in hot loops.
+  caption: Instead, use a borrow to avoid copying data in hot loops.
+  highlight:
+  - use a borrow
+  - avoid copying data
+  scene:
+    type: list
+    title: The Fix
+    items:
+    - Identify hot loops
+    - Use borrow syntax
+    - Avoid value copies
+    style: check
+- say: State the specific context and the direct consequence of the action.
+  caption: State the specific context and the direct consequence of the action.
+  highlight:
+  - specific context
+  - direct consequence
+  scene:
+    type: quote
+    text: State the specific context and the direct consequence of the action.
+    highlight:
+    - specific context
+    - direct consequence
+description:
+  what_was_fixed: The Silk README was rewritten to clarify how to handle large records in Wasm hot loops.
+  rule: Provide specific context and direct consequences to prevent user error.
+  sources:
+  - 'silk-lang/silk README (MIT): https://github.com/silk-lang/silk'
+  source_link: https://github.com/silk-lang/silk
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write documentation
+  - improving README files
+  - technical communication
+  hashtags:
+  - '#TechnicalWriting'
+  - '#DeveloperExperience'
+series: Rewrite This
+record_id: repo:silk-lang/silk
+auto: true
+instagram_hashtags_rotating: []
