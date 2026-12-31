@@ -1,0 +1,57 @@
+skip: false
+title: Fixing a real Go README in under a minute
+beats:
+- say: Vague documentation makes developers guess how your library actually behaves.
+  caption: Vague documentation makes developers guess how your library actually behaves.
+  scene:
+    type: headline
+    kicker: Go README Edit
+    text: Vague documentation makes developers guess library behavior
+  highlight:
+  - Vague documentation
+- say: 'This Go engine README states: entity is just an id and a bag of components.'
+  caption: 'This Go engine README states: entity is just an id and a bag of components.'
+  scene:
+    type: compare
+    left_label: Original Prose
+    left_text: entity is just an id and a bag of components.
+    right_label: Clear Prose
+    right_text: An entity consists of a unique identifier and a collection of components.
+  highlight:
+  - entity is just an id
+- say: Writing entity in lowercase hides the type, while bag of components is informal slang. State the core concept in clear, standard Go terms.
+  caption: Writing entity in lowercase hides the type, while bag of components is informal slang. State the core concept in clear, standard Go terms.
+  scene:
+    type: list
+    title: Why the rewrite works
+    items:
+    - Key Improvements Engine Terms defined clearly Focus on technical accuracy lower case entity fixed informal slang replaced
+  highlight:
+  - lowercase hides the type
+- say: An entity consists of a unique identifier and a collection of components.
+  caption: An entity consists of a unique identifier and a collection of components.
+  scene:
+    type: quote
+    text: An entity consists of a unique identifier and a collection of components.
+    title: Clear Technical Writing Rule
+  highlight:
+  - unique identifier
+description:
+  what_was_fixed: Rewrote informal README text in the andygeiss/ecs Go project to use proper terminology.
+  rule: Replace vague slang and informal casing with accurate technical terms.
+  sources:
+  - 'andygeiss/ecs README (MIT): https://github.com/andygeiss/ecs'
+  source_link: https://github.com/andygeiss/ecs
+  license: MIT
+seo:
+  seeds:
+  - Go technical writing
+  - README documentation refactoring
+  - technical writing for developers
+  - ecs library documentation
+  - '#TechnicalWriting'
+  - '#GoLang'
+series: Rewrite This
+record_id: repo:andygeiss/ecs
+auto: true
+instagram_hashtags_rotating: []

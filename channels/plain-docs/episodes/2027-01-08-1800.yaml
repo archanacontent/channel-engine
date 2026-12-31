@@ -1,0 +1,78 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: Vague instructions in a README lead to support tickets.
+  caption: Vague instructions in a README lead to support tickets.
+  highlight:
+  - Vague instructions
+  - support tickets
+  scene:
+    type: headline
+    text: Vague docs create support tickets
+- say: The original text says, Break a script into shots, stage the cast, then edit voice, captions and footage on a timeline.
+  caption: The original text says, Break a script into shots, stage the cast, then edit voice, captions and footage on a timeline.
+  highlight:
+  - Break a script into shots
+  - edit voice, captions and footage
+  scene:
+    type: compare
+    left_label: Original
+    left_text: Break a script into shots, stage the cast, then edit voice, captions and footage on a timeline.
+    right_label: Improved
+    right_text: Divide scripts into shots. Stage actors. Edit audio, captions, and footage on a timeline.
+- say: The original uses a long list of actions as a single sentence. This makes the workflow feel cluttered.
+  caption: The original uses a long list of actions as a single sentence. This makes the workflow feel cluttered.
+  highlight:
+  - long list
+  - cluttered
+  scene:
+    type: list
+    title: Why it failed
+    items:
+    - Too many actions
+    - One long sentence
+    - Hidden steps
+    style: bullet
+- say: Use short sentences to define clear workflow steps.
+  caption: Use short sentences to define clear workflow steps.
+  highlight:
+  - short sentences
+  - clear workflow steps
+  scene:
+    type: flow
+    steps:
+    - title: Divide
+      note: Split script into shots
+    - title: Stage
+      note: Set the cast
+    - title: Edit
+      note: Finalize timeline
+- say: Write for clarity, not for length.
+  caption: Write for clarity, not for length.
+  highlight:
+  - Write for clarity
+  scene:
+    type: quote
+    text: Write for clarity, not for length.
+    highlight:
+    - clarity
+description:
+  what_was_fixed: I broke down a long, cluttered sentence in the wind-comic README into clear, actionable steps.
+  rule: Use short sentences to define separate workflow steps.
+  sources:
+  - 'ChrisChen667788/wind-comic README (MIT): https://github.com/ChrisChen667788/wind-comic'
+  source_link: https://github.com/ChrisChen667788/wind-comic
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write README documentation
+  - improving technical communication
+  hashtags:
+  - '#TechnicalWriting'
+  - '#Documentation'
+series: Rewrite This
+record_id: repo:ChrisChen667788/wind-comic
+auto: true
+instagram_hashtags_rotating: []

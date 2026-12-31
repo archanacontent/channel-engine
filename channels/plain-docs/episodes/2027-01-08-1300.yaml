@@ -1,0 +1,66 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Vague documentation wastes time.
+  caption: Vague documentation wastes time.
+  scene:
+    type: headline
+    text: Vague documentation wastes time
+    title: Documentation Edit
+  highlight: []
+- say: 'The pyinaturalist README says: these data easily accessible in the python programming language.'
+  caption: 'The pyinaturalist README says: these data easily accessible in the python programming language.'
+  scene:
+    type: compare
+    left_label: Original
+    left_text: these data easily accessible in the python programming language.
+    right_label: Rewrite
+    right_text: This library makes iNaturalist data easily accessible in Python.
+  highlight: []
+- say: 'We rewrite it to state the tool name and fix the broken grammar: This library makes iNaturalist data easily accessible in Python.'
+  caption: 'We rewrite it to state the tool name and fix the broken grammar: This library makes iNaturalist data easily accessible in Python.'
+  scene:
+    type: compare
+    left_label: Original
+    left_text: these data easily accessible in the python programming language.
+    right_label: Rewrite
+    right_text: This library makes iNaturalist data easily accessible in Python.
+  highlight: []
+- say: The original fragment lacked a subject and a verb.
+  caption: The original fragment lacked a subject and a verb.
+  scene:
+    type: card
+    rows:
+    - - Original
+      - No subject
+    - - Fix
+      - Full sentence
+    title: Grammar Fix
+  highlight: []
+- say: Name the specific project and use full sentences.
+  caption: Name the specific project and use full sentences.
+  scene:
+    type: quote
+    highlight:
+    - Name the specific project
+    text: Name the specific project and use full sentences.
+  highlight: []
+description:
+  what_was_fixed: A incomplete sentence in the pyinaturalist README was rewritten to clearly state what the library does.
+  rule: Always write complete sentences that clearly identify the main subject of the documentation.
+  sources:
+  - 'pyinat/pyinaturalist README (MIT): https://github.com/pyinat/pyinaturalist'
+  source_link: https://github.com/pyinat/pyinaturalist
+  license: MIT
+seo:
+  hashtags:
+  - '#TechnicalWriting'
+  - '#Documentation'
+  seeds:
+  - pyinaturalist documentation rewrite
+  - how to write a clear README
+  - technical writing beginners tutorial
+series: Rewrite This
+record_id: repo:pyinat/pyinaturalist
+auto: true
+instagram_hashtags_rotating: []

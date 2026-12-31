@@ -1,0 +1,92 @@
+skip: false
+skip_reason: ''
+title: Airfares are strictly controlled. The record says otherwise.
+beats:
+- say: Airfares are strictly controlled by the government. Myth.
+  caption: Airfares are strictly controlled by the government. Myth.
+  highlight:
+  - strictly controlled
+  scene:
+    type: headline
+    kicker: Myth
+    text: Airfares are strictly controlled by the government
+- say: Wego data shows average domestic one way airfares rose by fifty six per cent year on year.
+  caption: Wego data shows average domestic one way airfares rose by 56% year on year.
+  highlight:
+  - rose by 56%
+  scene:
+    type: stat
+    value: 56%
+    label: Domestic one way airfare increase
+    source: Wego
+- say: International one way fares jumped thirty one per cent. On the Delhi to Bengaluru route, prices climbed seventy two per cent to eleven thousand rupees.
+  caption: International one way fares jumped 31%. On the Delhi to Bengaluru route, prices climbed 72% to ₹11,000.
+  highlight:
+  - jumped 31%
+  - climbed 72%
+  scene:
+    type: card
+    title: Airfare Increases
+    rows:
+    - - International one way
+      - 31%
+    - - Delhi to Bengaluru
+      - 72%
+    - - Delhi to Mumbai
+      - 68%
+- say: New rules under the Bharatiya Vayuyan Niyam, 2026 allow the Centre to intervene in extraordinary situations. Airlines will now furnish tariffs to the D G C A for monitoring.
+  caption: New rules under the Bharatiya Vayuyan Niyam, 2026 allow the Centre to intervene in extraordinary situations. Airlines will now furnish tariffs to the DGCA for monitoring.
+  highlight:
+  - Centre to intervene
+  scene:
+    type: list
+    title: New Regulatory Framework
+    items:
+    - Centre can intervene in extraordinary situations
+    - Airlines must furnish tariffs to DGCA
+    - Mandatory breakdown of all charges
+    style: check
+- say: Will these new rules stabilize your next flight? Follow for tomorrow's figure.
+  caption: Will these new rules stabilize your next flight? Follow for tomorrow's figure.
+  highlight:
+  - stabilize your next flight
+  scene:
+    type: cta
+    line: Will these new rules stabilize your next flight?
+    subline: Follow for tomorrow's figure.
+description:
+  summary: New airfare regulations take effect as domestic ticket prices rise by 56%.
+  details: The Centre has notified a new regulatory framework under the Bharatiya Vayuyan Niyam, 2026. This allows for government intervention in airline tariffs during extraordinary situations. Wego data shows domestic one way airfares rose by 56 percent and international fares by 31 percent year on year. Airlines must now furnish tariffs to the DGCA and provide clear breakdowns of all charges on tickets.
+  key_figures:
+  - 'Domestic airfare increase: 56%'
+  - 'International airfare increase: 31%'
+  - 'Delhi to Bengaluru increase: 72%'
+  - 'Delhi to Mumbai increase: 68%'
+  sources:
+  - 'BusinessLine, 31 Dec 2026: https://www.thehindubusinessline.com/news/new-airfare-rules-to-come-into-effect-amid-steep-rise-in-ticket-prices/article71877214.ece'
+  released: 31 Dec 2026
+  source_link: https://www.thehindubusinessline.com/news/new-airfare-rules-to-come-into-effect-amid-steep-rise-in-ticket-prices/article71877214.ece
+seo:
+  seeds:
+  - Indian airfare regulations 2026
+  - DGCA airfare monitoring
+  - Bharatiya Vayuyan Niyam 2026
+  - domestic flight price increase India
+  - Wego travel data India
+  hashtags:
+  - '#Airfares'
+  - '#AviationIndia'
+  - '#DGCA'
+  - '#TravelNews'
+series: Myth vs Record
+record_id: vbnews:https://www.thehindubusinessline.com/news/new-airfare-rules-to-come-into-effect-amid-steep-rise-in-ticket-prices/article71877214.ece
+auto: true
+instagram_hashtags_rotating: []
+released: 31 Dec 2026
+posted: '2026-12-31'
+sector: Aviation and Ports
+source_label: BusinessLine, 31 Dec 2026
+look:
+  palette: tricolour
+  motion: tiles
+  hook: challenge

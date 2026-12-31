@@ -1,0 +1,96 @@
+format: strip
+kind: reel
+tone: satire
+title: Resolution SaaS
+hook: When your New Year's resolution has late fees
+premise: Ravi pitches Dev an AI resolution tracker app that automatically charges punitive micro-transactions for failing to wake up early.
+panels:
+- room: office
+  shot: medium
+  cast:
+  - who: Ravi
+    mood: proud
+    pos: left
+    size: medium
+    holding: phone
+  - who: Dev
+    mood: tired
+    pos: right
+    size: medium
+    holding: coffee
+  lines:
+  - who: Ravi
+    text: My new app enforces your 2027 resolutions using smart penalties.
+  focus: Ravi pitches his app to Dev
+  props: []
+- room: office
+  shot: close
+  cast:
+  - who: Dev
+    mood: deadpan
+    pos: right
+    size: medium
+    holding: coffee
+  - who: Ravi
+    mood: happy
+    pos: left
+    size: medium
+  lines:
+  - who: Dev
+    text: What happens if I hit snooze tomorrow morning?
+  - who: Ravi
+    text: It instantly donates ten dollars to my seed funding round.
+  focus: Dev clarifies the penalty
+  props: []
+- room: office
+  shot: close
+  cast:
+  - who: Dev
+    mood: shocked
+    pos: right
+    size: medium
+    holding: phone
+  - who: Ravi
+    mood: smug
+    pos: left
+    size: medium
+  lines:
+  - who: Dev
+    text: I just got billed twenty bucks while sitting here.
+  - who: Ravi
+    text: The AI detected heavy sighing. That counts as giving up.
+  fx:
+  - impact
+  sfx: BZZT
+  props: []
+- room: office
+  shot: extreme_close
+  cast:
+  - who: Dev
+    mood: deadpan
+    pos: center
+    size: medium
+  lines:
+  - who: Dev
+    text: Can I cancel my account?
+  narration: 'Cancellation fee: $500'
+  props: []
+caption: 'Your 2027 self-improvement plan just got VC backing.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #newyearsresolution #hustleculture #techsatire #webcomics'
+description:
+  summary: Your 2027 self-improvement plan just got VC backing.
+series: Pim and Soot Reel
+record_id: strip:reel:1798734415501684156:0
+auto: true
+instagram_hashtags_rotating: []

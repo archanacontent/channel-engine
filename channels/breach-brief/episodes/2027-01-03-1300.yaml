@@ -1,0 +1,75 @@
+skip: false
+title: 'Exploited now: VMware vCenter CVE-2026-149566'
+beats:
+- say: Attackers are actively exploiting a command injection flaw inside Broadcom VMware vCenter.
+  caption: Attackers are actively exploiting a command injection flaw inside Broadcom VMware vCenter.
+  scene:
+    type: headline
+    kicker: Active Exploit
+    text: Broadcom VMware vCenter Under Active Attack
+  highlight:
+  - command injection flaw
+  - Broadcom VMware vCenter
+- say: C I S A added C V E 2026, 1 4 9 5 6 6 to its catalog on December 30, 2026.
+  caption: CISA added CVE-2026-149566 to its catalog on December 30, 2026.
+  scene:
+    type: stat
+    value: CVE-2026-149566 details and catalog timeline from CISA KEV entry on December 30, 2026
+    label: Vulnerability Details
+  highlight:
+  - CISA added
+  - December 30, 2026
+- say: In the sendmail workflow, authenticated administrators with network access can execute arbitrary commands on vCenter.
+  caption: In the sendmail workflow, authenticated administrators with network access can execute arbitrary commands on vCenter.
+  scene:
+    type: headline
+    kicker: Flaw Mechanics
+    text: Sendmail Workflow Allows Arbitrary Command Execution
+  highlight:
+  - sendmail workflow
+  - execute arbitrary commands
+- say: Broadcom fixed the issue in versions 9.1.2.0100 and 8.0 U3n.
+  caption: Broadcom fixed the issue in versions 9.1.2.0100 and 8.0 U3n.
+  scene:
+    type: stat
+    value: Resolved in vCenter versions 9.1.2.0100 and 8.0 U3n per Broadcom security advisory
+    label: Fixed Versions
+  highlight:
+  - 9.1.2.0100
+  - 8.0 U3n
+- say: Federal agencies must apply vendor mitigations or discontinue use by January 2, 2027.
+  caption: Federal agencies must apply vendor mitigations or discontinue use by January 2, 2027.
+  scene:
+    type: list
+    title: Required Actions
+    items:
+    - Apply vendor mitigations by January 2, 2027 or discontinue product use
+  highlight:
+  - apply vendor mitigations
+  - January 2, 2027
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  scene:
+    type: cta
+    line: Sources are in the description.
+    subline: Review official vendor and CISA advisories.
+  highlight:
+  - Sources are in the description.
+description:
+  summary: Broadcom VMware vCenter contains an authenticated OS command injection vulnerability in its sendmail workflow tracked as CVE-2026-149566.
+  affected: The vulnerability affects VMware vCenter, VMware Cloud Foundation, and VMware Telco Cloud systems.
+  action: Apply vendor mitigations according to advisory instructions or discontinue product use by January 2, 2027.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-149566'
+seo:
+  seeds:
+  - VMware vCenter CVE-2026-149566 exploit
+  - Broadcom vCenter command injection flaw
+  - CISA KEV VMware vCenter vulnerability
+  - vCenter sendmail command injection patch
+skip_reason: ''
+series: Exploited Today
+record_id: kev:CVE-2026-149566
+auto: true
+instagram_hashtags_rotating: []

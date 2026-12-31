@@ -1,0 +1,76 @@
+skip: false
+skip_reason: ''
+title: 'Artemis III: what just happened'
+beats:
+- say: The Artemis three Space Launch System rocket is moving to launch complex thirty nine B.
+  caption: The Artemis III Space Launch System rocket is moving to launch complex 39B.
+  highlight:
+  - Artemis III Space Launch System rocket
+  - moving to launch complex 39B
+  scene:
+    type: headline
+    text: Artemis III SLS Rollout
+- say: This short stack configuration includes the core stage and twin solid rocket boosters.
+  caption: This short stack configuration includes the core stage and twin solid rocket boosters.
+  highlight:
+  - short stack configuration
+  - core stage
+  - twin solid rocket boosters
+  scene:
+    type: card
+    title: Short Stack Components
+    rows:
+    - - Core Stage
+      - Included
+    - - Solid Rocket Boosters
+      - Two
+- say: Engineers will use this setup for a tanking test to evaluate redesigned propellant loading hardware.
+  caption: Engineers will use this setup for a tanking test to evaluate redesigned propellant loading hardware.
+  highlight:
+  - tanking test
+  - redesigned propellant loading hardware
+  scene:
+    type: headline
+    value: Tanking Test
+    label: Objective
+    source: NASA
+    kicker: Objective
+    text: Tanking Test
+- say: Artemis III will carry four astronauts into low Earth orbit aboard the Orion spacecraft.
+  caption: Artemis III will carry four astronauts into low Earth orbit aboard the Orion spacecraft.
+  highlight:
+  - four astronauts
+  - low Earth orbit
+  - Orion spacecraft
+  scene:
+    type: list
+    title: Mission Goals
+    items:
+    - Low Earth orbit flight
+    - Rendezvous and docking
+    - Test human landing systems
+    style: bullet
+- say: These tests prepare NASA for future crewed lunar landings. Source in the description.
+  caption: These tests prepare NASA for future crewed lunar landings. Source in the description.
+  highlight:
+  - future crewed lunar landings
+  scene:
+    type: cta
+    line: Preparing for the Moon
+    subline: Source in the description
+description:
+  explainer: NASA's Artemis III SLS rocket is performing rollouts and tests at Kennedy Space Center. This mission prepares for future crewed lunar landings by testing docking and landing systems.
+  sources:
+  - 'NASA: https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/'
+seo:
+  seeds:
+  - NASA Artemis III SLS rollout
+  - Artemis III mission details
+  - Space Launch System short stack
+  hashtags:
+  - '#NASA'
+  - '#ArtemisIII'
+series: Mission Log
+record_id: nasanews:https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/
+auto: true
+instagram_hashtags_rotating: []

@@ -1,0 +1,94 @@
+format: strip
+kind: image
+tone: cozy
+title: A Soft Yarn
+hook: When a ghost tries to help with knitting
+premise: Pim tries to be helpful by holding Nana June's ball of yarn, but floating off with it turns Pim into the ball, leading to a cozy cuddle from Soot.
+panels:
+- room: living_room
+  shot: medium
+  cast:
+  - who: Nana June
+    mood: happy
+    pos: left
+    size: medium
+  - who: Pim
+    mood: happy
+    pos: right
+    size: small
+  lines:
+  - who: Pim
+    text: I can hold your yarn ball! I am very sturdy!
+  focus: Pim happily holding a bright pink ball of yarn for Nana June.
+  props: []
+- room: living_room
+  shot: medium
+  cast:
+  - who: Nana June
+    mood: laughing
+    pos: left
+    size: medium
+  - who: Pim
+    mood: shocked
+    pos: right
+    size: small
+  lines:
+  - who: Nana June
+    text: Hold steady dear, this sweater needs three more rows.
+  focus: Nana June pulls the yarn, causing Pim to spin around mid-air.
+  fx:
+  - sparkles
+  props: []
+- room: living_room
+  shot: close
+  cast:
+  - who: Pim
+    mood: happy
+    pos: center
+    size: medium
+  - who: Soot
+    mood: scheming
+    pos: near_right
+    size: small
+  lines:
+  - who: Pim
+    text: I am a yarn dispenser now! A floating helper!
+  focus: Pim is now wrapped up in the yarn, floating happily while Soot slowly walks over.
+  props: []
+- room: living_room
+  shot: close
+  cast:
+  - who: Pim
+    mood: love
+    pos: center
+    size: medium
+  - who: Soot
+    mood: happy
+    pos: near_left
+    size: small
+  lines:
+  - who: Soot
+    text: Soft pillow.
+  focus: Soot jumps up and curls directly on top of yarn-wrapped Pim on the couch.
+  fx:
+  - hearts
+  props: []
+caption: 'The softest helper in the house.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #cozycomics #wholesomegags #catlife #ghostfriend #warmvibes'
+description:
+  summary: The softest helper in the house.
+series: Pim and Soot Comic
+record_id: strip:image:1798734242883678617:0
+auto: true
+instagram_hashtags_rotating: []

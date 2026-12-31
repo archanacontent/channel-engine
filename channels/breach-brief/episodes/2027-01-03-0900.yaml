@@ -1,0 +1,78 @@
+skip: false
+skip_reason: ''
+title: 'Exploited now: Trellix HX Console CVE-2026-107105'
+beats:
+- say: Attackers are bypassing authentication on Trellix H X Console to upload arbitrary files.
+  caption: Attackers are bypassing authentication on Trellix HX Console to upload arbitrary files.
+  highlight:
+  - bypassing authentication
+  - upload arbitrary files
+  scene:
+    type: headline
+    text: Authentication Bypass Exploited
+- say: This flaw allows unauthenticated remote attackers to bypass all application authorization controls.
+  caption: This flaw allows unauthenticated remote attackers to bypass all application authorization controls.
+  highlight:
+  - bypass all application authorization controls
+  scene:
+    type: stat
+    value: '9.2'
+    label: CVSS Base Score
+    source: NVD
+- say: C V E 2026 1 0 7 1 0 5 was added to the known exploited vulnerabilities catalog on December 30, 2026.
+  caption: CVE-2026-107105 was added to the known exploited vulnerabilities catalog on December 30, 2026.
+  highlight:
+  - added to the known exploited vulnerabilities catalog
+  scene:
+    type: card
+    title: Vulnerability Details
+    rows:
+    - - CVE ID
+      - CVE-2026-107105
+    - - Product
+      - Trellix HX Console
+    - - Added Date
+      - '2026-12-30'
+    - - Due Date
+      - '2027-01-02'
+- say: To protect your environment, apply vendor mitigations immediately or discontinue product use if mitigations are unavailable.
+  caption: To protect your environment, apply vendor mitigations immediately or discontinue product use if mitigations are unavailable.
+  highlight:
+  - apply vendor mitigations
+  - discontinue product use
+  scene:
+    type: list
+    title: Required Actions
+    items:
+    - Apply vendor mitigations
+    - Follow BOD 26-04
+    - Assess internet exposure
+    - Discontinue if unmitigated
+    style: check
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  highlight: []
+  scene:
+    type: cta
+    line: Stay Protected
+    subline: Check the description for sources
+description:
+  summary: Attackers are actively exploiting a critical authentication bypass in Trellix HX Console.
+  affected: Trellix HX Console version 10.0.5 is affected by CVE-2026-107105.
+  action: Apply vendor mitigations immediately or discontinue use if mitigations are unavailable.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-107105'
+seo:
+  seeds:
+  - Trellix HX Console vulnerability
+  - CVE-2026-107105 exploit
+  - CISA known exploited vulnerabilities
+  - Trellix authentication bypass
+  hashtags:
+  - '#Cybersecurity'
+  - '#Trellix'
+series: Exploited Today
+record_id: kev:CVE-2026-107105
+auto: true
+instagram_hashtags_rotating: []

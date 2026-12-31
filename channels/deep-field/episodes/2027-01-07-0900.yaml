@@ -1,0 +1,110 @@
+skip: false
+title: 'What you''re looking at: Cosmic Dawn Screening at Greenbelt Cinema'
+beats:
+- say: Sophia Roberts speaks during a panel discussion following a screening of the documentary Cosmic Dawn at the Greenbelt Cinema on June 1 1, 202 5.
+  caption: Sophia Roberts speaks during a panel discussion following a screening of the documentary Cosmic Dawn at the Greenbelt Cinema on June 11, 2025.
+  scene:
+    type: image
+    credit: NASA/Joel Kowsky
+  highlight:
+  - Sophia Roberts
+  - Cosmic Dawn
+  - Greenbelt Cinema
+- say: The event featured the new NASA plus documentary Cosmic Dawn, documenting the James Webb Space Telescope project.
+  caption: The event featured the new NASA+ documentary Cosmic Dawn, documenting the James Webb Space Telescope project.
+  scene:
+    type: headline
+    text: Cosmic Dawn documentary
+  highlight:
+  - Cosmic Dawn
+  - James Webb Space Telescope
+- say: Paul Geithner and Jacob Pinter joined the panel discussion alongside video producer Sophia Roberts in Greenbelt, Maryland.
+  caption: Paul Geithner and Jacob Pinter joined the panel discussion alongside video producer Sophia Roberts in Greenbelt, Maryland.
+  scene:
+    type: stat
+    value: Three speakers
+    label: Panelists
+  highlight:
+  - Paul Geithner
+  - Jacob Pinter
+  - Sophia Roberts
+- say: The documentary features never before seen footage of the assembly, testing, and launch of the telescope.
+  caption: The documentary features never-before-seen footage of the assembly, testing, and launch of the telescope.
+  scene:
+    type: headline
+    text: Never before seen footage
+  highlight:
+  - assembly, testing, and launch
+- say: Image credit in the description.
+  caption: Image credit in the description.
+  scene:
+    type: cta
+    line: Discover space daily
+    subline: Image credit in the description
+  highlight:
+  - Image credit
+description:
+  explainer: Sophia Roberts, Paul Geithner, and Jacob Pinter speak at a panel following the screening of the NASA plus documentary Cosmic Dawn at the Greenbelt Cinema.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/NHQ202506110020'
+  credit: (NASA/Joel Kowsky)
+seo:
+  seeds:
+  - Cosmic Dawn documentary
+  - James Webb Space Telescope
+  - Greenbelt Cinema panel
+  - NASA plus video producer Sophia Roberts
+  - Paul Geithner Jacob Pinter panel discussion
+  - NASA Joel Kowsky photography
+  - assembly testing and launch footage
+  - NASA Curious Universe Podcast host
+  - Greenbelt Maryland space event
+  - untold story of JWST screening
+  - behind the scenes James Webb Space Telescope
+  - NASA documentary screening 2025
+  - Space Science podcast event
+  - James Webb telescope history
+  - cosmic dawn untold story movie
+  - NASA headquarters image gallery
+  - space telescope engineering film
+  - JWST documentary screening details
+  - NASA video producer interview
+  - Greenbelt Cinema movie night
+  - space exploration movie showing
+  - NASA project history film
+  - James Webb assembly documentary
+  - astronomy film festival Greenbelt
+  - real space images and films
+  - NASA plus original content
+  - space science daily updates
+  - cosmic dawn film screening
+  - JWST launch footage premiere
+  - NASA image library highlights
+  - space telescope engineering team
+  - science communication panel
+  - documentary about space telescopes
+  - NASA missions explained daily
+  - space telescope milestones film
+  - astronomy video production
+  - NASA outreach events Maryland
+  - James Webb testing phase film
+  - space agency media releases
+  - universe documentary films
+  - JWST project managers speaking
+  - NASA podcast live events
+  - space photography credit Joel Kowsky
+  - real images explained clearly
+  - space science channel content
+  - astronomy news and media
+  - NASA media library photo
+  - behind the scenes JWST
+  - space telescope history films
+  - NASA plus streaming content
+skip_reason: ''
+series: Look Closer
+record_id: nasa:NHQ202506110020
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2027-01-07-0900.jpg
+  credit: (NASA/Joel Kowsky)
