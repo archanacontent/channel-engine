@@ -2321,7 +2321,9 @@
   "facebook_id": "1168597662440250",
   "ig_containers": [
    "17906658780613105",
-   "17906661507613105"
+   "17906661507613105",
+   "17906681175613105",
+   "17906683029613105"
   ],
   "instagram_error": "Instagram refused 2 tries; the next retry run tries again",
   "facebook_cover": true
