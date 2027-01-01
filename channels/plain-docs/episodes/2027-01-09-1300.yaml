@@ -1,0 +1,62 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Unclear installation steps drive users away from your repository. Let us rewrite this NetworKit build instruction to be direct and active.
+  caption: Unclear installation steps drive users away from your repository. Let us rewrite this NetworKit build instruction to be direct and active.
+  scene:
+    type: headline
+    text: Fixing NetworKit Installation Docs
+  highlight:
+  - NetworKit build instruction
+- say: 'The original text states: Building from source requires: git clone https://github.com/networkit/networkit networkit cd networkit pip install cython numpy setuptools wheel python setup.py build_ext [-jX] pip install -e . This block mixes too many ideas into one massive paragraph without clear steps.'
+  caption: 'The original text states: Building from source requires: git clone https://github.com/networkit/networkit networkit cd networkit pip install cython numpy setuptools wheel python setup.py build_ext [-jX] pip install -e . This block mixes too many ideas into one massive paragraph without clear steps.'
+  scene:
+    type: compare
+    left_label: Original
+    left_text: 'Building from source requires: git clone https://github.com/networkit/networkit networkit cd networkit pip install cython numpy setuptools wheel python setup.py build_ext [-jX] pip install -e .'
+    right_label: Clearer
+    right_text: Clone the repository and install dependencies with pip before building the extension.
+  highlight:
+  - Building from source requires
+- say: We break the wall of text into numbered actions. Readers can follow commands step by step without guessing the sequence.
+  caption: We break the wall of text into numbered actions. Readers can follow commands step by step without guessing the sequence.
+  scene:
+    type: list
+    title: Build Steps
+    items:
+    - numbered sequence for setup commands and compilation options without walls of text
+  highlight:
+  - numbered actions
+- say: Keep commands isolated in code blocks. Separate the clone step from the Python package installation.
+  caption: Keep commands isolated in code blocks. Separate the clone step from the Python package installation.
+  scene:
+    type: stat
+    value: Separate commands into distinct blocks
+    label: Formatting Rule
+  highlight:
+  - Keep commands isolated
+- say: Write installation docs that guide users to success on the first try.
+  caption: Write installation docs that guide users to success on the first try.
+  scene:
+    type: cta
+    line: Write documentation people actually finish reading.
+    subline: Subscribe for more technical writing breakdowns.
+  highlight: []
+description:
+  what_was_fixed: We fixed a dense, multi-command paragraph in the NetworKit README by organizing the build instructions into distinct, readable steps.
+  rule: Isolate shell commands and use numbered lists for multi-step installation guides.
+  sources:
+  - 'networkit/networkit README (MIT): https://github.com/networkit/networkit'
+  source_link: https://github.com/networkit/networkit
+  license: MIT
+seo:
+  seeds:
+  - technical writing for beginners
+  - how to write readme installation instructions
+  - networkit documentation fix
+  - developer documentation tutorial
+skip_reason: ''
+series: Rewrite This
+record_id: repo:networkit/networkit
+auto: true
+instagram_hashtags_rotating: []

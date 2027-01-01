@@ -1,0 +1,105 @@
+format: strip
+kind: image
+tone: cozy
+title: The Golden Standard
+hook: When your dog is the official warmth inspector
+premise: Lottie and Biscuit conduct an official New Year's Day inspection of the sunny patch on the living room rug, finding it exceptionally comfortable.
+panels:
+- room: living_room
+  shot: medium
+  cast:
+  - who: Lottie
+    mood: proud
+    pos: left
+    size: medium
+    flip: false
+    holding: clipboard
+  - who: Biscuit
+    mood: happy
+    pos: right
+    size: medium
+    flip: false
+  lines:
+  - who: Lottie
+    text: New Year warmth test begins right now, Biscuit.
+  focus: Lottie taking her safety clipboard very seriously.
+  props: []
+- room: living_room
+  shot: medium
+  cast:
+  - who: Lottie
+    mood: scheming
+    pos: left
+    size: medium
+    flip: false
+    holding: clipboard
+  - who: Biscuit
+    mood: love
+    pos: center
+    size: medium
+    flip: false
+  lines:
+  - who: Biscuit
+    text: The floor is warm and smells like sunshine!
+  focus: Biscuit flopping into the bright sun patch.
+  fx:
+  - sparkles
+  props: []
+- room: living_room
+  shot: close
+  cast:
+  - who: Lottie
+    mood: happy
+    pos: left
+    size: medium
+    flip: false
+  - who: Biscuit
+    mood: sleeping
+    pos: right
+    size: medium
+    flip: false
+  lines:
+  - who: Lottie
+    text: Floor temperature passes. Now deploying my headrest.
+  focus: Lottie lying down directly against Biscuit.
+  fx:
+  - hearts
+  props: []
+- room: living_room
+  shot: close
+  cast:
+  - who: Lottie
+    mood: sleeping
+    pos: left
+    size: medium
+    flip: false
+  - who: Biscuit
+    mood: proud
+    pos: right
+    size: medium
+    flip: false
+  lines:
+  - who: Biscuit
+    text: I passed! I am certified soft furniture!
+    style: thought
+  focus: Biscuit proudly functioning as a warm golden pillow.
+  props: []
+caption: 'Rigorous quality control for the first nap of the year.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #cozyvibes #dogsoftiktok #wholesomecomics #goldenretriever #newyearsday'
+description:
+  summary: Rigorous quality control for the first nap of the year.
+series: Pim and Soot Comic
+record_id: strip:image:1798821655141287510:0
+auto: true
+instagram_hashtags_rotating: []

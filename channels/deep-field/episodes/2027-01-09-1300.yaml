@@ -1,0 +1,78 @@
+skip: false
+skip_reason: ''
+title: 'APOD: what just happened'
+beats:
+- say: A single panorama maps the most iconic summer objects in the southern sky.
+  caption: A single panorama maps the most iconic summer objects in the southern sky.
+  highlight:
+  - maps the most iconic summer objects
+  scene:
+    type: headline
+    text: An Atlas of the Southern Summer Sky
+- say: The Milky Way arches over the coastline of Te Arai, New Zealand.
+  caption: The Milky Way arches over the coastline of Te Arai, New Zealand.
+  highlight:
+  - Milky Way arches over the coastline
+  scene:
+    type: image
+    credit: Zihang Zhou
+- say: The view includes the Eridanus Loop, the Gum Nebula, and the Carina Nebula.
+  caption: The view includes the Eridanus Loop, the Gum Nebula, and the Carina Nebula.
+  highlight:
+  - Eridanus Loop
+  - Gum Nebula
+  - Carina Nebula
+  scene:
+    type: list
+    title: Deep-Sky Objects
+    items:
+    - Eridanus Loop
+    - Barnard's Loop
+    - Gum Nebula
+    - Carina Nebula
+    style: bullet
+- say: Sirius is the brightest star and sits only eight point six light-years away.
+  caption: Sirius is the brightest star and sits only 8.6 light-years away.
+  highlight:
+  - brightest star
+  - 8.6 light-years away
+  scene:
+    type: stat
+    value: '8.6'
+    label: light-years to Sirius
+- say: The Magellanic Clouds are the farthest objects shown, over one hundred thousand light-years away.
+  caption: The Magellanic Clouds are the farthest objects shown, over 100,000 light-years away.
+  highlight:
+  - Magellanic Clouds
+  - over 100,000 light-years
+  scene:
+    type: compare
+    left_label: Sirius
+    left_text: 8.6 light-years
+    right_label: Magellanic Clouds
+    right_text: 100,000+ light-years
+- say: Source in the description.
+  caption: Source in the description.
+  highlight:
+  - Source in the description
+  scene:
+    type: cta
+    line: Discover the cosmos
+    subline: Source in the description
+description:
+  explainer: This panorama shows the Milky Way and deep-sky objects in the southern summer sky. The image captures the scale of objects like the Carina Nebula and the Magellanic Clouds.
+  sources:
+  - 'NASA: https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/'
+seo:
+  seeds:
+  - Southern Hemisphere summer sky
+  - Milky Way panorama New Zealand
+  - Magellanic Clouds distance
+  - Sirius star distance
+  hashtags:
+  - '#SpaceScience'
+  - '#Astronomy'
+series: Mission Log
+record_id: nasanews:https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/
+auto: true
+instagram_hashtags_rotating: []

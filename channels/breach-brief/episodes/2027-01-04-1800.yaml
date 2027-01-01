@@ -1,0 +1,63 @@
+skip: false
+title: 'Exploited now: PaperCut NG/MF CVE-2026-94182'
+beats:
+- say: Attackers are actively exploiting a critical weak authentication flaw in PaperCut N G M F.
+  caption: Attackers are actively exploiting a critical weak authentication flaw in PaperCut NG/MF.
+  scene:
+    type: headline
+    kicker: ACTIVE EXPLOITATION
+    text: PaperCut NG/MF Authentication Bypass
+  highlight:
+  - PaperCut NG/MF
+- say: C V E 2026, 9 4 1 8 2 holds a 9 point 3 critical severity score.
+  caption: CVE-2026-94182 holds a 9.3 critical severity score.
+  scene:
+    type: stat
+    value: CVE-2026-94182 Details
+    label: Exploited Today
+  highlight:
+  - 9.3 critical severity
+- say: The flaw in Release Station X M L R P C functionality lets unauthenticated remote attackers steal valid authentication tokens.
+  caption: The flaw in Release Station XML-RPC functionality lets unauthenticated remote attackers steal valid authentication tokens.
+  scene:
+    type: flow
+    steps:
+    - title: XML-RPC Flaw
+      note: Release Station
+    - title: Token Theft
+      note: Unauthenticated remote
+  highlight:
+  - unauthenticated remote attackers
+- say: Attackers use these stolen tokens to access protected application functionality.
+  caption: Attackers use these stolen tokens to access protected application functionality.
+  scene:
+    type: headline
+    text: Access Protected System Functions
+  highlight:
+  - protected application functionality
+- say: Apply vendor mitigations and follow C I S A directives immediately. Sources are in the description.
+  caption: Apply vendor mitigations and follow CISA directives immediately. Sources are in the description.
+  scene:
+    type: list
+    title: Required Actions
+    items:
+    - Mitigation steps
+  highlight:
+  - vendor mitigations
+description:
+  summary: PaperCut NG/MF contains a critical weak authentication flaw allowing remote unauthenticated attackers to obtain valid tokens.
+  affected: PaperCut NG/MF software.
+  action: Apply vendor mitigations immediately or discontinue use of the product if mitigations are unavailable.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-94182'
+seo:
+  seeds:
+  - PaperCut NG/MF vulnerability
+  - CVE-2026-94182 patch
+  - PaperCut security fix
+  - CISA KEV PaperCut
+series: Exploited Today
+record_id: kev:CVE-2026-94182
+auto: true
+instagram_hashtags_rotating: []

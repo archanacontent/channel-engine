@@ -316,5 +316,11 @@
   "palette": "tricolour",
   "motion": "tiles",
   "hook": "challenge"
+ },
+ {
+  "stem": "2027-01-09-0700",
+  "palette": "saffron_on_charcoal",
+  "motion": "rays",
+  "hook": "myth_stamp"
  }
 ]

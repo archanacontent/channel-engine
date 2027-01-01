@@ -1,0 +1,102 @@
+format: strip
+kind: reel
+tone: satire
+title: Corporate Resolutions
+hook: When your office makes New Year resolutions legally binding
+premise: Brenda introduces an automated corporate New Year resolution portal where setting personal goals automatically surrenders PTO.
+panels:
+- room: office
+  shot: medium
+  cast:
+  - who: Brenda
+    mood: proud
+    pos: left
+    size: medium
+    holding: clipboard
+  - who: Dev
+    mood: tired
+    pos: right
+    size: medium
+    holding: coffee
+  lines:
+  - who: Brenda
+    text: Happy 2027! Time to lock in our Q1 self-optimisation pledges!
+  focus: Brenda cheerily presenting the new corporate pledge system to an exhausted Dev on New Year's Day.
+  props: []
+- room: office
+  shot: close
+  cast:
+  - who: Dev
+    mood: deadpan
+    pos: right
+    size: medium
+    holding: coffee
+  - who: Brenda
+    mood: happy
+    pos: left
+    size: medium
+    holding: clipboard
+  lines:
+  - who: Dev
+    text: My only resolution is surviving until five without weeping.
+  focus: Dev delivering his flat refusal to Brenda's upbeat corporate cheer.
+  props: []
+- room: office
+  shot: close
+  cast:
+  - who: Brenda
+    mood: smug
+    pos: left
+    size: medium
+    holding: clipboard
+  - who: Dev
+    mood: shocked
+    pos: right
+    size: medium
+    holding: coffee
+  lines:
+  - who: Brenda
+    text: I logged that as emotional bandwidth agility under team synergy!
+  focus: Brenda turning Dev's despair into an active metric on her clipboard.
+  fx:
+  - sparkles
+  props: []
+- room: office
+  shot: extreme_close
+  cast:
+  - who: Brenda
+    mood: scheming
+    pos: left
+    size: large
+    holding: clipboard
+  - who: Dev
+    mood: panic
+    pos: right
+    size: large
+    holding: coffee
+  lines:
+  - who: Brenda
+    text: If you shed a tear, it docks two PTO days.
+  focus: Brenda cheerfully delivering the devastating corporate catch.
+  fx:
+  - impact
+  props: []
+caption: 'Happy January 1st to everyone who forgot to decline the team alignment invite.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #corporatehumor #workmemes #newyearsresolutions #burnout #officecomedy'
+description:
+  summary: Happy January 1st to everyone who forgot to decline the team alignment invite.
+series: Pim and Soot Reel
+record_id: strip:reel:1798821682848821421:0
+auto: true
+instagram_hashtags_rotating: []

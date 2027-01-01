@@ -1,0 +1,70 @@
+skip: false
+title: 'What you''re looking at: Nevado Sajama at Night'
+beats:
+- say: NASA's Curiosity rover switched on its arm mounted lights to expose the Martian surface at night.
+  caption: NASA's Curiosity rover switched on its arm-mounted lights to expose the Martian surface at night.
+  scene:
+    type: headline
+    kicker: Curiosity Rover
+    text: Nighttime drill inspection on Mars
+  highlight:
+  - arm-mounted lights
+  - Martian surface at night
+- say: The camera on the rover's mast photographed this drill hole called Nevado Sajama on Martian day 4,740.
+  caption: The camera on the rover's mast photographed this drill hole called Nevado Sajama on Martian day 4,740.
+  scene:
+    type: image
+    credit: NASA/JPL-Caltech/MSSS
+  highlight:
+  - Nevado Sajama
+  - 4,740
+- say: L E D lights on the robotic arm camera illuminated the rock walls to search for hidden layers.
+  caption: LED lights on the robotic arm camera illuminated the rock walls to search for hidden layers.
+  scene:
+    type: stat
+    value: MAHLI & Mastcam LEDs
+    label: Hardware Used
+  highlight:
+  - LED lights
+  - robotic arm camera
+  - search for hidden layers
+- say: Earlier drill changes left holes too rough, but this target was finally smooth enough to reveal rock composition.
+  caption: Earlier drill changes left holes too rough, but this target was finally smooth enough to reveal rock composition.
+  scene:
+    type: compare
+    left_label: Recent Holes
+    left_text: Rough, dusty walls hiding details
+    right_label: Nevado Sajama
+    right_text: Smooth walls revealing internal layers
+  highlight:
+  - holes too rough
+  - smooth enough
+  - rock composition
+- say: The target sits in a boxwork region that spans miles and looks like giant spiderwebs from space. Image credit in the description.
+  caption: The target sits in a boxwork region that spans miles and looks like giant spiderwebs from space. Image credit in the description.
+  scene:
+    type: cta
+    line: Curiosity explores Mars boxwork
+    subline: Image credit in the description.
+  highlight:
+  - boxwork region
+  - giant spiderwebs
+  - Image credit in the description.
+description:
+  explainer: NASA's Curiosity rover illuminated the drilled rock target Nevado Sajama at night using robotic arm LED lights to examine interior rock layering. The sample sits inside an extensive boxwork pattern on Mars that resembles giant spiderwebs from orbit.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/PIA26695'
+  credit: NASA
+seo:
+  seeds:
+  - Curiosity rover night photo
+  - Nevado Sajama drill hole Mars
+  - Mars boxwork formations
+  - MAHLI LED night Mars
+series: Look Closer
+record_id: nasa:PIA26695
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2027-01-08-0900.jpg
+  credit: NASA

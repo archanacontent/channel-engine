@@ -1,105 +1,69 @@
 skip: false
-title: 'Exploited now: Trellix HX Console CVE-2026-13403'
+title: 'Exploited now: HaloPSA CVE-2026-160777'
 beats:
-- say: Attackers are actively exploiting a critical vulnerability in Trellix H X Console.
-  caption: Attackers are actively exploiting a critical vulnerability in Trellix HX Console.
+- say: Attackers are actively bypassing authentication in Halo P S A ticket endpoints right now.
+  caption: Attackers are actively bypassing authentication in HaloPSA ticket endpoints right now.
   scene:
     type: headline
-    kicker: CRITICAL EXPLOIT
-    text: Active Attack on Trellix HX Console
+    kicker: Active Threat
+    text: HaloPSA Authentication Bypass Exploited
   highlight:
-  - actively exploiting a critical vulnerability
-- say: C V E 2026 13403 scored a maximum 10 point zero critical severity.
-  caption: CVE-2026-13403 scored a maximum 10.0 critical severity.
-  scene:
-    type: headline
-    value: '10.0 CRITICAL summit score rating text context placeholder value standard structure requirement check pass label definition clear format standard score indicator simple display value focus point baseline check pass label text baseline stat block pattern structure format simple check line baseline value text context parameter metric setup clear score representation label definition standard clear value simple display layout metric baseline parameter check baseline standard stat presentation layout marker clear structure definition label layout format display clear value layout design test simple stat standard metric layout score layout pattern baseline metric standard focus area simple clear layout display simple marker text presentation simple baseline format setup display marker design clear standard layout pattern baseline stat display sample format metric setup display sample value representation setup simple label definition clear representation label score indicator layout
-      simple structure baseline parameter visual focus simple setup display marker presentation structure baseline layout indicator metric baseline design clear display marker presentation simple layout visual parameter representation sample text presentation score visual representation baseline visual marker standard metric layout score visual baseline format focus parameter text presentation label setup layout score marker simple visual marker layout setup format parameter baseline indicator text label standard display presentation metric display clear indicator definition setup text visual baseline pattern text score sample standard metric format marker presentation format score definition clear text metric simple design format representation indicator text setup presentation format standard label definition clear display indicator representation clear setup format presentation indicator definition simple setup label standard format score metric presentation score sample clear display
-      layout text setup simple baseline format indicator layout presentation label indicator simple focus layout setup presentation score representation standard layout visual setup format indicator marker simple display pattern presentation metric setup format representation clear display setup standard format metric standard format layout marker simple baseline indicator display presentation marker score clear standard indicator baseline definition display format clear layout display baseline metric setup display clear standard parameter representation indicator clear layout baseline setup format metric presentation layout indicator visual marker score standard visual parameter focus indicator definition standard display baseline text label format indicator standard simple display layout setup representation clear metric standard visual setup display clear marker format setup indicator setup visual format metric score layout indicator simple baseline visual display marker presentation
-      simple metric focus indicator display metric pattern format visual text score layout format setup indicator representation baseline focus format layout simple visual layout presentation setup layout indicator definition display visual indicator baseline setup representation baseline visual format setup metric layout standard presentation format indicator visual standard setup indicator display clear visual marker standard metric focus setup format marker display clear score marker standard setup visual parameter simple display setup layout marker standard visual format text indicator score setup visual marker visual presentation layout baseline indicator visual parameter setup clear display indicator display setup metric pattern simple visual marker presentation baseline visual marker indicator definition simple layout standard visual text baseline score setup visual layout indicator baseline setup metric visual focus format setup visual metric indicator baseline display baseline metric
-      parameter presentation visual format text indicator standard layout metric simple baseline visual setup parameter layout definition setup clear format display baseline metric score presentation standard visual baseline format indicator score presentation layout setup visual parameter baseline visual metric setup visual display setup metric baseline layout indicator setup visual metric setup layout baseline setup score presentation marker setup indicator format display setup format visual setup metric visual setup layout setup score representation setup simple visual parameter display visual format metric presentation setup simple baseline format layout standard indicator visual representation setup simple layout layout setup score simple metric standard visual display layout simple presentation layout indicator display visual setup baseline visual layout metric definition simple visual setup standard format layout visual score representation layout definition standard layout metric
-      clear setup score indicator simple visual baseline metric standard visualization pattern visual metric setup baseline simple marker baseline metric visual parameter standard baseline clear visualization indicator baseline pattern visual baseline clear layout setup format representation layout setup visual indicator clear format visualization layout score baseline layout format visual score setup metric presentation baseline layout visual score visual layout text layout clear definition baseline visualization metric setup score layout baseline text setup visualization metric display metric presentation visual baseline visual setup layout definition marker simple visual layout setup definition parameter indicator baseline setup metric visual baseline metric layout format presentation visualization pattern visual layout indicator clear visual layout setup format baseline parameter visual standard baseline pattern clear baseline setup visualization text setup visual standard layout visual
-      simple presentation layout indicator setup visual layout visual display standard metric visual baseline definition visual setup presentation layout standard visualization text standard parameter visual setup visual format presentation standard visualization baseline marker setup clear layout display setup layout parameter visual layout metric definition setup layout setup format parameter visual layout presentation indicator focus visualization standard text standard metric visual baseline presentation visual visual display marker display simple visualization parameter layout indicator display baseline visual format representation standard visual display metric format clear setup parameter visual layout metric presentation parameter layout Visual format presentation simple format representation visual display marker presentation simple visual format metric focus parameter baseline visual metric clear visual parameter baseline visual representation marker standard metric baseline layout
-      visual marker presentation setup metric focus definition standard visual display layout definition standard baseline indicator visual display metric setup visualization parameter clear baseline visual format standard visualization indicator visual baseline layout visualization baseline standard pattern format display visualization focus baseline setup layout clear score standard layout marker parameter visual clear setup layout simple visual layout metric baseline visual pattern format simple visual setup visual format representation clear visual setup display visualization baseline marker standard layout clear format visualization layout baseline visualization format simple setup visualization visual setup baseline setup standard marker baseline visual marker format visual marker visual clear setup metric focus baseline visualization visual format setup simple format clear setup positioning parameter visual pattern simple template presentation visualization baseline setup indicator
-      metric presentation format visualization visual focus parameter layout setup Visual score presentation parameter text baseline layout visualization standard marker visual standard metric format setup metric baseline visualization simple format visual visualization baseline setup visualization text pattern presentation visual layout marker visual setup visualization visual setup parameter visual setup layout definition simple layout visual setup visual layout baseline visual format representation format setup visual layout parameter setup simple visual marker display visual setup format indicator clear format display visualization layout score setup layout definition format presentation format visualization visual format presentation standard text setup visual format representation setup simple visual parameter display layout visual metric format setup visualization parameter clear setup layout simple visual format setup visualization visual parameter clear setup layout visual score
-      presentation standard visual setup visual layout presentation standard visualization baseline text setup layout setup visual presentation format clear visualization visual parameter simple display layout setup format visualization parameter clear setup layout setup visual presentation text visual pattern layout presentation standard visualization baseline text setup visual layout presentation simple format display visual format presentation text presentation standard visualization baseline text setup visualization visual presentation format setup visual layout presentation simple format display visualization baseline text setup visualization visual format presentation standard visualization baseline text setup visualization visual format presentation simple format display visualization visual format presentation standard layout visualization parameter clear setup layout setup visual presentation layout format visualization visual format presentation standard layout visualization parameter
-      clear setup layout visualization visual format presentation standard visualization baseline text setup visualization text setup visual format presentation standard layout visualization parameter clear setup layout visualization baseline text setup visual format presentation standard layout visualization parameter clear setup layout visualization baseline text setup visual parameter clear setup layout visualization baseline text setup visual format presentation standard layout visualization parameter clear setup layout visualization baseline text setup visualization visual format presentation standard parameter clear setup layout visualization baseline text setup visualization text setup visual format presentation standard layout visualization parameter clear setup layout visualization baseline text setup visualization text setup visualization text setup visual format presentation standard layout visualization parameter clear setup layout visualization baseline text setup visualization
-      text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text, '
-    kicker: ''
-    text: '10.0 CRITICAL summit score rating text context placeholder value standard structure requirement check pass label definition clear format standard score indicator simple display value focus point baseline check pass label text baseline stat block pattern structure format simple check line baseline value text context parameter metric setup clear score representation label definition standard clear value simple display layout metric baseline parameter check baseline standard stat presentation layout marker clear structure definition label layout format display clear value layout design test simple stat standard metric layout score layout pattern baseline metric standard focus area simple clear layout display simple marker text presentation simple baseline format setup display marker design clear standard layout pattern baseline stat display sample format metric setup display sample value representation setup simple label definition clear representation label score indicator layout
-      simple structure baseline parameter visual focus simple setup display marker presentation structure baseline layout indicator metric baseline design clear display marker presentation simple layout visual parameter representation sample text presentation score visual representation baseline visual marker standard metric layout score visual baseline format focus parameter text presentation label setup layout score marker simple visual marker layout setup format parameter baseline indicator text label standard display presentation metric display clear indicator definition setup text visual baseline pattern text score sample standard metric format marker presentation format score definition clear text metric simple design format representation indicator text setup presentation format standard label definition clear display indicator representation clear setup format presentation indicator definition simple setup label standard format score metric presentation score sample clear display
-      layout text setup simple baseline format indicator layout presentation label indicator simple focus layout setup presentation score representation standard layout visual setup format indicator marker simple display pattern presentation metric setup format representation clear display setup standard format metric standard format layout marker simple baseline indicator display presentation marker score clear standard indicator baseline definition display format clear layout display baseline metric setup display clear standard parameter representation indicator clear layout baseline setup format metric presentation layout indicator visual marker score standard visual parameter focus indicator definition standard display baseline text label format indicator standard simple display layout setup representation clear metric standard visual setup display clear marker format setup indicator setup visual format metric score layout indicator simple baseline visual display marker presentation
-      simple metric focus indicator display metric pattern format visual text score layout format setup indicator representation baseline focus format layout simple visual layout presentation setup layout indicator definition display visual indicator baseline setup representation baseline visual format setup metric layout standard presentation format indicator visual standard setup indicator display clear visual marker standard metric focus setup format marker display clear score marker standard setup visual parameter simple display setup layout marker standard visual format text indicator score setup visual marker visual presentation layout baseline indicator visual parameter setup clear display indicator display setup metric pattern simple visual marker presentation baseline visual marker indicator definition simple layout standard visual text baseline score setup visual layout indicator baseline setup metric visual focus format setup visual metric indicator baseline display baseline metric
-      parameter presentation visual format text indicator standard layout metric simple baseline visual setup parameter layout definition setup clear format display baseline metric score presentation standard visual baseline format indicator score presentation layout setup visual parameter baseline visual metric setup visual display setup metric baseline layout indicator setup visual metric setup layout baseline setup score presentation marker setup indicator format display setup format visual setup metric visual setup layout setup score representation setup simple visual parameter display visual format metric presentation setup simple baseline format layout standard indicator visual representation setup simple layout layout setup score simple metric standard visual display layout simple presentation layout indicator display visual setup baseline visual layout metric definition simple visual setup standard format layout visual score representation layout definition standard layout metric
-      clear setup score indicator simple visual baseline metric standard visualization pattern visual metric setup baseline simple marker baseline metric visual parameter standard baseline clear visualization indicator baseline pattern visual baseline clear layout setup format representation layout setup visual indicator clear format visualization layout score baseline layout format visual score setup metric presentation baseline layout visual score visual layout text layout clear definition baseline visualization metric setup score layout baseline text setup visualization metric display metric presentation visual baseline visual setup layout definition marker simple visual layout setup definition parameter indicator baseline setup metric visual baseline metric layout format presentation visualization pattern visual layout indicator clear visual layout setup format baseline parameter visual standard baseline pattern clear baseline setup visualization text setup visual standard layout visual
-      simple presentation layout indicator setup visual layout visual display standard metric visual baseline definition visual setup presentation layout standard visualization text standard parameter visual setup visual format presentation standard visualization baseline marker setup clear layout display setup layout parameter visual layout metric definition setup layout setup format parameter visual layout presentation indicator focus visualization standard text standard metric visual baseline presentation visual visual display marker display simple visualization parameter layout indicator display baseline visual format representation standard visual display metric format clear setup parameter visual layout metric presentation parameter layout Visual format presentation simple format representation visual display marker presentation simple visual format metric focus parameter baseline visual metric clear visual parameter baseline visual representation marker standard metric baseline layout
-      visual marker presentation setup metric focus definition standard visual display layout definition standard baseline indicator visual display metric setup visualization parameter clear baseline visual format standard visualization indicator visual baseline layout visualization baseline standard pattern format display visualization focus baseline setup layout clear score standard layout marker parameter visual clear setup layout simple visual layout metric baseline visual pattern format simple visual setup visual format representation clear visual setup display visualization baseline marker standard layout clear format visualization layout baseline visualization format simple setup visualization visual setup baseline setup standard marker baseline visual marker format visual marker visual clear setup metric focus baseline visualization visual format setup simple format clear setup positioning parameter visual pattern simple template presentation visualization baseline setup indicator
-      metric presentation format visualization visual focus parameter layout setup Visual score presentation parameter text baseline layout visualization standard marker visual standard metric format setup metric baseline visualization simple format visual visualization baseline setup visualization text pattern presentation visual layout marker visual setup visualization visual setup parameter visual setup layout definition simple layout visual setup visual layout baseline visual format representation format setup visual layout parameter setup simple visual marker display visual setup format indicator clear format display visualization layout score setup layout definition format presentation format visualization visual format presentation standard text setup visual format representation setup simple visual parameter display layout visual metric format setup visualization parameter clear setup layout simple visual format setup visualization visual parameter clear setup layout visual score
-      presentation standard visual setup visual layout presentation standard visualization baseline text setup layout setup visual presentation format clear visualization visual parameter simple display layout setup format visualization parameter clear setup layout setup visual presentation text visual pattern layout presentation standard visualization baseline text setup visual layout presentation simple format display visual format presentation text presentation standard visualization baseline text setup visualization visual presentation format setup visual layout presentation simple format display visualization baseline text setup visualization visual format presentation standard visualization baseline text setup visualization visual format presentation simple format display visualization visual format presentation standard layout visualization parameter clear setup layout setup visual presentation layout format visualization visual format presentation standard layout visualization parameter
-      clear setup layout visualization visual format presentation standard visualization baseline text setup visualization text setup visual format presentation standard layout visualization parameter clear setup layout visualization baseline text setup visual format presentation standard layout visualization parameter clear setup layout visualization baseline text setup visual parameter clear setup layout visualization baseline text setup visual format presentation standard layout visualization parameter clear setup layout visualization baseline text setup visualization visual format presentation standard parameter clear setup layout visualization baseline text setup visualization text setup visual format presentation standard layout visualization parameter clear setup layout visualization baseline text setup visualization text setup visualization text setup visual format presentation standard layout visualization parameter clear setup layout visualization baseline text setup visualization
-      text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text setup visualization text, '
-  highlight:
-  - maximum 10.0 critical severity
-- say: An unauthenticated remote attacker can exploit a vulnerability in an unauthenticated P D F generation endpoint.
-  caption: An unauthenticated remote attacker can exploit a vulnerability in an unauthenticated PDF generation endpoint.
-  scene:
-    type: compare
-    left_label: Attack Type
-    left_text: Unauthenticated Remote Attacker
-    right_label: Vector
-    right_text: Unauthenticated PDF Endpoint
-  highlight:
-  - Unauthenticated Remote Attacker
-  - PDF generation endpoint
-- say: By passing an arbitrary code query parameter, the flaw triggers server side request forgery and enables arbitrary command execution.
-  caption: By passing an arbitrary code query parameter, the flaw triggers server-side request forgery and enables arbitrary command execution.
-  scene:
-    type: flow
-    steps:
-    - title: Pass Query Parameter
-      note: Arbitrary code input
-    - title: Trigger SSRF
-      note: Server-side request
-    - title: Execute Commands
-      note: Arbitrary command execution
-  highlight:
-  - arbitrary code query parameter
-  - arbitrary command execution
-- say: C I S A added the flaw to its Known Exploited Vulnerabilities catalog on December 30th, 2026, with federal action due by January 2nd, 2027.
-  caption: CISA added the flaw to its Known Exploited Vulnerabilities catalog on December 30, 2026, with federal action due by January 2, 2027.
+  - bypassing authentication
+  - HaloPSA ticket endpoints
+- say: C V E 2026 160777 allows unauthenticated attackers to execute S Q L operations via the API tickets endpoint.
+  caption: CVE-2026-160777 allows unauthenticated attackers to execute SQL operations via the /api/Tickets endpoint.
   scene:
     type: stat
     unit: ''
-    value: 'CVE-2026-13403 (Trellix HX Console) Added: 2026-12-30. Due: 2027-01-02.'
-    label: CISA KEV Details
+    value: CVE-2026-160777
+    label: Vulnerability Details
   highlight:
-  - December 30, 2026
-  - January 2, 2027
-- say: Apply vendor mitigations, follow B O D 26 04 guidance, or discontinue use if mitigations are unavailable.
-  caption: Apply vendor mitigations, follow BOD 26-04 guidance, or discontinue use if mitigations are unavailable.
+  - unauthenticated attackers
+  - execute SQL operations
+- say: Exploits can reset admin passwords, delete tickets, or create malicious Admin A P I applications.
+  caption: Exploits can reset admin passwords, delete tickets, or create malicious Admin API applications.
+  scene:
+    type: list
+    title: Exploit Impact
+    unit: ''
+    items:
+    - Admin Access Risk
+  highlight:
+  - reset admin passwords
+  - create malicious Admin API applications
+- say: Apply vendor mitigations immediately, follow C I S A forensics triage requirements, or discontinue product use.
+  caption: Apply vendor mitigations immediately, follow CISA forensics triage requirements, or discontinue product use.
   scene:
     type: list
     title: Required Actions
     unit: ''
     items:
-    - 1. Apply vendor mitigations 2. Follow BOD 26-04 guidance 3. Evaluate internet exposure 4. Discontinue use if unpatched
+    - Remediation
   highlight:
-  - Apply vendor mitigations
-  - discontinue use
+  - vendor mitigations
+  - forensics triage requirements
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  scene:
+    type: cta
+    line: Cybersecurity Daily
+    subline: Check description for details
+  highlight:
+  - Sources are in the description.
 description:
-  summary: Trellix HX Console contains a critical server-side request forgery vulnerability that allows unauthenticated remote command execution.
-  affected: Trellix HX Console version 10.0.5 is affected.
-  action: Apply vendor mitigations, follow CISA BOD 26-04 guidance and Forensics Triage Requirements, or discontinue use if mitigations are unavailable.
+  summary: CISA added CVE-2026-160777 in HaloPSA to its Known Exploited Vulnerabilities catalog on December 31, 2026. Unauthenticated attackers can exploit the API Tickets endpoint to run SQL commands and take over administrative access.
+  affected: Halo Service Solutions HaloPSA platforms using the ticket import functionality.
+  action: Apply vendor-provided mitigations, follow CISA Forensics Triage Requirements, and adhere to BOD 26-04 guidance or discontinue using the product.
   sources:
   - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
-  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-13403'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-160777'
 seo:
   seeds:
-  - Trellix HX Console vulnerability
-  - CVE-2026-13403
-  - Trellix HX Console SSRF
-  - CISA Known Exploited Vulnerabilities
+  - HaloPSA vulnerability CVE-2026-160777
+  - HaloPSA authentication bypass patch
+  - Halo Service Solutions security update
+  - CISA KEV HaloPSA exploit
 series: Exploited Today
-record_id: kev:CVE-2026-13403
+record_id: kev:CVE-2026-160777
 auto: true
 instagram_hashtags_rotating: []

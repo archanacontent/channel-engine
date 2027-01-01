@@ -1,0 +1,81 @@
+skip: false
+title: 'Exploited now: Trellix HX Console CVE-2026-13403'
+beats:
+- say: Attackers are actively exploiting a critical vulnerability in Trellix H X Console.
+  caption: Attackers are actively exploiting a critical vulnerability in Trellix HX Console.
+  scene:
+    type: headline
+    kicker: Active Threat
+    text: Critical Trellix HX Console flaw under active attack
+  highlight:
+  - actively exploiting
+  - Trellix HX Console
+- say: C V E 2026, 1 3 4 0 3 carries a maximum C V S S base score of 10.0.
+  caption: CVE-2026-13403 carries a maximum CVSS base score of 10.0.
+  scene:
+    type: headline
+    value: 10.0 / 10.0 critical severity rating
+    kicker: ''
+    text: 10.0 / 10.0 critical severity rating
+  highlight:
+  - CVE-2026-13403
+  - '10.0'
+- say: An unauthenticated remote attacker can supply an arbitrary code query parameter to an unauthenticated P D F generation endpoint, triggering server-side request forgery and arbitrary command execution.
+  caption: An unauthenticated remote attacker can supply an arbitrary code query parameter to an unauthenticated PDF generation endpoint, triggering server-side request forgery and arbitrary command execution.
+  scene:
+    type: flow
+    steps:
+    - title: Target Endpoint
+      note: Unauthenticated PDF generator
+    - title: Query Injection
+      note: Arbitrary code parameter sent
+    - title: Exploitation
+      note: SSRF and command execution
+  highlight:
+  - PDF generation endpoint
+  - arbitrary command execution
+- say: C I S A added the flaw to the Known Exploited Vulnerabilities catalog on December 30, 2026, setting a federal remediation deadline of January 2, 2027.
+  caption: CISA added the flaw to the Known Exploited Vulnerabilities catalog on December 30, 2026, setting a federal remediation deadline of January 2, 2027.
+  scene:
+    type: stat
+    value: 'Federal due date: January 2, 2027'
+    label: CISA KEV Record
+  highlight:
+  - December 30, 2026
+  - January 2, 2027
+- say: Apply mitigations per vendor instructions immediately. If mitigations are unavailable, discontinue use of the product.
+  caption: Apply mitigations per vendor instructions immediately. If mitigations are unavailable, discontinue use of the product.
+  scene:
+    type: list
+    style: bullet
+    title: Required Actions
+    items:
+    - Discontinue use if mitigations unavailable
+  highlight:
+  - Apply mitigations
+  - discontinue use
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  scene:
+    type: cta
+    line: Sources are in the description.
+    subline: Stay informed on active exploits
+  highlight:
+  - Sources are in the description.
+description:
+  summary: Trellix HX Console contains an actively exploited server-side request forgery flaw tracked as CVE-2026-13403.
+  affected: Trellix HX Console version 10.0.5 is affected via an unauthenticated PDF generation endpoint.
+  action: Apply vendor mitigations following CISA BOD 26-04 guidance or discontinue product use immediately if mitigations are unavailable.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-13403'
+seo:
+  seeds:
+  - CVE-2026-13403 exploit
+  - Trellix HX Console vulnerability
+  - Trellix SSRF flaw
+  - CISA KEV Trellix HX
+series: Exploited Today
+record_id: kev:CVE-2026-13403
+auto: true
+instagram_hashtags_rotating: []

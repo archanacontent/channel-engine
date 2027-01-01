@@ -1,0 +1,65 @@
+skip: false
+title: 'What you''re looking at: Martian Sulfur Crystals'
+beats:
+- say: NASA's Curiosity rover discovered these yellow crystals on Mars purely by accident.
+  caption: NASA's Curiosity rover discovered these yellow crystals on Mars purely by accident.
+  scene:
+    type: headline
+    kicker: Mars Discovery
+    text: Accidental discovery on the Martian surface
+  highlight:
+  - purely by accident
+- say: On Sol four thousand two hundred, Curiosity drove over a rock and crushed it open.
+  caption: On Sol 4,200, Curiosity drove over a rock and crushed it open.
+  scene:
+    type: image
+    credit: NASA/JPL-Caltech/MSSS
+  highlight:
+  - drove over a rock
+  - crushed it open
+- say: The camera on the rover's robotic arm captured this view of the shattered rock, nicknamed Convict Lake.
+  caption: The camera on the rover's robotic arm captured this view of the shattered rock, nicknamed Convict Lake.
+  scene:
+    type: stat
+    unit: ''
+    value: MAHLI Camera Target
+    label: Convict Lake Rock
+  highlight:
+  - Convict Lake
+  - robotic arm
+- say: Curiosity's X-ray spectrometer analyzed the interior crystals and confirmed they are pure elemental sulfur.
+  caption: Curiosity's X-ray spectrometer analyzed the interior crystals and confirmed they are pure elemental sulfur.
+  scene:
+    type: headline
+    label: Material Identified
+    value: Elemental Sulfur
+    kicker: Material Identified
+    text: Elemental Sulfur
+  highlight:
+  - elemental sulfur
+- say: Image credit in the description.
+  caption: Image credit in the description.
+  scene:
+    type: cta
+    line: Space Science
+    subline: Image credit in the description.
+  highlight:
+  - Image credit
+description:
+  explainer: NASA's Curiosity Mars rover accidentally cracked open a rock nicknamed Convict Lake, revealing pure elemental sulfur crystals inside. The image was captured using the Mars Hand Lens Imager on Curiosity's robotic arm.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/PIA26727'
+  credit: NASA
+seo:
+  seeds:
+  - Mars sulfur crystals
+  - Curiosity rover discovery
+  - Convict Lake Mars rock
+  - MAHLI camera sulfur Mars image credit in description space science shorts series look closer what you are looking at martian sulfur crystals elemental sulfur on mars sol 4200 sol 4205 jpl caltech nasa msss jpl leads mission science mission directorate washington malin space science systems alpha particle x-ray spectrometer apxs mars hand lens imager rover crushed rock reveals yellow crystals martian day 4200 drive over rock crack open convict lake sierra nevada nasa curiosity update space facts real images explained plain words space pictures decoded curiosity arm close up shot space science video short description explainer curiosity takes a close look at martian sulfur crystals pia26727 photo reveal inner structure crushed stone on mars yellow mineral deposit geology science exploration rover tracks discovery
+series: Look Closer
+record_id: nasa:PIA26727
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2027-01-08-1800.jpg
+  credit: NASA

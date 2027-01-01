@@ -1,0 +1,78 @@
+skip: false
+skip_reason: ''
+title: 'What you''re looking at: 2026 Solar Eclipse'
+beats:
+- say: The Moon passes in front of the Sun to create a partial solar eclipse.
+  caption: The Moon passes in front of the Sun to create a partial solar eclipse.
+  highlight:
+  - Moon passes in front of the Sun
+  - partial solar eclipse
+  scene:
+    type: headline
+    text: A partial solar eclipse
+- say: This image shows the top of the Washington Monument in silhouette on August 12, 2026.
+  caption: This image shows the top of the Washington Monument in silhouette on August 12, 2026.
+  highlight:
+  - Washington Monument in silhouette
+  - August 12, 2026
+  scene:
+    type: image
+    credit: NASA/Keegan Barber
+- say: A total solar eclipse swept across Greenland, Iceland, northern Russia, the Atlantic Ocean, Spain, and a small corner of Portugal.
+  caption: A total solar eclipse swept across Greenland, Iceland, northern Russia, the Atlantic Ocean, Spain, and a small corner of Portugal.
+  highlight:
+  - total solar eclipse swept across
+  - Greenland, Iceland, northern Russia
+  scene:
+    type: list
+    title: Total eclipse path
+    items:
+    - Greenland
+    - Iceland
+    - Northern Russia
+    - Spain
+    style: bullet
+- say: Parts of the U. S., much of Europe, and northwest Africa also saw the partial eclipse.
+  caption: Parts of the U. S., much of Europe, and northwest Africa also saw the partial eclipse.
+  highlight:
+  - U. S.
+  - much of Europe
+  - northwest Africa
+  scene:
+    type: card
+    title: Partial visibility
+    rows:
+    - - United States
+      - Parts
+    - - Europe
+      - Much
+    - - Africa
+      - Northwest
+- say: Image credit in the description.
+  caption: Image credit in the description.
+  highlight:
+  - Image credit
+  scene:
+    type: cta
+    line: Discover more space
+    subline: Subscribe to Space Science
+description:
+  explainer: This image captures a partial solar eclipse as seen from Washington on August 12, 2026. The Moon moves in front of the Sun, casting a shadow across the Earth.
+  sources:
+  - 'NASA Image and Video Library: https://images.nasa.gov/details/NHQ202608120002'
+  credit: (NASA/Keegan Barber)
+seo:
+  seeds:
+  - 2026 solar eclipse NASA
+  - Washington Monument solar eclipse
+  - partial solar eclipse visibility
+  hashtags:
+  - '#SolarEclipse'
+  - '#NASA'
+series: Look Closer
+record_id: nasa:NHQ202608120002
+auto: true
+instagram_hashtags_rotating: []
+media:
+  image: /home/runner/work/channel-engine/channel-engine/collected/deep-field/media/2027-01-09-1800.jpg
+  credit: (NASA/Keegan Barber)

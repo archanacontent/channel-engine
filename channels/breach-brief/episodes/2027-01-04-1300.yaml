@@ -1,0 +1,86 @@
+skip: false
+title: 'Exploited now: Trellix HX Console CVE-2026-107101'
+beats:
+- say: Attackers are actively abusing host header injection to bypass authentication in Trellix H X Console.
+  caption: Attackers are actively abusing host header injection to bypass authentication in Trellix HX Console.
+  scene:
+    type: headline
+    kicker: EXPLOITED NOW
+    text: Trellix HX Console Under Active Attack
+  highlight:
+  - host header injection
+  - bypass authentication
+  - Trellix HX Console
+- say: C I S A added C V E 2026 1 0 7 1 0 1 to the Known Exploited Vulnerabilities catalog on December 30, 2026.
+  caption: CISA added CVE-2026-107101 to the Known Exploited Vulnerabilities catalog on December 30, 2026.
+  scene:
+    type: stat
+    value: Details
+    label: Vulnerability Details
+  highlight:
+  - CISA added
+  - CVE-2026-107101
+  - December 30, 2026
+- say: The flaw affects version 10 point 0 point 5 with a critical 9 point 2 CVSS score, allowing remote attackers to steal protected information.
+  caption: The flaw affects version 10.0.5 with a critical 9.2 CVSS score, allowing remote attackers to steal protected information.
+  scene:
+    type: headline
+    value: 9.2 CRITICAL stone score
+    kicker: ''
+    text: 9.2 CRITICAL stone score
+  highlight:
+  - version 10.0.5
+  - 9.2 CVSS score
+  - steal protected information
+- say: Attackers can chain this flaw with C V E 2026 1 0 7 1 0 5 and C V E 2026 1 3 4 0 3.
+  caption: Attackers can chain this flaw with CVE-2026-107105 and CVE-2026-13403.
+  scene:
+    type: flow
+    steps:
+    - title: Host Injection
+      note: CVE-2026-107101
+    - title: Auth Bypass
+      note: Access protected info
+    - title: Exploit Chain
+      note: Chained vulnerabilities
+  highlight:
+  - chain this flaw
+  - CVE-2026-107105
+  - CVE-2026-13403
+- say: Apply vendor mitigations before January 2, 2027, comply with B O D 26 0 4 guidance, or discontinue the product.
+  caption: Apply vendor mitigations before January 2, 2027, comply with BOD 26-04 guidance, or discontinue the product.
+  scene:
+    type: list
+    title: Required Actions
+    items:
+    - Actions
+  highlight:
+  - vendor mitigations
+  - January 2, 2027
+  - discontinue the product
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  scene:
+    type: cta
+    line: Sources in Description
+    subline: Cybersecurity Daily
+  highlight:
+  - Sources are in the description
+description:
+  summary: CISA has added CVE-2026-107101, an authentication bypass vulnerability in Trellix HX Console, to its Known Exploited Vulnerabilities catalog.
+  affected: Trellix HX Console version 10.0.5 is affected.
+  action: Apply vendor mitigations by January 2, 2027, ensure compliance with BOD 26-04 guidance, or discontinue use if mitigations are unavailable.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-107101'
+seo:
+  seeds:
+  - Trellix HX Console vulnerability
+  - CVE-2026-107101 exploit
+  - CISA KEV Trellix
+  - Trellix authentication bypass patch
+  - Host header injection flaw Trellix
+series: Exploited Today
+record_id: kev:CVE-2026-107101
+auto: true
+instagram_hashtags_rotating: []

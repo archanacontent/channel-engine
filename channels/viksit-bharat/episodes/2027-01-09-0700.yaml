@@ -1,0 +1,83 @@
+skip: false
+title: Digital payments and tax revenues surge. The record says otherwise.
+beats:
+- say: Digital payments remain sluggish.
+  caption: Digital payments remain sluggish.
+  scene:
+    type: headline
+    kicker: Myth
+    text: Digital payments remain sluggish.
+  highlight:
+  - Digital payments remain sluggish
+- say: National Payments Corporation of India data shows UPI processed a record 25.85 billion transactions worth 32.37 lakh crore rupees in December.
+  caption: National Payments Corporation of India data shows UPI processed a record 25.85 billion transactions worth 32.37 lakh crore rupees in December.
+  scene:
+    type: headline
+    value: '25.85 billion transactions worth 32.37 lakh crore rupees in December 2026 sources: National Payments Corporation of India data shows UPI processed a record 25.85 billion transactions worth 32.37 lakh crore rupees in December.'
+    kicker: ''
+    text: '25.85 billion transactions worth 32.37 lakh crore rupees in December 2026 sources: National Payments Corporation of India data shows UPI processed a record 25.85 billion transactions worth 32.37 lakh crore rupees in December.'
+  highlight:
+  - 25.85 billion transactions worth 32.37 lakh crore rupees in December
+- say: For 2026, UPI processed 281.27 billion transactions worth 356.66 lakh crore rupees, up 23.4 per cent in volume.
+  caption: For 2026, UPI processed 281.27 billion transactions worth 356.66 lakh crore rupees, up 23.4 per cent in volume.
+  scene:
+    type: stat
+    value: 281.27 billion transactions worth 356.66 lakh crore rupees, up 23.4 per cent in volume.
+    label: 2026 UPI Growth
+  highlight:
+  - 281.27 billion transactions worth 356.66 lakh crore rupees
+  - up 23.4 per cent in volume
+- say: GST collections rose 24 per cent year-on-year to over 2.16 lakh crore rupees in December.
+  caption: GST collections rose 24 per cent year-on-year to over 2.16 lakh crore rupees in December.
+  scene:
+    type: headline
+    value: 'over 2.16 lakh crore rupees in December sources: GST collections rose 24 per cent year-on-year to over 2.16 lakh crore rupees in December.'
+    kicker: ''
+    text: 'over 2.16 lakh crore rupees in December sources: GST collections rose 24 per cent year-on-year to over 2.16 lakh crore rupees in December.'
+  highlight:
+  - over 2.16 lakh crore rupees in December
+- say: Will digital transactions cross thirty billion next?
+  caption: Will digital transactions cross thirty billion next?
+  scene:
+    type: cta
+    line: Will digital transactions cross thirty billion next?
+    subline: Follow for tomorrow's figure.
+  highlight:
+  - Will digital transactions cross thirty billion next?
+description:
+  summary: UPI processed a record 25.85 billion transactions worth 32.37 lakh crore rupees in December 2026.
+  details: High-frequency data released on Friday shows India ended 2026 with strong consumption and digital payment activity. GST collections rose 24 per cent year-on-year to over 2.16 lakh crore rupees in December. For the full year 2026, UPI processed 281.27 billion transactions worth 356.66 lakh crore rupees.
+  key_figures: 'December UPI Volume: 25.85 billion transactions
+
+    December UPI Value: 32.37 lakh crore rupees
+
+    Annual 2026 UPI Volume: 281.27 billion transactions
+
+    December GST Collection: Over 2.16 lakh crore rupees'
+  sources:
+  - 'BusinessLine, 1 Jan 2027: https://www.thehindubusinessline.com/economy/gst-mop-up-jumps-24-upi-hits-new-peak-auto-sales-send-mixed-signals/article71880827.ece'
+  released: 1 Jan 2027
+  source_link: https://www.thehindubusinessline.com/economy/gst-mop-up-jumps-24-upi-hits-new-peak-auto-sales-send-mixed-signals/article71880827.ece
+seo:
+  seeds:
+  - UPI transactions December 2026
+  - National Payments Corporation of India UPI data
+  - GST collections December 2026
+  - BusinessLine economy report
+  - UPI 281 billion transactions 2026
+  - India digital payments growth 2026
+  - GST mop up December 2026
+  - 'India high frequency economic data 2026'' '
+skip_reason: ''
+series: Myth vs Record
+record_id: vbnews:https://www.thehindubusinessline.com/economy/gst-mop-up-jumps-24-upi-hits-new-peak-auto-sales-send-mixed-signals/article71880827.ece
+auto: true
+instagram_hashtags_rotating: []
+released: 1 Jan 2027
+posted: '2027-01-01'
+sector: Jobs and the Economy
+source_label: BusinessLine, 1 Jan 2027
+look:
+  palette: saffron_on_charcoal
+  motion: rays
+  hook: myth_stamp
