@@ -35202,12 +35202,14 @@
    "kind": "image"
   },
   "srt": "",
-  "status": "ready",
+  "status": "published",
   "file": "2027-01-01-1300.jpg",
   "platform": "instagram",
   "auto_approve": true,
   "posted": null,
-  "release": "shorts-51617063475"
+  "release": "shorts-51617063475",
+  "ig_media_id": "18134367202855395",
+  "published_at": "2027-01-01T18:02:20.681345+00:00"
  },
  {
   "slug": "comicsofy",
