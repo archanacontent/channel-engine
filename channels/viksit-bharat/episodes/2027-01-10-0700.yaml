@@ -1,0 +1,88 @@
+skip: false
+skip_reason: ''
+title: 'Economic output and employment: 2014 vs today'
+beats:
+- say: One per cent of economic growth translated to one point one one per cent employment growth between 2 0 1 4 and 2 0 2 4.
+  caption: One per cent of economic growth translated to 1.11% employment growth between 2014 and 2024.
+  highlight:
+  - One per cent of economic growth
+  - 1.11% employment growth
+  scene:
+    type: compare
+    left_label: '2014'
+    left_text: 0.001% gain
+    right_label: 2014-24
+    right_text: 1.11% gain
+- say: Labour and Employment Ministry data shows the unemployment rate fell from six per cent in 2 0 1 4 to three point one per cent today.
+  caption: Labour and Employment Ministry data shows the unemployment rate fell from 6% in 2014 to 3.1% today.
+  highlight:
+  - unemployment rate fell
+  - 6% in 2014 to 3.1% today
+  scene:
+    type: stat
+    value: 3.1%
+    label: Unemployment rate
+    source: Labour and Employment Ministry
+- say: Around 17 crore employment opportunities were created during this decade.
+  caption: Around 17 crore employment opportunities were created between 2014 and 2024.
+  highlight:
+  - 17 crore employment opportunities
+  scene:
+    type: card
+    title: Employment Growth 2014-2024
+    rows:
+    - - Jobs created
+      - 17 crore
+- say: The Pradhan Mantri Viksit Bharat Rozgar Yojana, which began August 1, 2 0 2 5, aims to facilitate more than 3.5 crore jobs.
+  caption: The PM-VBRY, which began August 1, 2025, aims to facilitate more than 3.5 crore jobs.
+  highlight:
+  - 3.5 crore jobs
+  scene:
+    type: list
+    title: PM-VBRY Targets
+    items:
+    - 3.5 crore jobs
+    - 1.92 crore first-time entrants
+    style: bullet
+- say: Follow for tomorrow's figure.
+  caption: Follow for tomorrow's figure.
+  highlight: []
+  scene:
+    type: cta
+    line: Follow for tomorrow's figure.
+    subline: Follow for tomorrow's figure.
+description:
+  summary: Economic growth in India drove a 1.11% employment gain for every 1% of output between 2014 and 2024.
+  details: Labour and Employment Ministry data reveals that every 1% rise in economic output matched 1.11% employment growth from 2014 to 2024. During this period, 17 crore employment opportunities were created and the unemployment rate dropped to 3.1%. The PM-VBRY scheme, effective since August 2025, targets the creation of over 3.5 crore jobs.
+  key_figures:
+  - 'Employment gain per 1% growth: 1.11%'
+  - 'Unemployment rate (2014): 6%'
+  - 'Unemployment rate (today): 3.1%'
+  - 'Jobs created (2014-24): 17 crore'
+  sources:
+  - 'BusinessLine, 2 Jan 2027: https://www.thehindubusinessline.com/economy/every-1-rise-in-economic-output-translated-into-111-employment-gains-in-2014-24-mandaviya/article71883636.ece'
+  released: 2 Jan 2027
+  source_link: https://www.thehindubusinessline.com/economy/every-1-rise-in-economic-output-translated-into-111-employment-gains-in-2014-24-mandaviya/article71883636.ece
+seo:
+  seeds:
+  - India employment growth 2024
+  - Labour and Employment Ministry data
+  - PM-VBRY scheme details
+  - India unemployment rate statistics
+  hashtags:
+  - '#Employment'
+  - '#IndianEconomy'
+  - '#RozgarMela'
+  - '#ViksitBharat'
+series: Then vs Now
+record_id: vbnews:https://www.thehindubusinessline.com/economy/every-1-rise-in-economic-output-translated-into-111-employment-gains-in-2014-24-mandaviya/article71883636.ece
+auto: true
+instagram_hashtags_rotating: []
+released: 2 Jan 2027
+posted: '2027-01-02'
+sector: Jobs and the Economy
+source_label: BusinessLine, 2 Jan 2027
+look:
+  palette: cream_on_green
+  motion: bars
+  hook: contrast_split

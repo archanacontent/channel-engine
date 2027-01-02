@@ -1,0 +1,63 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Vague installation instructions create confusion. Clear technical writing guides the reader immediately.
+  caption: Vague installation instructions create confusion. Clear technical writing guides the reader immediately.
+  scene:
+    type: headline
+    text: Fixing vague documentation
+  highlight:
+  - Clear technical writing
+- say: Look at this confusing line from the leech README. Choose just one method.
+  caption: Look at this confusing line from the leech README. Choose just one method.
+  scene:
+    type: compare
+    left_label: Original
+    left_text: Choose just one method.
+    right_label: Better
+    right_text: Pick either the formula or the cask.
+  highlight:
+  - Choose just one method.
+- say: The original text lacks context. It does not name the options available to the user.
+  caption: The original text lacks context. It does not name the options available to the user.
+  scene:
+    type: list
+    style: bullet
+    title: Issues
+    items:
+    - Lacks context
+  highlight:
+  - lacks context
+- say: Name the specific choices explicitly. Tell readers exactly what choices they have.
+  caption: Name the specific choices explicitly. Tell readers exactly what choices they have.
+  scene:
+    type: quote
+    text: State the exact choices instead of hiding them behind a vague pronoun.
+    unit: ''
+  highlight: []
+- say: Write documentation people actually finish reading. Subscribe for more edits.
+  caption: Write documentation people actually finish reading. Subscribe for more edits.
+  scene:
+    type: cta
+    line: Subscribe for more technical writing tips
+    subline: Clear docs mean fewer support tickets
+  highlight:
+  - Write documentation
+description:
+  what_was_fixed: Rewrote a vague sentence in the leech README to explicitly name the installation choices.
+  rule: Always name specific choices instead of using vague umbrella terms.
+  sources:
+  - 'cyriltovena/leech README (MIT): https://github.com/cyriltovena/leech'
+  source_link: https://github.com/cyriltovena/leech
+  license: MIT
+seo:
+  seeds:
+  - technical writing for beginners
+  - readme documentation guide
+  - how to write clear readme
+  - rewrite documentation
+skip_reason: ''
+series: Rewrite This
+record_id: repo:cyriltovena/leech
+auto: true
+instagram_hashtags_rotating: []

@@ -1,0 +1,62 @@
+skip: false
+skip_reason: ''
+title: Fixing a real README in under a minute
+beats:
+- say: UNCUT avoids partial answers by exiting with an error if the provider cuts a response.
+  caption: UNCUT avoids partial answers by exiting with an error if the provider cuts a response.
+  highlight:
+  - exiting with an error
+  scene:
+    type: headline
+    text: Reliable agent outputs
+- say: The original text says, If the provider cuts a response at its output limit, UNCUT exits with an error instead of presenting a partial answer as success.
+  caption: The original text says, If the provider cuts a response at its output limit, UNCUT exits with an error instead of presenting a partial answer as success.
+  highlight:
+  - presenting a partial answer as success
+  scene:
+    type: compare
+    left_label: Original
+    left_text: If the provider cuts a response at its output limit, UNCUT exits with an error instead of presenting a partial answer as success.
+    right_label: Rewritten
+    right_text: UNCUT exits with an error if the provider cuts a response, preventing partial answers from being mistaken for success.
+- say: I removed the wordy phrase instead of presenting a partial answer as success.
+  caption: I removed the wordy phrase instead of presenting a partial answer as success.
+  highlight:
+  - removed the wordy phrase
+  scene:
+    type: list
+    title: Edits made
+    items:
+    - Removed wordy phrasing
+    - Tightened logic flow
+    - Clarified error intent
+    style: check
+- say: Clearer documentation prevents users from misunderstanding tool behavior.
+  caption: Clearer documentation prevents users from misunderstanding tool behavior.
+  highlight:
+  - prevents users from misunderstanding
+  scene:
+    type: quote
+    text: Clearer documentation prevents users from misunderstanding tool behavior.
+    highlight:
+    - prevents users from misunderstanding
+description:
+  what_was_fixed: I simplified a wordy sentence in the UNCUT README regarding error handling.
+  rule: Eliminate wordy phrases that delay the core technical meaning.
+  sources:
+  - 'Balanov/uncut README (MIT): https://github.com/Balanov/uncut'
+  source_link: https://github.com/Balanov/uncut
+  license: MIT
+seo:
+  seeds:
+  - technical writing tips
+  - how to write documentation
+  - README rewrite
+  - improving technical clarity
+  hashtags:
+  - '#TechnicalWriting'
+  - '#DeveloperDocs'
+series: Rewrite This
+record_id: repo:Balanov/uncut
+auto: true
+instagram_hashtags_rotating: []

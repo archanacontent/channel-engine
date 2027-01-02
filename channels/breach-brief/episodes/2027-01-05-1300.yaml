@@ -1,0 +1,64 @@
+skip: false
+title: 'Exploited now: PaperCut NG/MF CVE-2026-160618'
+beats:
+- say: PaperCut N G and M F servers are under active attack through an external A P I flaw.
+  caption: PaperCut NG and MF servers are under active attack through an external API flaw.
+  scene:
+    type: headline
+    kicker: Active Attack
+    text: PaperCut NG and MF Under Active Attack
+  highlight:
+  - PaperCut NG and MF servers
+- say: C V E 2026, 1 6 0 6 1 8 allows a privileged attacker to write malicious files anywhere the server account can write.
+  caption: CVE-2026-160618 allows a privileged attacker to write malicious files anywhere the server account can write.
+  scene:
+    type: stat
+    value: PaperCut NG/MF flaw allows unauthorized file writes via external API scan jobs.
+    label: Vulnerability Details
+  highlight:
+  - CVE-2026-160618
+  - privileged attacker
+- say: C I S A added this vulnerability to the K E V catalog on December 30th, 2026, with federal actions due January 13th, 2027.
+  caption: CISA added this vulnerability to the KEV catalog on December 30th, 2026, with federal actions due January 13th, 2027.
+  scene:
+    type: stat
+    value: Tracked by CISA KEV catalog for urgent enterprise remediation.
+    label: KEV Details
+  highlight:
+  - KEV catalog
+  - January 13th, 2027
+- say: Apply mitigations per vendor instructions, follow B O D 26 04 guidance, or discontinue use if mitigations are unavailable.
+  caption: Apply mitigations per vendor instructions, follow BOD 26-04 guidance, or discontinue use if mitigations are unavailable.
+  scene:
+    type: list
+    title: Required Actions
+    items:
+    - Follow official vendor instructions and CISA guidance to protect systems.
+  highlight:
+  - vendor instructions
+  - discontinue use
+- say: Sources are in the description.
+  caption: Sources are in the description.
+  scene:
+    type: cta
+    line: Sources in Description
+    subline: Stay protected with Cybersecurity Daily.
+  highlight:
+  - Sources are in the description
+description:
+  summary: PaperCut NG and MF contain an actively exploited file path control vulnerability tracked as CVE-2026-160618. CISA added the vulnerability to the Known Exploited Vulnerabilities catalog on December 30, 2026.
+  affected: PaperCut NG and PaperCut MF instances with scan-to-folder actions configured and accessible external APIs.
+  action: Apply mitigations in accordance with vendor instructions, follow CISA BOD 26-04 guidance, or discontinue product use if mitigations are unavailable.
+  sources:
+  - 'CISA KEV catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog'
+  - 'NVD: https://nvd.nist.gov/vuln/detail/CVE-2026-160618'
+seo:
+  seeds:
+  - PaperCut MF vulnerability
+  - CVE-2026-160618
+  - PaperCut exploit CISA KEV
+  - PaperCut security update
+series: Exploited Today
+record_id: kev:CVE-2026-160618
+auto: true
+instagram_hashtags_rotating: []

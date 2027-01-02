@@ -1,0 +1,95 @@
+format: strip
+kind: reel
+tone: cozy
+title: Gravity Practice
+hook: When a ghost tries to teach a cat physics
+premise: Pim tries to teach Soot how to effortlessly float in the warm air, but Soot demonstrates the vastly superior comfort of being a heavy puddle.
+panels:
+- room: plain_warm
+  shot: medium
+  cast:
+  - who: Pim
+    mood: happy
+    pos: left
+    size: small
+  - who: Soot
+    mood: deadpan
+    pos: right
+    size: small
+  lines:
+  - who: Pim
+    text: Look Soot! Zero gravity! No effort!
+  focus: Pim floating cheerfully an inch above the floor
+  fx:
+  - sparkles
+  props: []
+- room: plain_warm
+  shot: medium
+  cast:
+  - who: Pim
+    mood: proud
+    pos: left
+    size: small
+  - who: Soot
+    mood: deadpan
+    pos: right
+    size: small
+  lines:
+  - who: Pim
+    text: Just let go and drift up!
+  focus: Pim enthusiastically gesturing upward
+  props: []
+- room: plain_warm
+  shot: close
+  cast:
+  - who: Pim
+    mood: shocked
+    pos: left
+    size: medium
+  - who: Soot
+    mood: sleeping
+    pos: right
+    size: small
+  lines:
+  - who: Soot
+    text: Floor won.
+  focus: Soot melting completely flat onto the floor like liquid
+  sfx: PLOP
+  props: []
+- room: plain_warm
+  shot: close
+  cast:
+  - who: Pim
+    mood: love
+    pos: near_right
+    size: small
+  - who: Soot
+    mood: sleeping
+    pos: right
+    size: small
+  lines:
+  - who: Pim
+    text: Ooh. That is way cozier.
+  focus: Pim gently settling down directly onto Soot as a soft blanket
+  fx:
+  - hearts
+  props: []
+caption: 'Floating is fine, but collapsing into a puddle is pure art.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #cozycomic #catlogic #wholesomememes #weekendmood'
+description:
+  summary: Floating is fine, but collapsing into a puddle is pure art.
+series: Pim and Soot Reel
+record_id: strip:reel:1798903611864258667:0
+auto: true
+instagram_hashtags_rotating: []

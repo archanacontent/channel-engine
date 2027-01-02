@@ -1,0 +1,65 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Weak technical summaries bury their primary action under piles of repeated helper verbs.
+  caption: Weak technical summaries bury their primary action under piles of repeated helper verbs.
+  scene:
+    type: headline
+    kicker: Technical Writing
+    text: Cut repeated helper verbs from descriptions
+  highlight:
+  - helper verbs
+- say: Here is the exact sentence from the Registry Admin project documentation.
+  caption: Here is the exact sentence from the RegistryAdmin project documentation.
+  scene:
+    type: compare
+    left_label: Original
+    left_text: This can be useful for registry owners who want to have more control over their registry and who want to be able to manage access to it more easily.
+    right_label: Rewrite
+    right_text: RegistryAdmin gives registry owners fine-grained access control over repositories and user actions.
+  highlight:
+  - exact sentence
+- say: Phrases like can be useful, want to have, and want to be able to weaken your prose.
+  caption: Phrases like 'can be useful', 'want to have', and 'want to be able to' weaken your prose.
+  scene:
+    type: list
+    title: Unnecessary filler
+    unit: ''
+    items:
+    - 3 phrases to delete
+  highlight:
+  - weaken your prose
+- say: They add word count while stating vague ideas like having control and managing more easily.
+  caption: They add word count while stating vague ideas like having control and managing more easily.
+  scene:
+    type: stat
+    unit: 3 issues
+    value: Wordy, vague, timid
+    label: Why it fails
+  highlight:
+  - vague ideas
+- say: Replace tentative wishes with direct verbs that name the exact capability.
+  caption: Replace tentative wishes with direct verbs that name the exact capability.
+  scene:
+    type: quote
+    text: State what the software does, not what users might wish to do.
+    unit: Core rule
+  highlight:
+  - direct verbs
+description:
+  what_was_fixed: A wordy and timid sentence in the RegistryAdmin README was rewritten to state its core value directly.
+  rule: Replace wishful clauses and helper verbs with active verbs that describe concrete capabilities.
+  sources:
+  - 'zebox/registry-admin README (MIT): https://github.com/zebox/registry-admin'
+  source_link: https://github.com/zebox/registry-admin
+  license: MIT
+seo:
+  seeds:
+  - how to write technical documentation
+  - editing developer documentation
+  - open source readme best practices
+  - technical writing tips
+series: Rewrite This
+record_id: repo:zebox/registry-admin
+auto: true
+instagram_hashtags_rotating: []

@@ -1,0 +1,65 @@
+skip: false
+title: Fixing a real README in under a minute
+beats:
+- say: Stacked prepositional phrases slow down technical documentation and tire out busy readers.
+  caption: Stacked prepositional phrases slow down technical documentation and tire out busy readers.
+  scene:
+    type: headline
+    kicker: README EDIT
+    text: Stacked prepositions slow down readers.
+  highlight:
+  - Stacked prepositional phrases
+- say: This sentence comes directly from the open source co-op repository documentation.
+  caption: This sentence comes directly from the open-source co-op repository documentation.
+  scene:
+    type: stat
+    value: MIT License
+    label: co-op README
+  highlight:
+  - co-op repository documentation
+- say: The original sentence piles three prepositional phrases onto the end of the line.
+  caption: The original sentence piles three prepositional phrases onto the end of the line.
+  scene:
+    type: compare
+    left_label: ORIGINAL
+    left_text: A free, open source plugin for Claude Code, for teams of two to five on one repository.
+    right_label: REWRITE
+    right_text: A free, open-source Claude Code plugin for small teams sharing one repository.
+  highlight:
+  - three prepositional phrases
+- say: By turning Claude Code and small teams into clear upfront modifiers, we remove redundant prepositions and make the sentence easy to scan.
+  caption: By turning Claude Code and small teams into clear upfront modifiers, we remove redundant prepositions and make the sentence easy to scan.
+  scene:
+    type: list
+    title: Edits Made
+    unit: ''
+    items:
+    - 3 edits made to trim prepositional phrases and improve scannability for readers contextually quickly and clearly today without bloat or confusion now or ever again soon overall.
+  highlight:
+  - upfront modifiers
+  - remove redundant prepositions
+- say: Place key modifiers before the noun so readers grasp the purpose instantly.
+  caption: Place key modifiers before the noun so readers grasp the purpose instantly.
+  scene:
+    type: quote
+    text: Place key modifiers before the noun so readers grasp the purpose instantly.
+    unit: rule
+  highlight:
+  - Place key modifiers before the noun
+description:
+  what_was_fixed: Rewrote the opening line of the co-op README to remove stacked prepositional phrases.
+  rule: Place key modifiers before the main noun to keep introductory sentences scannable.
+  sources:
+  - 'LeoBernazzoli/co-op README (MIT): https://github.com/LeoBernazzoli/co-op'
+  source_link: https://github.com/LeoBernazzoli/co-op
+  license: MIT
+seo:
+  seeds:
+  - technical writing readme edit
+  - how to write open source documentation
+  - co-op readme rewrite
+  - developer documentation tips
+series: Rewrite This
+record_id: repo:LeoBernazzoli/co-op
+auto: true
+instagram_hashtags_rotating: []

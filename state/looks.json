@@ -322,5 +322,11 @@
   "palette": "saffron_on_charcoal",
   "motion": "rays",
   "hook": "myth_stamp"
+ },
+ {
+  "stem": "2027-01-10-0700",
+  "palette": "cream_on_green",
+  "motion": "bars",
+  "hook": "contrast_split"
  }
 ]

@@ -1,0 +1,94 @@
+format: strip
+kind: image
+tone: dark
+title: Corporate Arboricide
+hook: When the office plant claims legal death for tax reasons
+premise: Fern the office houseplant discovers a paperwork loophole that allows it to declare legal mortality to dodge corporate performance reviews.
+panels:
+- room: office
+  shot: medium
+  cast:
+  - who: Mort
+    mood: neutral
+    pos: left
+    size: medium
+    holding: clipboard
+  - who: Fern
+    mood: deadpan
+    pos: right
+    size: medium
+  lines:
+  - who: Mort
+    text: I have you down for a 2027 soul collection.
+  focus: Mort looking over a clipboard at Fern on the desk.
+  props: []
+- room: office
+  shot: close
+  cast:
+  - who: Fern
+    mood: smug
+    pos: right
+    size: medium
+  - who: Mort
+    mood: neutral
+    pos: left
+    size: medium
+  lines:
+  - who: Fern
+    text: Nobody watered me since October. I already passed away.
+  focus: Fern dryly declaring its own demise.
+  props: []
+- room: office
+  shot: close
+  cast:
+  - who: Mort
+    mood: shocked
+    pos: left
+    size: medium
+    holding: clipboard
+  - who: Fern
+    mood: deadpan
+    pos: right
+    size: medium
+  lines:
+  - who: Mort
+    text: Wait. But you are still sitting on this desk.
+  focus: Mort checking his clipboard in total confusion.
+  props: []
+- room: office
+  shot: extreme_close
+  cast:
+  - who: Fern
+    mood: smug
+    pos: right
+    size: large
+  - who: Mort
+    mood: deadpan
+    pos: left
+    size: medium
+  lines:
+  - who: Fern
+    text: Corporate won't pay severance if I physically leave.
+  focus: Fern delivering the punchline with chilling corporate pragmatism.
+  fx:
+  - gloom
+  props: []
+caption: 'Honestly, the paperwork checks out. Happy New Year.
+
+  .
+
+  .
+
+  .
+
+  #comics #cartoon #digitalart #webcomic #comicbooks
+
+  comic | drawing | art | illustration | artist | sketch
+
+  #cartoonist #comicart #comicbook #funnycomics #draw #artwork #officehumor #comicstrip #funny #relatable #artistsoninstagram #comicsofy #doodle #webtoon #viral #viralcomics #explorepage #darkhumor #officelife #burnout #relatablecomics #satire'
+description:
+  summary: Honestly, the paperwork checks out. Happy New Year.
+series: Pim and Soot Comic
+record_id: strip:image:1798903160874600049:0
+auto: true
+instagram_hashtags_rotating: []

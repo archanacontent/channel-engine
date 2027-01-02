@@ -1,0 +1,61 @@
+skip: false
+title: 'International Space Station: what just happened'
+beats:
+- say: Astronaut Don Pettit captured the Milky Way and distant satellite galaxies from four hundred kilometers above Earth.
+  caption: Astronaut Don Pettit captured the Milky Way and distant satellite galaxies from 400 kilometers above Earth.
+  scene:
+    type: headline
+    kicker: Orbit View
+    text: Milky Way from 400 km Above Earth
+  highlight:
+  - Milky Way
+  - satellite galaxies
+- say: The photo was taken from a Dragon crew spacecraft docked with the International Space Station.
+  caption: The photo was taken from a Dragon crew spacecraft docked with the International Space Station.
+  scene:
+    type: stat
+    value: Dragon Spacecraft
+    label: Photo Details
+  highlight:
+  - Dragon crew spacecraft
+  - International Space Station
+- say: It highlights the Large and Small Magellanic Clouds alongside the bright stars of the Southern Cross.
+  caption: It highlights the Large and Small Magellanic Clouds alongside the bright stars of the Southern Cross.
+  scene:
+    type: list
+    title: Visible Objects
+    items:
+    - Magellanic Clouds & Crux
+  highlight:
+  - Large and Small Magellanic Clouds
+  - Southern Cross
+- say: Pettit used low light and long exposure settings to photograph the glowing atmosphere over the Pacific Ocean.
+  caption: Pettit used low light and long exposure settings to photograph the glowing atmosphere over the Pacific Ocean.
+  scene:
+    type: image
+    credit: NASA, ISS Expedition 72, Don Pettit
+  highlight:
+  - low light
+  - long exposure settings
+- say: Source in the description.
+  caption: Source in the description.
+  scene:
+    type: cta
+    line: Space Science
+    subline: Source in the description.
+  highlight:
+  - Source in the description.
+description:
+  explainer: Astronaut Don Pettit photographed the Milky Way and satellite galaxies from a Dragon spacecraft docked at the International Space Station on January 29, 2025. The image shows the Large and Small Magellanic Clouds along with stars of the Southern Cross from 400 kilometers above the Pacific Ocean.
+  sources:
+  - 'NASA: https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/'
+seo:
+  seeds:
+  - NASA APOD Don Pettit
+  - Milky Way from Space Station
+  - Magellanic Clouds space photo
+  - Dragon spacecraft ISS photo
+series: Mission Log
+record_id: nasanews:https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/
+auto: true
+instagram_hashtags_rotating: []
